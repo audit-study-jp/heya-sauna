@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://saunaoyado.com/about.html</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
-<url><loc>https://saunaoyado.com/area/chubu.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/chubu.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/chugoku.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/hokkaido.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/kansai.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/kanto.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/area/kyushu.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/area/okinawa.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/area/shikoku.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/kyushu.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/okinawa.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/shikoku.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/tohoku.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/articles/hisoca-ikebukuro.html</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
 <url><loc>https://saunaoyado.com/contact.html</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
@@ -63,9 +63,18 @@
 <url><loc>https://saunaoyado.com/hotel/y-hotel-hiroshima.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/yuluumu-mito.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/yumotoso-kurokawa.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
+<url><loc>https://saunaoyado.com/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
 <url><loc>https://saunaoyado.com/privacy.html</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
 <url><loc>https://saunaoyado.com/articles/how-to-choose-sauna-room.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
 <url><loc>https://saunaoyado.com/articles/weekend-sauna-trip-guide.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
 <url><loc>https://saunaoyado.com/articles/choose-by-purpose-and-budget.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-nagasaki.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/ond-hotel.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-miyazaki.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-kagoshima.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/hotel-nansui.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/tou-shodoshima.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/lequ-okinawa-chatan.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/zumi-terrace-miyako.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-hida-takayama.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
 </urlset>
