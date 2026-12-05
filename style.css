@@ -315,3 +315,27 @@ table.spec tr:hover td{background:#fdf6e0}
 
 /* SEO総仕上げ2026-12-05: フッター見出しをh2化したためh4と同一スタイルを適用 */
 footer.site h2{font-size:13px;letter-spacing:.12em;color:#a8c8ae;margin:4px 0 10px;font-weight:700}
+
+/* ---------- ブラッシュアップ第2弾 2026-12-05（DESIGN.md v4 の範囲内・共通見た目の微改善） ----------
+   frontend-design: 階層と余白のリズムを保ったまま可読性だけを上げる
+   ui-ux-pro-max: フォーカス可視化・タップ対象44px目安・スティッキーヘッダー被り解消 */
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+h2,h3{scroll-margin-top:84px}
+table.spec th{width:9.5em;vertical-align:top;line-height:1.6}
+table.spec td{line-height:1.75}
+main p,main li{letter-spacing:.01em}
+.card p{color:var(--ink);line-height:1.8}
+.card h3 a{text-decoration-thickness:1.5px;text-underline-offset:4px}
+.chip,.filter-bar a{min-height:40px;display:inline-flex;align-items:center}
+.conclusion{line-height:1.9}
+.meta{line-height:1.7}
+@media (max-width:640px){
+  body{font-size:15.5px;line-height:1.9}
+  h1{font-size:25px;line-height:1.5}
+  h2{font-size:20px;margin:36px 0 12px}
+  h3{font-size:16.5px}
+  main{padding:22px 16px 52px}
+  table.spec th{width:7.2em;font-size:13.5px}
+  table.spec td{font-size:14.5px}
+  header.site nav a{padding:9px 11px}
+}
