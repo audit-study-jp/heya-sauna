@@ -312,3 +312,6 @@ table.spec tr:hover td{background:#fdf6e0}
   .hero-invite{font-size:15.5px}
 }
 
+
+/* SEO総仕上げ2026-12-05: フッター見出しをh2化したためh4と同一スタイルを適用 */
+footer.site h2{font-size:13px;letter-spacing:.12em;color:#a8c8ae;margin:4px 0 10px;font-weight:700}
