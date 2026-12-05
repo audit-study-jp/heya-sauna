@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- ============================================================
+  施設個別ページ 量産テンプレート（サウなお宿）
+  使い方: このファイルをコピーし、{{ }} を実データで置き換える。
+  ルール（DESIGN.md 参照）:
+  - 書くのは公式確認できた事実のみ。価格は公式表示がある場合だけ書く。
+  - 価格帯バッジは公式価格の確認が取れた施設にのみ付ける（未確認なら付けない）。
+  - スペック表の行構成は全施設で統一する（無い設備は「—」ではなく事実を書く）。
+  - 公式確認日の記載は必須。CTA は agoda リンク発行後にプレースホルダと差し替える。
+  - 「選ぶ理由」の見出しは DESIGN.md v3 の感情コピーの型（型1〜3）で書く。
+    事実は公式確認分だけ、感情は読者側の時間・気持ちとして書く。最上級・結果の保証は禁止。
+  ============================================================ -->
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{施設名}}（{{エリア}}）｜{{対象客室の要点}}｜サウなお宿</title><meta name="description" content="{{施設名}}の客室サウナ情報。対象客室と注意点を公式確認ベースで掲載。">
+<link rel="stylesheet" href="../style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#0f3524"></head><body>
+<header class="site"><div class="bar"><a class="logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="38" height="38"><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a>
+<nav><a href="../area/hokkaido.html">北海道</a><a href="../area/tohoku.html">東北</a><a href="../area/kanto.html">関東</a><a href="../area/chubu.html">中部</a><a href="../area/kansai.html">関西</a><a href="../area/chugoku.html">中国</a><a href="../area/shikoku.html">四国</a><a href="../area/kyushu.html">九州</a><a href="../area/okinawa.html">沖縄</a><a href="../about.html">運営者情報</a></nav></div></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/{{エリアslug}}.html">{{エリア}}の宿一覧</a><span class="sep">›</span><span class="current">{{施設名}}（{{エリア}}）</span></nav>
+<h1>{{施設名}}（{{エリア}}）</h1>
+<!-- 価格帯バッジ: 公式価格が確認できた場合のみ、以下の行を有効化する
+<p class="price-line"><span class="price-badge pb-high">高価格帯</span><span class="meta">公式確認価格: ¥00,000（税・サービス料込）</span></p>
+-->
+<p class="meta">※この記事はアフィリエイト広告を含みます。</p>
+<div class="conclusion">サウナが付くのは<strong>{{対象客室}}</strong>です。{{結論の要点を2〜3文で}}</div>
+<h2>スペック</h2>
+<table class="spec">
+<tr><th>対象客室</th><td>{{対象客室・室数}}</td></tr>
+<tr><th>広さ・定員</th><td>{{広さ・定員}}</td></tr>
+<tr><th>サウナ種別</th><td>{{種別}}</td></tr>
+<tr><th>セルフロウリュ</th><td>{{可／不可と条件}}</td></tr>
+<tr><th>水風呂</th><td>{{水風呂の形}}</td></tr>
+<tr><th>外気浴・休憩</th><td>{{外気浴・休憩の形}}</td></tr>
+<tr><th>所在地・アクセス</th><td>{{住所／最寄り}}</td></tr>
+<tr><th>公式確認日</th><td>{{YYYY年M月D日}}（公式サイトで確認）</td></tr>
+</table>
+<h2>選ぶ理由は3つ</h2>
+<!-- 見出しの型（DESIGN.md v3）: 型1=〔確認できた事実〕。〔だから生まれる過ごし方〕。
+     型2=〔時間帯・場面〕の、〔ひとこま〕。 型3=〔こんな気分の人〕へ／〜したい夜に。
+     例: 「サウナは客室のテラスに。部屋着のまま、熱へ。」「夕食のあとの、もうひと汗。」 -->
+<ol>
+<li><strong>{{理由1の見出し}}</strong>{{説明}}</li>
+<li><strong>{{理由2の見出し}}</strong>{{説明}}</li>
+<li><strong>{{理由3の見出し}}</strong>{{説明}}</li>
+</ol>
+<h2>注意点</h2>
+<ul class="check"><li>{{取り違え・条件などの注意点}}</li></ul>
+<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。予約リンクは発行準備中のため、現在はプレースホルダです。公開時にここへ agoda のリンクを設置します。</p><span class="cta-pending">リンク発行準備中</span></div>
+<h2>関連リンク</h2>
+<ul>
+<li><a href="../area/{{エリアslug}}.html">{{エリア}}の客室サウナ付きホテル一覧</a></li>
+<li>公式サイト: {{公式URL}}</li>
+</ul>
+</main>
+<footer class="site"><div class="foot-inner"><div class="foot-grid">
+<div><a class="foot-logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="34" height="34">サウな<em>お宿</em></a><p class="foot-desc">サウナ付き客室の図鑑として、泊まる客室そのものにサウナが付いている宿と、館内で貸切利用できるプライベートサウナのある宿だけを、公式情報の確認ベースで紹介します。</p></div>
+<div><h4>エリアから探す</h4><ul><li><a href="../area/hokkaido.html">北海道</a></li><li><a href="../area/tohoku.html">東北</a></li><li><a href="../area/kanto.html">関東</a></li><li><a href="../area/chubu.html">中部</a></li><li><a href="../area/kansai.html">関西</a></li><li><a href="../area/chugoku.html">中国</a></li><li><a href="../area/shikoku.html">四国</a></li><li><a href="../area/kyushu.html">九州</a></li><li><a href="../area/okinawa.html">沖縄</a></li></ul></div>
+<div><h4>このサイトについて</h4><ul><li><a href="../about.html">運営者情報</a></li><li><a href="../privacy.html">プライバシーポリシー</a></li><li><a href="../disclosure.html">広告・PR表記について</a></li><li><a href="../contact.html">お問い合わせ</a></li></ul></div>
+</div><div class="foot-bottom"><span>サウなお宿 編集部</span><span>掲載情報は各ページ記載の公式確認日時点のものです</span></div></div></footer><script src="../motion.js" defer></script></body></html>
