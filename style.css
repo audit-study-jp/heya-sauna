@@ -1,0 +1,312 @@
+/* ============================================================
+   部屋サウナ図鑑 デザインシステム v2
+   - 配色はヒーローイラストからサンプリング（深緑／生成り／木目ブラウン）
+   - 書体は2種まで: 見出し=Noto Serif JP（明朝） / 本文=Noto Sans JP
+   - 施設30〜40件規模でも破綻しないよう、カード・比較表・バッジを部品化
+   ============================================================ */
+:root{
+  --bg:#f5f0e1;            /* 生成り */
+  --bg-soft:#efe8d5;
+  --surface:#fffdf6;
+  --ink:#1f2a24;
+  --muted:#63736a;
+  --line:#e1d8c1;
+  --line-soft:#ece4cd;
+  --green:#1d5c40;
+  --green-deep:#0f3524;
+  --green-soft:#e7f0e6;
+  --wood:#a9713f;
+  --wood-soft:#f6e8d8;
+  --gold:#9a7b24;
+  --gold-soft:#f7efce;
+  --blue:#33677f;
+  --blue-soft:#e2edf3;
+  --pr:#fff8dd;
+  --radius:14px;
+  --shadow:0 1px 2px rgba(31,42,36,.05),0 8px 24px -12px rgba(31,42,36,.18);
+  --shadow-lg:0 2px 4px rgba(15,53,36,.08),0 24px 48px -20px rgba(15,53,36,.35);
+  --serif:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;
+  --sans:'Noto Sans JP',-apple-system,'Hiragino Kaku Gothic ProN',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-underline-offset:3px}
+a:hover{color:var(--green-deep)}
+img{max-width:100%;height:auto}
+::selection{background:var(--green);color:#fff}
+
+/* ---------- ヘッダー（sticky・全ページ共通） ---------- */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,253,246,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .bar{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header.site .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+header.site .logo img{width:38px;height:38px;border-radius:9px;display:block}
+header.site .wordmark{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:.08em;line-height:1}
+header.site .wordmark em{font-style:normal;color:var(--green)}
+header.site nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:2px}
+header.site nav a{text-decoration:none;font-size:13.5px;font-weight:500;color:var(--ink);padding:6px 11px;border-radius:999px}
+header.site nav a:hover{background:var(--green-soft);color:var(--green-deep)}
+
+/* ---------- レイアウト ---------- */
+main{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
+main.narrow{max-width:860px}
+
+/* ---------- タイポグラフィ ---------- */
+h1{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.45;letter-spacing:.02em;margin:10px 0 18px}
+h2{font-family:var(--serif);font-size:22px;font-weight:700;letter-spacing:.03em;margin:44px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--green);display:flex;align-items:baseline;gap:10px}
+h2 .h2-note{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0}
+h3{font-size:17.5px;font-weight:700;margin:22px 0 8px;line-height:1.55}
+p{margin:10px 0}
+.meta{color:var(--muted);font-size:13.5px}
+.lead{font-size:17px;line-height:1.9}
+
+/* ---------- パンくず ---------- */
+.crumb{font-size:13px;color:var(--muted);margin:2px 0 6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.crumb a{color:var(--muted);text-decoration:none}
+.crumb a:hover{color:var(--green);text-decoration:underline}
+.crumb .sep{opacity:.5}
+.crumb .current{color:var(--ink);font-weight:500}
+
+/* ---------- ヒーロー（トップ） ---------- */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);margin:6px 0 26px}
+.hero-text{padding:44px 40px 40px;display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--green);margin:0 0 14px}
+.hero .kicker::before{content:"";width:26px;height:2px;background:var(--wood);border-radius:2px}
+.hero h1{font-size:36px;line-height:1.4;margin:0 0 14px}
+.hero h1 .accent{color:var(--green);background:linear-gradient(transparent 68%,var(--gold-soft) 68%)}
+.hero p{color:#3d4a43;margin:0 0 20px;font-size:15.5px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.hero-points{list-style:none;margin:0;padding:14px 0 0;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--muted)}
+.hero-points li{display:flex;align-items:center;gap:7px}
+.hero-points li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--wood);flex:none}
+.hero-media{position:relative;min-height:340px}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,246,.35),transparent 30%)}
+
+/* ---------- ボタン ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;box-shadow:0 10px 20px -10px rgba(29,92,64,.7);transition:transform .15s,background .15s}
+.btn:hover{background:var(--green-deep);color:#fff;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--green-deep);border:1.5px solid var(--green);box-shadow:none}
+.btn.ghost:hover{background:var(--green-soft)}
+
+/* ---------- 絞り込みバー（一覧が増えても破綻しない導線） ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:16px 0;box-shadow:var(--shadow)}
+.filter-bar .filter-label{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.06em;margin-right:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:13.5px;font-weight:600;color:var(--green-deep);background:var(--green-soft);border:1px solid transparent;padding:5px 13px;border-radius:999px}
+.chip:hover{background:#d9e9da;color:var(--green-deep)}
+.chip.price-low{background:var(--blue-soft)} .chip.price-mid{background:var(--green-soft)} .chip.price-high{background:var(--gold-soft)}
+.filter-note{font-size:12.5px;color:var(--muted);margin:6px 2px 0}
+
+/* ---------- カード ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.card .card-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card h3{margin:0;font-size:16.5px;line-height:1.5}
+.card h3 a{text-decoration:none;color:var(--ink)}
+.card h3 a:hover{color:var(--green);text-decoration:underline}
+.card p{margin:0;font-size:14px;color:#44534b;line-height:1.75;flex:1}
+.card .card-more{font-size:13.5px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.card .card-more::after{content:"→";transition:transform .15s}
+.card:hover .card-more::after{transform:translateX(3px)}
+
+/* スペックチップ（カード内の要点バッジ） */
+.spec-chips{display:flex;flex-wrap:wrap;gap:6px}
+.spec-chip{font-size:12px;font-weight:600;color:#44534b;background:var(--bg-soft);border:1px solid var(--line-soft);border-radius:6px;padding:2px 8px;line-height:1.6}
+
+/* ---------- バッジ類 ---------- */
+.badge{display:inline-block;background:var(--green-soft);color:var(--green-deep);border-radius:999px;padding:2px 11px;font-size:12px;font-weight:700;letter-spacing:.03em}
+.badge.warm{background:var(--wood-soft);color:var(--wood)}
+/* 価格帯バッジ: 公式確認が取れた施設にのみ付ける（未確認は付けない） */
+.price-badge{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 11px;font-size:12px;font-weight:800;letter-spacing:.04em;border:1px solid}
+.price-badge::before{content:"¥";font-weight:800;opacity:.75}
+.price-badge.pb-low{background:var(--blue-soft);color:var(--blue);border-color:#bfd9e5}
+.price-badge.pb-mid{background:var(--green-soft);color:var(--green-deep);border-color:#c4dcc6}
+.price-badge.pb-high{background:var(--gold-soft);color:var(--gold);border-color:#e7d492}
+.price-na{color:var(--muted);font-size:12.5px}
+.price-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 10px}
+
+/* ---------- テーブル ---------- */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);margin:14px 0}
+.table-wrap table{margin:0;border:none;box-shadow:none}
+table{width:100%;border-collapse:collapse;background:var(--surface);font-size:14.5px;margin:14px 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-soft);line-height:1.7}
+tr:last-child th,tr:last-child td{border-bottom:none}
+/* スペック表（施設ページの2列型・量産フォーマットの核） */
+table.spec th{background:var(--green-soft);color:var(--green-deep);width:30%;font-weight:700;white-space:nowrap}
+table.spec tr:nth-child(even) td{background:#fffaf0}
+/* 比較表（エリア一覧・トップ比較の多列型） */
+table.compare th{background:var(--green-deep);color:#f5f0e1;font-weight:700;white-space:nowrap;font-size:13.5px;letter-spacing:.03em}
+table.compare td{white-space:normal;min-width:110px}
+table.compare td:first-child{font-weight:600;min-width:170px}
+table.compare tr:nth-child(even) td{background:#fdfaf1}
+table.compare tr:hover td{background:var(--green-soft)}
+
+/* ---------- PR / CTA / 注記 ---------- */
+.pr-slot{background:var(--pr);border:1px solid #ecd98a;border-left:4px solid var(--gold);border-radius:10px;padding:11px 15px;font-size:13px;color:#6b5900;margin:16px 0;line-height:1.7}
+.cta-slot{background:linear-gradient(160deg,var(--green-deep),var(--green));border-radius:16px;padding:26px 22px;margin:26px 0;text-align:center;color:#f5f0e1;box-shadow:var(--shadow-lg)}
+.cta-slot .cta-title{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.03em}
+.cta-slot p{margin:8px 0 0;font-size:13px;opacity:.85;line-height:1.7}
+.cta-slot .cta-pending{display:inline-block;margin-top:14px;background:rgba(245,240,225,.16);border:1px dashed rgba(245,240,225,.65);color:#f5f0e1;border-radius:999px;padding:8px 20px;font-size:13.5px;font-weight:700;letter-spacing:.05em}
+.note{background:var(--green-soft);border-radius:10px;padding:13px 17px;font-size:14.5px}
+.conclusion{background:var(--surface);border:1.5px solid var(--green);border-radius:var(--radius);padding:18px 20px 18px 22px;margin:18px 0;box-shadow:var(--shadow);position:relative;line-height:1.85}
+.conclusion::before{content:"結論";position:absolute;top:-11px;left:16px;background:var(--green);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.12em;padding:2px 10px;border-radius:999px}
+.check{padding-left:4px;list-style:none}
+.check li{margin:7px 0;padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:2px;top:.52em;width:13px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.soon{opacity:.75}
+figure.article-hero{margin:18px 0}
+figure.article-hero img{border-radius:16px;box-shadow:var(--shadow-lg);display:block;width:100%}
+figure.article-hero figcaption{font-size:12.5px;color:var(--muted);margin-top:7px;text-align:right}
+
+/* ---------- フッター ---------- */
+footer.site{background:var(--green-deep);color:#cfdccf;margin-top:0}
+footer.site .foot-inner{max-width:1120px;margin:0 auto;padding:38px 20px 26px}
+footer.site .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer.site .foot-logo{display:flex;align-items:center;gap:10px;color:#f5f0e1;text-decoration:none;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.08em}
+footer.site .foot-logo img{width:34px;height:34px;border-radius:8px}
+footer.site .foot-logo em{font-style:normal;color:#a8c8ae}
+footer.site .foot-desc{font-size:13px;line-height:1.8;margin:12px 0 0;max-width:340px}
+footer.site h4{font-size:13px;letter-spacing:.12em;color:#a8c8ae;margin:4px 0 10px;font-weight:700}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site ul li{margin:6px 0}
+footer.site ul a{color:#cfdccf;text-decoration:none;font-size:13.5px}
+footer.site ul a:hover{color:#fff;text-decoration:underline}
+footer.site .foot-bottom{border-top:1px solid rgba(245,240,225,.18);margin-top:26px;padding-top:16px;font-size:12.5px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+
+/* ---------- レスポンシブ ---------- */
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr}
+  .hero-media{min-height:220px;order:-1}
+  .hero-media img{position:relative;height:220px}
+  .hero-text{padding:26px 22px 28px}
+  .hero h1{font-size:27px}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  h1{font-size:24px} h2{font-size:19px;margin-top:36px}
+  header.site .bar{gap:10px;padding:9px 14px}
+  header.site nav{margin-left:0}
+  header.site .wordmark{font-size:19px}
+  main{padding:20px 14px 48px}
+  table.spec th{width:34%;white-space:normal}
+  th,td{padding:9px 10px}
+  footer.site .foot-grid{grid-template-columns:1fr}
+  .cta-slot{padding:22px 16px}
+}
+
+/* ============================================================
+   v3 モーション＆感情設計（2026-12-05 第2弾格上げ）
+   コンセプト: 「自分だけの熱と静けさを、次の休みの行き先にする。」
+   - 動きはすべて軽量な CSS/JS のみ。prefers-reduced-motion では全停止。
+   - リビールは二層式:
+     A) .rv 要素 … motion.js（IntersectionObserver）が .in を付ける。
+        初期非表示は html.js の下でのみ有効 = JSなしでも全表示される。
+     B) 部品（.card 等）… CSS スクロールドリブン（@supports 内のみ）。
+        .rv とは併用しない（セレクタで除外）。非対応ブラウザでは無演出。
+   ============================================================ */
+:root{--ease-out:cubic-bezier(.22,.8,.28,1)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+header.site{transition:box-shadow .3s ease}
+header.site.scrolled{box-shadow:0 10px 28px -14px rgba(15,53,36,.35)}
+
+/* ---------- ヒーロー: 没入感 ---------- */
+.hero-sub{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.06em;color:var(--green-deep);margin:0 0 10px}
+.hero-invite{font-family:var(--serif);font-size:16.5px;line-height:2.05;letter-spacing:.03em;color:#2c3a33;margin:0 0 16px}
+.hero-media .steam{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.hero-media .steam span{position:absolute;bottom:-14%;width:34%;height:58%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,253,246,.55),rgba(255,253,246,0) 65%);filter:blur(14px);opacity:0}
+.hero-media .steam span:nth-child(1){left:4%}
+.hero-media .steam span:nth-child(2){left:29%;width:26%;animation-delay:2.3s}
+.hero-media .steam span:nth-child(3){left:53%;animation-delay:4.5s}
+.hero-media .steam span:nth-child(4){left:75%;width:24%;animation-delay:6.4s}
+
+/* ---------- リズムセクション（熱→水→休） ---------- */
+.rhythm{position:relative;overflow:hidden;background:linear-gradient(165deg,var(--green-deep),#14402a 58%,var(--green));border-radius:20px;padding:36px 30px 28px;margin:34px 0;color:#e9efe0;box-shadow:var(--shadow-lg)}
+.rhythm::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 260px at 85% -10%,rgba(247,239,206,.20),transparent 65%),radial-gradient(480px 240px at 8% 115%,rgba(169,113,63,.22),transparent 65%);pointer-events:none}
+.rhythm h2{position:relative;border-bottom:none;color:#f5f0e1;justify-content:center;text-align:center;font-size:25px;margin:0 0 6px;padding:0}
+.rhythm h2 .rhythm-sub{display:block;font-size:16.5px;font-weight:600;letter-spacing:.05em;color:#cfdccf;margin-top:6px}
+.rhythm-steps{position:relative;display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:stretch;margin-top:24px}
+.rhythm-step{background:rgba(245,240,225,.07);border:1px solid rgba(245,240,225,.22);border-radius:14px;padding:22px 18px 18px;text-align:center}
+.rhythm-step .step-kanji{font-family:var(--serif);font-size:36px;font-weight:900;line-height:1.1}
+.rhythm-step .step-kanji.heat{color:#e2a468}
+.rhythm-step .step-kanji.water{color:#a8d4e8}
+.rhythm-step .step-kanji.rest{color:#ecd88f}
+.rhythm-step .step-name{font-size:12.5px;font-weight:700;letter-spacing:.18em;color:#cfdccf;margin:6px 0 8px}
+.rhythm-step p{margin:0;font-size:14px;line-height:1.85;color:#e6ecdd}
+.rhythm-arrow{align-self:center;font-size:20px;color:var(--gold-soft);opacity:.85}
+.rhythm-note{position:relative;font-size:12.5px;color:#c3d2c2;text-align:center;margin:18px 0 0;line-height:1.7}
+.rhythm-note a{color:#ecd88f}
+
+/* ---------- セクションの誘い文 ---------- */
+.section-lead{font-family:var(--serif);font-size:16px;letter-spacing:.03em;color:#41534a;margin:2px 0 12px}
+
+/* ---------- 締めバンド ---------- */
+.closing{position:relative;border-radius:20px;overflow:hidden;margin:42px 0 8px;box-shadow:var(--shadow-lg);min-height:320px;display:flex;align-items:flex-end;background:var(--green-deep)}
+.closing img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%;display:block}
+.closing::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,53,36,0) 34%,rgba(15,53,36,.55) 68%,rgba(15,53,36,.88))}
+.closing-inner{position:relative;z-index:2;padding:64px 34px 30px;color:#f5f0e1;width:100%}
+.closing-inner h2{border-bottom:none;color:#f5f0e1;font-size:27px;margin:0 0 8px;padding:0}
+.closing-inner p{margin:0 0 18px;font-size:15.5px;line-height:1.9;color:#e9efe0;max-width:560px}
+.btn.gold{background:linear-gradient(160deg,#b08d2e,var(--gold));color:#fff;box-shadow:0 10px 22px -10px rgba(154,123,36,.8)}
+.btn.gold:hover{background:linear-gradient(160deg,#9a7b24,#86691c);color:#fff}
+
+/* ---------- カード / CTA / 表の質感アップ ---------- */
+.card{position:relative;overflow:hidden;transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out),border-color .25s}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--wood),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease-out)}
+.card:hover::before{transform:scaleX(1)}
+.card:hover{border-color:#d8c88f}
+.cta-slot{position:relative;overflow:hidden}
+.cta-slot::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(245,240,225,.13) 48%,transparent 62%);transform:translateX(-130%);pointer-events:none}
+table.spec tr{transition:background .2s}
+table.spec tr:hover th{background:#d9e8d6}
+table.spec tr:hover td{background:#fdf6e0}
+.btn:active{transform:translateY(0) scale(.98)}
+
+/* ---------- モーション本体（動きを減らす設定では一切付けない） ---------- */
+@media (prefers-reduced-motion: no-preference){
+  /* ヒーロー画像の呼吸ズーム＋テキストの段階登場 */
+  .hero-media img{animation:hero-breathe 26s ease-in-out infinite alternate}
+  @keyframes hero-breathe{from{transform:scale(1.02)}to{transform:scale(1.09) translateY(-6px)}}
+  .hero-media .steam span{animation:steam-rise 9.5s ease-in-out infinite}
+  @keyframes steam-rise{0%{transform:translateY(26%) scaleX(1);opacity:0}30%{opacity:.55}62%{opacity:.32}100%{transform:translateY(-48%) scaleX(1.28);opacity:0}}
+  .hero-text>*{animation:fade-up .9s var(--ease-out) both}
+  .hero-text>*:nth-child(2){animation-delay:.07s}
+  .hero-text>*:nth-child(3){animation-delay:.14s}
+  .hero-text>*:nth-child(4){animation-delay:.21s}
+  .hero-text>*:nth-child(5){animation-delay:.28s}
+  .hero-text>*:nth-child(6){animation-delay:.35s}
+  @keyframes fade-up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  /* CTA の金のシーン（光の帯がゆっくり横切る） */
+  .cta-slot::after{animation:sheen 6s ease-in-out infinite}
+  @keyframes sheen{0%{transform:translateX(-130%)}38%,100%{transform:translateX(130%)}}
+  /* リズムの矢印（熱→水→休 の流れ） */
+  .rhythm-arrow{animation:flow-nudge 2.6s ease-in-out infinite}
+  @keyframes flow-nudge{0%,100%{transform:translateX(0);opacity:.6}50%{transform:translateX(4px);opacity:1}}
+  /* A) JS リビール（motion.js があるページの .rv） */
+  html.js .rv{opacity:0;transform:translateY(20px);transition:opacity .85s ease,transform .85s var(--ease-out);transition-delay:var(--d,0s)}
+  html.js .rv.in{opacity:1;transform:none}
+  /* B) CSS スクロールドリブン（JS のないページでも部品がふわりと現れる） */
+  @supports (animation-timeline: view()){
+    .card:not(.rv),.conclusion:not(.rv),.cta-slot:not(.rv),.table-wrap:not(.rv),figure.article-hero:not(.rv){
+      animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 42%;
+    }
+    @keyframes rise-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .cta-slot::after{display:none}
+}
+
+/* ---------- v3 レスポンシブ ---------- */
+@media (max-width:860px){
+  .rhythm{padding:28px 20px 24px}
+  .rhythm-steps{grid-template-columns:1fr}
+  .rhythm-arrow{transform:rotate(90deg);justify-self:center;animation:none}
+  .closing{min-height:280px}
+  .closing-inner{padding:52px 22px 24px}
+  .closing-inner h2{font-size:23px}
+  .hero-invite{font-size:15.5px}
+}
+
