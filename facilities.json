@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 65,
+ "price_confirmed": 66,
  "by_price_band": {
   "under15000": 2,
-  "15000-30000": 12,
+  "15000-30000": 13,
   "30000-50000": 16,
   "over50000": 34,
-  "unknown": 200
+  "unknown": 199
  },
  "facilities": [
   {
@@ -122,9 +122,12 @@
     "一棟貸切・ベッド計8名分・棟内サウナ"
    ],
    "url": "hotel/acoa-takashima.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "15000-30000",
+   "price_min": 28600,
+   "price_basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
+   "price_note": "1名あたり表示のため、2名利用時の合計 28,600円〜を1棟の目安として掲載",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "aiken-villa-itoshima",

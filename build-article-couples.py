@@ -22,14 +22,11 @@ desc = (f'カップルや夫婦で泊まりたいサウナ付き客室を、2人
 ld1 = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
                   "url": f"https://saunaoyado.com/articles/{slug}.html",
                   "author": {"@type": "Organization", "name": "サウなお宿 編集部"},
-                  "datePublished": "2026-12-06", "dateModified": "2026-12-06"}, ensure_ascii=False)
+                  "datePublished": "2026-12-06", "dateModified": "2026-12-07"}, ensure_ascii=False)
 ld2 = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://saunaoyado.com/"},
     {"@type": "ListItem", "position": 2, "name": title, "item": f"https://saunaoyado.com/articles/{slug}.html"}]}, ensure_ascii=False)
-ld3 = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": "カップル・夫婦で楽しむサウナ付き客室",
-                  "numberOfItems": N, "itemListElement": [
-                      {"@type": "ListItem", "position": i + 1, "name": f["name"],
-                       "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(couples)]}, ensure_ascii=False)
+ld3 = None  # unit18: ItemList is built from curated representatives below
 faq = [
     ("カップルで同じサウナに一緒に入れますか？",
      "この特集の宿は、サウナが客室そのものに付いている「客室専用型」が中心です。客室の設備なので、宿泊する2人でそのまま使えます。対象客室の定員や利用条件は宿ごとに違うため、各施設ページのスペック表で確認してください。館内のサウナを時間枠で借りる「館内貸切型」は、枠の定員が2名の宿を選んでいます。"),
@@ -81,20 +78,37 @@ def short_loc(f):
 STAGES = [(1, "部屋にサウナ×2名以上で泊まれる"), (2, "棟・ヴィラごと貸切"), (3, "館内の貸切サウナを2人で")]
 stage_counts = {s: sum(1 for f in couples if stage_of(f) == s) for s, _ in STAGES}
 
+# unit18 (2026-12-07): replace the flat full listing (a copy of /search/) with
+# per-area curation: up to 3 representatives per area + a deep link to /search/
+# with the couple query. Representatives: stage1 first, then Agoda-ready, then
+# price-known, so the picks are the most bookable, most room-sauna-like stays.
+def rep_key(f):
+    return (0 if stage_of(f) == 1 else 1 if stage_of(f) == 2 else 2,
+            0 if f.get("has_agoda_a8") else 1,
+            0 if f.get("price_min") else 1,
+            f["name"])
+REPS = []
 area_sections = ""
-for s, label in STAGES:
-    lst = [f for f in couples if stage_of(f) == s]
+for area in AREA_ORDER:
+    lst = [f for f in couples if f["area"] == area]
     if not lst:
         continue
-    lst.sort(key=lambda f: (AREA_ORDER.index(f["area"]) if f["area"] in AREA_ORDER else 99, f["name"]))
+    lst.sort(key=rep_key)
+    reps = lst[:3]
+    REPS.extend(reps)
     cards = ""
-    for f in lst:
+    for f in reps:
         basis = "／".join(f["couple_basis"])
         star = "（まず見たい2軒で詳しく紹介）" if f["slug"] in FEATURED else ""
         cards += (f'<div class="card"><h3><a href="../hotel/{f["slug"]}.html">{f["name"]}</a></h3>'
                   f'<p>{short_loc(f)}</p><p>2人OK｜{basis}{star}</p></div>\n')
-    area_sections += (f'<h2>{label}（{len(lst)}軒）</h2>\n'
-                      f'<div class="grid">\n{cards}</div>\n')
+    area_sections += (f'<h2>{AREA_NAME[area]}の2人で泊まれる宿（{len(lst)}軒から代表{len(reps)}軒）</h2>\n'
+                      f'<div class="grid">\n{cards}</div>\n'
+                      f'<p><a href="../search/?who=couple&area={area}">{AREA_NAME[area]}の2人OKの宿 全{len(lst)}軒を条件検索で見る</a>（人数2人で絞り込み済み）</p>\n')
+ld3 = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": "カップル・夫婦で楽しむサウナ付き客室（エリア別代表）",
+                  "numberOfItems": len(REPS), "itemListElement": [
+                      {"@type": "ListItem", "position": i + 1, "name": f["name"],
+                       "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(REPS)]}, ensure_ascii=False)
 
 faq_html = "".join(f"<h3>{q}</h3>\n<p>{a}</p>\n" for q, a in faq)
 
@@ -103,7 +117,7 @@ main = f"""<main>
 <h1>カップル・夫婦で楽しむサウナ付き客室</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。掲載内容は各施設ページの公式確認日時点の情報です。</p>
 <p class="catch-copy">日々の喧騒を忘れて、大切な人と最高のととのいを。</p>
-<p class="lead">ふつうのサウナは男女別で、特に異性どうしでは、入る場所も、ととのう時間も、別々になってしまう。客室にサウナがある宿なら、誰の目も気にすることなく、大切な人と二人きりで、一緒にサウナに入って、並んでととのえる。この特集で見るのは、その「2人で一緒に」が無理なく叶う宿の形です。熱くなったら扉を開けて数歩で水風呂へ、休む場所には椅子が2台並んでいて、2人のペースで夜が進む——その形にどこまで近いかは宿ごとに違います。この特集では、部屋にサウナがある宿、棟まるごと貸切の宿、館内の貸切サウナを2人で使える宿を分けて並べています。掲載{total}軒のうち、下の条件のいずれかを公式情報で確認できた{N}軒です。内訳は、部屋にサウナがあり2名以上で泊まれる宿が{stage_counts[1]}軒、棟・ヴィラごと貸切が{stage_counts[2]}軒、館内の貸切サウナを2人で使える宿が{stage_counts[3]}軒です。</p>
+<p class="lead">ふつうのサウナは男女別で、特に異性どうしでは、入る場所も、ととのう時間も、別々になってしまう。客室にサウナがある宿なら、誰の目も気にすることなく、大切な人と二人きりで、一緒にサウナに入って、並んでととのえる。この特集で見るのは、その「2人で一緒に」が無理なく叶う宿の形です。熱くなったら扉を開けて数歩で水風呂へ、休む場所には椅子が2台並んでいて、2人のペースで夜が進む——その形にどこまで近いかは宿ごとに違います。この特集では、部屋にサウナがある宿、棟まるごと貸切の宿、館内の貸切サウナを2人で使える宿を分けて数え、下の一覧はエリアごとに代表の宿だけを挙げています。全軒は各エリアの見出しの下のリンクから、2人で泊まれる条件で絞った検索ページで見られます。掲載{total}軒のうち、下の条件のいずれかを公式情報で確認できた{N}軒です。内訳は、部屋にサウナがあり2名以上で泊まれる宿が{stage_counts[1]}軒、棟・ヴィラごと貸切が{stage_counts[2]}軒、館内の貸切サウナを2人で使える宿が{stage_counts[3]}軒です。</p>
 <h2>この特集の選び方</h2>
 <p>「カップル向け」と名乗るだけの宿は入れていません。公式情報で、次のいずれかを確認できた宿だけを選んでいます。</p>
 <ul>
@@ -128,8 +142,12 @@ main = f"""<main>
 </ul>
 </main>
 """
+_html = head + KH + main + KF
+assert '>None<' in _html  # ld3 placeholder (built after head; swapped in here)
+_html = _html.replace('<script type="application/ld+json">None</script>',
+                      '<script type="application/ld+json">' + ld3 + '</script>')
 with io.open(BASE + 'articles/' + slug + '.html', 'w', encoding='utf-8') as fh:
-    fh.write(head + KH + main + KF)
+    fh.write(_html)
 print('wrote article:', slug, 'facilities:', N)
 
 # sitemap (冪等: 既にあれば何もしない)

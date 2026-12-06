@@ -481,6 +481,14 @@
    "price_note": "1名あたり表示のため、プラン表示の前提である大人2名利用時の合計 20,000円〜を1棟の目安として掲載。公式予約エンジン（公式サイトから直結）の日付未定表示で確認",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
+  },
+  "acoa-takashima": {
+   "price_min": 28600,
+   "price_band": "15000-30000",
+   "price_basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
+   "price_note": "1名あたり表示のため、2名利用時の合計 28,600円〜を1棟の目安として掲載",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   }
  },
  "updated": "2026-12-07",
