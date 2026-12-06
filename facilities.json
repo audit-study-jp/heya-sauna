@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 54,
+ "price_confirmed": 55,
  "by_price_band": {
   "under15000": 1,
-  "15000-30000": 8,
+  "15000-30000": 9,
   "30000-50000": 14,
   "over50000": 31,
-  "unknown": 211
+  "unknown": 210
  },
  "facilities": [
   {
@@ -3548,8 +3548,10 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市此花区・桜島（USJ周辺）",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸切SOUTH Villa定員12名・棟専用サウナ"
+   ],
    "url": "hotel/sanrriott-south-villa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3971,8 +3973,10 @@
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ＆展望風呂付洋室75㎡・定員4名"
+   ],
    "url": "hotel/suizan-tei-jozankei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4112,8 +4116,10 @@
    "prefecture": "北海道",
    "location": "北海道虻田郡洞爺湖町・洞爺湖温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "特別室（温泉展望風呂付）定員4名・専用展望サウナ「saunoa room」コネクティング"
+   ],
    "url": "hotel/toya-manseikaku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4191,8 +4197,10 @@
    "prefecture": "長崎県",
    "location": "長崎県雲仙市・雲仙温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "離れA／B（各約90㎡）定員4名・露天温泉とサウナ付き"
+   ],
    "url": "hotel/unzen-kyushu-hanare.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4270,12 +4278,15 @@
    "prefecture": "広島県",
    "location": "広島県廿日市市吉和",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し各棟定員6〜10名・棟専用サウナと露天風呂"
+   ],
    "url": "hotel/villa-matilda.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "15000-30000",
+   "price_min": 29800,
+   "price_basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
+   "price_note": "サウナ付き棟の最安。本邸は39,800円〜、別邸・薪は34,800円〜"
   },
   {
    "slug": "villa-mon-temps-awaji",
@@ -4351,8 +4362,10 @@
    "prefecture": "静岡県",
    "location": "静岡県静岡市駿河区",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "別邸5棟すべてプライベートサウナ・定員2〜6名"
+   ],
    "url": "hotel/waraku-bettei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4381,8 +4394,10 @@
    "prefecture": "大分県",
    "location": "大分県日田市・日田温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全8室サウナスイート・基本2名／最大4名（政・宗は最大5名）"
+   ],
    "url": "hotel/yorozuya-hita.html",
    "price_band": "unknown",
    "price_min": null,

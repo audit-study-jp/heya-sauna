@@ -27,6 +27,13 @@ SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西カ�
 #      確認したものだけを採用し、根拠URL・記載は couple-expand-record-20261206.md に記録)
 # 機械パターンは新規候補の検出専用で、VERIFIED に無いヒットは警告のみ (自動採用しない)。
 COUPLE_VERIFIED = {
+    "sanrriott-south-villa": ["一棟貸切SOUTH Villa定員12名・棟専用サウナ"],
+    "suizan-tei-jozankei": ["サウナ＆展望風呂付洋室75㎡・定員4名"],
+    "toya-manseikaku": ["特別室（温泉展望風呂付）定員4名・専用展望サウナ「saunoa room」コネクティング"],
+    "unzen-kyushu-hanare": ["離れA／B（各約90㎡）定員4名・露天温泉とサウナ付き"],
+    "villa-matilda": ["一棟貸し各棟定員6〜10名・棟専用サウナと露天風呂"],
+    "waraku-bettei": ["別邸5棟すべてプライベートサウナ・定員2〜6名"],
+    "yorozuya-hita": ["全8室サウナスイート・基本2名／最大4名（政・宗は最大5名）"],
     "the-panali-miyako": ["一棟貸し定員最大10名・完全貸切バレルサウナ"],
     "tsumugi-kawaguchiko": ["全棟プライベートサウナ・定員最大6名"],
     "tsuruko-kanazawa": ["サウナ付き客室定員4名（幸聚・慈白）"],
