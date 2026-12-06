@@ -1,8 +1,8 @@
 {
  "generated_from": "hotel/*.html + area/*.html (mechanical extraction)",
- "individual_pages": 258,
+ "individual_pages": 261,
  "supplementary": 1,
- "total": 259,
+ "total": 262,
  "areas": 9,
  "prefectures": 46,
  "prefecture_list": [
@@ -56,14 +56,14 @@
  "agoda_linked": 43,
  "by_area": {
   "hokkaido": 20,
-  "tohoku": 14,
+  "tohoku": 16,
   "kanto": 46,
   "chubu": 50,
   "kansai": 53,
   "chugoku": 20,
   "shikoku": 13,
   "kyushu": 27,
-  "okinawa": 15
+  "okinawa": 16
  },
  "facilities": [
   {
@@ -455,6 +455,16 @@
    "location": "和歌山県西牟婁郡白浜町",
    "has_agoda_a8": false,
    "url": "hotel/crystal-villa-shirarahama.html"
+  },
+  {
+   "slug": "cymbals-iwaizumi",
+   "name": "CYMBALS（シンバルス）",
+   "area": "tohoku",
+   "area_name": "東北",
+   "prefecture": "岩手県",
+   "location": "岩手県下閉伊郡岩泉町乙茂大向10-3",
+   "has_agoda_a8": false,
+   "url": "hotel/cymbals-iwaizumi.html"
   },
   {
    "slug": "dandan-yokoze",
@@ -915,6 +925,16 @@
    "location": "神奈川県足柄下郡湯河原町宮上716-1",
    "has_agoda_a8": false,
    "url": "hotel/hakuunsou-yugawara.html"
+  },
+  {
+   "slug": "hibiki-no-yado",
+   "name": "響きの宿",
+   "area": "tohoku",
+   "area_name": "東北",
+   "prefecture": "福島県",
+   "location": "福島県須賀川市梅田岩瀬85。チェックイン15:00／チェックアウト10:00、予約は電話受付（公式サイト）",
+   "has_agoda_a8": false,
+   "url": "hotel/hibiki-no-yado.html"
   },
   {
    "slug": "higenos-gujo",
@@ -1505,6 +1525,16 @@
    "location": "埼玉県さいたま市・さいたま新都心",
    "has_agoda_a8": true,
    "url": "hotel/mark-grand-hotel.html"
+  },
+  {
+   "slug": "merivas-motobu",
+   "name": "MERIVAS MOTOBU",
+   "area": "okinawa",
+   "area_name": "沖縄",
+   "prefecture": "沖縄県",
+   "location": "沖縄県国頭郡本部町（詳細住所は予約確定後に案内される形）。美ら海水族館まで車で約5分、ジャングリア沖縄まで約23分（プレスリリース）",
+   "has_agoda_a8": false,
+   "url": "hotel/merivas-motobu.html"
   },
   {
    "slug": "mifuneyama-rakuen",
