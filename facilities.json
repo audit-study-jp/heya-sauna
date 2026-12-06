@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 47,
+ "price_confirmed": 49,
  "by_price_band": {
   "under15000": 1,
-  "15000-30000": 9,
-  "30000-50000": 10,
-  "over50000": 27,
-  "unknown": 218
+  "15000-30000": 8,
+  "30000-50000": 11,
+  "over50000": 29,
+  "unknown": 216
  },
  "facilities": [
   {
@@ -1299,8 +1299,10 @@
    "prefecture": "大阪府",
    "location": "大阪府池田市・伏尾温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸切・定員2〜15名／専用バレルサウナ"
+   ],
    "url": "hotel/fushio-kaku-yuzen.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1331,8 +1333,10 @@
    "prefecture": "大分県",
    "location": "大分県由布市・由布院温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "定員2名ヴィラ「二藍」「琥珀」・室内サウナ"
+   ],
    "url": "hotel/gekkoju-yufuin.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1361,8 +1365,10 @@
    "prefecture": "長野県",
    "location": "長野県北佐久郡軽井沢町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "川ノ音（SARASARA／SOUSOU）2〜6名・バスルームにサウナ完備"
+   ],
    "url": "hotel/glamday-kawanone.html",
    "price_band": "over50000",
    "price_min": 190000,
@@ -1376,8 +1382,10 @@
    "prefecture": "長野県",
    "location": "長野県北佐久郡軽井沢町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "山ノ麓 CEDAR 定員2〜7名・プライベートサウナ＋外気浴スペース"
+   ],
    "url": "hotel/glamday-yamanofumoto.html",
    "price_band": "over50000",
    "price_min": 190000,
@@ -1408,8 +1416,10 @@
    "prefecture": "香川県",
    "location": "香川県仲多度郡琴平町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "WOOD棟 定員最大4名・客室専用ヒノキ製プライベートサウナ"
+   ],
    "url": "hotel/gokan-kotohira.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1440,12 +1450,15 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡忍野村",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "ヴィラフォレスタ 最大6名・ヴィラ専用薪サウナ（セルフロウリュ可）"
+   ],
    "url": "hotel/grandome-oshino.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 107250,
+   "price_basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
+   "price_note": "1名あたり表示のため、5名利用時の合計 107,250円〜を1棟の目安として掲載。シーズンにより変動"
   },
   {
    "slug": "grandome-shimonoseki",
@@ -1455,12 +1468,15 @@
    "prefecture": "山口県",
    "location": "山口県下関市前田町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き3棟 定員5〜10名・客室専用プライベートバレルサウナ"
+   ],
    "url": "hotel/grandome-shimonoseki.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 67200,
+   "price_basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
+   "price_note": "サウナ付き最安のオーシャンスイート【サウナ付き】。1名あたり表示のため、4名利用時の合計 67,200円〜を1棟の目安として掲載"
   },
   {
    "slug": "grappa-namerikawa",
@@ -1470,12 +1486,15 @@
    "prefecture": "富山県",
    "location": "富山県滑川市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全棟 定員4名／デラックス6名・各棟専用バレルサウナ＆水風呂（24時間）"
+   ],
    "url": "hotel/grappa-namerikawa.html",
-   "price_band": "15000-30000",
-   "price_min": 24800,
-   "price_basis": "素泊まり 24,800円〜／1名（運営発表）"
+   "price_band": "30000-50000",
+   "price_min": 49600,
+   "price_basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
+   "price_note": "1名あたり表示のため、2名利用時の合計 49,600円〜を1棟の目安として掲載（2026-12-06に換算漏れを是正）。サウナ利用は宿泊料と別料金"
   },
   {
    "slug": "hagiumi",
@@ -1615,8 +1634,10 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路島・鳴門海峡を望む立地（公式）",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "TOTONOUスイート ～澄～ 定員1〜3名・客室内プライベートサウナ"
+   ],
    "url": "hotel/hotel-anaga-totonou.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1698,8 +1719,10 @@
    "prefecture": "愛知県",
    "location": "愛知県名古屋市南区千竃通1丁目46-3",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "301号室「よめいり」定員大人2名・個室セルフロウリュサウナ"
+   ],
    "url": "hotel/hotel-hoqa.html",
    "price_band": "unknown",
    "price_min": null,
