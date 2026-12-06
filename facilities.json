@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 44,
+ "price_confirmed": 45,
  "by_price_band": {
   "under15000": 1,
   "15000-30000": 8,
-  "30000-50000": 9,
+  "30000-50000": 10,
   "over50000": 26,
-  "unknown": 221
+  "unknown": 220
  },
  "facilities": [
   {
@@ -861,9 +861,9 @@
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/earthboat-minakami-hodaigi.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "30000-50000",
+   "price_min": 44000,
+   "price_basis": "44,000円〜（2名利用時・運営発表）"
   },
   {
    "slug": "earthboat-nasu",
