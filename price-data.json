@@ -198,7 +198,7 @@
   },
   "sepia-hiruzen": {
    "price_band": "over50000",
-   "price_basis": "平日1棟 54,000円〜（公式料金表）",
+   "price_basis": "54,000円〜／棟（公式料金表・OFFシーズン平日・税込・食事なし）",
    "price_min": 54000
   },
   "sss-katsuura": {
@@ -240,6 +240,11 @@
    "price_band": "15000-30000",
    "price_basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
    "price_min": 15990
+  },
+  "kasan-kirishima": {
+   "price_band": "over50000",
+   "price_basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
+   "price_min": 74800
   }
  },
  "updated": "2026-12-06",

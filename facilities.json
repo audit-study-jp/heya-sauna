@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 46,
+ "price_confirmed": 47,
  "by_price_band": {
   "under15000": 1,
   "15000-30000": 9,
   "30000-50000": 10,
-  "over50000": 26,
-  "unknown": 219
+  "over50000": 27,
+  "unknown": 218
  },
  "facilities": [
   {
@@ -237,8 +237,10 @@
    "prefecture": "岐阜県",
    "location": "岐阜県下呂市（下呂温泉）",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き客室定員2〜4名"
+   ],
    "url": "hotel/armeria-rozeo.html",
    "price_band": "unknown",
    "price_min": null,
@@ -371,8 +373,10 @@
    "prefecture": "徳島県",
    "location": "徳島県阿南市橘町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "専用バレルサウナ付きヴィラ定員6名"
+   ],
    "url": "hotel/bayfront-villa-tamate.html",
    "price_band": "unknown",
    "price_min": null,
@@ -520,8 +524,10 @@
    "prefecture": "北海道",
    "location": "北海道小樽市・朝里川温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "低温サウナ付き客室定員2名（最大5名）"
+   ],
    "url": "hotel/classe-hotel-otaru.html",
    "price_band": "unknown",
    "price_min": null,
@@ -535,8 +541,10 @@
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "個室サウナ付スイート定員4名まで／スパリビング定員2名まで"
+   ],
    "url": "hotel/club-jozankei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -635,8 +643,10 @@
    "prefecture": "福岡県",
    "location": "福岡県糸島市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し最大8名・テラスのバレルサウナ"
+   ],
    "url": "hotel/code-rooms-itoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1053,8 +1063,10 @@
    "prefecture": "山形県",
    "location": "山形県米沢市・滑川温泉エリア",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し定員6名／3名・HARVIAサウナと水風呂"
+   ],
    "url": "hotel/echo-yonezawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1270,8 +1282,10 @@
    "prefecture": "島根県",
    "location": "島根県松江市末次本町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室遠赤外線サウナ付き・客室定員1〜2名／1〜6名"
+   ],
    "url": "hotel/fumai-sauna-inn.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2098,9 +2112,9 @@
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/kasan-kirishima.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 74800,
+   "price_basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）"
   },
   {
    "slug": "kasumi-hanazumi",
@@ -3675,7 +3689,7 @@
    "url": "hotel/sepia-hiruzen.html",
    "price_band": "over50000",
    "price_min": 54000,
-   "price_basis": "平日1棟 54,000円〜（公式料金表）"
+   "price_basis": "54,000円〜／棟（公式料金表・OFFシーズン平日・税込・食事なし）"
   },
   {
    "slug": "setre-himeji",
