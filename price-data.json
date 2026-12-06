@@ -457,9 +457,25 @@
    "price_min": 15980,
    "price_unit": "1室あたり",
    "price_budget_eligible": true
+  },
+  "shuntou-an-beppu": {
+   "price_min": 10000,
+   "price_band": "under15000",
+   "price_basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
+   "price_note": "1名あたり表示。最少利用人数の明記は公式プラン一覧になし。全14室すべてがプライベートサウナ・水風呂付き離れのため、おまかせプランでも対象客室になる",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
+  },
+  "villa-mon-temps-awaji": {
+   "price_min": 150000,
+   "price_band": "over50000",
+   "price_basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
+   "price_note": "運営会社グッディの公式発表（2026年11月）に基づく現行プランの金額。対象日・人数に条件があるため、通常日の目安として内訳を併記",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   }
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "version": 1,
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。"
 }

@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 62,
+ "price_confirmed": 64,
  "by_price_band": {
-  "under15000": 1,
+  "under15000": 2,
   "15000-30000": 11,
   "30000-50000": 16,
-  "over50000": 33,
-  "unknown": 203
+  "over50000": 34,
+  "unknown": 201
  },
  "facilities": [
   {
@@ -4000,9 +4000,12 @@
     "全室プライベートサウナ付き離れ・定員最大4名"
    ],
    "url": "hotel/shuntou-an-beppu.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "under15000",
+   "price_min": 10000,
+   "price_basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
+   "price_note": "1名あたり表示。最少利用人数の明記は公式プラン一覧になし。全14室すべてがプライベートサウナ・水風呂付き離れのため、おまかせプランでも対象客室になる",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "sky-hill-izukogen",
@@ -4484,9 +4487,12 @@
     "1日1組一棟貸し定員2〜8名・プライベートサウナ"
    ],
    "url": "hotel/villa-mon-temps-awaji.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 150000,
+   "price_basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
+   "price_note": "運営会社グッディの公式発表（2026年11月）に基づく現行プランの金額。対象日・人数に条件があるため、通常日の目安として内訳を併記",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "villa-motobu",
