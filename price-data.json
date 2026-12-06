@@ -426,6 +426,14 @@
    "price_note": "一棟貸切プランの1名利用時の表示。日程により変動する旨が公式に併記されている",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
+  },
+  "cymbals-iwaizumi": {
+   "price_band": "under30000",
+   "price_basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
+   "price_min": 5500,
+   "price_unit": "1名あたり",
+   "price_note": "1名あたり表示。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
+   "price_budget_eligible": true
   }
  },
  "updated": "2026-12-06",
