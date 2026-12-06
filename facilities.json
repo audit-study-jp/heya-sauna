@@ -1,8 +1,8 @@
 {
  "generated_from": "hotel/*.html + area/*.html (mechanical extraction)",
- "individual_pages": 255,
+ "individual_pages": 258,
  "supplementary": 1,
- "total": 256,
+ "total": 259,
  "areas": 9,
  "prefectures": 46,
  "prefecture_list": [
@@ -55,7 +55,7 @@
  ],
  "agoda_linked": 43,
  "by_area": {
-  "hokkaido": 17,
+  "hokkaido": 20,
   "tohoku": 14,
   "kanto": 46,
   "chubu": 50,
@@ -655,6 +655,16 @@
    "location": "奈良県奈良市三条町593-1（JR奈良駅から徒歩7分）",
    "has_agoda_a8": false,
    "url": "hotel/enishi-nara-sanjo.html"
+  },
+  {
+   "slug": "erusa-rusutsu",
+   "name": "Erusa Rusutsu",
+   "area": "hokkaido",
+   "area_name": "北海道",
+   "prefecture": "北海道",
+   "location": "北海道虻田郡留寿都村。ルスツリゾートまで車で約2〜4分、無料送迎あり（運営の公式物件一覧）",
+   "has_agoda_a8": false,
+   "url": "hotel/erusa-rusutsu.html"
   },
   {
    "slug": "essence-karuizawa",
@@ -2027,6 +2037,16 @@
    "url": "hotel/rosh-nankoku.html"
   },
   {
+   "slug": "rusutsu-resort-wellness",
+   "name": "ルスツリゾートホテル ウェルネスルーム",
+   "area": "hokkaido",
+   "area_name": "北海道",
+   "prefecture": "北海道",
+   "location": "北海道虻田郡留寿都村字泉川13（ルスツリゾートホテル＆コンベンション）",
+   "has_agoda_a8": false,
+   "url": "hotel/rusutsu-resort-wellness.html"
+  },
+  {
    "slug": "sakura-garden-hotel-osaka",
    "name": "SAKURA GARDEN HOTEL",
    "area": "kansai",
@@ -2075,6 +2095,16 @@
    "location": "兵庫県淡路市生穂2961-2（大阪湾を望む東向きの高台。神戸から車で約60分・大阪から約90分＝公式発表）",
    "has_agoda_a8": false,
    "url": "hotel/sanu-awajishima-1st.html"
+  },
+  {
+   "slug": "sanu-niseko-1st",
+   "name": "SANU 2nd Home ニセコ1st",
+   "area": "hokkaido",
+   "area_name": "北海道",
+   "prefecture": "北海道",
+   "location": "北海道虻田郡ニセコ町ニセコ170-4（一休.comの施設提供情報）。チェックイン15:00〜24:00／チェックアウト11:00",
+   "has_agoda_a8": false,
+   "url": "hotel/sanu-niseko-1st.html"
   },
   {
    "slug": "sasasauna-awaji",
