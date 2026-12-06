@@ -69,7 +69,8 @@ def hub_page(hub, facs, total, confirmed):
         "datePublished": DATE, "dateModified": DATE}, ensure_ascii=False)
     ld_bc = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "トップ", "item": f"{BASE}/"},
-        {"@type": "ListItem", "position": 2, "name": f"予算から探す｜{hub['label_long']}", "item": url}]}, ensure_ascii=False)
+        {"@type": "ListItem", "position": 2, "name": "読みもの", "item": f"{BASE}/#read"},
+        {"@type": "ListItem", "position": 3, "name": f"予算から探す｜{hub['label_long']}", "item": url}]}, ensure_ascii=False)
     ld_il = json.dumps({"@context": "https://schema.org", "@type": "ItemList",
         "name": f"{hub['label_long']}のサウナ付き客室のある宿", "numberOfItems": n,
         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"],

@@ -25,7 +25,8 @@ ld1 = json.dumps({"@context": "https://schema.org", "@type": "Article", "headlin
                   "datePublished": "2026-12-06", "dateModified": "2026-12-07"}, ensure_ascii=False)
 ld2 = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://saunaoyado.com/"},
-    {"@type": "ListItem", "position": 2, "name": title, "item": f"https://saunaoyado.com/articles/{slug}.html"}]}, ensure_ascii=False)
+    {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://saunaoyado.com/#read"},
+    {"@type": "ListItem", "position": 3, "name": title, "item": f"https://saunaoyado.com/articles/{slug}.html"}]}, ensure_ascii=False)
 ld3 = None  # unit18: ItemList is built from curated representatives below
 faq = [
     ("カップルで同じサウナに一緒に入れますか？",

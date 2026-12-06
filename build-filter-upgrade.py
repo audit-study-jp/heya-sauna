@@ -112,9 +112,12 @@ def main():
                 badges += '<span class="fac-badge stype">単位未確認のため予算フィルタ対象外</span>'
         items.append(f'<li class="fac-item"{attrs}><a class="fac-name" href="../{f["url"]}">{esc(f["name"])}</a><span class="fac-meta">{esc(f.get("prefecture") or f.get("area_name") or "")}</span>{badges}</li>')
 
+    # unit21: 1人で と 2人で の件数が同一の間は 1人で チップを出さない（同一結果の重複軸を隠す。JS側の people=1 受け口は残す）
+    people_axis = [(n, label) for n, label in [(1,"1人で"),(2,"2人で"),(3,"3人で"),(4,"4人以上")]
+                   if not (n == 1 and people_counts[1] == people_counts[2])]
     people_chips = "".join(
         f'<button type="button" class="chip" data-filter-people="{n}" aria-pressed="false">{label}（{people_counts[n]}軒）</button>'
-        for n, label in [(1,"1人で"),(2,"2人で"),(3,"3人で"),(4,"4人以上")])
+        for n, label in people_axis)
     area_chips = "".join(f'<button type="button" class="chip" data-filter-area="{a}" aria-pressed="false">{AREA_LABEL[a]}（{sum(1 for f in facs if f["area"]==a)}）</button>' for a in AREA_ORDER)
     # pref sub-rows
     sub_rows = []
@@ -151,7 +154,7 @@ def main():
 <div class="filter-bar search-bar">
 <div class="filter-row"><span class="filter-label">人数</span><button type="button" class="chip is-active" data-filter-people="all" aria-pressed="true">すべて</button>{people_chips}<span class="filter-note-inline">公式で定員を確認できた宿から絞ります</span></div>
 <div class="filter-row filter-price"><label class="filter-label" for="f-price">予算の上限</label><input type="range" id="f-price" data-filter-price-range min="0" max="{len(STOPS)}" step="1" value="{len(STOPS)}" aria-valuetext="上限なし"><output id="f-price-out" data-price-output for="f-price">上限なし</output><button type="button" class="price-min-tag" data-price-min-tag hidden></button></div>
-<div class="filter-row"><label class="check"><input type="checkbox" data-filter-unknown-price checked disabled> 料金未確認の宿も含める（<span data-unknown-price-count>0</span>軒）</label><span class="filter-note-inline">料金を確認できたのは{len(prices)}軒（{prices[0]:,}円〜{prices[-1]:,}円）。上限を決めると、この中から探します。</span></div>
+<div class="filter-row"><label class="check"><input type="checkbox" data-filter-unknown-price checked disabled> 料金未確認の宿も含める（<span data-unknown-price-count>{total-len(prices)}</span>軒）</label><span class="filter-note-inline">料金を確認できたのは{len(prices)}軒（{prices[0]:,}円〜{prices[-1]:,}円）。上限を決めると、この中から探します。</span></div>
 <div class="filter-row"><span class="filter-label">地域</span><button type="button" class="chip is-active" data-filter-area="all" aria-pressed="true">すべて</button>{area_chips}</div>
 {sub_html}
 <div class="filter-row"><span class="filter-label">サウナ</span><button type="button" class="chip is-active" data-filter-type="all" aria-pressed="true">すべて</button>{type_chips}</div>
@@ -190,7 +193,7 @@ def main():
     m = re.search(r"<!-- browse-section:start -->.*?<!-- browse-section:end -->", idx, re.S)
     assert m, "browse markers not found in index.html"
     area_links = "".join(f'<a class="chip" href="search/?area={a}">{AREA_LABEL[a]}</a>' for a in AREA_ORDER)
-    people_links = "".join(f'<a class="chip" href="search/?people={n}">{label}</a>' for n, label in [(1,"1人で"),(2,"2人で"),(3,"3人で"),(4,"4人以上")])
+    people_links = "".join(f'<a class="chip" href="search/?people={n}">{label}</a>' for n, label in people_axis)
     quick = f"""<!-- browse-section:start -->
 <section class="browse-v8" id="browse" aria-label="条件で探す">
 <h2>日々の喧騒を忘れて、大切な人と最高のととのいを。</h2>
