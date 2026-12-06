@@ -403,6 +403,10 @@ def main():
     # 本文・メタ中の「総数/カップル数」を指す定型の数字は、再生成のたびに実数へ寄せる。
     # 対象は総数を指すことが文型で確定できる箇所だけに限定する (記事固有の部分集合の数字は触らない)。
     total_s = str(data["total"]); pages_s = str(data["individual_pages"])
+    _elig = [f for f in facilities if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
+    _bc = {"u30": sum(1 for f in _elig if f["price_band"] in ("under15000","15000-30000")),
+           "mid": sum(1 for f in _elig if f["price_band"] == "30000-50000"),
+           "o50": sum(1 for f in _elig if f["price_band"] == "over50000")}
     couple_s = str(sum(1 for f in facilities if f.get("couple_fit")))
     count_patterns = [
         (r'2人で並んでととのえる\d+軒', f'2人で並んでととのえる{couple_s}軒'),
@@ -416,6 +420,9 @@ def main():
         (r'のある宿\d+軒を、人数・予算', f'のある宿{pages_s}軒を、人数・予算'),
         (r'のある宿\d+軒を条件で絞り込めます', f'のある宿{pages_s}軒を条件で絞り込めます'),
         (r'<p>\d+軒を、人数・予算・地域・サウナの種類で絞れます。</p>', f'<p>{pages_s}軒を、人数・予算・地域・サウナの種類で絞れます。</p>'),
+        (r'1泊30,000円未満（\d+軒）', f'1泊30,000円未満（{_bc["u30"]}軒）'),
+        (r'1泊30,000円以上50,000円未満（\d+軒）', f'1泊30,000円以上50,000円未満（{_bc["mid"]}軒）'),
+        (r'1泊50,000円以上（\d+軒）', f'1泊50,000円以上（{_bc["o50"]}軒）'),
     ]
     for hp in ROOT.rglob("*.html"):
         if "en" in hp.relative_to(ROOT).parts: continue
@@ -476,7 +483,9 @@ def gen_pref_pages(data):
                 {"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(lst)]}, ensure_ascii=False)
             _AREAS_P2G = [('hokkaido','北海道'),('tohoku','東北'),('kanto','関東'),('chubu','中部'),('kansai','関西'),('chugoku','中国'),('shikoku','四国'),('kyushu','九州'),('okinawa','沖縄')]
             _areas_p2g = ''.join(f'<a href="../../area/{s}.html"{" aria-current=\"true\"" if s==area_slug else ""}>{n}</a>' for s,n in _AREAS_P2G)
-            _bands_p2g = '<a href="../../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../../articles/budget-under-30000.html">1泊30,000円未満（11軒）</a><a href="../../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満（13軒）</a><a href="../../articles/budget-over-50000.html">1泊50,000円以上（28軒）</a>'
+            _elig2 = [f for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
+            _u30 = sum(1 for f in _elig2 if f["price_band"] in ("under15000","15000-30000")); _mid = sum(1 for f in _elig2 if f["price_band"]=="30000-50000"); _o50 = sum(1 for f in _elig2 if f["price_band"]=="over50000")
+            _bands_p2g = f'<a href="../../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../../articles/budget-under-30000.html">1泊30,000円未満（{_u30}軒）</a><a href="../../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満（{_mid}軒）</a><a href="../../articles/budget-over-50000.html">1泊50,000円以上（{_o50}軒）</a>'
             nav_html = ('<nav aria-label="メインメニュー"><a href="../../search/">探す</a>'
                 '<details class="nav-areas is-current"><summary>エリア</summary><div class="nav-areas-panel">' + _areas_p2g + '<a class="all" href="../../index.html#areas">すべてのエリア</a></div></details>'
                 '<a href="../../articles/couples-sauna-rooms.html">ふたりで</a>'

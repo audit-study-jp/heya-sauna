@@ -489,6 +489,21 @@
    "price_note": "1名あたり表示のため、2名利用時の合計 28,600円〜を1棟の目安として掲載",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
+  },
+  "arkwood-terrace-zao": {
+   "price_band": "over50000",
+   "price_basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
+   "price_min": 53740,
+   "price_unit": "1棟あたり",
+   "price_note": "公式予約エンジンのプラン一覧（日付指定なし）で確認。宿泊税は含まれる旨が公式に明記。消費税の表記はプラン一覧で確認できなかった",
+   "price_budget_eligible": true
+  },
+  "canalis-baycourt": {
+   "price_band": "under15000",
+   "price_basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
+   "price_min": 13950,
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   }
  },
  "updated": "2026-12-07",
