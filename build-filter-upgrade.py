@@ -128,7 +128,8 @@ def main():
             for p in prefs_in)
         sub_rows.append(f'<div class="filter-row chip-sub" data-sub-for="{a}" hidden><span class="filter-label">{AREA_LABEL[a]}の都道府県</span><button type="button" class="chip chip--sub is-active" data-filter-pref="all" aria-pressed="true">{AREA_LABEL[a]}すべて</button>{chips}</div>')
     sub_html = "\n".join(sub_rows)
-    type_chips = "".join(f'<button type="button" class="chip" data-filter-type="{v}" aria-pressed="false">{label}（{tc.get(v,0)}）</button>' for v,label in [("room","客室にサウナ"),("villa","棟・ヴィラ専用"),("private","貸切・プライベート"),("other","その他の形式")])
+    # unit17 (2026-12-07): "other" was fully reclassified to 0; drop empty type chips
+    type_chips = "".join(f'<button type="button" class="chip" data-filter-type="{v}" aria-pressed="false">{label}（{tc.get(v,0)}）</button>' for v,label in [("room","客室にサウナ"),("villa","棟・ヴィラ専用"),("private","貸切・プライベート"),("other","その他の形式")] if tc.get(v,0) > 0)
     stops_json = json.dumps(STOPS)
     pref_area = {}
     for f in facs:

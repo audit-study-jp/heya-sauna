@@ -26,15 +26,20 @@ overrides_path = ROOT/"data"/"sauna-type-overrides.json"
 overrides = json.loads(overrides_path.read_text()) if overrides_path.exists() else {}
 
 def classify(text):
-    if any(k in text for k in HOLD):
-        return ("HOLD", [])
-    if any(k in text for k in UNKNOWN):
-        return ("unknown", [k for k in UNKNOWN if k in text])
+    # 2026-12-07 unit17: HOLD/UNKNOWN words in the spec row usually negate a detail
+    # (loyly, heat source, one building type), not the sauna itself. A positive
+    # type hit wins; HOLD only when the row says the sauna itself is absent.
     vals, hits = [], []
     for val, kws in RULES:
         m = [k for k in kws if k in text]
         if m: vals.append(val); hits += m
-    return (" ".join(vals) if vals else "other", hits)
+    if vals:
+        return (" ".join(vals), hits)
+    if "サウナなし" in text or "サウナはありません" in text:
+        return ("HOLD", [])
+    if any(k in text for k in UNKNOWN):
+        return ("unknown", [k for k in UNKNOWN if k in text])
+    return ("other", hits)
 
 rows, type_map = [], {}
 for hp in sorted((ROOT/"hotel").glob("*.html")):
