@@ -54,7 +54,7 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 132,
+ "agoda_linked": 148,
  "by_area": {
   "hokkaido": 20,
   "tohoku": 17,
@@ -2659,7 +2659,7 @@
    "area_name": "九州",
    "prefecture": "佐賀県",
    "location": "佐賀県武雄市・御船山楽園",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/mifuneyama-rakuen.html",
@@ -2674,7 +2674,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県豊岡市城崎町湯島487。JR城崎温泉駅から徒歩約15分、12:30〜18:00到着の特急に合わせた共同送迎バスあり（公式サイトの交通案内）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "特別室定員5名・客室内スチームサウナ"
@@ -2691,7 +2691,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "テラスにリクライニングチェア2台"
@@ -2744,7 +2744,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡恩納村",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全11棟サウナ付き（セルフロウリュ・24時間）定員12名"
@@ -2780,7 +2780,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県島尻郡久米島町鳥島387-5",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/mizutokaze-kumejima.html",
@@ -2832,7 +2832,7 @@
    "area_name": "東北",
    "prefecture": "秋田県",
    "location": "秋田県横手市十文字町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/musiro-yokote.html",
@@ -2847,7 +2847,7 @@
    "area_name": "四国",
    "prefecture": "香川県",
    "location": "香川県高松市庵治町。砂浜まで徒歩1分。スーパー・マルナカ八栗店まで車で約6分、ファミリーマート高松庵治町店まで徒歩約10分、イサム・ノグチ庭園美術館まで車で約6分。駅からは離れているため車での来訪をじゃらんが案内",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/nagisato-villa-clover.html",
@@ -2862,7 +2862,7 @@
    "area_name": "中国",
    "prefecture": "島根県",
    "location": "島根県松江市八束町・大根島",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/namiji-notta.html",
@@ -2877,7 +2877,7 @@
    "area_name": "関東",
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町湯本206",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "戸建て客室「其の十」定員2〜6名・プライベートサウナ「サ房」"
@@ -2897,7 +2897,7 @@
    "area_name": "関東",
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "プライベートサウナルーム定員最大4名・専用バレルサウナと水風呂"
@@ -2948,7 +2948,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道虻田郡ニセコ町・ニセコ",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員2名・客室プライベートサウナ付きデラックススイート60㎡"
@@ -2965,7 +2965,7 @@
    "area_name": "関東",
    "prefecture": "茨城県",
    "location": "茨城県東茨城郡大洗町磯浜町8249-10",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付きヴィラ定員最大6名・棟専用サウナ"
@@ -2984,7 +2984,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市岩屋3608-3。新神戸駅から車で約40分、梅田駅から車で約1時間10分（楽天トラベル）。チェックイン／チェックアウトは棟・プランにより異なるため予約画面で確認",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "各棟定員2〜8名・棟専用バレルサウナ"
@@ -3001,7 +3001,7 @@
    "area_name": "四国",
    "prefecture": "徳島県",
    "location": "徳島県鳴門市鳴門町土佐泊浦字大毛16-110。15時以降にスマートロックでセルフチェックイン、専用駐車場あり",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/ocean-retreat-naruto.html",
@@ -3016,7 +3016,7 @@
    "area_name": "中部",
    "prefecture": "山梨県",
    "location": "山梨県韮崎市穂坂町宮久保4058。標高約500mのぶどう畑の丘。韮崎ICから車で4〜5分、都内から車で約1時間50分。チェックイン15:00〜19:00（セルフ）／チェックアウト10:00（公式サイト）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し大人6名まで・貸切サウナ"
@@ -3033,7 +3033,7 @@
    "area_name": "中部",
    "prefecture": "三重県",
    "location": "三重県鳥羽市相差町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/ohtaya-toba.html",
