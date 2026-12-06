@@ -439,3 +439,41 @@ main.variant-c h2{border-left-color:var(--gold)}
   .editor-note{flex-direction:column;gap:6px}
   .hero h1{font-size:29px}
 }
+
+/* ============================================================
+   v6 デザイン第2次改善 2026-12-06（まおFB「まだAIっぽい／掲載中の施設のあと空白が多い」）
+   使ったスキル:
+   - frontend-design: 全セクション同リズムの反復を崩す。見出しごとに罫の付き方と
+     余白を変え、カードにも規則的でない色面の差を作る。動きは「出す」ためでなく
+     情報のためにだけ残す（巨大要素のリビールは廃止方向）。
+   - ui-ux-pro-max: コンテンツが透明のまま残る状態は重大なアクセシビリティ欠陥。
+     リビール対象から巨大な表・グリッドを外し、常に読めることを優先する。
+   空白の主因（実測）:
+   1) index の施設グリッド全体が単一の .rv で、交差率12%のしきい値に
+      巨大要素が永遠に届かず opacity:0 のまま＝「掲載中の施設」の下が空白に見えた。
+      → index 側で rv を外し、motion.js のしきい値も 0 に修正。
+   2) 高さのある .table-wrap にも view() リビールが効き、途中まで半透明だった。
+      → .table-wrap はアニメーション対象から外す。
+   3) main 末尾 padding 64px と h2 上 56px の積み重ね → 詰める。
+   ============================================================ */
+/* --- 空白対策 --- */
+main{padding-bottom:36px}
+h2{margin-top:42px}
+.table-wrap{animation:none!important;opacity:1!important;transform:none!important}
+.closing{margin-top:30px}
+/* --- 整いすぎを崩す: 見出しのリズムをページ内で変える --- */
+main>h2:nth-of-type(even){border-left-color:var(--gold);padding-left:22px}
+main>h2:nth-of-type(3n){font-size:25px;letter-spacing:.04em}
+/* --- カードの均一さを崩す: 規則的でない色面と、1枚だけ本文幅を狭く --- */
+.grid .card:nth-child(7n+4){background:#fdf6e3}
+.grid .card:nth-child(11n+7){background:var(--green-soft)}
+.grid .card:nth-child(7n+4) p,.grid .card:nth-child(11n+7) p{max-width:46ch}
+/* --- 編集部メモ（書き手の存在を見せる・事実は表の転記のみ） --- */
+.editor-memo{border-top:1px solid var(--ink);border-bottom:1px dashed var(--line);padding:14px 6px 12px;margin:30px 0 8px;max-width:880px}
+.editor-memo .em-label{font-family:var(--serif);font-weight:900;font-size:13px;letter-spacing:.1em;color:var(--wood);margin:0 0 6px}
+.editor-memo p{margin:0 0 8px;font-size:14.5px;line-height:1.95;color:#33463a}
+.editor-memo p:last-child{margin-bottom:0}
+/* --- エリア末尾の近隣導線 --- */
+.area-next{display:flex;flex-wrap:wrap;gap:10px 22px;margin:14px 0 4px;font-family:var(--serif);font-weight:700;font-size:15px}
+.area-next a{text-decoration:none;border-bottom:1px solid var(--wood);padding-bottom:2px}
+@media (max-width:640px){.editor-memo{margin-top:22px}.area-next{font-size:14px}}
