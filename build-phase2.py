@@ -124,7 +124,7 @@ for f in facs:
     badges = ""
     if f.get("couple_fit") and f.get("couple_basis"):
         b = f["couple_basis"][0] + (" ほか" if len(f["couple_basis"])>1 else "")
-        badges += f'<span class="fac-badge couple">2人の根拠：{esc(b)}</span>'
+        badges += f'<span class="fac-badge couple">2人OK｜{esc(b)}</span>'
     if f.get("price_min") is not None:
         badges += f'<span class="fac-badge price">1泊最安の目安 {f["price_min"]:,}円〜</span>'
     items.append(f'<li class="fac-item"{attrs}><a class="fac-name" href="../{f["url"]}">{esc(f["name"])}</a><span class="fac-meta">{esc(f.get("prefecture") or f.get("area_name") or "")}</span>{badges}</li>')

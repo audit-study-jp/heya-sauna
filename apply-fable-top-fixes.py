@@ -28,7 +28,7 @@ replace(
     "index.html",
     '<div class="stat-v7"><span class="stat-num" data-gen="areas">9</span><span class="stat-label">エリア</span></div>'
     '<div class="stat-v7"><span class="stat-num" data-gen="agoda">43</span><span class="stat-label">agoda予約リンク設置済み（軒）</span></div></section>',
-    '<div class="stat-v7"><span class="stat-num" data-gen="couple">125</span><span class="stat-label">ふたりで入れる根拠を確認した宿（軒）</span></div>'
+    '<div class="stat-v7"><span class="stat-num" data-gen="couple">125</span><span class="stat-label">2人で入れることを確認した宿（軒）</span></div>'
     '<div class="stat-v7"><span class="stat-num" data-gen="price">45</span><span class="stat-label">料金を公式情報で確認した宿（軒）</span></div></section>'
     '<p class="stats-note">全施設のページに、公式情報を確認した日付を記載しています。</p>',
 )
@@ -54,7 +54,7 @@ replace(
 # ---------- D: scene merge (index) ----------
 COUPLES_CARD_OLD = (
     '<div class="card rv"><h3><a href="articles/couples-sauna-rooms.html">カップル・夫婦で楽しむサウナ付き客室 — 2人で並んでととのえる125軒</a></h3>'
-    '<p>シーン特集 第1弾。客室にサウナがあり定員2名以上、イスが2台、湯船が2槽——「2人のため」の根拠を公式情報で確認できた宿だけを集めました。</p></div>'
+    '<p>シーン特集 第1弾。客室にサウナがあり定員2名以上、イスが2台、湯船が2槽——2人で泊まれることを公式情報で確認できた宿だけを集めました。</p></div>'
 )
 SCENE_BLOCK = (
     '<h2>シーンから探す</h2>\n'
@@ -64,7 +64,7 @@ SCENE_BLOCK = (
 replace("index.html", SCENE_BLOCK, "")
 COUPLES_CARD_NEW = (
     '<div class="card rv"><span class="card-label">特集</span><h3><a href="articles/couples-sauna-rooms.html">カップル・夫婦で楽しむサウナ付き客室 — 2人で並んでととのえる125軒</a></h3>'
-    '<p>シーン特集 第1弾。客室にサウナがあり定員2名以上、イスが2台、湯船が2槽——「2人のため」の根拠を公式情報で確認できた宿だけを集めました。</p></div>\n'
+    '<p>シーン特集 第1弾。客室にサウナがあり定員2名以上、イスが2台、湯船が2槽——2人で泊まれることを公式情報で確認できた宿だけを集めました。</p></div>\n'
 )
 replace(
     "index.html",
@@ -77,7 +77,7 @@ replace(
     "build-v8.py",
     '<div class="stat-v7"><span class="stat-num" data-gen="areas"></span><span class="stat-label">エリア</span></div>'
     '<div class="stat-v7"><span class="stat-num" data-gen="agoda"></span><span class="stat-label">agoda予約リンク設置済み（軒）</span></div></section>',
-    '<div class="stat-v7"><span class="stat-num" data-gen="couple"></span><span class="stat-label">ふたりで入れる根拠を確認した宿（軒）</span></div>'
+    '<div class="stat-v7"><span class="stat-num" data-gen="couple"></span><span class="stat-label">2人で入れることを確認した宿（軒）</span></div>'
     '<div class="stat-v7"><span class="stat-num" data-gen="price"></span><span class="stat-label">料金を公式情報で確認した宿（軒）</span></div></section>'
     '<p class="stats-note">全施設のページに、公式情報を確認した日付を記載しています。</p>',
 )

@@ -49,7 +49,7 @@ def main():
         badges = ""
         if f.get("couple_fit") and f.get("couple_basis"):
             b = f["couple_basis"][0] + (" ほか" if len(f["couple_basis"]) > 1 else "")
-            badges += f'<span class="fac-badge couple">2人の根拠：{esc(b)}</span>'
+            badges += f'<span class="fac-badge couple">2人OK｜{esc(b)}</span>'
         if f.get("price_min") is not None:
             badges += f'<span class="fac-badge price">1泊最安の目安 {f["price_min"]:,}円〜</span>'
         items.append(
@@ -75,7 +75,7 @@ def main():
 {items_html}
 </ul>
 <p class="filter-empty" data-filter-empty hidden>この条件に合う宿は、まだ確認できていません。条件を変えてお試しください。</p>
-<p class="filter-note">「カップル・夫婦で」の対象は、対象客室にサウナがあり、その客室に2名で泊まれること（定員2名以上）を公式情報で確認できた宿だけです。ととのいチェアが2台ある／水風呂と湯船の2槽がある、といった「2人で一緒に過ごせる根拠」もあわせて確認しています（根拠は各宿のバッジと<a href="articles/couples-sauna-rooms.html">特集「カップル・夫婦で楽しむサウナ付き客室」</a>にまとめています）。予算の対象は料金を公式確認できた{n_price}軒のみで、金額未確認の宿は予算を指定すると表示されません。金額は対象客室の1泊最安の目安です。</p>
+<p class="filter-note">「カップル・夫婦で」の対象は、対象客室にサウナがあり、その客室に2名で泊まれること（定員2名以上）を公式情報で確認できた宿だけです。ととのいチェアが2台ある／水風呂と湯船の2槽がある、といった「2人で一緒に過ごせる条件」もあわせて確認しています（詳しくは各宿の「2人OK」バッジと<a href="articles/couples-sauna-rooms.html">特集「カップル・夫婦で楽しむサウナ付き客室」</a>にまとめています）。予算の対象は料金を公式確認できた{n_price}軒のみで、金額未確認の宿は予算を指定すると表示されません。金額は対象客室の1泊最安の目安です。</p>
 </div>
 </section>
 <!-- browse-section:end -->"""
