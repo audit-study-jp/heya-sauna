@@ -1,8 +1,8 @@
 {
  "generated_from": "hotel/*.html + area/*.html (mechanical extraction)",
- "individual_pages": 261,
+ "individual_pages": 262,
  "supplementary": 1,
- "total": 262,
+ "total": 263,
  "areas": 9,
  "prefectures": 46,
  "prefecture_list": [
@@ -63,7 +63,7 @@
   "chugoku": 20,
   "shikoku": 13,
   "kyushu": 27,
-  "okinawa": 16
+  "okinawa": 17
  },
  "facilities": [
   {
@@ -375,6 +375,16 @@
    "location": "群馬県利根郡みなかみ町上牧2216-5",
    "has_agoda_a8": false,
    "url": "hotel/coco-villa-minakami.html"
+  },
+  {
+   "slug": "coco-villa-okinawa-nakijin",
+   "name": "COCO VILLA 沖縄今帰仁",
+   "area": "okinawa",
+   "area_name": "沖縄",
+   "prefecture": "沖縄県",
+   "location": "沖縄県国頭郡今帰仁村字崎山450-13。那覇空港から車でおよそ1時間半、沖縄自動車道・許田ICから約35分。美ら海水族館まで車で約15分、古宇利島へもアクセス良好（公式サイト）",
+   "has_agoda_a8": false,
+   "url": "hotel/coco-villa-okinawa-nakijin.html"
   },
   {
    "slug": "code-rooms-itoshima",
@@ -2101,8 +2111,8 @@
    "name": "SAND BEIGE",
    "area": "shikoku",
    "area_name": "四国",
-   "prefecture": "香川県",
-   "location": "香川県さぬき市小田2670。高松空港から車で約50分。チェックイン15:00〜17:00／チェックアウト10:00、ペット不可",
+   "prefecture": "",
+   "location": "〒769-2103 香川県さぬき市小田2670。高松空港から車で約50分（一休.comの施設提供情報）。チェックイン15:00〜17:00／チェックアウト10:00、連泊は最大10日まで、ペット不可",
    "has_agoda_a8": false,
    "url": "hotel/sand-beige-sanuki.html"
   },
