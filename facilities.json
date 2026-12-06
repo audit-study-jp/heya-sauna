@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 53,
+ "price_confirmed": 54,
  "by_price_band": {
   "under15000": 1,
   "15000-30000": 8,
   "30000-50000": 14,
-  "over50000": 30,
-  "unknown": 212
+  "over50000": 31,
+  "unknown": 211
  },
  "facilities": [
   {
@@ -1250,8 +1250,10 @@
    "prefecture": "静岡県",
    "location": "静岡県沼津市戸田",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室サウナ付き・2名様から利用可（運営発表）"
+   ],
    "url": "hotel/fuji-seiran.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3920,8 +3922,10 @@
    "prefecture": "福岡県",
    "location": "福岡県糸島市志摩芥屋",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し定員最大8名・棟専用バレルサウナ"
+   ],
    "url": "hotel/star-seven-itoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4046,12 +4050,14 @@
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市城辺保良1139-2",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し定員最大10名・完全貸切バレルサウナ"
+   ],
    "url": "hotel/the-panali-miyako.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 158400,
+   "price_basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）"
   },
   {
    "slug": "totonoi-base-hiroshima",
@@ -4121,8 +4127,10 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡富士河口湖町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全棟プライベートサウナ・定員最大6名"
+   ],
    "url": "hotel/tsumugi-kawaguchiko.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4151,8 +4159,10 @@
    "prefecture": "石川県",
    "location": "石川県金沢市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き客室定員4名（幸聚・慈白）"
+   ],
    "url": "hotel/tsuruko-kanazawa.html",
    "price_band": "unknown",
    "price_min": null,
