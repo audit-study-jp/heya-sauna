@@ -23,6 +23,7 @@
 3. 記事追加: テーマローテーション（エリア深掘り／サウナの入り方・ととのい方／水風呂ガイド／サウナ飯・周辺グルメは公式確認できる範囲／季節特集）。1ラン1本、内部リンク必須
 4. 新規施設の発掘・追加（公式サイトで客室サウナを確認できた施設のみ。エリアの偏りを埋める。1ラン最大3施設、ページ作成＋エリアページ＋sitemap 反映まで）
 5. デザイン／UX の継続監査（frontend-design／ui-ux-pro-max 観点で1ラン1テーマ: 写真の見せ方／比較表の読みやすさ／モバイルのCTA到達性 等。DESIGN.md v4 の範囲内）
+7. **カップル・夫婦向け未確認施設の公式確認（2026-12-06 カップル拡大便から派生）**: カップル該当は 16軒→125軒まで拡大済み（couple-expand-record-20261206.md）。残る未確認 **136軒**（未検証128軒＋公式で定員が取れなかった8軒: tou-shodoshima／osakaya-en／tovilla-niigata-honcho／nagisato-villa-clover／sunset-spa-aji／villa-luar-awaji／y-hotel-hiroshima／kitanokaze-saryo）について、公式サイト・公式予約エンジンで「対象客室にサウナがあり、定員2名以上」を確認し、取れたものから `generate_site_data.py` の COUPLE_VERIFIED へ追加 → 生成器 → `python3 build-filter.py` → `python3 build-article-couples.py` の順で反映する。1ラン10〜20軒目安。対象slug一覧と判定済み施設の内訳は couple-expand-record-20261206.md が正本。予約サイト・まとめ記事は根拠に使わない（公式のみ）
 6. **料金確認の継続（2026-12-06 予算検索 v1 から派生）**: 料金未確認の221軒について、公式サイト・公式予約表示で対象客室の1泊最安が明示されている施設を順次確認し、`price-data.json` へ追記 → `python3 generate_site_data.py` → `python3 build-budget.py` の順で予算ハブへ反映する。1ラン10軒目安。貸切サウナ等の利用料のみの施設・内訳が特定できない金額・現行性の取れない古い発表は採用しない（判定基準と除外済み20軒の内訳は budget-search-record-20261206.md）。特に 〜30,000円帯の母数を増やすことを優先する
 
 ## ルール
