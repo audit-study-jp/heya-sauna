@@ -45,6 +45,12 @@ def main():
         # 郵便番号等で始まる所在地でも拾えるよう、先頭24字以内で最も早く現れる都道府県名を採用
         cand = [(loc.find(p), p) for p in PREFS if 0 <= loc.find(p) <= 24]
         pref = min(cand)[1] if cand else ""
+        if not pref:
+            # 都道府県名が省略され政令市名で始まる所在地のフォールバック（市→都道府県は一意）
+            CITY_PREF = {"札幌市":"北海道","仙台市":"宮城県","さいたま市":"埼玉県","千葉市":"千葉県","横浜市":"神奈川県","川崎市":"神奈川県","相模原市":"神奈川県","新潟市":"新潟県","静岡市":"静岡県","浜松市":"静岡県","名古屋市":"愛知県","京都市":"京都府","大阪市":"大阪府","堺市":"大阪府","神戸市":"兵庫県","岡山市":"岡山県","広島市":"広島県","北九州市":"福岡県","福岡市":"福岡県","熊本市":"熊本県"}
+            for city, cp in CITY_PREF.items():
+                if loc.startswith(city): pref = cp; break
+            if not pref and (loc.startswith("福岡・") or loc.startswith("福岡（")): pref = "福岡県"
         facilities.append({
             "slug": slug, "name": name,
             "area": slug_area.get(slug, ""), "area_name": AREAS.get(slug_area.get(slug, ""), ""),

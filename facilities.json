@@ -302,7 +302,7 @@
    "name": "CINQS HOTEL（大阪・なんば）",
    "area": "kansai",
    "area_name": "関西",
-   "prefecture": "",
+   "prefecture": "大阪府",
    "location": "大阪市浪速区難波中1-14-17／なんば駅近接",
    "has_agoda_a8": true,
    "url": "hotel/cinqs-hotel.html"
@@ -812,7 +812,7 @@
    "name": "hotel Giraffe Nakasu 白（福岡・中洲）",
    "area": "kyushu",
    "area_name": "九州",
-   "prefecture": "",
+   "prefecture": "福岡県",
    "location": "福岡・中洲",
    "has_agoda_a8": true,
    "url": "hotel/giraffe-nakasu-haku.html"
@@ -1002,7 +1002,7 @@
    "name": "HOTEL GREAT MORNING（福岡・博多）",
    "area": "kyushu",
    "area_name": "九州",
-   "prefecture": "",
+   "prefecture": "福岡県",
    "location": "福岡市博多区店屋町6-3",
    "has_agoda_a8": true,
    "url": "hotel/hotel-great-morning.html"
