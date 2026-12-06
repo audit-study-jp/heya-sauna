@@ -527,6 +527,21 @@
    "price_budget_eligible": true,
    "price_min": 40000,
    "price_unit": "1棟あたり"
+  },
+  "bayfront-villa-tamate": {
+   "price_band": "30000-50000",
+   "price_basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
+   "price_budget_eligible": true,
+   "price_min": 44000,
+   "price_note": "1名あたり表示のため、4名利用時の合計 44,000円〜を1棟の目安として掲載。同ポータルの一覧ページでは16,000円〜／名と表示が食い違うため、施設詳細ページの料金表を正とした",
+   "price_unit": "1名あたり"
+  },
+  "hotel-ao-kanazawa": {
+   "price_band": "over50000",
+   "price_basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
+   "price_budget_eligible": true,
+   "price_min": 67800,
+   "price_unit": "1室あたり"
   }
  },
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
