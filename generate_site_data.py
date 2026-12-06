@@ -42,7 +42,9 @@ def main():
         loc = ""
         lm = re.search(r"<th>所在地・アクセス</th><td>([^<]+)</td>", text)
         if lm: loc = lm.group(1).strip()
-        pref = next((p for p in PREFS if loc.startswith(p) or p in loc[:12]), "")
+        # 郵便番号等で始まる所在地でも拾えるよう、先頭24字以内で最も早く現れる都道府県名を採用
+        cand = [(loc.find(p), p) for p in PREFS if 0 <= loc.find(p) <= 24]
+        pref = min(cand)[1] if cand else ""
         facilities.append({
             "slug": slug, "name": name,
             "area": slug_area.get(slug, ""), "area_name": AREAS.get(slug_area.get(slug, ""), ""),

@@ -4,7 +4,7 @@
  "supplementary": 1,
  "total": 263,
  "areas": 9,
- "prefectures": 46,
+ "prefectures": 47,
  "prefecture_list": [
   "三重県",
   "京都府",
@@ -47,6 +47,7 @@
   "茨城県",
   "長崎県",
   "長野県",
+  "青森県",
   "静岡県",
   "香川県",
   "高知県",
@@ -421,7 +422,7 @@
    "name": "COVA KAKUDA（三重・伊勢志摩）",
    "area": "chubu",
    "area_name": "中部",
-   "prefecture": "",
+   "prefecture": "三重県",
    "location": "〒517-0701 三重県志摩市志摩町片田1397-14（伊勢志摩国立公園内）",
    "has_agoda_a8": false,
    "url": "hotel/cova-kakuda.html"
@@ -741,7 +742,7 @@
    "name": "FAV LUX 札幌すすきの",
    "area": "hokkaido",
    "area_name": "北海道",
-   "prefecture": "",
+   "prefecture": "北海道",
    "location": "〒060-0062 北海道札幌市中央区南6条西7丁目2-2／市営地下鉄「すすきの」駅4番出口から徒歩約10分（公式サイト）",
    "has_agoda_a8": false,
    "url": "hotel/fav-lux-sapporo-susukino.html"
@@ -1041,7 +1042,7 @@
    "name": "HOTEL MAI SAKURA MIYABI.（奈良）",
    "area": "kansai",
    "area_name": "関西",
-   "prefecture": "",
+   "prefecture": "奈良県",
    "location": "〒630-8122 奈良県奈良市三条本町7-21／JR奈良駅徒歩5分",
    "has_agoda_a8": false,
    "url": "hotel/hotel-mai-sakura-miyabi.html"
@@ -1821,7 +1822,7 @@
    "name": "One Suite THE GRAND プールヴィラスイート（古宇利島）",
    "area": "okinawa",
    "area_name": "沖縄",
-   "prefecture": "",
+   "prefecture": "沖縄県",
    "location": "〒905-0406 沖縄県国頭郡今帰仁村古宇利2451",
    "has_agoda_a8": false,
    "url": "hotel/onesuite-the-grand.html"
@@ -2101,7 +2102,7 @@
    "name": "桜楽 Moana（青森・深浦）",
    "area": "tohoku",
    "area_name": "東北",
-   "prefecture": "",
+   "prefecture": "青森県",
    "location": "〒038-2205 青森県西津軽郡深浦町森山松浦104-1／JR五能線「十二湖駅」から車で約3分",
    "has_agoda_a8": false,
    "url": "hotel/sakura-moana.html"
@@ -2111,7 +2112,7 @@
    "name": "SAND BEIGE",
    "area": "shikoku",
    "area_name": "四国",
-   "prefecture": "",
+   "prefecture": "香川県",
    "location": "〒769-2103 香川県さぬき市小田2670。高松空港から車で約50分（一休.comの施設提供情報）。チェックイン15:00〜17:00／チェックアウト10:00、連泊は最大10日まで、ペット不可",
    "has_agoda_a8": false,
    "url": "hotel/sand-beige-sanuki.html"
