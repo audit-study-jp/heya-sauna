@@ -54,7 +54,7 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 162,
+ "agoda_linked": 171,
  "by_area": {
   "hokkaido": 20,
   "tohoku": 17,
@@ -3490,7 +3490,7 @@
    "area_name": "関東",
    "prefecture": "群馬県",
    "location": "群馬県吾妻郡草津町草津745",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付きA〜Dタイプは定員6〜12名"
@@ -3526,7 +3526,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都墨田区押上（東京スカイツリー前）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "専用サウナ付きSpaツイン定員4名"
@@ -3561,7 +3561,7 @@
    "area_name": "東北",
    "prefecture": "山形県",
    "location": "山形県最上郡戸沢村",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "客室タイプA定員最大6名・大きめの専用サウナ"
@@ -3578,7 +3578,7 @@
    "area_name": "関西",
    "prefecture": "京都府",
    "location": "京都府京都市南区・東寺近く",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大14名・客室内専用フィンランド式サウナと井戸水の水風呂"
@@ -3612,7 +3612,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道虻田郡留寿都村字泉川13（ルスツリゾートホテル＆コンベンション）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "客室内サウナ付きウェルネスルーム最大定員2名"
@@ -3629,7 +3629,7 @@
    "area_name": "関西",
    "prefecture": "大阪府",
    "location": "大阪府大阪市都島区中野町4-1-23（JR桜ノ宮駅東口南より徒歩6分。JR大阪駅から桜ノ宮駅まで2駅5分）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/sakura-garden-hotel-osaka.html",
@@ -3644,7 +3644,7 @@
    "area_name": "東北",
    "prefecture": "青森県",
    "location": "〒038-2205 青森県西津軽郡深浦町森山松浦104-1／JR五能線「十二湖駅」から車で約3分",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "1日1組貸切最大8名・専用蔵サウナ"
@@ -3661,7 +3661,7 @@
    "area_name": "四国",
    "prefecture": "香川県",
    "location": "〒769-2103 香川県さぬき市小田2670。高松空港から車で約50分（一休.comの施設提供情報）。チェックイン15:00〜17:00／チェックアウト10:00、連泊は最大10日まで、ペット不可",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大10名・専用舟形サウナ"
@@ -3678,7 +3678,7 @@
    "area_name": "関西",
    "prefecture": "大阪府",
    "location": "大阪府大阪市此花区・桜島（USJ周辺）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸切SOUTH Villa定員12名・棟専用サウナ"
