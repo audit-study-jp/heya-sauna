@@ -504,6 +504,14 @@
    "price_min": 13950,
    "price_unit": "1室あたり",
    "price_budget_eligible": true
+  },
+  "awaumi-kawaguchiko": {
+   "price_min": 42000,
+   "price_band": "30000-50000",
+   "price_basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
+   "price_note": "1名あたり表示のため、2名利用時の合計 42,000円〜を1棟の目安として掲載。全16棟サウナ付きで、プライベートキャビンは専用テントサウナ＋水風呂付き",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   }
  },
  "updated": "2026-12-07",
