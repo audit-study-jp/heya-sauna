@@ -4103,8 +4103,10 @@
    "prefecture": "香川県",
    "location": "香川県小豆郡土庄町甲2473（公式サイト記載）／土庄港から車で約8分",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "tou 定員3名・醤油樽を改装したサウナと4つの温冷浴槽のあるテラス"
+   ],
    "url": "hotel/tou-shodoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4118,8 +4120,10 @@
    "prefecture": "新潟県",
    "location": "新潟県新潟市中央区本町通6番町1117-1",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "Room E・F 定員10名・プライベートサウナと外気浴までつながるスイート"
+   ],
    "url": "hotel/tovilla-niigata-honcho.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4167,8 +4171,10 @@
    "prefecture": "香川県",
    "location": "香川県三豊市詫間町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "KITAKEN棟 定員14名・土壁の洞窟フィンランドサウナとプール"
+   ],
    "url": "hotel/tsumunagi-kitaken.html",
    "price_band": "over50000",
    "price_min": 75000,
@@ -4231,8 +4237,10 @@
    "prefecture": "佐賀県",
    "location": "佐賀県嬉野市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "ラグジュアリースイート 定員4名・茶アロマのセルフロウリュプライベートサウナと水風呂"
+   ],
    "url": "hotel/ureshino88.html",
    "price_band": "over50000",
    "price_min": 81900,
@@ -4364,8 +4372,10 @@
    "prefecture": "島根県",
    "location": "島根県鹿足郡津和野町後田",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "壱乃庵 定員3名・専有庭と建物内のプライベートサウナ"
+   ],
    "url": "hotel/wakatsuki-tsuwano.html",
    "price_band": "30000-50000",
    "price_min": 43000,
