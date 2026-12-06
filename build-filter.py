@@ -5,6 +5,7 @@
   1. index.html のヒーロー直下に、絞り込みセクション (browse-section マーカー間) を生成する
      - シーン軸: カップル・夫婦で (facilities.json の couple_fit / couple_basis が正本)
      - 予算軸: price_band を UI 3帯 (u30 / mid / o50) に畳む。料金未確認は予算指定時に非表示
+     - 地域軸: facilities.json の area (サイトの9エリア区分) を data-area 属性で付与し AND 連動
      - 絞り込みは filter.js がクライアントサイドで実行 (ページ遷移なし)
   2. index.html に filter.js の script タグが無ければ追加する
 
