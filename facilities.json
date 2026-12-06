@@ -66,6 +66,14 @@
   "kyushu": 27,
   "okinawa": 17
  },
+ "price_confirmed": 44,
+ "by_price_band": {
+  "under15000": 1,
+  "15000-30000": 8,
+  "30000-50000": 9,
+  "over50000": 26,
+  "unknown": 221
+ },
  "facilities": [
   {
    "slug": "9hotel-tenjin",
@@ -75,7 +83,12 @@
    "prefecture": "福岡県",
    "location": "福岡県福岡市・天神／中洲",
    "has_agoda_a8": true,
-   "url": "hotel/9hotel-tenjin.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/9hotel-tenjin.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "a-frame-villa-yatsugatake",
@@ -85,7 +98,12 @@
    "prefecture": "山梨県",
    "location": "山梨県北杜市高根町村山北割。中央自動車道・長坂ICから車で約15分、JR中央本線・長坂駅からタクシーで約20分（発表）",
    "has_agoda_a8": false,
-   "url": "hotel/a-frame-villa-yatsugatake.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/a-frame-villa-yatsugatake.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "acoa-takashima",
@@ -95,7 +113,12 @@
    "prefecture": "滋賀県",
    "location": "滋賀県高島市勝野",
    "has_agoda_a8": false,
-   "url": "hotel/acoa-takashima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/acoa-takashima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "aiken-villa-itoshima",
@@ -105,7 +128,12 @@
    "prefecture": "福岡県",
    "location": "福岡県糸島市志摩野北",
    "has_agoda_a8": false,
-   "url": "hotel/aiken-villa-itoshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/aiken-villa-itoshima.html",
+   "price_band": "over50000",
+   "price_min": 66000,
+   "price_basis": "66,000円〜／棟（素泊まり・公式）"
   },
   {
    "slug": "androoms-naha",
@@ -115,7 +143,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県那覇市",
    "has_agoda_a8": true,
-   "url": "hotel/androoms-naha.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/androoms-naha.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "androoms-sapporo",
@@ -125,7 +158,15 @@
    "prefecture": "北海道",
    "location": "北海道札幌市・すすきの",
    "has_agoda_a8": true,
-   "url": "hotel/androoms-sapporo.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "プレミアツイン定員2名",
+    "貸切個室サウナも定員2名"
+   ],
+   "url": "hotel/androoms-sapporo.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "annex-umine",
@@ -135,7 +176,12 @@
    "prefecture": "大分県",
    "location": "大分県別府市・鉄輪温泉",
    "has_agoda_a8": true,
-   "url": "hotel/annex-umine.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/annex-umine.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "arima-nebi",
@@ -145,7 +191,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県神戸市・有馬温泉",
    "has_agoda_a8": true,
-   "url": "hotel/arima-nebi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/arima-nebi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "arkwood-terrace-zao",
@@ -155,7 +206,12 @@
    "prefecture": "宮城県",
    "location": "宮城県刈田郡蔵王町遠刈田温泉字八山4-462（蔵王山水苑内）。東北自動車道・白石IC／村田ICから車で約15分、白石蔵王駅から車で約30分、仙台駅から高速バス約50分（小妻坂バス停下車）。チェックイン場所は棟とは別（15:00〜20:00はサカイコーヒー蔵王山水苑前店、20:00以降は山水苑管理事務所）で、棟までは車で5〜10分",
    "has_agoda_a8": false,
-   "url": "hotel/arkwood-terrace-zao.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/arkwood-terrace-zao.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "armeria-rozeo",
@@ -165,7 +221,12 @@
    "prefecture": "岐阜県",
    "location": "岐阜県下呂市（下呂温泉）",
    "has_agoda_a8": false,
-   "url": "hotel/armeria-rozeo.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/armeria-rozeo.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "asunowa-fukui",
@@ -175,7 +236,12 @@
    "prefecture": "福井県",
    "location": "福井県福井市",
    "has_agoda_a8": true,
-   "url": "hotel/asunowa-fukui.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/asunowa-fukui.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "atami-fuga",
@@ -185,7 +251,12 @@
    "prefecture": "静岡県",
    "location": "静岡県熱海市梅園町16-8。熱海駅から車で約15分、来宮駅から無料送迎あり（要予約。公式・運営会社発表）",
    "has_agoda_a8": false,
-   "url": "hotel/atami-fuga.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/atami-fuga.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "awaji-mare",
@@ -195,7 +266,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県洲本市由良",
    "has_agoda_a8": false,
-   "url": "hotel/awaji-mare.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/awaji-mare.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "awana-awaji",
@@ -205,7 +281,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県南あわじ市湊",
    "has_agoda_a8": false,
-   "url": "hotel/awana-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/awana-awaji.html",
+   "price_band": "over50000",
+   "price_min": 160000,
+   "price_basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）"
   },
   {
    "slug": "awaumi-kawaguchiko",
@@ -215,7 +296,12 @@
    "prefecture": "山梨県",
    "location": "山梨県・河口湖",
    "has_agoda_a8": true,
-   "url": "hotel/awaumi-kawaguchiko.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/awaumi-kawaguchiko.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "base-layer-kobe",
@@ -225,7 +311,14 @@
    "prefecture": "兵庫県",
    "location": "兵庫県神戸市中央区中山手通3-1-19（トアロード沿い）。JR三ノ宮・阪急神戸三宮・阪神三宮から徒歩約7分、地下鉄三宮から徒歩約5分。駐車場なし（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/base-layer-kobe.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "SAUNA QUEEN ROOM 定員2名・クイーンベッド"
+   ],
+   "url": "hotel/base-layer-kobe.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "base-layer-nagoya",
@@ -235,7 +328,12 @@
    "prefecture": "愛知県",
    "location": "愛知県名古屋市・錦",
    "has_agoda_a8": true,
-   "url": "hotel/base-layer-nagoya.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/base-layer-nagoya.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "bayfront-villa-tamate",
@@ -245,7 +343,12 @@
    "prefecture": "徳島県",
    "location": "徳島県阿南市橘町",
    "has_agoda_a8": false,
-   "url": "hotel/bayfront-villa-tamate.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/bayfront-villa-tamate.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "biaclyn-hakodate",
@@ -255,7 +358,12 @@
    "prefecture": "北海道",
    "location": "北海道函館市",
    "has_agoda_a8": false,
-   "url": "hotel/biaclyn-hakodate.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/biaclyn-hakodate.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "boxy-awaji",
@@ -265,7 +373,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市釜口",
    "has_agoda_a8": false,
-   "url": "hotel/boxy-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/boxy-awaji.html",
+   "price_band": "over50000",
+   "price_min": 90000,
+   "price_basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）"
   },
   {
    "slug": "canalis-baycourt",
@@ -275,7 +388,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市・南港",
    "has_agoda_a8": true,
-   "url": "hotel/canalis-baycourt.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/canalis-baycourt.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "celevi-nanjo",
@@ -285,7 +403,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県南城市知念安座真1124-1",
    "has_agoda_a8": false,
-   "url": "hotel/celevi-nanjo.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/celevi-nanjo.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "celevi-yomitan",
@@ -295,7 +418,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県中頭郡読谷村長浜",
    "has_agoda_a8": false,
-   "url": "hotel/celevi-yomitan.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/celevi-yomitan.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ci-koriyama",
@@ -305,7 +433,14 @@
    "prefecture": "福島県",
    "location": "福島県郡山市",
    "has_agoda_a8": true,
-   "url": "hotel/ci-koriyama.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "特別室は52.6㎡・各定員2名"
+   ],
+   "url": "hotel/ci-koriyama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "cinqs-hotel",
@@ -315,7 +450,12 @@
    "prefecture": "大阪府",
    "location": "大阪市浪速区難波中1-14-17／なんば駅近接",
    "has_agoda_a8": true,
-   "url": "hotel/cinqs-hotel.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/cinqs-hotel.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "class-the-first",
@@ -325,7 +465,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市",
    "has_agoda_a8": false,
-   "url": "hotel/class-the-first.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/class-the-first.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "classe-hotel-otaru",
@@ -335,7 +480,12 @@
    "prefecture": "北海道",
    "location": "北海道小樽市・朝里川温泉",
    "has_agoda_a8": false,
-   "url": "hotel/classe-hotel-otaru.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/classe-hotel-otaru.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "club-jozankei",
@@ -345,7 +495,12 @@
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
-   "url": "hotel/club-jozankei.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/club-jozankei.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "coco-villa-itoshima",
@@ -355,7 +510,12 @@
    "prefecture": "福岡県",
    "location": "福岡県糸島市",
    "has_agoda_a8": false,
-   "url": "hotel/coco-villa-itoshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/coco-villa-itoshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "coco-villa-kitakaruizawa",
@@ -365,7 +525,12 @@
    "prefecture": "群馬県",
    "location": "群馬県吾妻郡嬬恋村鎌原（北軽井沢）",
    "has_agoda_a8": false,
-   "url": "hotel/coco-villa-kitakaruizawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/coco-villa-kitakaruizawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "coco-villa-kujukuri",
@@ -375,7 +540,12 @@
    "prefecture": "千葉県",
    "location": "千葉県長生郡一宮町東浪見",
    "has_agoda_a8": false,
-   "url": "hotel/coco-villa-kujukuri.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/coco-villa-kujukuri.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "coco-villa-minakami",
@@ -385,7 +555,12 @@
    "prefecture": "群馬県",
    "location": "群馬県利根郡みなかみ町上牧2216-5",
    "has_agoda_a8": false,
-   "url": "hotel/coco-villa-minakami.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/coco-villa-minakami.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "coco-villa-okinawa-nakijin",
@@ -395,7 +570,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡今帰仁村字崎山450-13。那覇空港から車でおよそ1時間半、沖縄自動車道・許田ICから約35分。美ら海水族館まで車で約15分、古宇利島へもアクセス良好（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/coco-villa-okinawa-nakijin.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/coco-villa-okinawa-nakijin.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "code-rooms-itoshima",
@@ -405,7 +585,12 @@
    "prefecture": "福岡県",
    "location": "福岡県糸島市",
    "has_agoda_a8": false,
-   "url": "hotel/code-rooms-itoshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/code-rooms-itoshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "coral-resort-aoshima",
@@ -415,7 +600,13 @@
    "prefecture": "宮崎県",
    "location": "宮崎県宮崎市青島",
    "has_agoda_a8": false,
-   "url": "hotel/coral-resort-aoshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/coral-resort-aoshima.html",
+   "price_band": "30000-50000",
+   "price_min": 36000,
+   "price_basis": "18,000円〜／名（2〜4名時・公式）",
+   "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載"
   },
   {
    "slug": "coral-resort-atsuhama",
@@ -425,7 +616,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県洲本市中川原町厚浜751。神戸から約60分・大阪から約90分（公式サイト）。津名一宮ICから約15分、淡路島中央ICから約11分（一休.com）",
    "has_agoda_a8": false,
-   "url": "hotel/coral-resort-atsuhama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/coral-resort-atsuhama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "cova-kakuda",
@@ -435,7 +631,12 @@
    "prefecture": "三重県",
    "location": "〒517-0701 三重県志摩市志摩町片田1397-14（伊勢志摩国立公園内）",
    "has_agoda_a8": false,
-   "url": "hotel/cova-kakuda.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/cova-kakuda.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "crystal-villa-nanjo",
@@ -445,7 +646,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県南城市知念（あざまサンサンビーチまで徒歩圏）",
    "has_agoda_a8": false,
-   "url": "hotel/crystal-villa-nanjo.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/crystal-villa-nanjo.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "crystal-villa-shirahama-parkside",
@@ -455,7 +661,12 @@
    "prefecture": "和歌山県",
    "location": "和歌山県西牟婁郡白浜町堅田",
    "has_agoda_a8": false,
-   "url": "hotel/crystal-villa-shirahama-parkside.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/crystal-villa-shirahama-parkside.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "crystal-villa-shirahama",
@@ -465,7 +676,12 @@
    "prefecture": "和歌山県",
    "location": "和歌山県西牟婁郡白浜町堅田",
    "has_agoda_a8": false,
-   "url": "hotel/crystal-villa-shirahama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/crystal-villa-shirahama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "crystal-villa-shirarahama",
@@ -475,7 +691,12 @@
    "prefecture": "和歌山県",
    "location": "和歌山県西牟婁郡白浜町",
    "has_agoda_a8": false,
-   "url": "hotel/crystal-villa-shirarahama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/crystal-villa-shirarahama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "cymbals-iwaizumi",
@@ -485,7 +706,12 @@
    "prefecture": "岩手県",
    "location": "岩手県下閉伊郡岩泉町乙茂大向10-3",
    "has_agoda_a8": false,
-   "url": "hotel/cymbals-iwaizumi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/cymbals-iwaizumi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "dandan-yokoze",
@@ -495,7 +721,12 @@
    "prefecture": "埼玉県",
    "location": "埼玉県秩父郡横瀬町横瀬6622-6",
    "has_agoda_a8": false,
-   "url": "hotel/dandan-yokoze.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/dandan-yokoze.html",
+   "price_band": "30000-50000",
+   "price_min": 32000,
+   "price_basis": "32,000円〜110,000円（公式Price Range）"
   },
   {
    "slug": "dansetsu-sapporo",
@@ -505,7 +736,14 @@
    "prefecture": "北海道",
    "location": "北海道札幌市",
    "has_agoda_a8": true,
-   "url": "hotel/dansetsu-sapporo.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付きプレミアツイン（39㎡）が定員2名"
+   ],
+   "url": "hotel/dansetsu-sapporo.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "dd-sauna-okayama",
@@ -515,7 +753,12 @@
    "prefecture": "岡山県",
    "location": "岡山県岡山市北区中山下",
    "has_agoda_a8": false,
-   "url": "hotel/dd-sauna-okayama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/dd-sauna-okayama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "dotonbori-crystal2-bekkan",
@@ -525,7 +768,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市中央区・道頓堀",
    "has_agoda_a8": false,
-   "url": "hotel/dotonbori-crystal2-bekkan.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/dotonbori-crystal2-bekkan.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "dotonbori-crystal3",
@@ -535,7 +783,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市中央区・道頓堀",
    "has_agoda_a8": false,
-   "url": "hotel/dotonbori-crystal3.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/dotonbori-crystal3.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-hakuba",
@@ -545,7 +798,12 @@
    "prefecture": "長野県",
    "location": "長野県北安曇郡白馬村。チェックイン15:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-hakuba.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-hakuba.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-kitakaruizawa",
@@ -555,7 +813,12 @@
    "prefecture": "群馬県",
    "location": "群馬県吾妻郡嬬恋村（北軽井沢）。チェックイン15:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-kitakaruizawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-kitakaruizawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-kurohime",
@@ -565,7 +828,12 @@
    "prefecture": "長野県",
    "location": "長野県上水内郡信濃町（黒姫）。チェックイン15:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-kurohime.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-kurohime.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-minakami-fujiwara",
@@ -575,7 +843,12 @@
    "prefecture": "群馬県",
    "location": "群馬県利根郡みなかみ町藤原。チェックイン15:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-minakami-fujiwara.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-minakami-fujiwara.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-minakami-hodaigi",
@@ -585,7 +858,12 @@
    "prefecture": "群馬県",
    "location": "群馬県利根郡みなかみ町（宝台樹スキー場）。チェックイン15:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-minakami-hodaigi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-minakami-hodaigi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-nasu",
@@ -595,7 +873,12 @@
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町湯本",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-nasu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-nasu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-nojiriko",
@@ -605,7 +888,12 @@
    "prefecture": "長野県",
    "location": "長野県上水内郡信濃町（野尻湖畔）。チェックイン15:00／チェックアウト11:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-nojiriko.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-nojiriko.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-saitama-kawajima",
@@ -615,7 +903,12 @@
    "prefecture": "埼玉県",
    "location": "埼玉県比企郡川島町鳥羽井新田258-1（鳥羽井沼自然公園内）。圏央道・川島ICから車で約5分。チェックイン15:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-saitama-kawajima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-saitama-kawajima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-shirakabako",
@@ -625,7 +918,12 @@
    "prefecture": "長野県",
    "location": "長野県・白樺湖畔。チェックイン15:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-shirakabako.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-shirakabako.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-togakushi",
@@ -635,7 +933,12 @@
    "prefecture": "長野県",
    "location": "長野県長野市戸隠（戸隠高原）。チェックイン14:00／チェックアウト10:00",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-togakushi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-togakushi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "earthboat-ueda-onsen",
@@ -645,7 +948,12 @@
    "prefecture": "長野県",
    "location": "長野県上田市。チェックイン15:00／チェックアウト10:00（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/earthboat-ueda-onsen.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/earthboat-ueda-onsen.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "echo-yonezawa",
@@ -655,7 +963,12 @@
    "prefecture": "山形県",
    "location": "山形県米沢市・滑川温泉エリア",
    "has_agoda_a8": false,
-   "url": "hotel/echo-yonezawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/echo-yonezawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "edit-seven-gotemba",
@@ -665,7 +978,12 @@
    "prefecture": "静岡県",
    "location": "静岡県御殿場市",
    "has_agoda_a8": true,
-   "url": "hotel/edit-seven-gotemba.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/edit-seven-gotemba.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "eni-suite-tennoji",
@@ -675,7 +993,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市阿倍野区・天王寺エリア",
    "has_agoda_a8": false,
-   "url": "hotel/eni-suite-tennoji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/eni-suite-tennoji.html",
+   "price_band": "30000-50000",
+   "price_min": 40000,
+   "price_basis": "40,000円／泊〜（公式）"
   },
   {
    "slug": "enishi-nara-sanjo",
@@ -685,7 +1008,12 @@
    "prefecture": "奈良県",
    "location": "奈良県奈良市三条町593-1（JR奈良駅から徒歩7分）",
    "has_agoda_a8": false,
-   "url": "hotel/enishi-nara-sanjo.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/enishi-nara-sanjo.html",
+   "price_band": "30000-50000",
+   "price_min": 40000,
+   "price_basis": "40,000円から（運営会社の公式発表）"
   },
   {
    "slug": "erusa-rusutsu",
@@ -695,7 +1023,12 @@
    "prefecture": "北海道",
    "location": "北海道虻田郡留寿都村。ルスツリゾートまで車で約2〜4分、無料送迎あり（運営の公式物件一覧）",
    "has_agoda_a8": false,
-   "url": "hotel/erusa-rusutsu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/erusa-rusutsu.html",
+   "price_band": "over50000",
+   "price_min": 94500,
+   "price_basis": "1室 94,500円〜（運営の公式物件一覧表示）"
   },
   {
    "slug": "essence-karuizawa",
@@ -705,7 +1038,12 @@
    "prefecture": "長野県",
    "location": "長野県・軽井沢",
    "has_agoda_a8": true,
-   "url": "hotel/essence-karuizawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/essence-karuizawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fav-lux-hida-takayama",
@@ -715,7 +1053,12 @@
    "prefecture": "岐阜県",
    "location": "岐阜県高山市花里町6-101／JR高山駅から徒歩約3分（運営会社発表）",
    "has_agoda_a8": false,
-   "url": "hotel/fav-lux-hida-takayama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fav-lux-hida-takayama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fav-lux-kagoshima",
@@ -725,7 +1068,12 @@
    "prefecture": "鹿児島県",
    "location": "鹿児島県鹿児島市山之口町7-30（運営発表）",
    "has_agoda_a8": false,
-   "url": "hotel/fav-lux-kagoshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fav-lux-kagoshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fav-lux-miyazaki",
@@ -735,7 +1083,14 @@
    "prefecture": "宮崎県",
    "location": "宮崎県宮崎市（大淀川沿い・全室リバービュー）",
    "has_agoda_a8": false,
-   "url": "hotel/fav-lux-miyazaki.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "40㎡キング・定員2名のサウナ付き客室"
+   ],
+   "url": "hotel/fav-lux-miyazaki.html",
+   "price_band": "15000-30000",
+   "price_min": 29000,
+   "price_basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）"
   },
   {
    "slug": "fav-lux-nagasaki",
@@ -745,7 +1100,12 @@
    "prefecture": "長崎県",
    "location": "長崎県長崎市",
    "has_agoda_a8": false,
-   "url": "hotel/fav-lux-nagasaki.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fav-lux-nagasaki.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fav-lux-sapporo-susukino",
@@ -755,7 +1115,12 @@
    "prefecture": "北海道",
    "location": "〒060-0062 北海道札幌市中央区南6条西7丁目2-2／市営地下鉄「すすきの」駅4番出口から徒歩約10分（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/fav-lux-sapporo-susukino.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fav-lux-sapporo-susukino.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fuji-seiran",
@@ -765,7 +1130,12 @@
    "prefecture": "静岡県",
    "location": "静岡県沼津市戸田",
    "has_agoda_a8": false,
-   "url": "hotel/fuji-seiran.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fuji-seiran.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fuji-villa-go",
@@ -775,7 +1145,12 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡富士河口湖町大石880。チェックイン15:00／チェックアウト11:00（運営発表）",
    "has_agoda_a8": false,
-   "url": "hotel/fuji-villa-go.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fuji-villa-go.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fumai-sauna-inn",
@@ -785,7 +1160,12 @@
    "prefecture": "島根県",
    "location": "島根県松江市末次本町",
    "has_agoda_a8": false,
-   "url": "hotel/fumai-sauna-inn.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fumai-sauna-inn.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "fushio-kaku-yuzen",
@@ -795,7 +1175,12 @@
    "prefecture": "大阪府",
    "location": "大阪府池田市・伏尾温泉",
    "has_agoda_a8": false,
-   "url": "hotel/fushio-kaku-yuzen.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/fushio-kaku-yuzen.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "gajoen-tokyo-lxr",
@@ -805,7 +1190,12 @@
    "prefecture": "東京都",
    "location": "東京都目黒区下目黒1-8-1。目黒駅・目黒川の桜並木から徒歩数分（ヒルトン公式サイト）。チェックイン15:00／チェックアウト12:00",
    "has_agoda_a8": false,
-   "url": "hotel/gajoen-tokyo-lxr.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/gajoen-tokyo-lxr.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "gekkoju-yufuin",
@@ -815,7 +1205,12 @@
    "prefecture": "大分県",
    "location": "大分県由布市・由布院温泉",
    "has_agoda_a8": false,
-   "url": "hotel/gekkoju-yufuin.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/gekkoju-yufuin.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "giraffe-nakasu-haku",
@@ -825,7 +1220,12 @@
    "prefecture": "福岡県",
    "location": "福岡・中洲",
    "has_agoda_a8": true,
-   "url": "hotel/giraffe-nakasu-haku.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/giraffe-nakasu-haku.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "glamday-kawanone",
@@ -835,7 +1235,12 @@
    "prefecture": "長野県",
    "location": "長野県北佐久郡軽井沢町",
    "has_agoda_a8": false,
-   "url": "hotel/glamday-kawanone.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/glamday-kawanone.html",
+   "price_band": "over50000",
+   "price_min": 190000,
+   "price_basis": "190,000円〜（運営発表）"
   },
   {
    "slug": "glamday-yamanofumoto",
@@ -845,7 +1250,12 @@
    "prefecture": "長野県",
    "location": "長野県北佐久郡軽井沢町",
    "has_agoda_a8": false,
-   "url": "hotel/glamday-yamanofumoto.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/glamday-yamanofumoto.html",
+   "price_band": "over50000",
+   "price_min": 190000,
+   "price_basis": "190,000円〜（運営発表）"
   },
   {
    "slug": "glammare-awaji",
@@ -855,7 +1265,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市釜口字津田2013。東浦ICから国道28号経由で約15分、神戸三宮から高速バス約1時間＋タクシー約15分（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/glammare-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/glammare-awaji.html",
+   "price_band": "over50000",
+   "price_min": 99000,
+   "price_basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）"
   },
   {
    "slug": "gokan-kotohira",
@@ -865,7 +1280,12 @@
    "prefecture": "香川県",
    "location": "香川県仲多度郡琴平町",
    "has_agoda_a8": false,
-   "url": "hotel/gokan-kotohira.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/gokan-kotohira.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "good-nature-kyoto",
@@ -875,7 +1295,14 @@
    "prefecture": "京都府",
    "location": "京都府京都市・四条河原町",
    "has_agoda_a8": true,
-   "url": "hotel/good-nature-kyoto.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "ガーデンビューテラスルーム定員2名・1日1室限定"
+   ],
+   "url": "hotel/good-nature-kyoto.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "grandome-oshino",
@@ -885,7 +1312,12 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡忍野村",
    "has_agoda_a8": false,
-   "url": "hotel/grandome-oshino.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/grandome-oshino.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "grandome-shimonoseki",
@@ -895,7 +1327,12 @@
    "prefecture": "山口県",
    "location": "山口県下関市前田町",
    "has_agoda_a8": false,
-   "url": "hotel/grandome-shimonoseki.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/grandome-shimonoseki.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "grappa-namerikawa",
@@ -905,7 +1342,12 @@
    "prefecture": "富山県",
    "location": "富山県滑川市",
    "has_agoda_a8": false,
-   "url": "hotel/grappa-namerikawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/grappa-namerikawa.html",
+   "price_band": "15000-30000",
+   "price_min": 24800,
+   "price_basis": "素泊まり 24,800円〜／1名（運営発表）"
   },
   {
    "slug": "hagiumi",
@@ -915,7 +1357,12 @@
    "prefecture": "山口県",
    "location": "山口県萩市今魚店町",
    "has_agoda_a8": false,
-   "url": "hotel/hagiumi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hagiumi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hakkei-yubara",
@@ -925,7 +1372,12 @@
    "prefecture": "岡山県",
    "location": "岡山県真庭市・湯原温泉",
    "has_agoda_a8": true,
-   "url": "hotel/hakkei-yubara.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hakkei-yubara.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hakone-fuga",
@@ -935,7 +1387,14 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町仙石原1246-773",
    "has_agoda_a8": false,
-   "url": "hotel/hakone-fuga.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "テラスにととのいチェア2脚"
+   ],
+   "url": "hotel/hakone-fuga.html",
+   "price_band": "30000-50000",
+   "price_min": 35640,
+   "price_basis": "記念プラン 35,640円〜／1名（運営発表）"
   },
   {
    "slug": "hakuunsou-yugawara",
@@ -945,7 +1404,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡湯河原町宮上716-1",
    "has_agoda_a8": false,
-   "url": "hotel/hakuunsou-yugawara.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hakuunsou-yugawara.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hibiki-no-yado",
@@ -955,7 +1419,12 @@
    "prefecture": "福島県",
    "location": "福島県須賀川市梅田岩瀬85。チェックイン15:00／チェックアウト10:00、予約は電話受付（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/hibiki-no-yado.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hibiki-no-yado.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "higenos-gujo",
@@ -965,7 +1434,12 @@
    "prefecture": "岐阜県",
    "location": "岐阜県郡上市",
    "has_agoda_a8": false,
-   "url": "hotel/higenos-gujo.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/higenos-gujo.html",
+   "price_band": "over50000",
+   "price_min": 50000,
+   "price_basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）"
   },
   {
    "slug": "hitaru-ishibashitei",
@@ -975,7 +1449,12 @@
    "prefecture": "広島県",
    "location": "広島県山県郡北広島町大朝",
    "has_agoda_a8": false,
-   "url": "hotel/hitaru-ishibashitei.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hitaru-ishibashitei.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hokkaido-hotel",
@@ -985,7 +1464,14 @@
    "prefecture": "北海道",
    "location": "北海道帯広市西7条南19丁目1番地／帯広駅から車で約5分",
    "has_agoda_a8": true,
-   "url": "hotel/hokkaido-hotel.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "テラスにととのい椅子2脚"
+   ],
+   "url": "hotel/hokkaido-hotel.html",
+   "price_band": "over50000",
+   "price_min": 57000,
+   "price_basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）"
   },
   {
    "slug": "hotel-anaga-totonou",
@@ -995,7 +1481,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路島・鳴門海峡を望む立地（公式）",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-anaga-totonou.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-anaga-totonou.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-ao-kanazawa",
@@ -1005,7 +1496,12 @@
    "prefecture": "石川県",
    "location": "石川県金沢市",
    "has_agoda_a8": true,
-   "url": "hotel/hotel-ao-kanazawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-ao-kanazawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-great-morning",
@@ -1015,7 +1511,12 @@
    "prefecture": "福岡県",
    "location": "福岡市博多区店屋町6-3",
    "has_agoda_a8": true,
-   "url": "hotel/hotel-great-morning.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-great-morning.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-h365",
@@ -1025,7 +1526,12 @@
    "prefecture": "茨城県",
    "location": "茨城県結城市結城12099-1",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-h365.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-h365.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-hisoca-ikebukuro",
@@ -1035,7 +1541,12 @@
    "prefecture": "東京都",
    "location": "東京都豊島区西池袋1-10-4／池袋駅から徒歩2分",
    "has_agoda_a8": true,
-   "url": "hotel/hotel-hisoca-ikebukuro.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-hisoca-ikebukuro.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-hoqa",
@@ -1045,7 +1556,12 @@
    "prefecture": "愛知県",
    "location": "愛知県名古屋市南区千竃通1丁目46-3",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-hoqa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-hoqa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-mai-sakura-miyabi",
@@ -1055,7 +1571,12 @@
    "prefecture": "奈良県",
    "location": "〒630-8122 奈良県奈良市三条本町7-21／JR奈良駅徒歩5分",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-mai-sakura-miyabi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-mai-sakura-miyabi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-mazarium",
@@ -1065,7 +1586,14 @@
    "prefecture": "岩手県",
    "location": "岩手県盛岡市（盛岡バスセンター直結）",
    "has_agoda_a8": true,
-   "url": "hotel/hotel-mazarium.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナツイン定員2名"
+   ],
+   "url": "hotel/hotel-mazarium.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-mei-fukuoka",
@@ -1075,7 +1603,12 @@
    "prefecture": "福岡県",
    "location": "福岡県福岡市中央区",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-mei-fukuoka.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-mei-fukuoka.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-minato-azabujuban",
@@ -1085,7 +1618,12 @@
    "prefecture": "東京都",
    "location": "東京都港区東麻布2-26-9",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-minato-azabujuban.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-minato-azabujuban.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-minato-nishiazabu",
@@ -1095,7 +1633,12 @@
    "prefecture": "東京都",
    "location": "東京都港区西麻布1-13-17",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-minato-nishiazabu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-minato-nishiazabu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-nansui",
@@ -1105,7 +1648,14 @@
    "prefecture": "高知県",
    "location": "高知県高知市上町1丁目7-12（公式サイト記載）",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-nansui.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "Premium Sauna Suite 86㎡・定員2名（全33室中1室）"
+   ],
+   "url": "hotel/hotel-nansui.html",
+   "price_band": "over50000",
+   "price_min": 75000,
+   "price_basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）"
   },
   {
    "slug": "hotel-nuqu",
@@ -1115,7 +1665,12 @@
    "prefecture": "愛知県",
    "location": "愛知県弥富市",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-nuqu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-nuqu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-sails-osaka",
@@ -1125,7 +1680,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市港区築港3丁目6番5号（大阪メトロ中央線 大阪港駅3番出口から徒歩1分）",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-sails-osaka.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-sails-osaka.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hotel-soboku",
@@ -1135,7 +1695,12 @@
    "prefecture": "新潟県",
    "location": "新潟県妙高市",
    "has_agoda_a8": false,
-   "url": "hotel/hotel-soboku.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hotel-soboku.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "hous-agal-awaji",
@@ -1145,7 +1710,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県洲本市由良町内田392-2（公式サイトのアクセス表記。洲本の東海岸）",
    "has_agoda_a8": false,
-   "url": "hotel/hous-agal-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/hous-agal-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "housen-ruri",
@@ -1155,7 +1725,13 @@
    "prefecture": "福井県",
    "location": "福井県あわら市（あわら温泉）",
    "has_agoda_a8": false,
-   "url": "hotel/housen-ruri.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/housen-ruri.html",
+   "price_band": "over50000",
+   "price_min": 83600,
+   "price_basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
+   "price_note": "2名合計 83,600円を1室の目安として掲載"
   },
   {
    "slug": "il-azzurri",
@@ -1165,7 +1741,12 @@
    "prefecture": "静岡県",
    "location": "静岡県賀茂郡西伊豆町",
    "has_agoda_a8": false,
-   "url": "hotel/il-azzurri.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/il-azzurri.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "iluvio-motobu",
@@ -1175,7 +1756,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町具志堅1993",
    "has_agoda_a8": false,
-   "url": "hotel/iluvio-motobu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/iluvio-motobu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "indigo-geo-house",
@@ -1185,7 +1771,12 @@
    "prefecture": "鳥取県",
    "location": "鳥取県岩美郡岩美町・浦富海岸前",
    "has_agoda_a8": false,
-   "url": "hotel/indigo-geo-house.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/indigo-geo-house.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "infinity-setouchi",
@@ -1195,7 +1786,12 @@
    "prefecture": "広島県",
    "location": "広島県三原市鷺浦町・佐木島",
    "has_agoda_a8": false,
-   "url": "hotel/infinity-setouchi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/infinity-setouchi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ishinoya-atami",
@@ -1205,7 +1801,14 @@
    "prefecture": "静岡県",
    "location": "静岡県熱海市",
    "has_agoda_a8": true,
-   "url": "hotel/ishinoya-atami.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ定員2名"
+   ],
+   "url": "hotel/ishinoya-atami.html",
+   "price_band": "15000-30000",
+   "price_min": 26400,
+   "price_basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）"
   },
   {
    "slug": "iza-omimaiko",
@@ -1215,7 +1818,12 @@
    "prefecture": "滋賀県",
    "location": "滋賀県大津市南小松・近江舞子",
    "has_agoda_a8": false,
-   "url": "hotel/iza-omimaiko.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/iza-omimaiko.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "j-island-awaji",
@@ -1225,7 +1833,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市岩屋1825-3。明石海峡大橋と瀬戸内海を望む岩屋の高台。連絡先の電話番号は同じ岩屋のOcean Bridge Awajiと同一（楽天トラベルの施設ページ表記）",
    "has_agoda_a8": false,
-   "url": "hotel/j-island-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/j-island-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "jp-house-obusa",
@@ -1235,7 +1848,12 @@
    "prefecture": "岡山県",
    "location": "岡山県美作市小房",
    "has_agoda_a8": false,
-   "url": "hotel/jp-house-obusa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/jp-house-obusa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kahou-tsukioka",
@@ -1245,7 +1863,12 @@
    "prefecture": "新潟県",
    "location": "新潟県新発田市・月岡温泉",
    "has_agoda_a8": true,
-   "url": "hotel/kahou-tsukioka.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kahou-tsukioka.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kamome-pool-house",
@@ -1255,7 +1878,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市郡家4405（運営会社の開業資料）。チェックイン・アウトはKAMOME SLOW HOTEL（淡路市郡家字大谷北1111）のフロントで行う。駐車場は施設内約4台（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/kamome-pool-house.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kamome-pool-house.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kanatanosato-wakayama",
@@ -1265,7 +1893,12 @@
    "prefecture": "和歌山県",
    "location": "和歌山県和歌山市矢田・四季の郷公園内",
    "has_agoda_a8": false,
-   "url": "hotel/kanatanosato-wakayama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kanatanosato-wakayama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kanoa-yamanakako",
@@ -1275,7 +1908,12 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡山中湖村",
    "has_agoda_a8": false,
-   "url": "hotel/kanoa-yamanakako.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kanoa-yamanakako.html",
+   "price_band": "over50000",
+   "price_min": 50000,
+   "price_basis": "50,000〜200,000円（公式Price Range）"
   },
   {
    "slug": "kanohotel-soga",
@@ -1285,7 +1923,12 @@
    "prefecture": "千葉県",
    "location": "千葉県千葉市・蘇我",
    "has_agoda_a8": true,
-   "url": "hotel/kanohotel-soga.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kanohotel-soga.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kanon-soma",
@@ -1295,7 +1938,12 @@
    "prefecture": "福島県",
    "location": "福島県相馬市・松川浦",
    "has_agoda_a8": false,
-   "url": "hotel/kanon-soma.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kanon-soma.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kasan-kirishima",
@@ -1305,7 +1953,12 @@
    "prefecture": "鹿児島県",
    "location": "鹿児島県霧島市霧島大窪471-1（JR霧島神宮駅から徒歩1分）",
    "has_agoda_a8": false,
-   "url": "hotel/kasan-kirishima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kasan-kirishima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kasumi-hanazumi",
@@ -1315,7 +1968,12 @@
    "prefecture": "愛媛県",
    "location": "愛媛県東温市河之内",
    "has_agoda_a8": false,
-   "url": "hotel/kasumi-hanazumi.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kasumi-hanazumi.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kirinosato",
@@ -1325,7 +1983,12 @@
    "prefecture": "鹿児島県",
    "location": "鹿児島県・霧島温泉郷",
    "has_agoda_a8": true,
-   "url": "hotel/kirinosato.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kirinosato.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kitakobushi-shiretoko",
@@ -1335,7 +1998,12 @@
    "prefecture": "北海道",
    "location": "北海道斜里郡斜里町ウトロ東172番地",
    "has_agoda_a8": true,
-   "url": "hotel/kitakobushi-shiretoko.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kitakobushi-shiretoko.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kitanokaze-saryo",
@@ -1345,7 +2013,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町仙石原934-29",
    "has_agoda_a8": false,
-   "url": "hotel/kitanokaze-saryo.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kitanokaze-saryo.html",
+   "price_band": "over50000",
+   "price_min": 125000,
+   "price_basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）"
   },
   {
    "slug": "konjakuso-nara",
@@ -1355,7 +2028,12 @@
    "prefecture": "奈良県",
    "location": "奈良県奈良市福智院町・ならまち",
    "has_agoda_a8": false,
-   "url": "hotel/konjakuso-nara.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/konjakuso-nara.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "konjakuso-tsutenkaku",
@@ -1365,7 +2043,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市西成区・通天閣エリア",
    "has_agoda_a8": false,
-   "url": "hotel/konjakuso-tsutenkaku.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/konjakuso-tsutenkaku.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "koshikano-onsen-glamping",
@@ -1375,7 +2058,12 @@
    "prefecture": "鹿児島県",
    "location": "鹿児島県霧島市隼人町",
    "has_agoda_a8": false,
-   "url": "hotel/koshikano-onsen-glamping.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/koshikano-onsen-glamping.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "koyo-kaminoyama",
@@ -1385,7 +2073,12 @@
    "prefecture": "山形県",
    "location": "山形県上山市・かみのやま温泉",
    "has_agoda_a8": true,
-   "url": "hotel/koyo-kaminoyama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/koyo-kaminoyama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kumo-lodge-hanamaki",
@@ -1395,7 +2088,12 @@
    "prefecture": "岩手県",
    "location": "岩手県花巻市",
    "has_agoda_a8": false,
-   "url": "hotel/kumo-lodge-hanamaki.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kumo-lodge-hanamaki.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kurashi-ine-ohara",
@@ -1405,7 +2103,12 @@
    "prefecture": "京都府",
    "location": "京都府与謝郡伊根町",
    "has_agoda_a8": false,
-   "url": "hotel/kurashi-ine-ohara.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kurashi-ine-ohara.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kuriya-suizan",
@@ -1415,7 +2118,12 @@
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
-   "url": "hotel/kuriya-suizan.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kuriya-suizan.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "kusatsu-now",
@@ -1425,7 +2133,12 @@
    "prefecture": "群馬県",
    "location": "群馬県・草津温泉",
    "has_agoda_a8": false,
-   "url": "hotel/kusatsu-now.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/kusatsu-now.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "lake-villa-chitose",
@@ -1435,7 +2148,12 @@
    "prefecture": "滋賀県",
    "location": "滋賀県彦根市松原",
    "has_agoda_a8": false,
-   "url": "hotel/lake-villa-chitose.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/lake-villa-chitose.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "lakehide-konan",
@@ -1445,7 +2163,12 @@
    "prefecture": "福島県",
    "location": "福島県郡山市湖南町・猪苗代湖畔",
    "has_agoda_a8": false,
-   "url": "hotel/lakehide-konan.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/lakehide-konan.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "lemon-farm-glamping",
@@ -1455,7 +2178,12 @@
    "prefecture": "広島県",
    "location": "広島県尾道市瀬戸田町・生口島",
    "has_agoda_a8": false,
-   "url": "hotel/lemon-farm-glamping.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/lemon-farm-glamping.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "lentement-awaji",
@@ -1465,7 +2193,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県洲本市由良町由良2451-1。洲本ICから車で約30分（NAVITIME掲載の施設情報）。チェックイン15:00〜19:00／チェックアウト11:00、延長は1時間5,000円（一休.com）",
    "has_agoda_a8": false,
-   "url": "hotel/lentement-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/lentement-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "lepo-chahal",
@@ -1475,7 +2208,12 @@
    "prefecture": "愛媛県",
    "location": "愛媛県松山市（松山三越内）",
    "has_agoda_a8": true,
-   "url": "hotel/lepo-chahal.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/lepo-chahal.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "lequ-okinawa-chatan",
@@ -1485,7 +2223,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県中頭郡北谷町字美浜34番地2（公式サイト記載）／アメリカンビレッジ内",
    "has_agoda_a8": false,
-   "url": "hotel/lequ-okinawa-chatan.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/lequ-okinawa-chatan.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "lien-tono",
@@ -1495,7 +2238,14 @@
    "prefecture": "岩手県",
    "location": "岩手県遠野市",
    "has_agoda_a8": false,
-   "url": "hotel/lien-tono.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "1泊2名まで・1日1組の古民家"
+   ],
+   "url": "hotel/lien-tono.html",
+   "price_band": "15000-30000",
+   "price_min": 26000,
+   "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）"
   },
   {
    "slug": "maikovilla-kobe",
@@ -1505,7 +2255,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県神戸市・舞子",
    "has_agoda_a8": true,
-   "url": "hotel/maikovilla-kobe.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/maikovilla-kobe.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "manga-art-room-jimbocho",
@@ -1515,7 +2270,12 @@
    "prefecture": "東京都",
    "location": "東京都千代田区神田神保町2-5-13",
    "has_agoda_a8": false,
-   "url": "hotel/manga-art-room-jimbocho.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/manga-art-room-jimbocho.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "marine-base-awaji",
@@ -1525,7 +2285,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市殿内410-8。海岸が目の前で、ビーチへのアクセスが良い立地（施設ページ）。チェックイン15:00〜18:00／チェックアウト10:30。スタッフ常駐なし（到着時に鍵渡しと説明）",
    "has_agoda_a8": false,
-   "url": "hotel/marine-base-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/marine-base-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "marinetopia-suite",
@@ -1535,7 +2300,12 @@
    "prefecture": "京都府",
    "location": "京都府宮津市・天橋立エリア",
    "has_agoda_a8": false,
-   "url": "hotel/marinetopia-suite.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/marinetopia-suite.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "mark-grand-hotel",
@@ -1545,7 +2315,12 @@
    "prefecture": "埼玉県",
    "location": "埼玉県さいたま市・さいたま新都心",
    "has_agoda_a8": true,
-   "url": "hotel/mark-grand-hotel.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/mark-grand-hotel.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "merivas-motobu",
@@ -1555,7 +2330,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町（詳細住所は予約確定後に案内される形）。美ら海水族館まで車で約5分、ジャングリア沖縄まで約23分（プレスリリース）",
    "has_agoda_a8": false,
-   "url": "hotel/merivas-motobu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/merivas-motobu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "mifuneyama-rakuen",
@@ -1565,7 +2345,12 @@
    "prefecture": "佐賀県",
    "location": "佐賀県武雄市・御船山楽園",
    "has_agoda_a8": false,
-   "url": "hotel/mifuneyama-rakuen.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/mifuneyama-rakuen.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "mikiya-kinosaki",
@@ -1575,7 +2360,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県豊岡市城崎町湯島487。JR城崎温泉駅から徒歩約15分、12:30〜18:00到着の特急に合わせた共同送迎バスあり（公式サイトの交通案内）",
    "has_agoda_a8": false,
-   "url": "hotel/mikiya-kinosaki.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/mikiya-kinosaki.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "milione-jozankei",
@@ -1585,7 +2375,14 @@
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
-   "url": "hotel/milione-jozankei.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "テラスにリクライニングチェア2台"
+   ],
+   "url": "hotel/milione-jozankei.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "minamikan-matsue",
@@ -1595,7 +2392,12 @@
    "prefecture": "島根県",
    "location": "島根県松江市・しんじ湖温泉",
    "has_agoda_a8": true,
-   "url": "hotel/minamikan-matsue.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/minamikan-matsue.html",
+   "price_band": "15000-30000",
+   "price_min": 28160,
+   "price_basis": "朝食付きプラン 1名 ¥28,160〜（公式予約表示例、2026年12月5日確認）"
   },
   {
    "slug": "minato-toranomon",
@@ -1605,7 +2407,12 @@
    "prefecture": "東京都",
    "location": "東京都港区・新橋／虎ノ門",
    "has_agoda_a8": true,
-   "url": "hotel/minato-toranomon.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/minato-toranomon.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "miratio-onna",
@@ -1615,7 +2422,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡恩納村",
    "has_agoda_a8": false,
-   "url": "hotel/miratio-onna.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/miratio-onna.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "mitoyotsuru-toji",
@@ -1625,7 +2437,12 @@
    "prefecture": "香川県",
    "location": "香川県三豊市詫間町",
    "has_agoda_a8": false,
-   "url": "hotel/mitoyotsuru-toji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/mitoyotsuru-toji.html",
+   "price_band": "15000-30000",
+   "price_min": 29700,
+   "price_basis": "基本プラン 29,700円／2名〜（公式）"
   },
   {
    "slug": "mizutokaze-kumejima",
@@ -1635,7 +2452,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県島尻郡久米島町鳥島387-5",
    "has_agoda_a8": false,
-   "url": "hotel/mizutokaze-kumejima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/mizutokaze-kumejima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "moana-coast",
@@ -1645,7 +2467,12 @@
    "prefecture": "徳島県",
    "location": "徳島県鳴門市",
    "has_agoda_a8": true,
-   "url": "hotel/moana-coast.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/moana-coast.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "moon-and-sun-atami",
@@ -1655,7 +2482,12 @@
    "prefecture": "静岡県",
    "location": "静岡県熱海市",
    "has_agoda_a8": false,
-   "url": "hotel/moon-and-sun-atami.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/moon-and-sun-atami.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "musiro-yokote",
@@ -1665,7 +2497,12 @@
    "prefecture": "秋田県",
    "location": "秋田県横手市十文字町",
    "has_agoda_a8": false,
-   "url": "hotel/musiro-yokote.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/musiro-yokote.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "nagisato-villa-clover",
@@ -1675,7 +2512,12 @@
    "prefecture": "香川県",
    "location": "香川県高松市庵治町。砂浜まで徒歩1分。スーパー・マルナカ八栗店まで車で約6分、ファミリーマート高松庵治町店まで徒歩約10分、イサム・ノグチ庭園美術館まで車で約6分。駅からは離れているため車での来訪をじゃらんが案内",
    "has_agoda_a8": false,
-   "url": "hotel/nagisato-villa-clover.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/nagisato-villa-clover.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "namiji-notta",
@@ -1685,7 +2527,12 @@
    "prefecture": "島根県",
    "location": "島根県松江市八束町・大根島",
    "has_agoda_a8": false,
-   "url": "hotel/namiji-notta.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/namiji-notta.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "nasu-bettei-kai",
@@ -1695,7 +2542,12 @@
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町湯本206",
    "has_agoda_a8": false,
-   "url": "hotel/nasu-bettei-kai.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/nasu-bettei-kai.html",
+   "price_band": "over50000",
+   "price_min": 125220,
+   "price_basis": "125,220円〜（1泊2食・1名／運営発表）"
   },
   {
    "slug": "nasu-utopia",
@@ -1705,7 +2557,12 @@
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町",
    "has_agoda_a8": false,
-   "url": "hotel/nasu-utopia.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/nasu-utopia.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "nest-biwako",
@@ -1715,7 +2572,12 @@
    "prefecture": "滋賀県",
    "location": "滋賀県高島市マキノ町",
    "has_agoda_a8": false,
-   "url": "hotel/nest-biwako.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/nest-biwako.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "new-akan-hotel",
@@ -1725,7 +2587,12 @@
    "prefecture": "北海道",
    "location": "北海道釧路市・阿寒湖温泉",
    "has_agoda_a8": true,
-   "url": "hotel/new-akan-hotel.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/new-akan-hotel.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "niseko-northern-annupuri",
@@ -1735,7 +2602,12 @@
    "prefecture": "北海道",
    "location": "北海道虻田郡ニセコ町・ニセコ",
    "has_agoda_a8": false,
-   "url": "hotel/niseko-northern-annupuri.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/niseko-northern-annupuri.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "oarai-park-hotel",
@@ -1745,7 +2617,12 @@
    "prefecture": "茨城県",
    "location": "茨城県東茨城郡大洗町磯浜町8249-10",
    "has_agoda_a8": false,
-   "url": "hotel/oarai-park-hotel.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/oarai-park-hotel.html",
+   "price_band": "15000-30000",
+   "price_min": 24750,
+   "price_basis": "記念プラン 24,750円〜／1名（運営発表）"
   },
   {
    "slug": "ocean-bridge-awaji",
@@ -1755,7 +2632,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市岩屋3608-3。新神戸駅から車で約40分、梅田駅から車で約1時間10分（楽天トラベル）。チェックイン／チェックアウトは棟・プランにより異なるため予約画面で確認",
    "has_agoda_a8": false,
-   "url": "hotel/ocean-bridge-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ocean-bridge-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ocean-retreat-naruto",
@@ -1765,7 +2647,12 @@
    "prefecture": "徳島県",
    "location": "徳島県鳴門市鳴門町土佐泊浦字大毛16-110。15時以降にスマートロックでセルフチェックイン、専用駐車場あり",
    "has_agoda_a8": false,
-   "url": "hotel/ocean-retreat-naruto.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ocean-retreat-naruto.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ohm-nirasaki",
@@ -1775,7 +2662,12 @@
    "prefecture": "山梨県",
    "location": "山梨県韮崎市穂坂町宮久保4058。標高約500mのぶどう畑の丘。韮崎ICから車で4〜5分、都内から車で約1時間50分。チェックイン15:00〜19:00（セルフ）／チェックアウト10:00（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/ohm-nirasaki.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ohm-nirasaki.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ohtaya-toba",
@@ -1785,7 +2677,12 @@
    "prefecture": "三重県",
    "location": "三重県鳥羽市相差町",
    "has_agoda_a8": false,
-   "url": "hotel/ohtaya-toba.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ohtaya-toba.html",
+   "price_band": "15000-30000",
+   "price_min": 24500,
+   "price_basis": "1泊2食 24,500円／人〜（公式）"
   },
   {
    "slug": "okura-tokyo-heritage",
@@ -1795,7 +2692,12 @@
    "prefecture": "東京都",
    "location": "東京都港区虎ノ門2-10-4",
    "has_agoda_a8": false,
-   "url": "hotel/okura-tokyo-heritage.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/okura-tokyo-heritage.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "okuyugawara-yui",
@@ -1805,7 +2707,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡湯河原町宮上683-25",
    "has_agoda_a8": false,
-   "url": "hotel/okuyugawara-yui.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/okuyugawara-yui.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "old-rookie-kisarazu",
@@ -1815,7 +2722,12 @@
    "prefecture": "千葉県",
    "location": "千葉県木更津市江川1347",
    "has_agoda_a8": false,
-   "url": "hotel/old-rookie-kisarazu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/old-rookie-kisarazu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "oll-toyama",
@@ -1825,7 +2737,12 @@
    "prefecture": "富山県",
    "location": "富山県富山市",
    "has_agoda_a8": false,
-   "url": "hotel/oll-toyama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/oll-toyama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ond-hotel",
@@ -1835,7 +2752,12 @@
    "prefecture": "佐賀県",
    "location": "佐賀県武雄市（武雄温泉）",
    "has_agoda_a8": false,
-   "url": "hotel/ond-hotel.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ond-hotel.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "onesuite-the-grand",
@@ -1845,7 +2767,12 @@
    "prefecture": "沖縄県",
    "location": "〒905-0406 沖縄県国頭郡今帰仁村古宇利2451",
    "has_agoda_a8": false,
-   "url": "hotel/onesuite-the-grand.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/onesuite-the-grand.html",
+   "price_band": "over50000",
+   "price_min": 149300,
+   "price_basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）"
   },
   {
    "slug": "osakaya-en",
@@ -1855,7 +2782,12 @@
    "prefecture": "大阪府",
    "location": "大阪府貝塚市",
    "has_agoda_a8": false,
-   "url": "hotel/osakaya-en.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/osakaya-en.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "otanisanso",
@@ -1865,7 +2797,12 @@
    "prefecture": "山口県",
    "location": "山口県長門市・長門湯本温泉",
    "has_agoda_a8": true,
-   "url": "hotel/otanisanso.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/otanisanso.html",
+   "price_band": "over50000",
+   "price_min": 99000,
+   "price_basis": "¥99,000〜156,200（公式客室比較表、2026年12月5日確認）"
   },
   {
    "slug": "others-iseshima",
@@ -1875,7 +2812,12 @@
    "prefecture": "三重県",
    "location": "三重県志摩市",
    "has_agoda_a8": false,
-   "url": "hotel/others-iseshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/others-iseshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "oyu-kaike",
@@ -1885,7 +2827,12 @@
    "prefecture": "鳥取県",
    "location": "鳥取県米子市・皆生温泉",
    "has_agoda_a8": true,
-   "url": "hotel/oyu-kaike.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/oyu-kaike.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "panipani-miyako",
@@ -1895,7 +2842,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市平良",
    "has_agoda_a8": false,
-   "url": "hotel/panipani-miyako.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/panipani-miyako.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "platanus-shinyokohama",
@@ -1905,7 +2857,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県横浜市・新横浜",
    "has_agoda_a8": true,
-   "url": "hotel/platanus-shinyokohama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/platanus-shinyokohama.html",
+   "price_band": "under15000",
+   "price_min": 11200,
+   "price_basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）"
   },
   {
    "slug": "privatepool-villa-motobu",
@@ -1915,7 +2872,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町山川473-3",
    "has_agoda_a8": false,
-   "url": "hotel/privatepool-villa-motobu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/privatepool-villa-motobu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-stay-house-amakusa",
@@ -1925,7 +2887,12 @@
    "prefecture": "熊本県",
    "location": "熊本県上天草市",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-stay-house-amakusa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-stay-house-amakusa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-stay-izumo",
@@ -1935,7 +2902,12 @@
    "prefecture": "島根県",
    "location": "島根県出雲市大社町",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-stay-izumo.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-stay-izumo.html",
+   "price_band": "30000-50000",
+   "price_min": 30000,
+   "price_basis": "30,000円〜／室（運営発表）"
   },
   {
    "slug": "rakuten-stay-villa-aso-kurokawa",
@@ -1945,7 +2917,12 @@
    "prefecture": "熊本県",
    "location": "熊本県阿蘇郡南小国町・黒川温泉エリア",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-stay-villa-aso-kurokawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-stay-villa-aso-kurokawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-stay-villa-furano",
@@ -1955,7 +2932,12 @@
    "prefecture": "北海道",
    "location": "北海道富良野市",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-stay-villa-furano.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-stay-villa-furano.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-stay-villa-kawaguchiko-mori",
@@ -1965,7 +2947,12 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡富士河口湖町",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-stay-villa-kawaguchiko-mori.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-stay-villa-kawaguchiko-mori.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-stay-villa-nikko",
@@ -1975,7 +2962,12 @@
    "prefecture": "栃木県",
    "location": "栃木県日光市",
    "has_agoda_a8": true,
-   "url": "hotel/rakuten-stay-villa-nikko.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-stay-villa-nikko.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-terrace-hakone-kowakudani",
@@ -1985,7 +2977,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町小涌谷483-2",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-terrace-hakone-kowakudani.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-terrace-hakone-kowakudani.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-villa-hakone-gora",
@@ -1995,7 +2992,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町強羅1320-299",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-villa-hakone-gora.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-villa-hakone-gora.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-villa-hakone-togendai",
@@ -2005,7 +3007,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町元箱根160-51",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-villa-hakone-togendai.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-villa-hakone-togendai.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-villa-kamogawa",
@@ -2015,7 +3022,12 @@
    "prefecture": "千葉県",
    "location": "千葉県鴨川市西町1130-1",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-villa-kamogawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-villa-kamogawa.html",
+   "price_band": "30000-50000",
+   "price_min": 35000,
+   "price_basis": "スタンダード 35,000円〜（運営発表）"
   },
   {
    "slug": "rakuten-villa-kinugawa",
@@ -2025,7 +3037,12 @@
    "prefecture": "栃木県",
    "location": "栃木県日光市鬼怒川温泉大原391-1",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-villa-kinugawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-villa-kinugawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rakuten-villa-kusatsu",
@@ -2035,7 +3052,12 @@
    "prefecture": "群馬県",
    "location": "群馬県吾妻郡草津町草津745",
    "has_agoda_a8": false,
-   "url": "hotel/rakuten-villa-kusatsu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rakuten-villa-kusatsu.html",
+   "price_band": "over50000",
+   "price_min": 50000,
+   "price_basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）"
   },
   {
    "slug": "ransui-kamogawa",
@@ -2045,7 +3067,12 @@
    "prefecture": "千葉県",
    "location": "千葉県鴨川市江見青木395",
    "has_agoda_a8": false,
-   "url": "hotel/ransui-kamogawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ransui-kamogawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "richmond-premier-tokyo-schole",
@@ -2055,7 +3082,12 @@
    "prefecture": "東京都",
    "location": "東京都墨田区押上（東京スカイツリー前）",
    "has_agoda_a8": false,
-   "url": "hotel/richmond-premier-tokyo-schole.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/richmond-premier-tokyo-schole.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "richmond-sendai",
@@ -2063,9 +3095,17 @@
    "area": "tohoku",
    "area_name": "東北",
    "prefecture": "宮城県",
-   "location": "宮城県仙台市",
+   "location": "宮城県仙台市青葉区花京院1-4-12（JR仙台駅から徒歩約8分）",
    "has_agoda_a8": true,
-   "url": "hotel/richmond-sendai.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "インフィニティチェア2台（晩翠・花京院）",
+    "水風呂と湯船の2槽"
+   ],
+   "url": "hotel/richmond-sendai.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rmogami-tozawa",
@@ -2075,7 +3115,12 @@
    "prefecture": "山形県",
    "location": "山形県最上郡戸沢村",
    "has_agoda_a8": false,
-   "url": "hotel/rmogami-tozawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rmogami-tozawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "root2-hotel-kyoto",
@@ -2085,7 +3130,12 @@
    "prefecture": "京都府",
    "location": "京都府京都市南区・東寺近く",
    "has_agoda_a8": false,
-   "url": "hotel/root2-hotel-kyoto.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/root2-hotel-kyoto.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rosh-nankoku",
@@ -2095,7 +3145,12 @@
    "prefecture": "高知県",
    "location": "高知県南国市（番地は掲載情報で確認できなかったため市までで表記）。布団セットの追加は1セット3,000円、BBQ機材レンタル3,000円",
    "has_agoda_a8": false,
-   "url": "hotel/rosh-nankoku.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rosh-nankoku.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "rusutsu-resort-wellness",
@@ -2105,7 +3160,12 @@
    "prefecture": "北海道",
    "location": "北海道虻田郡留寿都村字泉川13（ルスツリゾートホテル＆コンベンション）",
    "has_agoda_a8": false,
-   "url": "hotel/rusutsu-resort-wellness.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/rusutsu-resort-wellness.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sakura-garden-hotel-osaka",
@@ -2115,7 +3175,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市都島区中野町4-1-23（JR桜ノ宮駅東口南より徒歩6分。JR大阪駅から桜ノ宮駅まで2駅5分）",
    "has_agoda_a8": false,
-   "url": "hotel/sakura-garden-hotel-osaka.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sakura-garden-hotel-osaka.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sakura-moana",
@@ -2125,7 +3190,12 @@
    "prefecture": "青森県",
    "location": "〒038-2205 青森県西津軽郡深浦町森山松浦104-1／JR五能線「十二湖駅」から車で約3分",
    "has_agoda_a8": false,
-   "url": "hotel/sakura-moana.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sakura-moana.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sand-beige-sanuki",
@@ -2135,7 +3205,12 @@
    "prefecture": "香川県",
    "location": "〒769-2103 香川県さぬき市小田2670。高松空港から車で約50分（一休.comの施設提供情報）。チェックイン15:00〜17:00／チェックアウト10:00、連泊は最大10日まで、ペット不可",
    "has_agoda_a8": false,
-   "url": "hotel/sand-beige-sanuki.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sand-beige-sanuki.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sanrriott-south-villa",
@@ -2145,7 +3220,12 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市此花区・桜島（USJ周辺）",
    "has_agoda_a8": false,
-   "url": "hotel/sanrriott-south-villa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sanrriott-south-villa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sanu-awajishima-1st",
@@ -2155,7 +3235,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市生穂2961-2（大阪湾を望む東向きの高台。神戸から車で約60分・大阪から約90分＝公式発表）",
    "has_agoda_a8": false,
-   "url": "hotel/sanu-awajishima-1st.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sanu-awajishima-1st.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sanu-niseko-1st",
@@ -2165,7 +3250,12 @@
    "prefecture": "北海道",
    "location": "北海道虻田郡ニセコ町ニセコ170-4（一休.comの施設提供情報）。チェックイン15:00〜24:00／チェックアウト11:00",
    "has_agoda_a8": false,
-   "url": "hotel/sanu-niseko-1st.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sanu-niseko-1st.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sasasauna-awaji",
@@ -2175,7 +3265,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市",
    "has_agoda_a8": false,
-   "url": "hotel/sasasauna-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sasasauna-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "satoyama-jujo-sen",
@@ -2185,7 +3280,13 @@
    "prefecture": "新潟県",
    "location": "新潟県十日町市",
    "has_agoda_a8": false,
-   "url": "hotel/satoyama-jujo-sen.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/satoyama-jujo-sen.html",
+   "price_band": "over50000",
+   "price_min": 68276,
+   "price_basis": "4名利用時 1名 17,069円〜（運営発表）",
+   "price_note": "4名合計 68,276円〜を1棟の目安として掲載"
   },
   {
    "slug": "sauna-cottage-akiu",
@@ -2195,7 +3296,12 @@
    "prefecture": "宮城県",
    "location": "宮城県仙台市太白区・秋保温泉",
    "has_agoda_a8": false,
-   "url": "hotel/sauna-cottage-akiu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sauna-cottage-akiu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sauna-in-myoko",
@@ -2205,7 +3311,12 @@
    "prefecture": "新潟県",
    "location": "新潟県妙高市（妙高高原）",
    "has_agoda_a8": false,
-   "url": "hotel/sauna-in-myoko.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sauna-in-myoko.html",
+   "price_band": "over50000",
+   "price_min": 50000,
+   "price_basis": "1室 50,000円〜（運営発表例）"
   },
   {
    "slug": "sauna-villa-tamayura",
@@ -2215,7 +3326,12 @@
    "prefecture": "岐阜県",
    "location": "岐阜県養老郡養老町",
    "has_agoda_a8": false,
-   "url": "hotel/sauna-villa-tamayura.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sauna-villa-tamayura.html",
+   "price_band": "over50000",
+   "price_min": 88000,
+   "price_basis": "平日総額 88,000円（公式サイト）"
   },
   {
    "slug": "sauna-villa-zen",
@@ -2225,7 +3341,12 @@
    "prefecture": "長野県",
    "location": "長野県長野市",
    "has_agoda_a8": false,
-   "url": "hotel/sauna-villa-zen.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sauna-villa-zen.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sauna9-kitasando",
@@ -2235,7 +3356,12 @@
    "prefecture": "東京都",
    "location": "東京都渋谷区千駄ヶ谷5-6-14（北参道）",
    "has_agoda_a8": false,
-   "url": "hotel/sauna9-kitasando.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sauna9-kitasando.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sauna9-okutama",
@@ -2245,7 +3371,12 @@
    "prefecture": "東京都",
    "location": "東京都西多摩郡奥多摩町大丹波343",
    "has_agoda_a8": false,
-   "url": "hotel/sauna9-okutama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sauna9-okutama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "saunaland-asakusa",
@@ -2255,7 +3386,12 @@
    "prefecture": "東京都",
    "location": "東京都台東区浅草1-34-2",
    "has_agoda_a8": false,
-   "url": "hotel/saunaland-asakusa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/saunaland-asakusa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "scene88-awaji",
@@ -2265,7 +3401,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市佐野688-11。東浦ICから車で約15分、三ノ宮駅から車で約48分。チェックイン15:00／チェックアウト10:00（公式発表の連泊プラン内訳から）",
    "has_agoda_a8": false,
-   "url": "hotel/scene88-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/scene88-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "seaside-terrace-kamogawa",
@@ -2275,7 +3416,12 @@
    "prefecture": "千葉県",
    "location": "千葉県鴨川市江見太夫崎300",
    "has_agoda_a8": false,
-   "url": "hotel/seaside-terrace-kamogawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/seaside-terrace-kamogawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sengokuhara-cocon",
@@ -2285,7 +3431,12 @@
    "prefecture": "神奈川県",
    "location": "神奈川県箱根町・仙石原",
    "has_agoda_a8": true,
-   "url": "hotel/sengokuhara-cocon.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sengokuhara-cocon.html",
+   "price_band": "over50000",
+   "price_min": 72000,
+   "price_basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）"
   },
   {
    "slug": "sepia-hiruzen",
@@ -2295,7 +3446,12 @@
    "prefecture": "岡山県",
    "location": "岡山県真庭市蒜山中福田",
    "has_agoda_a8": false,
-   "url": "hotel/sepia-hiruzen.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sepia-hiruzen.html",
+   "price_band": "over50000",
+   "price_min": 54000,
+   "price_basis": "平日1棟 54,000円〜（公式料金表）"
   },
   {
    "slug": "setre-himeji",
@@ -2305,7 +3461,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県姫路市広嶺山224-26",
    "has_agoda_a8": false,
-   "url": "hotel/setre-himeji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/setre-himeji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "shuntou-an-beppu",
@@ -2315,7 +3476,12 @@
    "prefecture": "大分県",
    "location": "大分県別府市扇山",
    "has_agoda_a8": false,
-   "url": "hotel/shuntou-an-beppu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/shuntou-an-beppu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sky-hill-izukogen",
@@ -2325,7 +3491,12 @@
    "prefecture": "静岡県",
    "location": "静岡県伊東市（伊豆高原）",
    "has_agoda_a8": false,
-   "url": "hotel/sky-hill-izukogen.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sky-hill-izukogen.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "soratomori",
@@ -2335,7 +3506,12 @@
    "prefecture": "愛媛県",
    "location": "愛媛県松山市・東道後温泉郷",
    "has_agoda_a8": false,
-   "url": "hotel/soratomori.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/soratomori.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sou-rifu",
@@ -2345,7 +3521,12 @@
    "prefecture": "宮城県",
    "location": "宮城県宮城郡利府町",
    "has_agoda_a8": false,
-   "url": "hotel/sou-rifu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sou-rifu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sss-katsuura",
@@ -2355,7 +3536,12 @@
    "prefecture": "千葉県",
    "location": "千葉県勝浦市興津1153-11",
    "has_agoda_a8": false,
-   "url": "hotel/sss-katsuura.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sss-katsuura.html",
+   "price_band": "over50000",
+   "price_min": 100000,
+   "price_basis": "4名まで 100,000円〜〔+TAX〕（公式）"
   },
   {
    "slug": "star-seven-itoshima",
@@ -2365,7 +3551,12 @@
    "prefecture": "福岡県",
    "location": "福岡県糸島市志摩芥屋",
    "has_agoda_a8": false,
-   "url": "hotel/star-seven-itoshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/star-seven-itoshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sui-hakuba",
@@ -2375,7 +3566,12 @@
    "prefecture": "長野県",
    "location": "長野県大町市（青木湖畔）",
    "has_agoda_a8": false,
-   "url": "hotel/sui-hakuba.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sui-hakuba.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "suigan-honkan",
@@ -2385,7 +3581,12 @@
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
-   "url": "hotel/suigan-honkan.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/suigan-honkan.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "suizan-tei-jozankei",
@@ -2395,7 +3596,12 @@
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
-   "url": "hotel/suizan-tei-jozankei.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/suizan-tei-jozankei.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "sunset-spa-aji",
@@ -2405,7 +3611,12 @@
    "prefecture": "香川県",
    "location": "香川県高松市庵治町。砂浜まで徒歩30秒〜1分、最寄りは八栗駅で車での来訪をホストが推奨。スーパー・マルナカ八栗店まで車で約6分、ファミリーマート高松庵治店まで徒歩約10分。チェックイン16:00／チェックアウト11:00、無人運営のため荷物の事前受取・預かりは不可",
    "has_agoda_a8": false,
-   "url": "hotel/sunset-spa-aji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/sunset-spa-aji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "taniike-so",
@@ -2415,7 +3626,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県南あわじ市津井1645-1。最寄りの海水浴場まで車で約7分、西淡三原ICから車で約15分。敷地は塀に囲われ、駐車場では21時まで花火可（公式サイト）",
    "has_agoda_a8": false,
-   "url": "hotel/taniike-so.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/taniike-so.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "tennojaku-amakusa",
@@ -2425,7 +3641,14 @@
    "prefecture": "熊本県",
    "location": "熊本県上天草市松島町合津6136-13",
    "has_agoda_a8": false,
-   "url": "hotel/tennojaku-amakusa.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "スイート定員2名"
+   ],
+   "url": "hotel/tennojaku-amakusa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "the-hive-tateyama",
@@ -2435,7 +3658,12 @@
    "prefecture": "富山県",
    "location": "富山県・立山",
    "has_agoda_a8": false,
-   "url": "hotel/the-hive-tateyama.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/the-hive-tateyama.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "the-panali-miyako",
@@ -2445,7 +3673,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市城辺保良1139-2",
    "has_agoda_a8": false,
-   "url": "hotel/the-panali-miyako.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/the-panali-miyako.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "totonoi-base-hiroshima",
@@ -2455,7 +3688,12 @@
    "prefecture": "広島県",
    "location": "広島県広島市南区京橋町・広島駅徒歩圏",
    "has_agoda_a8": false,
-   "url": "hotel/totonoi-base-hiroshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/totonoi-base-hiroshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "tou-shodoshima",
@@ -2465,7 +3703,12 @@
    "prefecture": "香川県",
    "location": "香川県小豆郡土庄町甲2473（公式サイト記載）／土庄港から車で約8分",
    "has_agoda_a8": false,
-   "url": "hotel/tou-shodoshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/tou-shodoshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "tovilla-niigata-honcho",
@@ -2475,7 +3718,12 @@
    "prefecture": "新潟県",
    "location": "新潟県新潟市中央区本町通6番町1117-1",
    "has_agoda_a8": false,
-   "url": "hotel/tovilla-niigata-honcho.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/tovilla-niigata-honcho.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "toya-manseikaku",
@@ -2485,7 +3733,12 @@
    "prefecture": "北海道",
    "location": "北海道虻田郡洞爺湖町・洞爺湖温泉",
    "has_agoda_a8": false,
-   "url": "hotel/toya-manseikaku.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/toya-manseikaku.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "tsumugi-kawaguchiko",
@@ -2495,7 +3748,12 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡富士河口湖町",
    "has_agoda_a8": false,
-   "url": "hotel/tsumugi-kawaguchiko.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/tsumugi-kawaguchiko.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "tsumunagi-kitaken",
@@ -2505,7 +3763,12 @@
    "prefecture": "香川県",
    "location": "香川県三豊市詫間町",
    "has_agoda_a8": false,
-   "url": "hotel/tsumunagi-kitaken.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/tsumunagi-kitaken.html",
+   "price_band": "over50000",
+   "price_min": 75000,
+   "price_basis": "75,000円（税込）〜／2名（公式）"
   },
   {
    "slug": "tsuruko-kanazawa",
@@ -2515,7 +3778,12 @@
    "prefecture": "石川県",
    "location": "石川県金沢市",
    "has_agoda_a8": false,
-   "url": "hotel/tsuruko-kanazawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/tsuruko-kanazawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ume-yamazoe",
@@ -2525,7 +3793,12 @@
    "prefecture": "奈良県",
    "location": "奈良県山辺郡山添村片平452（運営: 株式会社梅守本店）",
    "has_agoda_a8": false,
-   "url": "hotel/ume-yamazoe.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ume-yamazoe.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "unzen-kyushu-hanare",
@@ -2535,7 +3808,12 @@
    "prefecture": "長崎県",
    "location": "長崎県雲仙市・雲仙温泉",
    "has_agoda_a8": false,
-   "url": "hotel/unzen-kyushu-hanare.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/unzen-kyushu-hanare.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "ureshino88",
@@ -2545,7 +3823,12 @@
    "prefecture": "佐賀県",
    "location": "佐賀県嬉野市",
    "has_agoda_a8": false,
-   "url": "hotel/ureshino88.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/ureshino88.html",
+   "price_band": "over50000",
+   "price_min": 81900,
+   "price_basis": "離れ棟 81,900円〜／名（運営発表）"
   },
   {
    "slug": "villa-fontaine-shinjuku",
@@ -2555,7 +3838,12 @@
    "prefecture": "東京都",
    "location": "東京都新宿区（歌舞伎町）",
    "has_agoda_a8": false,
-   "url": "hotel/villa-fontaine-shinjuku.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/villa-fontaine-shinjuku.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "villa-luar-awaji",
@@ -2565,7 +3853,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県南あわじ市福良丙772-24。福良湾を見下ろす高台。うずしおクルーズの発着する福良港のエリア",
    "has_agoda_a8": false,
-   "url": "hotel/villa-luar-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/villa-luar-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "villa-makino",
@@ -2575,7 +3868,12 @@
    "prefecture": "滋賀県",
    "location": "滋賀県高島市マキノ町・琵琶湖湖西エリア",
    "has_agoda_a8": false,
-   "url": "hotel/villa-makino.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/villa-makino.html",
+   "price_band": "over50000",
+   "price_min": 162000,
+   "price_basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）"
   },
   {
    "slug": "villa-matilda",
@@ -2585,7 +3883,12 @@
    "prefecture": "広島県",
    "location": "広島県廿日市市吉和",
    "has_agoda_a8": false,
-   "url": "hotel/villa-matilda.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/villa-matilda.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "villa-mon-temps-awaji",
@@ -2595,7 +3898,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市楠本374-1。淡路ICから国道28号線で約6分（運営会社の発表）。チェックイン15:00／チェックアウト11:00",
    "has_agoda_a8": false,
-   "url": "hotel/villa-mon-temps-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/villa-mon-temps-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "villa-motobu",
@@ -2605,7 +3913,12 @@
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町新里115番地1",
    "has_agoda_a8": false,
-   "url": "hotel/villa-motobu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/villa-motobu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "villa-virgin-valley-awaji",
@@ -2615,7 +3928,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市楠本2905番15。チェックインは園内のレストラン「ビストロカラト Virgin Valley 淡路島」で受付。大磯港／淡路ICのバス停への送迎は13時〜14時の迎えのみ（運営ページ）",
    "has_agoda_a8": false,
-   "url": "hotel/villa-virgin-valley-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/villa-virgin-valley-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "wakatsuki-tsuwano",
@@ -2625,7 +3943,12 @@
    "prefecture": "島根県",
    "location": "島根県鹿足郡津和野町後田",
    "has_agoda_a8": false,
-   "url": "hotel/wakatsuki-tsuwano.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/wakatsuki-tsuwano.html",
+   "price_band": "30000-50000",
+   "price_min": 43000,
+   "price_basis": "43,000円〜／室（運営発表）"
   },
   {
    "slug": "waraku-bettei",
@@ -2635,7 +3958,12 @@
    "prefecture": "静岡県",
    "location": "静岡県静岡市駿河区",
    "has_agoda_a8": false,
-   "url": "hotel/waraku-bettei.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/waraku-bettei.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "y-hotel-hiroshima",
@@ -2645,7 +3973,12 @@
    "prefecture": "広島県",
    "location": "広島県広島市",
    "has_agoda_a8": true,
-   "url": "hotel/y-hotel-hiroshima.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/y-hotel-hiroshima.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "yorozuya-hita",
@@ -2655,7 +3988,12 @@
    "prefecture": "大分県",
    "location": "大分県日田市・日田温泉",
    "has_agoda_a8": false,
-   "url": "hotel/yorozuya-hita.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/yorozuya-hita.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "yudo-awaji",
@@ -2665,7 +4003,12 @@
    "prefecture": "兵庫県",
    "location": "兵庫県南あわじ市松帆西路368-1。神戸淡路鳴門自動車道 西淡三原ICから車で2分。各棟に無料駐車場",
    "has_agoda_a8": false,
-   "url": "hotel/yudo-awaji.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/yudo-awaji.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "yuluumu-mito",
@@ -2675,7 +4018,12 @@
    "prefecture": "茨城県",
    "location": "茨城県水戸市",
    "has_agoda_a8": false,
-   "url": "hotel/yuluumu-mito.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/yuluumu-mito.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "yumoto-noboribetsu",
@@ -2685,7 +4033,12 @@
    "prefecture": "北海道",
    "location": "北海道登別市・登別温泉",
    "has_agoda_a8": false,
-   "url": "hotel/yumoto-noboribetsu.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/yumoto-noboribetsu.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "yumotoso-kurokawa",
@@ -2695,7 +4048,12 @@
    "prefecture": "熊本県",
    "location": "熊本県阿蘇郡・黒川温泉",
    "has_agoda_a8": true,
-   "url": "hotel/yumotoso-kurokawa.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/yumotoso-kurokawa.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "yutoriba-atami",
@@ -2705,7 +4063,12 @@
    "prefecture": "静岡県",
    "location": "静岡県熱海市海光町8-11。JR熱海駅から徒歩約10分。室内禁煙、ペット不可",
    "has_agoda_a8": false,
-   "url": "hotel/yutoriba-atami.html"
+   "couple_fit": false,
+   "couple_basis": [],
+   "url": "hotel/yutoriba-atami.html",
+   "price_band": "30000-50000",
+   "price_min": 40000,
+   "price_basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）"
   },
   {
    "slug": "zumi-terrace-miyako",
@@ -2715,7 +4078,14 @@
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市下地字与那覇／宮古空港から車で15分（運営発表）",
    "has_agoda_a8": false,
-   "url": "hotel/zumi-terrace-miyako.html"
+   "couple_fit": true,
+   "couple_basis": [
+    "バレルサウナは定員2名推奨"
+   ],
+   "url": "hotel/zumi-terrace-miyako.html",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   }
  ]
 }

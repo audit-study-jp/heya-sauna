@@ -17,6 +17,48 @@ PREFS = ["北海道","青森県","岩手県","宮城県","秋田県","山形県"
 AREAS = {"hokkaido":"北海道","tohoku":"東北","kanto":"関東","chubu":"中部","kansai":"関西","chugoku":"中国","shikoku":"四国","kyushu":"九州","okinawa":"沖縄"}
 SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西カード表記が正本)
 
+# カップル・夫婦向け判定 (2026-12-06 追加)。正本は「施設ページ本文を文脈確認した採用リスト」。
+# 基準: 施設ページの公式確認済み記載から、次のいずれかを確認できること。
+#   A ととのいチェア類が2台ある (2人で並んで休める)
+#   B 水風呂と湯船など風呂が2槽ある (2人で行き来できる)
+#   C 対象客室の定員が2名 (2名利用が仕様の客室)
+# 機械パターンは新規候補の検出専用で、VERIFIED に無いヒットは警告のみ (自動採用しない)。
+COUPLE_VERIFIED = {
+    "richmond-sendai": ["インフィニティチェア2台（晩翠・花京院）", "水風呂と湯船の2槽"],
+    "milione-jozankei": ["テラスにリクライニングチェア2台"],
+    "hakone-fuga": ["テラスにととのいチェア2脚"],
+    "hokkaido-hotel": ["テラスにととのい椅子2脚"],
+    "androoms-sapporo": ["プレミアツイン定員2名", "貸切個室サウナも定員2名"],
+    "base-layer-kobe": ["SAUNA QUEEN ROOM 定員2名・クイーンベッド"],
+    "ci-koriyama": ["特別室は52.6㎡・各定員2名"],
+    "dansetsu-sapporo": ["サウナ付きプレミアツイン（39㎡）が定員2名"],
+    "fav-lux-miyazaki": ["40㎡キング・定員2名のサウナ付き客室"],
+    "good-nature-kyoto": ["ガーデンビューテラスルーム定員2名・1日1室限定"],
+    "hotel-mazarium": ["サウナツイン定員2名"],
+    "hotel-nansui": ["Premium Sauna Suite 86㎡・定員2名（全33室中1室）"],
+    "ishinoya-atami": ["サウナ定員2名"],
+    "lien-tono": ["1泊2名まで・1日1組の古民家"],
+    "tennojaku-amakusa": ["スイート定員2名"],
+    "zumi-terrace-miyako": ["バレルサウナは定員2名推奨"],
+}
+
+def couple_candidates(text):
+    """機械検出 (候補のみ)。施設ページHTMLから couple らしい記載を探す。"""
+    t = re.sub(r"<script.*?</script>", " ", text, flags=re.S)
+    t = re.sub(r"<style.*?</style>", " ", t, flags=re.S)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = re.sub(r"\s+", " ", t)
+    found = []
+    for m in re.finditer(r"[^。]{0,40}(チェア|イス|椅子)[^。]{0,40}", t):
+        if re.search(r"(2台|２台|2脚|２脚|2つ|２つ|二人分|2人分)", m.group(0)):
+            found.append("chair2"); break
+    if re.search(r"(水風呂と湯船|湯船も別に|2槽構成|水風呂・湯船)", t):
+        found.append("tub2")
+    m = re.search(r"<th>広さ・定員</th><td>([^<]+)</td>", text)
+    if m and re.search(r"(定員|サウナ定員)\s*(2名|２名)|〜\s*(2名|２名)", m.group(1)):
+        found.append("cap2")
+    return found
+
 def main():
     # slug -> area
     slug_area = {}
@@ -51,13 +93,39 @@ def main():
             for city, cp in CITY_PREF.items():
                 if loc.startswith(city): pref = cp; break
             if not pref and (loc.startswith("福岡・") or loc.startswith("福岡（")): pref = "福岡県"
+        basis = COUPLE_VERIFIED.get(slug, [])
+        cand = couple_candidates(text)
+        if cand and not basis:
+            print(f"COUPLE-CANDIDATE (要文脈確認・自動採用しない): {slug} {cand}", file=sys.stderr)
         facilities.append({
             "slug": slug, "name": name,
             "area": slug_area.get(slug, ""), "area_name": AREAS.get(slug_area.get(slug, ""), ""),
             "prefecture": pref, "location": loc,
             "has_agoda_a8": "a8mat" in text,
+            "couple_fit": bool(basis),
+            "couple_basis": basis,
             "url": f"hotel/{slug}.html",
         })
+    # 料金データ (price-data.json が正本。手作業でキュレーションした公式確認済み料金のみ)
+    # を facilities へマージする。再生成しても消えないよう、ここで毎回合成する。
+    price_path = ROOT/"price-data.json"
+    price_map = {}
+    if price_path.exists():
+        price_map = json.loads(price_path.read_text(encoding="utf-8")).get("facilities", {})
+    for f in facilities:
+        pd = price_map.get(f["slug"])
+        if pd:
+            f["price_band"] = pd["price_band"]
+            f["price_min"] = pd["price_min"]
+            f["price_basis"] = pd["price_basis"]
+            if pd.get("price_note"): f["price_note"] = pd["price_note"]
+        else:
+            f["price_band"] = "unknown"
+            f["price_min"] = None
+            f["price_basis"] = ""
+    by_band = {}
+    for b in ["under15000", "15000-30000", "30000-50000", "over50000", "unknown"]:
+        by_band[b] = sum(1 for f in facilities if f["price_band"] == b)
     by_area = {k: sum(1 for f in facilities if f["area"] == k) for k in AREAS}
     prefs = sorted({f["prefecture"] for f in facilities if f["prefecture"]})
     data = {
@@ -70,6 +138,8 @@ def main():
         "prefecture_list": prefs,
         "agoda_linked": sum(1 for f in facilities if f["has_agoda_a8"]),
         "by_area": by_area,
+        "price_confirmed": len(facilities) - by_band["unknown"],
+        "by_price_band": by_band,
         "facilities": facilities,
     }
     (ROOT/"facilities.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
