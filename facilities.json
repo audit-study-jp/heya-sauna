@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 55,
+ "price_confirmed": 58,
  "by_price_band": {
   "under15000": 1,
-  "15000-30000": 9,
-  "30000-50000": 14,
+  "15000-30000": 10,
+  "30000-50000": 16,
   "over50000": 31,
-  "unknown": 210
+  "unknown": 207
  },
  "facilities": [
   {
@@ -2231,12 +2231,17 @@
    "prefecture": "愛媛県",
    "location": "愛媛県東温市河之内",
    "has_agoda_a8": true,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "両テントあわせて最大4名・全施設1組貸切でサウナ小屋もその組だけ"
+   ],
    "url": "hotel/kasumi-hanazumi.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "30000-50000",
+   "price_min": 40000,
+   "price_basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
+   "price_note": "全施設1組貸切の1泊料金（土曜・特日は60,000円〜・税抜）。サウナは事前予約制で薪代1回1,000円",
+   "price_unit": "1泊あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "kirinosato",
@@ -2660,12 +2665,17 @@
    "prefecture": "佐賀県",
    "location": "佐賀県武雄市・御船山楽園",
    "has_agoda_a8": true,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "本館サウナ付新客室205・206 定員2名・客室付きプライベートサウナと水風呂"
+   ],
    "url": "hotel/mifuneyama-rakuen.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "30000-50000",
+   "price_min": 39930,
+   "price_basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
+   "price_note": "1名あたりの参考料金表示。対象は本館のサウナ付新客室のみ",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "mikiya-kinosaki",
@@ -2833,12 +2843,17 @@
    "prefecture": "秋田県",
    "location": "秋田県横手市十文字町",
    "has_agoda_a8": true,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し定員4名・一日一組限定のプライベートサウナ付き"
+   ],
    "url": "hotel/musiro-yokote.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "15000-30000",
+   "price_min": 24000,
+   "price_basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
+   "price_note": "一棟貸切プランの1名利用時の表示。日程により変動する旨が公式に併記されている",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "nagisato-villa-clover",

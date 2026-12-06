@@ -402,6 +402,30 @@
    "price_note": "サウナ付き棟の最安。本邸は39,800円〜、別邸・薪は34,800円〜",
    "price_unit": "1棟あたり",
    "price_budget_eligible": true
+  },
+  "kasumi-hanazumi": {
+   "price_min": 40000,
+   "price_band": "30000-50000",
+   "price_basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
+   "price_note": "全施設1組貸切の1泊料金（土曜・特日は60,000円〜・税抜）。サウナは事前予約制で薪代1回1,000円",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
+  },
+  "mifuneyama-rakuen": {
+   "price_min": 39930,
+   "price_band": "30000-50000",
+   "price_basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
+   "price_note": "1名あたりの参考料金表示。対象は本館のサウナ付新客室のみ",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
+  },
+  "musiro-yokote": {
+   "price_min": 24000,
+   "price_band": "15000-30000",
+   "price_basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
+   "price_note": "一棟貸切プランの1名利用時の表示。日程により変動する旨が公式に併記されている",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   }
  },
  "updated": "2026-12-06",
