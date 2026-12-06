@@ -274,6 +274,11 @@
       "price_band": "over50000",
       "price_basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
       "price_note": "1名あたり表示のため、5名利用時の合計 90,500円〜を1棟の目安として掲載（サウナ付き最安棟 DREAM VILLA・定員5名）"
+    },
+    "rakuten-terrace-hakone-kowakudani": {
+      "price_min": 46000,
+      "price_band": "30000-50000",
+      "price_basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）"
     }
   },
   "updated": "2026-12-06",

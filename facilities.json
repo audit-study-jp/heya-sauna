@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 52,
+ "price_confirmed": 53,
  "by_price_band": {
   "under15000": 1,
   "15000-30000": 8,
-  "30000-50000": 12,
+  "30000-50000": 13,
   "over50000": 31,
-  "unknown": 213
+  "unknown": 212
  },
  "facilities": [
   {
@@ -3164,8 +3164,10 @@
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町山川473-3",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し定員最大9名・プールサイドのバレルサウナ"
+   ],
    "url": "hotel/privatepool-villa-motobu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3243,8 +3245,10 @@
    "prefecture": "山梨県",
    "location": "山梨県南都留郡富士河口湖町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室サウナ付き・定員最大10名のメゾネット"
+   ],
    "url": "hotel/rakuten-stay-villa-kawaguchiko-mori.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3275,12 +3279,14 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町小涌谷483-2",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き客室は定員4〜10名（Gタイプ207を除く）"
+   ],
    "url": "hotel/rakuten-terrace-hakone-kowakudani.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "30000-50000",
+   "price_min": 46000,
+   "price_basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）"
   },
   {
    "slug": "rakuten-villa-hakone-gora",
@@ -3307,8 +3313,10 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町元箱根160-51",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室プライベートサウナ付き・定員8〜10名"
+   ],
    "url": "hotel/rakuten-villa-hakone-togendai.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3322,8 +3330,10 @@
    "prefecture": "千葉県",
    "location": "千葉県鴨川市西町1130-1",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全16棟サウナ付き・定員10〜12名の一棟貸し"
+   ],
    "url": "hotel/rakuten-villa-kamogawa.html",
    "price_band": "30000-50000",
    "price_min": 35000,
@@ -3337,8 +3347,10 @@
    "prefecture": "栃木県",
    "location": "栃木県日光市鬼怒川温泉大原391-1",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き客室は定員6〜10名（Eタイプは岩盤浴のみ）"
+   ],
    "url": "hotel/rakuten-villa-kinugawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3352,8 +3364,10 @@
    "prefecture": "群馬県",
    "location": "群馬県吾妻郡草津町草津745",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付きA〜Dタイプは定員6〜12名"
+   ],
    "url": "hotel/rakuten-villa-kusatsu.html",
    "price_band": "over50000",
    "price_min": 50000,
@@ -3367,8 +3381,10 @@
    "prefecture": "千葉県",
    "location": "千葉県鴨川市江見青木395",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全6棟に異なるプライベートサウナ・定員最大6名"
+   ],
    "url": "hotel/ransui-kamogawa.html",
    "price_band": "unknown",
    "price_min": null,

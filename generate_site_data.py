@@ -215,6 +215,14 @@ COUPLE_VERIFIED = {
     "panipani-miyako": ["一棟貸しヴィラ専用屋上サウナ 定員7名"],
     "rakuten-stay-izumo": ["全室プライベート低温サウナ付き・定員最大6名"],
     "rakuten-stay-villa-aso-kurokawa": ["全棟プライベートサウナ付き 定員6名"],
+    "privatepool-villa-motobu": ["一棟貸し定員最大9名・プールサイドのバレルサウナ"],
+    "rakuten-stay-villa-kawaguchiko-mori": ["全室サウナ付き・定員最大10名のメゾネット"],
+    "rakuten-terrace-hakone-kowakudani": ["サウナ付き客室は定員4〜10名（Gタイプ207を除く）"],
+    "rakuten-villa-hakone-togendai": ["全室プライベートサウナ付き・定員8〜10名"],
+    "rakuten-villa-kamogawa": ["全16棟サウナ付き・定員10〜12名の一棟貸し"],
+    "rakuten-villa-kinugawa": ["サウナ付き客室は定員6〜10名（Eタイプは岩盤浴のみ）"],
+    "rakuten-villa-kusatsu": ["サウナ付きA〜Dタイプは定員6〜12名"],
+    "ransui-kamogawa": ["全6棟に異なるプライベートサウナ・定員最大6名"],
 }
 
 def couple_candidates(text):
