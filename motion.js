@@ -1,5 +1,5 @@
 /* ============================================================
-   部屋サウナ図鑑 motion.js（v3）
+   部屋サウナ図鑑 motion.js（v3／v6でしきい値修正: 巨大な .rv は交差率12%に届かず永久に透明になるため threshold:0 に変更）
    - バニラJSのみ・軽量。役割は「プログレッシブ・エンハンスメント」だけ:
      1) スクロールで .rv 要素をふわりと出す（IntersectionObserver）
      2) ヒーロー画像の緩やかなパララックス（トップのみ・PC幅のみ）
@@ -40,7 +40,7 @@
           io.unobserve(e.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px 12% 0px' });
     rvEls.forEach(function (el) { io.observe(el); });
   } else {
     rvEls.forEach(function (el) { el.classList.add('in'); });
