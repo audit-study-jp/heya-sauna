@@ -670,3 +670,42 @@ header.site nav .lang{font-size:13px;padding:4px 10px;border:1px solid rgba(43,3
 
 /* 書き出し（旧・結論ボックス廃止 2026-12-06）: ラベル付きボックスにせず本文として置く */
 .lead{line-height:1.9;margin:18px 0;font-size:1.02em}
+
+/* v10 reserve-list (multi-site booking links, 2026-12-06) */
+.reserve-list{list-style:none;margin:14px 0 4px;padding:0;border-top:1px solid var(--line);text-align:left}
+.reserve-list li{border-bottom:1px solid var(--line)}
+.reserve-list a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 2px;text-decoration:none;color:var(--ink);min-height:44px}
+.reserve-list a:hover{color:var(--green-deep)}
+.reserve-list .rs-name{font-weight:700}
+.reserve-list .rs-rec{font-size:11px;font-weight:700;color:var(--green-deep);border:1px solid var(--green);border-radius:2px;padding:1px 6px;margin-left:8px;white-space:nowrap}
+.reserve-list .rs-act{font-size:13px;color:var(--green-deep);white-space:nowrap}
+
+/* ============================================================
+   v11 ヘッダーナビ見やすさ整え (2026-12-06 まお指摘「見づらい」)
+   - 全項目のフォントサイズ (15px) とウェイト (500) を統一する (English ピルも同条件)
+   - 展開マーカーは小さな ▾ のみ (0.6em・ミュート色)。開閉は回転で表し、大きな ▶ や ▴ 差し替えは使わない
+   - 間隔は各項目の padding で均等化し、タップ領域は 44px 以上を確保する
+   - hover／現在地は v9 の濃いアクセント (--green #b3540e) と淡い地色で控えめに示す
+   - 色は v9 ライトテーマのまま変更しない
+   ============================================================ */
+header.site nav{display:flex;align-items:center;flex-wrap:nowrap;gap:2px;font-size:15px}
+header.site nav a,header.site nav summary{display:inline-flex;align-items:center;min-height:44px;padding:10px 12px;font-size:15px;font-weight:500;line-height:1.2;letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap;cursor:pointer;border-radius:999px;background:none}
+header.site nav a:hover,header.site nav summary:hover{background:var(--green-soft);color:var(--green-deep)}
+header.site nav [aria-current]{color:var(--green-deep)}
+header.site nav>a[aria-current],.nav-areas.is-current>summary,.nav-budget.is-current>summary{background:var(--green-soft);color:var(--green-deep);box-shadow:none}
+header.site nav a:focus-visible,header.site nav summary:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.nav-areas summary::after,.nav-budget summary::after{content:"\25BE";margin-left:6px;font-size:.6em;font-weight:400;line-height:1;color:var(--muted);display:inline-block;transition:transform .18s ease}
+.nav-areas[open] summary::after,.nav-budget[open] summary::after{content:"\25BE";transform:rotate(180deg)}
+.nav-areas-panel{gap:2px 8px;padding:12px;border-radius:10px}
+.nav-areas-panel .all{color:var(--green)}
+header.site nav .lang{font-size:15px;font-weight:500;min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:999px}
+header.site nav .lang:hover{border-color:var(--green);background:var(--green-soft);color:var(--green-deep)}
+@media (prefers-reduced-motion: reduce){
+  .nav-areas summary::after,.nav-budget summary::after{transition:none}
+}
+@media (max-width:720px){
+  header.site nav{flex:0 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:2px;font-size:15px;scrollbar-width:none;margin-left:0}
+  header.site nav::-webkit-scrollbar{display:none}
+  header.site nav a,header.site nav summary{min-height:44px;padding:10px 10px;font-size:15px}
+  header.site nav .lang{min-height:44px;padding:10px 12px}
+}
