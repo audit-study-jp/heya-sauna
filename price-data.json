@@ -79,13 +79,6 @@
    "price_unit": "単位未確認（公式表記に単位の明記なし）",
    "price_budget_eligible": false
   },
-  "glamday-kawanone": {
-   "price_band": "over50000",
-   "price_basis": "190,000円〜（運営発表）",
-   "price_min": 190000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_budget_eligible": false
-  },
   "glamday-yamanofumoto": {
    "price_band": "over50000",
    "price_basis": "190,000円〜（運営発表）",
@@ -456,6 +449,13 @@
    "price_basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
    "price_note": "1名あたり表示のため、2名利用時の合計 90,200円〜を1室の目安として掲載。宿泊税は別途（公式予約表示）",
    "price_unit": "1名あたり",
+   "price_budget_eligible": true
+  },
+  "hotel-hoqa": {
+   "price_band": "15000-30000",
+   "price_basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
+   "price_min": 15980,
+   "price_unit": "1室あたり",
    "price_budget_eligible": true
   }
  },

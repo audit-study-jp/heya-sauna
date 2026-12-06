@@ -69,9 +69,9 @@
  "price_confirmed": 62,
  "by_price_band": {
   "under15000": 1,
-  "15000-30000": 10,
+  "15000-30000": 11,
   "30000-50000": 16,
-  "over50000": 34,
+  "over50000": 33,
   "unknown": 203
  },
  "facilities": [
@@ -1179,7 +1179,7 @@
    "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
-    "全室プライベートサウナ・2名利用（3名はエキストラベッド）"
+    "全室プライベートサウナ・定員最大3名（essence suite 84㎡は3名スイート／comfort suite 66㎡は2名スイート・運営発表）"
    ],
    "url": "hotel/essence-karuizawa.html",
    "price_band": "unknown",
@@ -1400,14 +1400,12 @@
    "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
-    "川ノ音（SARASARA／SOUSOU）2〜6名・バスルームにサウナ完備"
+    "川ノ音（SARASARA／SOUSOU）定員最大6名（公式サイトのご宿泊人数2〜6名・公式予約エンジンでも最大6名）・バスルームにサウナ完備"
    ],
    "url": "hotel/glamday-kawanone.html",
-   "price_band": "over50000",
-   "price_min": 190000,
-   "price_basis": "190,000円〜（運営発表）",
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_budget_eligible": false
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": ""
   },
   {
    "slug": "glamday-yamanofumoto",
@@ -1776,12 +1774,14 @@
    "has_agoda_a8": false,
    "couple_fit": true,
    "couple_basis": [
-    "301号室「よめいり」定員大人2名・個室セルフロウリュサウナ"
+    "301号室「よめいり」定員最大2名（大人2名・添い寝6歳以下1名）・個室セルフロウリュサウナ"
    ],
    "url": "hotel/hotel-hoqa.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "15000-30000",
+   "price_min": 15980,
+   "price_basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "hotel-mai-sakura-miyabi",
@@ -4425,7 +4425,7 @@
    "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
-    "一棟貸し2〜6名の人数別料金設定・プールとサウナ（公式料金表）"
+    "一棟貸し定員最大6名（公式料金表に2名〜6名の人数別料金設定）・プールとサウナ"
    ],
    "url": "hotel/villa-luar-awaji.html",
    "price_band": "unknown",
