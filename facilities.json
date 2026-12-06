@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 59,
+ "price_confirmed": 60,
  "by_price_band": {
   "under15000": 1,
   "15000-30000": 10,
   "30000-50000": 16,
-  "over50000": 31,
-  "unknown": 206
+  "over50000": 32,
+  "unknown": 205
  },
  "facilities": [
   {
@@ -2948,9 +2948,11 @@
     "一棟貸切定員2〜5名・プライベートサウナ"
    ],
    "url": "hotel/nest-biwako.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 68000,
+   "price_basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "new-akan-hotel",

@@ -434,6 +434,13 @@
    "price_unit": "1名あたり",
    "price_note": "1名あたり表示。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
    "price_budget_eligible": true
+  },
+  "nest-biwako": {
+   "price_min": 68000,
+   "price_band": "over50000",
+   "price_basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   }
  },
  "updated": "2026-12-06",
