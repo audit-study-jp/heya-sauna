@@ -13,6 +13,8 @@
 - 2026-12-05 23:20 ブラッシュアップ第3弾: 施設10ページ本文補強（累計40/50。対象 9hotel-tenjin／canalis-baycourt／ci-koriyama／higenos-gujo／hotel-mazarium／kanohotel-soga／koyo-kaminoyama／maikovilla-kobe／mark-grand-hotel／minamikan-matsue）。残り10ページ（minato-toranomon／otanisanso／platanus-shinyokohama／rakuten-stay-villa-nikko／richmond-sendai／sengokuhara-cocon／soratomori／the-hive-tateyama／yuluumu-mito／yumotoso-kurokawa）。push 2コミット 0272006c…／f01438c0…。記録 brushup-loop-record-20261205-2320.md
 - 2026-12-05 23:56 ブラッシュアップ最終便（第4弾）: 施設ページ本文補強の残り10ページ全件を補強し、累計50/50で単位1は完了（対象 minato-toranomon／otanisanso／platanus-shinyokohama／rakuten-stay-villa-nikko／richmond-sendai／sengokuhara-cocon／soratomori／the-hive-tateyama／yuluumu-mito／yumotoso-kurokawa）。push 2コミット 49427ab3…／bdfae21b…。公開確認は全10ページ HTTP 200＋新セクション表示、内部リンク切れ0件。記録 brushup-final-record-20261205.md
 
+- 2026-12-06 ミリオーネ定山渓スペック補強（まお体験メモ発端）: 掲載済みのため新規作成せず、公式確認（特別室ページ／サウナページ）に基づき hotel/milione-jozankei.html を補強。セルフロウリュ「確認中」→可（フィンランド式・最大85℃・rentoフレグランス数種類）、眺望（ガラス窓から朝日岳・渓谷、地上45m）を訴求の柱に、Bluetooth・水風呂15〜20℃・リクライニングチェア2台・72㎡/114㎡を具体化。push 28c7d17a…、公開確認済み。記録 milione-record-20261206.md
+
 ## 残りの単位（上から順に実行）
 0a. **「サウナ付き客室」キーワード対策（2026-12-06 まお指摘「サウナ付き客室という検索ワードではまだ出てこない」）【実施済み 2026-12-06: 本格SEOパスで完了。ブラッシュアップループは再実施しない】**: ①トップページの title 先頭・H1・導入文に「サウナ付き客室」を自然に組み込む（現 title は「客室サウナ・プライベートサウナ付きの宿だけを集めた図鑑」で、完全一致フレーズが先頭にない）②専用ハブ記事「サウナ付き客室のある宿 全国まとめ」を新規作成し、都道府県ページ・主要記事から内部リンクを集める ③都道府県ページの見出し・導入文にも同フレーズを不自然にならない範囲で配置する。local-seo-r7-checklist／website-copywriting-r7-checklist を適用し、施策内容と実施日を記録する（順位反映は再クロール＋時間が必要な前提で、実施した事実を正本化する）。実施内容: トップ title/meta/リード最適化＋ItemList追加、ハブ2本新設（全国まとめ／プライベートサウナまとめ、FAQPage付き）、エリア9・都道府県47の title/H1/meta/OGP/JSON-LD 整備、生成器の都道府県判定修正で全47都道府県・全施設収録、主要記事9本からハブへ内部リンク、sitemap更新。push a406969f／12be01db／eff28c13。詳細は seo-push-record-20261206.md
 0. **掲載施設の総ざらい（2026-12-05 まお指示「限界まで掲載数増やそう」）**: 地域別リサーチ（facilities-sweep-*.md／facilities-candidates*.md）で公式確認できた客室サウナ宿を、ページ化して順次追加し続ける。候補が尽きたら地域別リサーチを再び回す。総施設数は都度トップページ・比較表・sitemap へ実数反映する
@@ -21,6 +23,7 @@
 3. 記事追加: テーマローテーション（エリア深掘り／サウナの入り方・ととのい方／水風呂ガイド／サウナ飯・周辺グルメは公式確認できる範囲／季節特集）。1ラン1本、内部リンク必須
 4. 新規施設の発掘・追加（公式サイトで客室サウナを確認できた施設のみ。エリアの偏りを埋める。1ラン最大3施設、ページ作成＋エリアページ＋sitemap 反映まで）
 5. デザイン／UX の継続監査（frontend-design／ui-ux-pro-max 観点で1ラン1テーマ: 写真の見せ方／比較表の読みやすさ／モバイルのCTA到達性 等。DESIGN.md v4 の範囲内）
+6. **料金確認の継続（2026-12-06 予算検索 v1 から派生）**: 料金未確認の221軒について、公式サイト・公式予約表示で対象客室の1泊最安が明示されている施設を順次確認し、`price-data.json` へ追記 → `python3 generate_site_data.py` → `python3 build-budget.py` の順で予算ハブへ反映する。1ラン10軒目安。貸切サウナ等の利用料のみの施設・内訳が特定できない金額・現行性の取れない古い発表は採用しない（判定基準と除外済み20軒の内訳は budget-search-record-20261206.md）。特に 〜30,000円帯の母数を増やすことを優先する
 
 ## ルール
 - 1ラン = 1単位（大きくても施設補強10ページまで）。終わったら台帳に日時・内容・push のコミットを記録する
