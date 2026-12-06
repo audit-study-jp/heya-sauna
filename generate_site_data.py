@@ -105,15 +105,25 @@ def gen_pref_pages(data):
                 m = re.search(r'href="(https://px\.a8\.net/[^"]+)"', hp.read_text(encoding="utf-8"))
                 return f'<p><a href="{m.group(1)}" target="_blank" rel="sponsored noopener">agodaで総額を確認</a></p>' if m else ""
             rows = "".join(f'<div class="card"><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{a8link(f)}</div>\n' for f in lst)
+            page_url = f"https://saunaoyado.com/area/{area_slug}/{PREF_SLUG[pref]}.html"
+            page_title = f"{pref}のサウナ付き客室とプライベートサウナのあるホテル・宿｜サウなお宿"
+            page_desc = f"{pref}でサウナ付き客室のあるホテル・旅館と、館内で貸切利用できるプライベートサウナのある宿{len(lst)}軒を、公式情報の確認ベースで紹介します。対象客室・ロウリュ可否・水風呂の形まで確認できます。"
+            ld_bc = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://saunaoyado.com/"},
+                {"@type": "ListItem", "position": 2, "name": f"{area_name}の宿一覧", "item": f"https://saunaoyado.com/area/{area_slug}.html"},
+                {"@type": "ListItem", "position": 3, "name": f"{pref}の宿一覧", "item": page_url}]}, ensure_ascii=False)
+            ld_il = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": f"{pref}のサウナ付き客室とプライベートサウナのある宿", "numberOfItems": len(lst), "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(lst)]}, ensure_ascii=False)
             html = f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{pref}の客室サウナ付きホテル｜サウなお宿</title><meta name="description" content="{pref}で客室・プライベートサウナ付きの宿{len(lst)}軒を、公式情報の確認ベースで紹介します。">
-<link rel="stylesheet" href="../../style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><link rel="canonical" href="https://saunaoyado.com/area/{area_slug}/{PREF_SLUG[pref]}.html"></head><body>
+<title>{page_title}</title><meta name="description" content="{page_desc}">
+<link rel="stylesheet" href="../../style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel=\"icon\" href=\"../../favicon.ico\" sizes=\"any\"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><meta name="theme-color" content="#0f3524"><meta property="og:type" content="website"><meta property="og:site_name" content="サウなお宿"><meta property="og:title" content="{page_title}"><meta property="og:description" content="{page_desc}"><meta property="og:image" content="https://saunaoyado.com/assets/ogp.jpg"><link rel="canonical" href="{page_url}"><meta property="og:url" content="{page_url}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld_bc}</script><script type="application/ld+json">{ld_il}</script></head><body>
 <header class="site"><div class="bar"><a class="logo" href="../../index.html"><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a><nav><a href="../{area_slug}.html">{area_name}</a><a href="../../about.html">運営者情報</a><span class="lang-switch"><a href="../../index.html">日本語</a><a href="../../en/index.html" hreflang="en">English</a></span></nav></div></header>
 <main>
 <nav class="crumb" aria-label="パンくず"><a href="../../index.html">トップ</a><span class="sep">›</span><a href="../{area_slug}.html">{area_name}の宿一覧</a><span class="sep">›</span><span class="current">{pref}の宿一覧</span></nav>
-<h1>{pref}の客室サウナ付きホテル</h1>
-<p>{area_name}エリア・{pref}の掲載は{len(lst)}軒です。各施設ページで対象客室・ロウリュ可否・水風呂の形と公式確認日を確認できます。</p>
+<h1>{pref}のサウナ付き客室とプライベートサウナのある宿</h1>
+<p>{pref}で泊まれる、客室そのものにサウナが付いた「サウナ付き客室」の宿と、館内で貸切利用できるプライベートサウナのある宿、計{len(lst)}軒を掲載しています（{area_name}エリア）。各施設ページで対象客室・ロウリュ可否・水風呂の形と公式確認日を確認できます。</p>
+<p class="hub-links">全国から探す: <a href="../../articles/sauna-rooms-nationwide.html">サウナ付き客室のある宿 全国まとめ</a>｜<a href="../../articles/private-sauna-hotels.html">プライベートサウナのあるホテル・宿まとめ</a></p>
 <div class="pr-slot">このページにはアフィリエイト広告（PR）を含む場合があります。</div>
 <div class="grid">
 {rows}</div>
