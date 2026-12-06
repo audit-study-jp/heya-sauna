@@ -709,3 +709,23 @@ header.site nav .lang:hover{border-color:var(--green);background:var(--green-sof
   header.site nav a,header.site nav summary{min-height:44px;padding:10px 10px;font-size:15px}
   header.site nav .lang{min-height:44px;padding:10px 12px}
 }
+
+/* === Filter upgrade (2026-12-06): 人数 / 予算スライダー / 都道府県二段 === */
+.filter-note-inline{font-size:12.5px;color:var(--muted)}
+.chip-sub{margin:2px 0 2px 10px;padding-left:12px;border-left:2px solid var(--line)}
+.chip-sub[hidden]{display:none}
+.chip--sub{font-size:12.5px;padding:3px 10px}
+.chip-n{margin-left:4px;font-size:.78em;opacity:.65;font-variant-numeric:tabular-nums}
+.filter-price input[type=range]{appearance:none;-webkit-appearance:none;flex:1 1 220px;max-width:420px;height:36px;background:transparent;margin:0;cursor:pointer}
+.filter-price input[type=range]::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,var(--green) var(--fill,100%),var(--line) var(--fill,100%))}
+.filter-price input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9.5px;border-radius:50%;background:var(--surface);border:2px solid var(--green)}
+.filter-price input[type=range]::-moz-range-track{height:3px;background:var(--line)}
+.filter-price input[type=range]::-moz-range-progress{height:3px;background:var(--green)}
+.filter-price input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--surface);border:2px solid var(--green)}
+.filter-price input[type=range]:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.filter-price output{font-size:16px;font-weight:700;color:var(--green-deep);font-variant-numeric:tabular-nums;min-width:7em}
+.price-min-tag{font:inherit;font-size:12.5px;font-weight:600;color:var(--green-deep);background:var(--gold-soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer}
+.price-min-tag[hidden]{display:none}
+.check{display:inline-flex;gap:6px;align-items:center;font-size:13.5px;cursor:pointer}
+.check input{accent-color:var(--green);width:16px;height:16px}
+.check:has(:disabled){opacity:.55;cursor:default}
