@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 64,
+ "price_confirmed": 65,
  "by_price_band": {
   "under15000": 2,
-  "15000-30000": 11,
+  "15000-30000": 12,
   "30000-50000": 16,
   "over50000": 34,
-  "unknown": 201
+  "unknown": 200
  },
  "facilities": [
   {
@@ -1091,9 +1091,12 @@
     "一棟貸し定員6名／3名・HARVIAサウナと水風呂"
    ],
    "url": "hotel/echo-yonezawa.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "15000-30000",
+   "price_min": 20000,
+   "price_basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
+   "price_note": "1名あたり表示のため、プラン表示の前提である大人2名利用時の合計 20,000円〜を1棟の目安として掲載。公式予約エンジン（公式サイトから直結）の日付未定表示で確認",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "edit-seven-gotemba",
