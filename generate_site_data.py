@@ -206,6 +206,15 @@ COUPLE_VERIFIED = {
     "moon-and-sun-atami": ["全4棟に棟専用フィンランド式サウナ・定員5〜10名"],
     "niseko-northern-annupuri": ["定員2名・客室プライベートサウナ付きデラックススイート60㎡"],
     "oarai-park-hotel": ["サウナ付きヴィラ定員最大6名・棟専用サウナ"],
+    "okuyugawara-yui": ["本館サウナ付き客室 定員2〜4名"],
+    "old-rookie-kisarazu": ["全室サウナ付き客室 定員最大8名"],
+    "oll-toyama": ["1棟貸しサウナ付きヴィラ 定員最大6名"],
+    "ond-hotel": ["室内サウナ付き客室 定員2〜4名"],
+    "osakaya-en": ["一棟貸切サウナと宿泊一体 定員最大8名"],
+    "others-iseshima": ["1棟貸しヴィラ棟専用サウナ 定員10名"],
+    "panipani-miyako": ["一棟貸しヴィラ専用屋上サウナ 定員7名"],
+    "rakuten-stay-izumo": ["全室プライベート低温サウナ付き・定員最大6名"],
+    "rakuten-stay-villa-aso-kurokawa": ["全棟プライベートサウナ付き 定員6名"],
 }
 
 def couple_candidates(text):
