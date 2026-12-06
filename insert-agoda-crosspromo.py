@@ -7,7 +7,7 @@ Agoda未設置の施設ページ (222軒) に「同じエリアでagoda予約で
 - 冪等: 'area-agoda' を含むページはスキップ
 文案・構造の正本: fable-structure-review-20261206.md の実施フェーズ設計 (design-output-1)。
 """
-import json, sys
+import json, re, sys
 from html import escape
 from pathlib import Path
 
@@ -50,8 +50,10 @@ def main():
         if "area-agoda" in t:
             skipped.append((fac["slug"], "already"))
             continue
-        same_pref = [c for c in agoda if c["prefecture"] == fac["prefecture"] and c["slug"] != fac["slug"]]
-        same_area = [c for c in agoda if c["area"] == fac["area"] and c["prefecture"] != fac["prefecture"]]
+        # P1 unit11 (2026-12-06): exclude facilities already linked elsewhere on this page
+        elsewhere = set(re.findall(r'href="([\w-]+)\.html"', t)) | set(re.findall(r'href="\.\./hotel/([\w-]+)\.html"', t))
+        same_pref = [c for c in agoda if c["prefecture"] == fac["prefecture"] and c["slug"] != fac["slug"] and c["slug"] not in elsewhere]
+        same_area = [c for c in agoda if c["area"] == fac["area"] and c["prefecture"] != fac["prefecture"] and c["slug"] not in elsewhere]
         cands = (same_pref + same_area)[:3]
         if not cands:
             skipped.append((fac["slug"], "no-candidates"))

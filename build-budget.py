@@ -53,10 +53,11 @@ FOOTER = """<footer class="site"><div class="foot-inner"><div class="foot-grid">
 
 BASIS_NOTE = """<h2>料金の見方</h2>
 <p>金額は、各施設の公式サイト・運営発表・公式予約表示で確認した、サウナ付き対象客室の1泊最安の目安です。1名あたりの表示で最少利用人数が併記されている施設は、その人数で合計した1室あたりの金額を目安にしています（カードに内訳を併記）。料金は時期・曜日・プランで変わります。実際の総額は各施設ページのリンク先、公式サイトと予約画面でご確認ください。</p>
+<p>このページに載っているのは、料金を公式確認でき、価格の単位（1名あたり／1室あたり／1棟あたり等）も公式表記で確認できた施設だけです。単位を確認できない施設は、金額の単位が揃わないまま比べないため、この予算ページには入れていません（各施設ページと検索カードには金額の根拠を表示しています）。表示は公式サイトの料金で、Agodaの総額は日程・人数・税の扱いで異なります。</p>
 <p>このページに載っているのは、料金を公式確認できた施設だけです。掲載全{total}軒のうち{confirmed}軒が対象で、残りの施設は料金を確認中です（確認でき次第、このページに追加します）。料金未確認の施設は<a href="sauna-rooms-nationwide.html">全国まとめ</a>や<a href="../index.html#areas">エリアから探す</a>でご覧ください。目的からの選び方は<a href="choose-by-purpose-and-budget.html">目的別・予算別に選ぶサウナ付き客室</a>にまとめています。</p>"""
 
 def hub_page(hub, facs, total, confirmed):
-    items = sorted([f for f in facs if f["price_band"] in hub["bands"]], key=lambda f: f["price_min"])
+    items = sorted([f for f in facs if f["price_band"] in hub["bands"] and f.get("price_budget_eligible", True)], key=lambda f: f["price_min"])
     n = len(items)
     title = f"サウナ付き客室を予算から探す｜{hub['label_long']}の宿 {n}軒｜サウなお宿"
     desc = (f"サウナ付き客室のある宿を予算で探す一覧。{hub['label_long']}の宿 {n}軒を、"
@@ -110,11 +111,11 @@ def main():
     for hub in HUBS:
         out = ROOT / "articles" / hub["file"]
         out.write_text(hub_page(hub, facs, total, confirmed), encoding="utf-8")
-        n = sum(1 for f in facs if f["price_band"] in hub["bands"])
+        n = sum(1 for f in facs if f["price_band"] in hub["bands"] and f.get("price_budget_eligible", True))
         print("wrote", out.name, n)
 
     # index.html の予算セクションを再生成
-    counts = {h["file"]: sum(1 for f in facs if f["price_band"] in h["bands"]) for h in HUBS}
+    counts = {h["file"]: sum(1 for f in facs if f["price_band"] in h["bands"] and f.get("price_budget_eligible", True)) for h in HUBS}
     section = f"""<!-- budget-section:start -->
 <section class="budget-v8" aria-label="予算から探す"><h2>予算から探す</h2><p class="section-lead">一泊の目安から、行き先を絞る。料金を公式確認できた{confirmed}軒だけを、対象客室の最安つきで並べました。</p><div class="grid"><div class="card rv"><span class="badge">{counts['budget-under-30000.html']}軒</span><h3><a href="articles/budget-under-30000.html">1泊 〜30,000円</a></h3><p>都市型の客室サウナから素泊まりの小さな宿まで。初めての客室サウナにも選びやすい帯です。</p></div><div class="card rv"><span class="badge">{counts['budget-30000-50000.html']}軒</span><h3><a href="articles/budget-30000-50000.html">1泊 30,000円〜50,000円</a></h3><p>一棟貸しのヴィラや客室サウナ付きスイートが入り始める、週末のご褒美の帯です。</p></div><div class="card rv"><span class="badge">{counts['budget-over-50000.html']}軒</span><h3><a href="articles/budget-over-50000.html">1泊 50,000円〜</a></h3><p>最上ランクの客室サウナが集まる帯。記念日や、サウナそのものが目的の旅に。</p></div></div><p class="rhythm-note">※金額は公式確認済みの対象客室1泊最安の目安です（{DATE}時点）。料金未確認の施設は順次確認中です。実際の総額は公式サイトと予約画面でご確認ください。</p></section>
 <!-- budget-section:end -->"""

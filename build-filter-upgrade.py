@@ -35,12 +35,27 @@ def main():
     data = json.loads((ROOT/"facilities.json").read_text(encoding="utf-8"))
     facs = data["facilities"]
     type_map = json.loads((ROOT/"data"/"sauna-type.json").read_text(encoding="utf-8"))
+    type_map_global = type_map
+    def agoda_rank(f):
+        # P1 unit10: Agoda-linked + price-confirmed first (ordering basis is noted on the page)
+        if f.get("has_agoda_a8") and f.get("price_min") is not None: return 0
+        if f.get("has_agoda_a8"): return 1
+        if f.get("price_min") is not None: return 2
+        return 3
     def sort_key(f):
         a = AREA_ORDER.index(f["area"]) if f["area"] in AREA_ORDER else 99
         p = PREFS.index(f["prefecture"]) if f["prefecture"] in PREFS else 99
-        return (a, p, f["name"])
+        return (agoda_rank(f), a, p, f["name"])
     facs = sorted(facs, key=sort_key)
     total = len(facs)
+    TYPE_LABEL = {"room": "客室サウナ", "villa": "棟・ヴィラ専用サウナ", "private": "貸切・プライベートサウナ", "other": "その他の形式", "unknown": "種別確認中"}
+    def type_label(slug):
+        parts = type_map_global.get(slug, "").split()
+        return "＋".join(TYPE_LABEL.get(x, x) for x in parts) if parts else ""
+    elig = [f for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
+    band_counts = {"u30": sum(1 for f in elig if f["price_band"] in ("under15000","15000-30000")),
+                   "mid": sum(1 for f in elig if f["price_band"] == "30000-50000"),
+                   "o50": sum(1 for f in elig if f["price_band"] == "over50000")}
 
     # pref slug from existing pref pages (build-phase2 と同じ導出)
     pref_slug = {}
@@ -77,16 +92,24 @@ def main():
         attrs = f' data-fac-item data-price-group="{pg}" data-area="{f["area"]}"'
         if f["_pref_slug"]: attrs += f' data-pref="{f["_pref_slug"]}"'
         if f["_eff"]: attrs += f' data-capacity="{f["_eff"]}"'
-        if f.get("price_min") is not None: attrs += f' data-price-min="{f["price_min"]}"'
+        if f.get("price_min") is not None and f.get("price_budget_eligible", True): attrs += f' data-price-min="{f["price_min"]}"'
         st = type_map.get(f["slug"])
         if st: attrs += f' data-sauna-type="{st}"'
         if f.get("couple_fit"): attrs += ' data-couple="1"'
         badges = ""
+        if f.get("has_agoda_a8"):
+            badges += '<span class="fac-badge agoda">Agoda予約可</span>'
+        tl = type_label(f["slug"])
+        if tl:
+            badges += f'<span class="fac-badge stype">{esc(tl)}</span>'
         if f.get("couple_fit") and f.get("couple_basis"):
             b = f["couple_basis"][0] + (" ほか" if len(f["couple_basis"])>1 else "")
             badges += f'<span class="fac-badge couple">2人OK｜{esc(b)}</span>'
         if f.get("price_min") is not None:
-            badges += f'<span class="fac-badge price">1泊最安の目安 {f["price_min"]:,}円〜</span>'
+            # P1 unit13: show the official basis (unit/conditions), not a bare amount
+            badges += f'<span class="fac-badge price">1泊最安の目安 {esc(f.get("price_basis") or str(f["price_min"]))}</span>'
+            if not f.get("price_budget_eligible", True):
+                badges += '<span class="fac-badge stype">単位未確認のため予算フィルタ対象外</span>'
         items.append(f'<li class="fac-item"{attrs}><a class="fac-name" href="../{f["url"]}">{esc(f["name"])}</a><span class="fac-meta">{esc(f.get("prefecture") or f.get("area_name") or "")}</span>{badges}</li>')
 
     people_chips = "".join(
@@ -117,11 +140,12 @@ def main():
 <title>サウナ付きの宿を条件で探す｜サウなお宿</title><meta name="description" content="サウナ付き客室とプライベートサウナのある宿{total}軒を、人数・予算・地域・サウナの種類で絞り込める検索ページ。公式情報の確認ベースで掲載しています。">
 <link rel="stylesheet" href="../style.css?v=20261206f2"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#f7f1e5"><meta property="og:type" content="website"><meta property="og:site_name" content="サウなお宿"><meta property="og:title" content="サウナ付きの宿を条件で探す｜サウなお宿"><meta property="og:description" content="サウナ付き客室とプライベートサウナのある宿{total}軒を条件で絞り込めます。"><meta property="og:image" content="https://saunaoyado.com/assets/ogp.jpg"><link rel="canonical" href="https://saunaoyado.com/search/"><meta property="og:url" content="https://saunaoyado.com/search/"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebPage","name":"サウナ付きの宿を条件で探す","url":"https://saunaoyado.com/search/","isPartOf":{{"@type":"WebSite","name":"サウなお宿","url":"https://saunaoyado.com/"}}}}</script></head>
 <body>
-<header class="site"><div class="bar"><a class="logo" href="../index.html"><svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f3524"/><g fill="none" stroke="#f3e9d2" stroke-width="3.4" stroke-linecap="round"><path d="M32 39c-3.5-5.5 3.5-8.5 1-14-1.8-4-5-5.5-4.5-10"/><path d="M20.5 39.5c-2.8-4.5 2.8-7 1-11.5"/><path d="M43.5 39.5c-2.8-4.5 2.8-7 1-11.5"/></g><g fill="#f3e9d2"><rect x="15" y="45" width="34" height="3.6" rx="1.8"/><rect x="15" y="50.5" width="34" height="3.6" rx="1.8"/></g></svg><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a><nav aria-label="メインメニュー"><a href="../search/" aria-current="page">探す</a><details class="nav-areas"><summary>エリア</summary><div class="nav-areas-panel"><a href="../area/hokkaido.html">北海道</a><a href="../area/tohoku.html">東北</a><a href="../area/kanto.html">関東</a><a href="../area/chubu.html">中部</a><a href="../area/kansai.html">関西</a><a href="../area/chugoku.html">中国</a><a href="../area/shikoku.html">四国</a><a href="../area/kyushu.html">九州</a><a href="../area/okinawa.html">沖縄</a><a class="all" href="../index.html#areas">すべてのエリア</a></div></details><a href="../articles/couples-sauna-rooms.html">ふたりで</a><details class="nav-budget"><summary>予算で</summary><div class="nav-areas-panel"><a href="../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../articles/budget-under-30000.html">1泊30,000円未満</a><a href="../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満</a><a href="../articles/budget-over-50000.html">1泊50,000円以上</a></div></details><a href="../index.html#read">読みもの</a><a href="../about.html">運営者情報</a><a class="lang" href="../en/" lang="en" hreflang="en">English</a></nav></div></header>
+<header class="site"><div class="bar"><a class="logo" href="../index.html"><svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f3524"/><g fill="none" stroke="#f3e9d2" stroke-width="3.4" stroke-linecap="round"><path d="M32 39c-3.5-5.5 3.5-8.5 1-14-1.8-4-5-5.5-4.5-10"/><path d="M20.5 39.5c-2.8-4.5 2.8-7 1-11.5"/><path d="M43.5 39.5c-2.8-4.5 2.8-7 1-11.5"/></g><g fill="#f3e9d2"><rect x="15" y="45" width="34" height="3.6" rx="1.8"/><rect x="15" y="50.5" width="34" height="3.6" rx="1.8"/></g></svg><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a><nav aria-label="メインメニュー"><a href="../search/" aria-current="page">探す</a><details class="nav-areas"><summary>エリア</summary><div class="nav-areas-panel"><a href="../area/hokkaido.html">北海道</a><a href="../area/tohoku.html">東北</a><a href="../area/kanto.html">関東</a><a href="../area/chubu.html">中部</a><a href="../area/kansai.html">関西</a><a href="../area/chugoku.html">中国</a><a href="../area/shikoku.html">四国</a><a href="../area/kyushu.html">九州</a><a href="../area/okinawa.html">沖縄</a><a class="all" href="../index.html#areas">すべてのエリア</a></div></details><a href="../articles/couples-sauna-rooms.html">ふたりで</a><details class="nav-budget"><summary>予算で</summary><div class="nav-areas-panel"><a href="../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../articles/budget-under-30000.html">1泊30,000円未満（{band_counts["u30"]}軒）</a><a href="../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満（{band_counts["mid"]}軒）</a><a href="../articles/budget-over-50000.html">1泊50,000円以上（{band_counts["o50"]}軒）</a></div></details><a href="../index.html#read">読みもの</a><a href="../about.html">運営者情報</a><a class="lang" href="../en/" lang="en" hreflang="en">English</a></nav></div></header>
 <main>
 <nav class="crumb" aria-label="パンくず"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">条件で探す</span></nav>
 <h1>条件で探す</h1>
 <p>{total}軒を、人数・予算・地域・サウナの種類で絞れます。</p>
+<p class="filter-note">並び順は、Agodaの予約リンクがあり料金も確認できている宿を前にしています（おすすめ順ではなく、予約と料金がその場で確認できる順です）。条件を指定すると、その条件の中でも同じ考え方で並びます。</p>
 <div data-filter-root data-price-stops="{stops_json}" data-pref-area="{pref_area_json}">
 <div class="filter-bar search-bar">
 <div class="filter-row"><span class="filter-label">人数</span><button type="button" class="chip is-active" data-filter-people="all" aria-pressed="true">すべて</button>{people_chips}<span class="filter-note-inline">公式で定員を確認できた宿から絞ります</span></div>
@@ -138,7 +162,7 @@ def main():
 <ul class="fac-list">
 {chr(10).join(items)}
 </ul>
-<p class="filter-note">人数の対象は、対象客室の定員を公式情報で確認できた宿だけです（2人で入れることが確認できた宿は「2人で」まで対象）。定員を確認できていない宿は、人数を指定すると表示されません。予算は対象客室の1泊最安の目安で、公式確認できた{len(prices)}軒が対象です。</p>
+<p class="filter-note">人数の対象は、対象客室の定員を公式情報で確認できた宿だけです（2人で入れることが確認できた宿は「2人で」まで対象）。定員を確認できていない宿は、人数を指定すると表示されません。予算は対象客室の1泊最安の目安で、公式確認できた{len(prices)}軒のうち、価格の単位（1名あたり／1室あたり／1棟あたり等）が公式表記で確認できる{len(elig)}軒だけが対象です。単位を確認できない宿はカードに金額の根拠を表示しますが、予算フィルタには入れていません。表示は公式サイトの料金で、Agodaの総額は日程・人数・税の扱いで異なります。</p>
 </div>
 </main>
 <footer class="site"><div class="foot-inner"><p class="foot-desc">サウナ付き客室の図鑑として、泊まる客室そのものにサウナが付いている宿と、館内で貸切利用できるプライベートサウナのある宿だけを、公式情報の確認ベースで紹介します。</p><p><a href="../index.html">トップへ戻る</a></p></div></footer>
@@ -148,6 +172,16 @@ def main():
 """
     (ROOT/"search"/"index.html").write_text(search_html, encoding="utf-8")
     print("search/index.html regenerated")
+
+    rep_items = []
+    for f in [x for x in facs if x.get("has_agoda_a8") and x.get("price_min") is not None and x.get("price_budget_eligible", True)][:3]:
+        b = ""
+        b += '<span class="fac-badge agoda">Agoda予約可</span>'
+        tl = type_label(f["slug"])
+        if tl: b += f'<span class="fac-badge stype">{esc(tl)}</span>'
+        if f.get("couple_fit") and f.get("couple_basis"): b += f'<span class="fac-badge couple">2人OK｜{esc(f["couple_basis"][0])}</span>'
+        b += f'<span class="fac-badge price">1泊最安の目安 {esc(f.get("price_basis") or "")}</span>'
+        rep_items.append(f'<li class="fac-item"><a class="fac-name" href="{f["url"]}">{esc(f["name"])}</a><span class="fac-meta">{esc(f.get("prefecture") or "")}</span>{b}</li>')
 
     # ---- top quick filter ----
     idxp = ROOT/"index.html"
@@ -163,10 +197,15 @@ def main():
 <nav class="quick-filter" aria-label="条件で探す">
 <p class="quick-filter__label">条件で探す</p>
 <div class="quick-filter__row"><span class="quick-filter__axis">人数</span>{people_links}</div>
-<div class="quick-filter__row"><span class="quick-filter__axis">予算</span><a class="chip" href="search/?maxprice=20000">〜20,000円</a><a class="chip" href="search/?maxprice=30000">〜30,000円</a><a class="chip" href="search/?maxprice=50000">〜50,000円</a><span class="filter-note-inline">料金確認済み{len(prices)}軒から</span></div>
+<div class="quick-filter__row"><span class="quick-filter__axis">予算</span><a class="chip" href="search/?maxprice=30000">〜30,000円（{band_counts['u30']}軒）</a><a class="chip" href="articles/budget-30000-50000.html">30,000〜50,000円（{band_counts['mid']}軒）</a><a class="chip" href="articles/budget-over-50000.html">50,000円〜（{band_counts['o50']}軒）</a><span class="filter-note-inline">料金の単位まで確認できた{len(elig)}軒から</span></div>
 <div class="quick-filter__row"><span class="quick-filter__axis">地域</span>{area_links}</div>
 <a class="quick-filter__all" href="search/">全{total}軒から探す</a>
 </nav>
+<h3>まず候補になる宿</h3>
+<p class="filter-note">Agodaの予約リンクがあり、料金の単位まで確認できている宿から3軒だけ置いています。全件は検索ページにあります。</p>
+<ul class="fac-list">
+{chr(10).join(rep_items)}
+</ul>
 </section>
 <!-- browse-section:end -->"""
     idx = idx[:m.start()] + quick + idx[m.end():]

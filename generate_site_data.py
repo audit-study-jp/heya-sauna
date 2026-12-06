@@ -342,6 +342,8 @@ def main():
             f["price_min"] = pd["price_min"]
             f["price_basis"] = pd["price_basis"]
             if pd.get("price_note"): f["price_note"] = pd["price_note"]
+            f["price_unit"] = pd.get("price_unit", "")
+            f["price_budget_eligible"] = pd.get("price_budget_eligible", True)
         else:
             f["price_band"] = "unknown"
             f["price_min"] = None
@@ -411,7 +413,8 @@ def gen_pref_pages(data):
                 a = f' data-fac-item data-price-group="{PRICE_GROUP.get(f.get("price_band"), "none")}"'
                 if f.get("couple_fit"): a += ' data-couple="1"'
                 return a
-            rows = "".join(f'<div class="card"{fac_attrs(f)}><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{a8link(f)}</div>\n' for f in lst)
+            lst = sorted(lst, key=lambda f: (0 if f.get("has_agoda_a8") and f.get("price_min") is not None else 1 if f.get("has_agoda_a8") else 2 if f.get("price_min") is not None else 3, f["name"]))
+            rows = "".join(f'<div class="card"{fac_attrs(f)}><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{("<p><span class=\"fac-badge agoda\">Agoda予約可</span></p>" if f.get("has_agoda_a8") else "")}{a8link(f)}</div>\n' for f in lst)
             n_couple = sum(1 for f in lst if f.get("couple_fit"))
             if n_couple:
                 filter_open = ('<div data-filter-root>\n'
