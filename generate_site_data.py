@@ -398,6 +398,33 @@ def main():
         for slug, cnt in by_area.items():
             t = re.sub(rf'(<[^>]*data-gen-area="{slug}"[^>]*>)[^<]*', rf'\g<1>{cnt}', t)
         p.write_text(t, encoding="utf-8")
+
+    # 単位20: 件数ハードコードの生成化 (2026-12-07)
+    # 本文・メタ中の「総数/カップル数」を指す定型の数字は、再生成のたびに実数へ寄せる。
+    # 対象は総数を指すことが文型で確定できる箇所だけに限定する (記事固有の部分集合の数字は触らない)。
+    total_s = str(data["total"]); pages_s = str(data["individual_pages"])
+    couple_s = str(sum(1 for f in facilities if f.get("couple_fit")))
+    count_patterns = [
+        (r'2人で並んでととのえる\d+軒', f'2人で並んでととのえる{couple_s}軒'),
+        (r'掲載\d+軒超を公式確認', f'掲載{total_s}軒を公式確認'),
+        (r'当サイトの掲載\d+軒のうち', f'当サイトの掲載{total_s}軒のうち'),
+        (r'全国\d+軒をエリア・都道府県別に', f'全国{total_s}軒をエリア・都道府県別に'),
+        (r'全国\d+軒をエリア・都道府県別にまとめました', f'全国{total_s}軒をエリア・都道府県別にまとめました'),
+        (r'掲載\d+軒のうち、確認できた\d+軒', f'掲載{total_s}軒のうち、確認できた{couple_s}軒'),
+        (r'確認できた\d+軒をエリア別に', f'確認できた{couple_s}軒をエリア別に'),
+        (r'公式で確認した\d+軒', f'公式で確認した{couple_s}軒'),
+        (r'のある宿\d+軒を、人数・予算', f'のある宿{pages_s}軒を、人数・予算'),
+        (r'のある宿\d+軒を条件で絞り込めます', f'のある宿{pages_s}軒を条件で絞り込めます'),
+        (r'<p>\d+軒を、人数・予算・地域・サウナの種類で絞れます。</p>', f'<p>{pages_s}軒を、人数・予算・地域・サウナの種類で絞れます。</p>'),
+    ]
+    for hp in ROOT.rglob("*.html"):
+        if "en" in hp.relative_to(ROOT).parts: continue
+        t = hp.read_text(encoding="utf-8")
+        orig = t
+        for pat, rep in count_patterns:
+            t = re.sub(pat, rep, t)
+        if t != orig:
+            hp.write_text(t, encoding="utf-8")
     gen_pref_pages(data)
     print(json.dumps({k: data[k] for k in ["individual_pages","supplementary","total","areas","prefectures","agoda_linked","by_area"]}, ensure_ascii=False))
     return 0
@@ -449,7 +476,7 @@ def gen_pref_pages(data):
                 {"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(lst)]}, ensure_ascii=False)
             _AREAS_P2G = [('hokkaido','北海道'),('tohoku','東北'),('kanto','関東'),('chubu','中部'),('kansai','関西'),('chugoku','中国'),('shikoku','四国'),('kyushu','九州'),('okinawa','沖縄')]
             _areas_p2g = ''.join(f'<a href="../../area/{s}.html"{" aria-current=\"true\"" if s==area_slug else ""}>{n}</a>' for s,n in _AREAS_P2G)
-            _bands_p2g = '<a href="../../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../../articles/budget-under-30000.html">1泊30,000円未満</a><a href="../../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満</a><a href="../../articles/budget-over-50000.html">1泊50,000円以上</a>'
+            _bands_p2g = '<a href="../../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../../articles/budget-under-30000.html">1泊30,000円未満（11軒）</a><a href="../../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満（13軒）</a><a href="../../articles/budget-over-50000.html">1泊50,000円以上（28軒）</a>'
             nav_html = ('<nav aria-label="メインメニュー"><a href="../../search/">探す</a>'
                 '<details class="nav-areas is-current"><summary>エリア</summary><div class="nav-areas-panel">' + _areas_p2g + '<a class="all" href="../../index.html#areas">すべてのエリア</a></div></details>'
                 '<a href="../../articles/couples-sauna-rooms.html">ふたりで</a>'

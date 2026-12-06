@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 66,
+ "price_confirmed": 67,
  "by_price_band": {
   "under15000": 2,
   "15000-30000": 13,
   "30000-50000": 16,
-  "over50000": 34,
-  "unknown": 199
+  "over50000": 35,
+  "unknown": 198
  },
  "facilities": [
   {
@@ -94,7 +94,7 @@
   },
   {
    "slug": "a-frame-villa-yatsugatake",
-   "name": "A-Frame Villa 八ヶ岳",
+   "name": "A-Frame Villa 八ヶ岳（山梨・北杜市高根町）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "山梨県",
@@ -230,9 +230,12 @@
     "一棟貸し定員9名・棟専用サウナ"
    ],
    "url": "hotel/arkwood-terrace-zao.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 53740,
+   "price_basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
+   "price_note": "公式予約エンジンのプラン一覧（日付指定なし）で確認。宿泊税は含まれる旨が公式に明記。消費税の表記はプラン一覧で確認できなかった",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "armeria-rozeo",
@@ -270,7 +273,7 @@
   },
   {
    "slug": "atami-fuga",
-   "name": "熱海風雅",
+   "name": "熱海風雅（静岡・熱海）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "静岡県",
@@ -287,7 +290,7 @@
   },
   {
    "slug": "awaji-mare",
-   "name": "Residence Villa Awaji Mare",
+   "name": "Residence Villa Awaji Mare（兵庫・洲本）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -340,7 +343,7 @@
   },
   {
    "slug": "base-layer-kobe",
-   "name": "BASE LAYER HOTEL 神戸三宮",
+   "name": "BASE LAYER HOTEL KOBE SANNOMIYA（兵庫・神戸）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -374,7 +377,7 @@
   },
   {
    "slug": "bayfront-villa-tamate",
-   "name": "BAYFRONT VILLA TAMATE",
+   "name": "BAYFRONT VILLA TAMATE（徳島・阿南）",
    "area": "shikoku",
    "area_name": "四国",
    "prefecture": "徳島県",
@@ -665,7 +668,7 @@
   },
   {
    "slug": "coral-resort-aoshima",
-   "name": "CORAL RESORT VILLA aoshima",
+   "name": "CORAL RESORT VILLA aoshima（宮崎・宮崎）",
    "area": "kyushu",
    "area_name": "九州",
    "prefecture": "宮崎県",
@@ -685,7 +688,7 @@
   },
   {
    "slug": "coral-resort-atsuhama",
-   "name": "CORAL RESORT atsuhama",
+   "name": "CORAL RESORT atsuhama（兵庫・洲本市厚浜）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -736,7 +739,7 @@
   },
   {
    "slug": "crystal-villa-shirahama-parkside",
-   "name": "クリスタルヴィラ白浜パークサイド",
+   "name": "クリスタルヴィラ白浜パークサイド（和歌山・白浜）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "和歌山県",
@@ -753,7 +756,7 @@
   },
   {
    "slug": "crystal-villa-shirahama",
-   "name": "クリスタルヴィラ白浜",
+   "name": "クリスタルヴィラ白浜（和歌山・白浜）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "和歌山県",
@@ -962,7 +965,7 @@
   },
   {
    "slug": "earthboat-minakami-hodaigi",
-   "name": "Earthboat Minakami Hodaigi",
+   "name": "Earthboat Minakami Hodaigi（群馬・みなかみ宝台樹）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "群馬県",
@@ -1015,7 +1018,7 @@
   },
   {
    "slug": "earthboat-saitama-kawajima",
-   "name": "Earthboat Saitama Kawajima",
+   "name": "Earthboat Saitama Kawajima（埼玉・川島町）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "埼玉県",
@@ -1120,7 +1123,7 @@
   },
   {
    "slug": "eni-suite-tennoji",
-   "name": "eni.suite tennoji",
+   "name": "eni.suite tennoji（大阪・天王寺）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "大阪府",
@@ -1298,7 +1301,7 @@
   },
   {
    "slug": "fuji-villa-go",
-   "name": "Fuji Private Villa 郷-GO-",
+   "name": "Fuji Private Villa 郷-GO-（山梨・富士河口湖町大石）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "山梨県",
@@ -1349,7 +1352,7 @@
   },
   {
    "slug": "gajoen-tokyo-lxr",
-   "name": "雅叙園東京 LXR",
+   "name": "雅叙園東京 LXRホテルズ＆リゾーツ（東京・目黒）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "東京都",
@@ -1398,7 +1401,7 @@
   },
   {
    "slug": "glamday-kawanone",
-   "name": "GLAMDAY STYLE HOTEL SUITE 川ノ音（軽井沢）",
+   "name": "GLAMDAY STYLE HOTEL SUITE 川ノ音（長野・軽井沢）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "長野県",
@@ -1415,7 +1418,7 @@
   },
   {
    "slug": "glamday-yamanofumoto",
-   "name": "GLAMDAY STYLE HOTEL SUITE 山ノ麓（軽井沢）",
+   "name": "GLAMDAY STYLE HOTEL SUITE 山ノ麓（長野・軽井沢）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "長野県",
@@ -1434,7 +1437,7 @@
   },
   {
    "slug": "glammare-awaji",
-   "name": "グランマーレ淡路",
+   "name": "グランマーレ淡路（GLAMP MARE）（兵庫・淡路市）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -1453,7 +1456,7 @@
   },
   {
    "slug": "gokan-kotohira",
-   "name": "GOKAN KOTOHIRA — WOOD棟",
+   "name": "GOKAN KOTOHIRA — WOOD棟（香川・琴平）",
    "area": "shikoku",
    "area_name": "四国",
    "prefecture": "香川県",
@@ -1527,7 +1530,7 @@
   },
   {
    "slug": "grappa-namerikawa",
-   "name": "Namerikawa Granvilla Grappa（滑川）",
+   "name": "Namerikawa Granvilla Grappa（富山・滑川）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "富山県",
@@ -1652,7 +1655,7 @@
   },
   {
    "slug": "hitaru-ishibashitei",
-   "name": "hitaru 石橋邸",
+   "name": "hitaru 石橋邸（広島・北広島町）",
    "area": "chugoku",
    "area_name": "中国",
    "prefecture": "広島県",
@@ -1687,7 +1690,7 @@
   },
   {
    "slug": "hotel-anaga-totonou",
-   "name": "HOTEL ANAGA TOTONOUスイート ～澄～",
+   "name": "HOTEL ANAGA「TOTONOUスイート ～澄～」（兵庫・淡路島）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -1946,7 +1949,7 @@
   },
   {
    "slug": "hous-agal-awaji",
-   "name": "HOUS_AGAL Beach Club & Villa 淡路",
+   "name": "HOUS_AGAL Beach Club &amp; Villa 淡路（兵庫・洲本）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -2000,7 +2003,7 @@
   },
   {
    "slug": "iluvio-motobu",
-   "name": "ILUVIO Resort Motobu",
+   "name": "ILUVIO Resort Motobu（沖縄・本部）",
    "area": "okinawa",
    "area_name": "沖縄",
    "prefecture": "沖縄県",
@@ -2087,7 +2090,7 @@
   },
   {
    "slug": "j-island-awaji",
-   "name": "プライベートヴィラAWAJI ジェイアイランド",
+   "name": "プライベートヴィラAWAJI ジェイアイランド（兵庫・淡路市岩屋）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -2138,7 +2141,7 @@
   },
   {
    "slug": "kamome-pool-house",
-   "name": "KAMOME SLOW HOTEL POOL HOUSE",
+   "name": "KAMOME SLOW HOTEL POOL HOUSE（兵庫・淡路市）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -2225,7 +2228,7 @@
   },
   {
    "slug": "kasan-kirishima",
-   "name": "ただよう宿 霞燦 -kasan-",
+   "name": "ただよう宿 霞燦 -kasan-（鹿児島・霧島）",
    "area": "kyushu",
    "area_name": "九州",
    "prefecture": "鹿児島県",
@@ -2244,7 +2247,7 @@
   },
   {
    "slug": "kasumi-hanazumi",
-   "name": "近藤家別邸 Glamping KASUMI 花澄",
+   "name": "近藤家別邸 Glamping KASUMI 花澄（愛媛・東温）",
    "area": "shikoku",
    "area_name": "四国",
    "prefecture": "愛媛県",
@@ -2453,7 +2456,7 @@
   },
   {
    "slug": "lake-villa-chitose",
-   "name": "LAKE villa CHITOSE",
+   "name": "LAKE villa CHITOSE（滋賀・彦根）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "滋賀県",
@@ -2487,7 +2490,7 @@
   },
   {
    "slug": "lemon-farm-glamping",
-   "name": "LEMON FARM GLAMPINGしまなみ",
+   "name": "LEMON FARM GLAMPINGしまなみ（広島・尾道 生口島）",
    "area": "chugoku",
    "area_name": "中国",
    "prefecture": "広島県",
@@ -2507,7 +2510,7 @@
   },
   {
    "slug": "lentement-awaji",
-   "name": "Lentement suite-villa AWAJI",
+   "name": "Lentement suite-villa AWAJI（兵庫・洲本市由良）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -2594,7 +2597,7 @@
   },
   {
    "slug": "manga-art-room-jimbocho",
-   "name": "MANGA ART ROOM, JIMBOCHO",
+   "name": "MANGA ART ROOM, JIMBOCHO（東京・神保町）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "東京都",
@@ -2611,7 +2614,7 @@
   },
   {
    "slug": "marine-base-awaji",
-   "name": "MARINE BASE AWAJI",
+   "name": "MARINE BASE AWAJI（兵庫・淡路市）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -2664,7 +2667,7 @@
   },
   {
    "slug": "merivas-motobu",
-   "name": "MERIVAS MOTOBU",
+   "name": "MERIVAS MOTOBU（沖縄・本部町）",
    "area": "okinawa",
    "area_name": "沖縄",
    "prefecture": "沖縄県",
@@ -2701,7 +2704,7 @@
   },
   {
    "slug": "mikiya-kinosaki",
-   "name": "城崎温泉 三木屋",
+   "name": "城崎温泉 三木屋（兵庫・豊岡）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -2789,7 +2792,7 @@
   },
   {
    "slug": "mitoyotsuru-toji",
-   "name": "酒蔵サウナ＆宿 三豊鶴TOJI",
+   "name": "酒蔵サウナ＆宿 三豊鶴TOJI（香川・三豊）",
    "area": "shikoku",
    "area_name": "四国",
    "prefecture": "香川県",
@@ -2842,7 +2845,7 @@
   },
   {
    "slug": "moon-and-sun-atami",
-   "name": "The Moon and Sun 熱海",
+   "name": "The Moon and Sun 熱海（静岡・熱海）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "静岡県",
@@ -2882,7 +2885,7 @@
   },
   {
    "slug": "nagisato-villa-clover",
-   "name": "NAGISATO VILLA CLOVER",
+   "name": "NAGISATO VILLA CLOVER（香川・高松市）",
    "area": "shikoku",
    "area_name": "四国",
    "prefecture": "香川県",
@@ -3002,7 +3005,7 @@
   },
   {
    "slug": "oarai-park-hotel",
-   "name": "大洗パークホテル",
+   "name": "大洗パークホテル（茨城・大洗）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "茨城県",
@@ -3021,7 +3024,7 @@
   },
   {
    "slug": "ocean-bridge-awaji",
-   "name": "Ocean Bridge Awaji",
+   "name": "Ocean Bridge Awaji（兵庫・淡路市岩屋）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -3038,7 +3041,7 @@
   },
   {
    "slug": "ocean-retreat-naruto",
-   "name": "Ocean Retreat NARUTO",
+   "name": "Ocean Retreat NARUTO（徳島・鳴門）",
    "area": "shikoku",
    "area_name": "四国",
    "prefecture": "徳島県",
@@ -3053,7 +3056,7 @@
   },
   {
    "slug": "ohm-nirasaki",
-   "name": "ohm nirasaki",
+   "name": "ohm nirasaki（山梨・韮崎市穂坂町）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "山梨県",
@@ -3191,7 +3194,7 @@
   },
   {
    "slug": "osakaya-en",
-   "name": "Hotel＆Sauna 大坂屋 －縁－",
+   "name": "Hotel＆Sauna 大坂屋 －縁－（大阪・貝塚）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "大阪府",
@@ -3259,7 +3262,7 @@
   },
   {
    "slug": "panipani-miyako",
-   "name": "J&M RESORT PaniPani",
+   "name": "J&amp;M RESORT PaniPani（沖縄・宮古島）",
    "area": "okinawa",
    "area_name": "沖縄",
    "prefecture": "沖縄県",
@@ -3295,7 +3298,7 @@
   },
   {
    "slug": "privatepool-villa-motobu",
-   "name": "プライベートプールヴィラもとぶ",
+   "name": "プライベートプールヴィラもとぶ（沖縄・本部）",
    "area": "okinawa",
    "area_name": "沖縄",
    "prefecture": "沖縄県",
@@ -3348,7 +3351,7 @@
   },
   {
    "slug": "rakuten-stay-villa-aso-kurokawa",
-   "name": "Rakuten STAY VILLA 阿蘇黒川",
+   "name": "Rakuten STAY VILLA 阿蘇黒川（熊本・南小国）",
    "area": "kyushu",
    "area_name": "九州",
    "prefecture": "熊本県",
@@ -3365,7 +3368,7 @@
   },
   {
    "slug": "rakuten-stay-villa-furano",
-   "name": "Rakuten STAY VILLA 富良野",
+   "name": "Rakuten STAY VILLA 富良野（北海道・富良野）",
    "area": "hokkaido",
    "area_name": "北海道",
    "prefecture": "北海道",
@@ -3435,7 +3438,7 @@
   },
   {
    "slug": "rakuten-villa-hakone-gora",
-   "name": "Rakuten STAY VILLA 箱根強羅",
+   "name": "Rakuten STAY VILLA 箱根強羅（神奈川・箱根）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "神奈川県",
@@ -3469,7 +3472,7 @@
   },
   {
    "slug": "rakuten-villa-kamogawa",
-   "name": "Rakuten STAY VILLA 鴨川",
+   "name": "Rakuten STAY VILLA 鴨川（千葉・鴨川）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "千葉県",
@@ -3488,7 +3491,7 @@
   },
   {
    "slug": "rakuten-villa-kinugawa",
-   "name": "Rakuten STAY VILLA 鬼怒川リバーサイド",
+   "name": "Rakuten STAY VILLA 鬼怒川リバーサイド（栃木・日光）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "栃木県",
@@ -3505,7 +3508,7 @@
   },
   {
    "slug": "rakuten-villa-kusatsu",
-   "name": "Rakuten STAY VILLA 草津温泉",
+   "name": "Rakuten STAY VILLA 草津温泉（群馬・草津）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "群馬県",
@@ -3694,7 +3697,7 @@
   },
   {
    "slug": "sanrriott-south-villa",
-   "name": "Universal front villa Sanrriott SOUTH Villa",
+   "name": "Universal front villa Sanrriott（SOUTH Villa）（大阪・桜島）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "大阪府",
@@ -3711,7 +3714,7 @@
   },
   {
    "slug": "sanu-awajishima-1st",
-   "name": "SANU 2nd Home 淡路島1st",
+   "name": "SANU 2nd Home 淡路島1st（兵庫・淡路市）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -3728,7 +3731,7 @@
   },
   {
    "slug": "sanu-niseko-1st",
-   "name": "SANU 2nd Home ニセコ1st",
+   "name": "SANU 2nd Home ニセコ1st（北海道・ニセコ町）",
    "area": "hokkaido",
    "area_name": "北海道",
    "prefecture": "北海道",
@@ -3888,7 +3891,7 @@
   },
   {
    "slug": "saunaland-asakusa",
-   "name": "SAUNALAND ASAKUSA",
+   "name": "SAUNALAND ASAKUSA（東京・浅草）",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "東京都",
@@ -3905,7 +3908,7 @@
   },
   {
    "slug": "scene88-awaji",
-   "name": "SCENE88 -シーン88-",
+   "name": "淡路プライベートヴィラ SCENE88 -シーン88-（兵庫・淡路市佐野）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -4156,7 +4159,7 @@
   },
   {
    "slug": "sunset-spa-aji",
-   "name": "Sunset SPA Resort AJI by SETO CLAS",
+   "name": "Sunset SPA Resort AJI by SETO CLAS（香川・高松市）",
    "area": "shikoku",
    "area_name": "四国",
    "prefecture": "香川県",
@@ -4171,7 +4174,7 @@
   },
   {
    "slug": "taniike-so",
-   "name": "谷池荘 TANIIKE SO",
+   "name": "Private Pool &amp; Sauna Villa TANIIKE SO -谷池荘-（兵庫・南あわじ）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -4426,7 +4429,7 @@
   },
   {
    "slug": "villa-luar-awaji",
-   "name": "Villa LUAR",
+   "name": "Villa LUAR -ルアール-（兵庫・南あわじ市福良）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -4482,7 +4485,7 @@
   },
   {
    "slug": "villa-mon-temps-awaji",
-   "name": "Villa Mon Temps AWAJI",
+   "name": "Villa Mon Temps AWAJI（兵庫・淡路市楠本）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -4519,7 +4522,7 @@
   },
   {
    "slug": "villa-virgin-valley-awaji",
-   "name": "ヴィラバージンバレー淡路",
+   "name": "美食とオリーブの宿 ヴィラバージンバレー淡路（兵庫・淡路市楠本）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -4587,7 +4590,7 @@
   },
   {
    "slug": "yorozuya-hita",
-   "name": "Ryokan & Sauna Yorozuya Hita",
+   "name": "Ryokan &amp; Sauna Yorozuya Hita（大分・日田）",
    "area": "kyushu",
    "area_name": "九州",
    "prefecture": "大分県",
@@ -4604,7 +4607,7 @@
   },
   {
    "slug": "yudo-awaji",
-   "name": "湯導-yudo- 淡路島",
+   "name": "みけつくに淡路島 湯導-yudo-（兵庫・南あわじ）",
    "area": "kansai",
    "area_name": "関西",
    "prefecture": "兵庫県",
@@ -4672,7 +4675,7 @@
   },
   {
    "slug": "yutoriba-atami",
-   "name": "YUTORIBASTAY ATAMI",
+   "name": "YUTORIBASTAY ATAMI（静岡・熱海）",
    "area": "chubu",
    "area_name": "中部",
    "prefecture": "静岡県",
