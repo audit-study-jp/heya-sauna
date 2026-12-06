@@ -1557,8 +1557,10 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡湯河原町宮上716-1",
    "has_agoda_a8": true,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "客室定員2〜4名・露天風呂と専用サウナ付き客室（漱石／藤村）"
+   ],
    "url": "hotel/hakuunsou-yugawara.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3467,8 +3469,10 @@
    "prefecture": "京都府",
    "location": "京都府京都市南区・東寺近く",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し定員最大14名・客室内専用フィンランド式サウナと井戸水の水風呂"
+   ],
    "url": "hotel/root2-hotel-kyoto.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4470,8 +4474,10 @@
    "prefecture": "北海道",
    "location": "北海道登別市・登別温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "特別室（70㎡）2名1室・客室内の天然温泉とセルフロウリュサウナ"
+   ],
    "url": "hotel/yumoto-noboribetsu.html",
    "price_band": "unknown",
    "price_min": null,
