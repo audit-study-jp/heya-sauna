@@ -65,11 +65,11 @@ for f in FACILITIES:
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/{f['area']}.html">{f['area_name']}の宿一覧</a><span class="sep">›</span><span class="current">{name}</span></nav>
 <h1>{name}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
-<div class="conclusion">{f['conclusion']}</div>{CTA}
+<p class="lead">{f['conclusion']}</p>{CTA}
 <h2>スペック</h2>
 <table class="spec">
 {spec_html}</table>
-<h2>選ぶ理由は3つ</h2>
+<h2>サウナまわりの魅力</h2>
 <ol>
 {reasons_html}
 </ol>

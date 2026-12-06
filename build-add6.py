@@ -25,11 +25,11 @@ def page(f):
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/{f['area_slug']}.html">{f['area']}の宿一覧</a><span class="sep">›</span><span class="current">{f['name']}</span></nav>
 <h1>{f['name']}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
-<div class="conclusion">{f['conclusion']}</div>{CTA}
+<p class="lead">{f['conclusion']}</p>{CTA}
 <h2>スペック</h2>
 <table class="spec">
 {spec}</table>
-<h2>選ぶ理由は3つ</h2>
+<h2>宿の個性</h2>
 <ol>
 {reasons}
 </ol>

@@ -19,7 +19,7 @@ MAIN="""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">読みもの</span></nav>
 <h1>長野で客室サウナ付きの宿を選ぶ</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイトで確認できた施設だけです（2026年12月6日確認）。Earthboat全拠点の比較は<a href="earthboat-all-locations-guide.html">Earthboat全11拠点の選び方</a>にもまとめています。</p>
-<div class="conclusion">長野県内で客室サウナを確認できた掲載は<strong>11軒</strong>です。内訳は、トレーラーハウス型のEarthboatが県内に6拠点（白馬・黒姫・野尻湖・白樺湖・戸隠・上田）、軽井沢に3軒（ESSENCE KARUIZAWAとGLAMDAYの2軒）、白馬エリアの大町市にSUI、長野市にSAUNA VILLA 然。県が南北に長いので、まず「北信か、軽井沢か」で分けてから選ぶのが順番です。</div>
+<p class="lead">長野県内で客室サウナを確認できた掲載は<strong>11軒</strong>です。内訳は、トレーラーハウス型のEarthboatが県内に6拠点（白馬・黒姫・野尻湖・白樺湖・戸隠・上田）、軽井沢に3軒（ESSENCE KARUIZAWAとGLAMDAYの2軒）、白馬エリアの大町市にSUI、長野市にSAUNA VILLA 然。県が南北に長いので、まず「北信か、軽井沢か」で分けてから選ぶのが順番です。</p>
 <h2>白馬・大町: 薪の熱と、湖のそばの2軒＋1拠点</h2>
 <p><a href="../hotel/earthboat-hakuba.html">Earthboat Hakuba</a>は、白馬の森の中に立つ拠点で、水風呂に名前が付いているのが特徴です。薪サウナの熱の受け先として樽の水風呂が最初から設計に入っています。同じ白馬エリアの大町市には<a href="../hotel/sui-hakuba.html">Lakeside villa SUI HAKUBA</a>があり、全3棟すべてに定員4名・ロウリュ対応のプライベートサウナが付きます。青木湖のほとりで、トレーラーハウスではなくヴィラで泊まりたい人はこちらです。</p>
 <h2>黒姫・野尻湖・戸隠: 北信の森と湖に3拠点</h2>

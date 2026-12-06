@@ -19,11 +19,11 @@ def page(slug,title,desc,name,area,area_name,pref,pref_slug,conclusion,spec,reas
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/{area}.html">{area_name}の宿一覧</a><span class="sep">›</span><a href="../area/{area}/{pref_slug}.html">{pref}の宿一覧</a><span class="sep">›</span><span class="current">{name.split("（")[0]}</span></nav>
 <h1>{name}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
-<div class="conclusion">{conclusion}</div><div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の棟・客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>
+<p class="lead">{conclusion}</p><div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の棟・客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>
 <h2>スペック</h2>
 <table class="spec">
 {specrows}</table>
-<h2>選ぶ理由は3つ</h2>
+<h2>滞在の楽しみ</h2>
 <ol>
 {''.join(f"<li>{r}</li>" for r in reasons)}
 </ol>
