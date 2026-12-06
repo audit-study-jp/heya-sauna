@@ -223,6 +223,18 @@ COUPLE_VERIFIED = {
     "rakuten-villa-kinugawa": ["サウナ付き客室は定員6〜10名（Eタイプは岩盤浴のみ）"],
     "rakuten-villa-kusatsu": ["サウナ付きA〜Dタイプは定員6〜12名"],
     "ransui-kamogawa": ["全6棟に異なるプライベートサウナ・定員最大6名"],
+    "sanu-niseko-1st": ["全室プライベートサウナ完備・CABIN MOSS Large 定員最大6名"],
+    "satoyama-jujo-sen": ["棟専用サウナ2か所（屋外＋建物内）・定員7名の一棟貸し"],
+    "sauna-cottage-akiu": ["一棟貸切コテージ専用バレルサウナ・最大5名"],
+    "sauna-in-myoko": ["サウナ付きは永久・永遠の2室のみ・定員最大12名／6名"],
+    "sauna-villa-tamayura": ["完全貸切のサウナヴィラ・定員2〜5名"],
+    "sauna-villa-zen": ["スイート／ジュニアスイートに部屋付きサウナ・定員最大6名／2名"],
+    "seaside-terrace-kamogawa": ["ヴィラ棟に完全プライベートサウナ・定員2〜8名"],
+    "sepia-hiruzen": ["一棟貸しコテージ棟内にバレルサウナ・最大6名"],
+    "shuntou-an-beppu": ["全室プライベートサウナ付き離れ・定員最大4名"],
+    "sky-hill-izukogen": ["サウナ付きスイート2室・最大定員5名"],
+    "soratomori": ["サウナスイート定員最大4名／2名（水風呂・露天風呂付き）"],
+    "sou-rifu": ["1日1組のサウナ付き貸切ホテル・最大6名"],
 }
 
 def couple_candidates(text):

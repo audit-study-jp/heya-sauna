@@ -70,8 +70,8 @@
  "by_price_band": {
   "under15000": 1,
   "15000-30000": 8,
-  "30000-50000": 13,
-  "over50000": 31,
+  "30000-50000": 14,
+  "over50000": 30,
   "unknown": 212
  },
  "facilities": [
@@ -3578,8 +3578,10 @@
    "prefecture": "北海道",
    "location": "北海道虻田郡ニセコ町ニセコ170-4（一休.comの施設提供情報）。チェックイン15:00〜24:00／チェックアウト11:00",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室プライベートサウナ完備・CABIN MOSS Large 定員最大6名"
+   ],
    "url": "hotel/sanu-niseko-1st.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3610,8 +3612,10 @@
    "prefecture": "新潟県",
    "location": "新潟県十日町市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "棟専用サウナ2か所（屋外＋建物内）・定員7名の一棟貸し"
+   ],
    "url": "hotel/satoyama-jujo-sen.html",
    "price_band": "over50000",
    "price_min": 68276,
@@ -3626,8 +3630,10 @@
    "prefecture": "宮城県",
    "location": "宮城県仙台市太白区・秋保温泉",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸切コテージ専用バレルサウナ・最大5名"
+   ],
    "url": "hotel/sauna-cottage-akiu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3641,8 +3647,10 @@
    "prefecture": "新潟県",
    "location": "新潟県妙高市（妙高高原）",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付きは永久・永遠の2室のみ・定員最大12名／6名"
+   ],
    "url": "hotel/sauna-in-myoko.html",
    "price_band": "over50000",
    "price_min": 50000,
@@ -3656,8 +3664,10 @@
    "prefecture": "岐阜県",
    "location": "岐阜県養老郡養老町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "完全貸切のサウナヴィラ・定員2〜5名"
+   ],
    "url": "hotel/sauna-villa-tamayura.html",
    "price_band": "over50000",
    "price_min": 88000,
@@ -3671,8 +3681,10 @@
    "prefecture": "長野県",
    "location": "長野県長野市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "スイート／ジュニアスイートに部屋付きサウナ・定員最大6名／2名"
+   ],
    "url": "hotel/sauna-villa-zen.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3754,8 +3766,10 @@
    "prefecture": "千葉県",
    "location": "千葉県鴨川市江見太夫崎300",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "ヴィラ棟に完全プライベートサウナ・定員2〜8名"
+   ],
    "url": "hotel/seaside-terrace-kamogawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3786,12 +3800,15 @@
    "prefecture": "岡山県",
    "location": "岡山県真庭市蒜山中福田",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸しコテージ棟内にバレルサウナ・最大6名"
+   ],
    "url": "hotel/sepia-hiruzen.html",
-   "price_band": "over50000",
-   "price_min": 54000,
-   "price_basis": "54,000円〜／棟（公式料金表・OFFシーズン平日・税込・食事なし）"
+   "price_band": "30000-50000",
+   "price_min": 39400,
+   "price_basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
+   "price_note": "公式料金表の最安プランを1棟の目安として掲載（2026-12-06に特別プランの存在を確認し是正）"
   },
   {
    "slug": "setre-himeji",
@@ -3818,8 +3835,10 @@
    "prefecture": "大分県",
    "location": "大分県別府市扇山",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室プライベートサウナ付き離れ・定員最大4名"
+   ],
    "url": "hotel/shuntou-an-beppu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3833,8 +3852,10 @@
    "prefecture": "静岡県",
    "location": "静岡県伊東市（伊豆高原）",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付きスイート2室・最大定員5名"
+   ],
    "url": "hotel/sky-hill-izukogen.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3848,8 +3869,10 @@
    "prefecture": "愛媛県",
    "location": "愛媛県松山市・東道後温泉郷",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナスイート定員最大4名／2名（水風呂・露天風呂付き）"
+   ],
    "url": "hotel/soratomori.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3863,8 +3886,10 @@
    "prefecture": "宮城県",
    "location": "宮城県宮城郡利府町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "1日1組のサウナ付き貸切ホテル・最大6名"
+   ],
    "url": "hotel/sou-rifu.html",
    "price_band": "unknown",
    "price_min": null,
