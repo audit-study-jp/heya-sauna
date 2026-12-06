@@ -27,6 +27,10 @@ SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西カ�
 #      確認したものだけを採用し、根拠URL・記載は couple-expand-record-20261206.md に記録)
 # 機械パターンは新規候補の検出専用で、VERIFIED に無いヒットは警告のみ (自動採用しない)。
 COUPLE_VERIFIED = {
+    "okura-tokyo-heritage": ["ヘリテージルーム定員1〜3名・全室スチームサウナ"],
+    "nasu-bettei-kai": ["戸建て客室「其の十」定員2〜6名・プライベートサウナ「サ房」"],
+    "rmogami-tozawa": ["客室タイプA定員最大6名・大きめの専用サウナ"],
+    "nasu-utopia": ["プライベートサウナルーム定員最大4名・専用バレルサウナと水風呂"],
     "sanrriott-south-villa": ["一棟貸切SOUTH Villa定員12名・棟専用サウナ"],
     "suizan-tei-jozankei": ["サウナ＆展望風呂付洋室75㎡・定員4名"],
     "toya-manseikaku": ["特別室（温泉展望風呂付）定員4名・専用展望サウナ「saunoa room」コネクティング"],

@@ -2812,12 +2812,15 @@
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町湯本206",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "戸建て客室「其の十」定員2〜6名・プライベートサウナ「サ房」"
+   ],
    "url": "hotel/nasu-bettei-kai.html",
    "price_band": "over50000",
-   "price_min": 125220,
-   "price_basis": "125,220円〜（1泊2食・1名／運営発表）"
+   "price_min": 127500,
+   "price_basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
+   "price_note": "従来収録の125,220円〜（2025年1月運営発表時点）を現行の公式予約表示へ是正"
   },
   {
    "slug": "nasu-utopia",
@@ -2827,8 +2830,10 @@
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "プライベートサウナルーム定員最大4名・専用バレルサウナと水風呂"
+   ],
    "url": "hotel/nasu-utopia.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2974,8 +2979,10 @@
    "prefecture": "東京都",
    "location": "東京都港区虎ノ門2-10-4",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "ヘリテージルーム定員1〜3名・全室スチームサウナ"
+   ],
    "url": "hotel/okura-tokyo-heritage.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3443,8 +3450,10 @@
    "prefecture": "山形県",
    "location": "山形県最上郡戸沢村",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "客室タイプA定員最大6名・大きめの専用サウナ"
+   ],
    "url": "hotel/rmogami-tozawa.html",
    "price_band": "unknown",
    "price_min": null,

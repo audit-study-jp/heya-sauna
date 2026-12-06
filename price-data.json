@@ -160,8 +160,9 @@
   },
   "nasu-bettei-kai": {
    "price_band": "over50000",
-   "price_basis": "125,220円〜（1泊2食・1名／運営発表）",
-   "price_min": 125220
+   "price_basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
+   "price_min": 127500,
+   "price_note": "従来収録の125,220円〜（2025年1月運営発表時点）を現行の公式予約表示へ是正"
   },
   "oarai-park-hotel": {
    "price_band": "15000-30000",
