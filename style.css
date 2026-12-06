@@ -617,3 +617,22 @@ button.chip{font:inherit;cursor:pointer}
 .fac-item .fac-badge.couple{background:var(--wood-soft);color:var(--green-deep)}
 .fac-item .fac-badge.price{background:var(--blue-soft);color:var(--ink)}
 .catch-copy{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.6;color:var(--green-deep);margin:14px 0 6px;letter-spacing:.02em}
+
+/* ============================================================
+   Fable構造レビュー実施フェーズ (2026-12-06)
+   area-agoda (A-2) / 料金未確認バッジ・トグル (B) / stats-note (C) / en-note (F) / card-label (D)
+   色は v9 パレットの値に合わせる
+   ============================================================ */
+.area-agoda-list{list-style:none;margin:0;padding:0;border-top:1px solid #e0d2ba}
+.area-agoda-list a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e0d2ba;color:#2b211a;text-decoration:none}
+.area-agoda-name{color:#b3540e;text-decoration:underline}
+.area-agoda-loc,.area-agoda-note{color:#7a6a5c;font-size:.85em}
+.pr-label{margin-left:8px;padding:1px 6px;border:1px solid #7a6a5c;border-radius:4px;color:#7a6a5c;font-size:.7em;vertical-align:middle}
+.badge-price-unknown{display:none;padding:1px 6px;border:1px dashed #7a6a5c;border-radius:4px;color:#7a6a5c;font-size:.75em}
+.is-budget-filtered [data-price-group="none"] .badge-price-unknown{display:inline-block}
+.price-unknown-toggle{display:block;margin:8px 0;font-size:.9em;color:#2b211a;cursor:pointer}
+.price-unknown-toggle[hidden]{display:none}
+.price-unknown-note{display:block;color:#7a6a5c;font-size:.85em;margin-top:2px}
+.stats-note{color:#7a6a5c;font-size:.85em;text-align:center;margin:8px 0 0}
+.en-note{max-width:1120px;margin:16px auto 0;padding:0 20px;color:#7a6a5c;font-size:.9em}
+.card-label{display:inline-block;padding:1px 8px;border:1px solid #b3540e;border-radius:4px;color:#b3540e;font-size:.75em;margin-bottom:6px}

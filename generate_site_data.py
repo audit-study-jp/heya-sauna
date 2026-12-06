@@ -261,6 +261,7 @@ def main():
         "total": str(data["total"]), "pages": str(data["individual_pages"]),
         "supplementary": str(SUPPLEMENTARY), "areas": str(data["areas"]),
         "prefectures": str(data["prefectures"]), "agoda": str(data["agoda_linked"]),
+        "couple": str(sum(1 for f in facilities if f.get("couple_fit"))), "price": str(data["price_confirmed"]),
     }
     for rel in ["index.html", "en/index.html"]:
         p = ROOT/rel
