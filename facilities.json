@@ -1,8 +1,8 @@
 {
  "generated_from": "hotel/*.html + area/*.html (mechanical extraction)",
- "individual_pages": 262,
+ "individual_pages": 265,
  "supplementary": 1,
- "total": 263,
+ "total": 266,
  "areas": 9,
  "prefectures": 47,
  "prefecture_list": [
@@ -57,12 +57,12 @@
  "agoda_linked": 43,
  "by_area": {
   "hokkaido": 20,
-  "tohoku": 16,
+  "tohoku": 17,
   "kanto": 46,
   "chubu": 50,
   "kansai": 53,
   "chugoku": 20,
-  "shikoku": 13,
+  "shikoku": 15,
   "kyushu": 27,
   "okinawa": 17
  },
@@ -146,6 +146,16 @@
    "location": "兵庫県神戸市・有馬温泉",
    "has_agoda_a8": true,
    "url": "hotel/arima-nebi.html"
+  },
+  {
+   "slug": "arkwood-terrace-zao",
+   "name": "旅の邸宅 アークウッドテラス",
+   "area": "tohoku",
+   "area_name": "東北",
+   "prefecture": "宮城県",
+   "location": "宮城県刈田郡蔵王町遠刈田温泉字八山4-462（蔵王山水苑内）。東北自動車道・白石IC／村田ICから車で約15分、白石蔵王駅から車で約30分、仙台駅から高速バス約50分（小妻坂バス停下車）。チェックイン場所は棟とは別（15:00〜20:00はサカイコーヒー蔵王山水苑前店、20:00以降は山水苑管理事務所）で、棟までは車で5〜10分",
+   "has_agoda_a8": false,
+   "url": "hotel/arkwood-terrace-zao.html"
   },
   {
    "slug": "armeria-rozeo",
@@ -1658,6 +1668,16 @@
    "url": "hotel/musiro-yokote.html"
   },
   {
+   "slug": "nagisato-villa-clover",
+   "name": "NAGISATO VILLA CLOVER",
+   "area": "shikoku",
+   "area_name": "四国",
+   "prefecture": "香川県",
+   "location": "香川県高松市庵治町。砂浜まで徒歩1分。スーパー・マルナカ八栗店まで車で約6分、ファミリーマート高松庵治町店まで徒歩約10分、イサム・ノグチ庭園美術館まで車で約6分。駅からは離れているため車での来訪をじゃらんが案内",
+   "has_agoda_a8": false,
+   "url": "hotel/nagisato-villa-clover.html"
+  },
+  {
    "slug": "namiji-notta",
    "name": "古宿 なみ路／サウナ Notta",
    "area": "chugoku",
@@ -2376,6 +2396,16 @@
    "location": "北海道札幌市南区・定山渓温泉",
    "has_agoda_a8": false,
    "url": "hotel/suizan-tei-jozankei.html"
+  },
+  {
+   "slug": "sunset-spa-aji",
+   "name": "Sunset SPA Resort AJI by SETO CLAS",
+   "area": "shikoku",
+   "area_name": "四国",
+   "prefecture": "香川県",
+   "location": "香川県高松市庵治町。砂浜まで徒歩30秒〜1分、最寄りは八栗駅で車での来訪をホストが推奨。スーパー・マルナカ八栗店まで車で約6分、ファミリーマート高松庵治店まで徒歩約10分。チェックイン16:00／チェックアウト11:00、無人運営のため荷物の事前受取・預かりは不可",
+   "has_agoda_a8": false,
+   "url": "hotel/sunset-spa-aji.html"
   },
   {
    "slug": "taniike-so",
