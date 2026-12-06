@@ -202,6 +202,10 @@ COUPLE_VERIFIED = {
     "koshikano-onsen-glamping": ["サウナ付きグランピング2タイプ・定員2名〜（温泉旅館グランピング）"],
     "kuriya-suizan": ["檜内風呂＆サウナ付特別客室122㎡・定員最大6名"],
     "kusatsu-now": ["バレルサウナ＆露天風呂付ツイン定員2名"],
+    "mitoyotsuru-toji": ["完全一棟貸し定員最大11名・酒蔵サウナ"],
+    "moon-and-sun-atami": ["全4棟に棟専用フィンランド式サウナ・定員5〜10名"],
+    "niseko-northern-annupuri": ["定員2名・客室プライベートサウナ付きデラックススイート60㎡"],
+    "oarai-park-hotel": ["サウナ付きヴィラ定員最大6名・棟専用サウナ"],
 }
 
 def couple_candidates(text):
@@ -370,11 +374,20 @@ def gen_pref_pages(data):
                 {"@type": "ListItem", "position": 3, "name": f"{pref}の宿一覧", "item": page_url}]}, ensure_ascii=False)
             ld_il = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": f"{pref}のサウナ付き客室とプライベートサウナのある宿", "numberOfItems": len(lst), "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(lst)]}, ensure_ascii=False)
+            _AREAS_P2G = [('hokkaido','北海道'),('tohoku','東北'),('kanto','関東'),('chubu','中部'),('kansai','関西'),('chugoku','中国'),('shikoku','四国'),('kyushu','九州'),('okinawa','沖縄')]
+            _areas_p2g = ''.join(f'<a href="../../area/{s}.html"{" aria-current=\"true\"" if s==area_slug else ""}>{n}</a>' for s,n in _AREAS_P2G)
+            _bands_p2g = '<a href="../../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../../articles/budget-under-30000.html">1泊30,000円未満</a><a href="../../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満</a><a href="../../articles/budget-over-50000.html">1泊50,000円以上</a>'
+            nav_html = ('<nav aria-label="メインメニュー"><a href="../../search/">探す</a>'
+                '<details class="nav-areas is-current"><summary>エリア</summary><div class="nav-areas-panel">' + _areas_p2g + '<a class="all" href="../../index.html#areas">すべてのエリア</a></div></details>'
+                '<a href="../../articles/couples-sauna-rooms.html">ふたりで</a>'
+                '<details class="nav-budget"><summary>予算で</summary><div class="nav-areas-panel">' + _bands_p2g + '</div></details>'
+                '<a href="../../index.html#read">読みもの</a><a href="../../about.html">運営者情報</a>'
+                '<a class="lang" href="../../en/" lang="en" hreflang="en">English</a></nav>')
             html = f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{page_title}</title><meta name="description" content="{page_desc}">
 <link rel="stylesheet" href="../../style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel=\"icon\" href=\"../../favicon.ico\" sizes=\"any\"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><meta name="theme-color" content="#f7f1e5"><meta property="og:type" content="website"><meta property="og:site_name" content="サウなお宿"><meta property="og:title" content="{page_title}"><meta property="og:description" content="{page_desc}"><meta property="og:image" content="https://saunaoyado.com/assets/ogp.jpg"><link rel="canonical" href="{page_url}"><meta property="og:url" content="{page_url}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld_bc}</script><script type="application/ld+json">{ld_il}</script></head><body>
-<header class="site"><div class="bar"><a class="logo" href="../../index.html"><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a><nav><a href="../{area_slug}.html">{area_name}</a><a href="../../about.html">運営者情報</a><span class="lang-switch"><a href="../../index.html">日本語</a><a href="../../en/index.html" hreflang="en">English</a></span></nav></div></header>
+<header class="site"><div class="bar"><a class="logo" href="../../index.html"><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a>{nav_html}</div></header>
 <main>
 <nav class="crumb" aria-label="パンくず"><a href="../../index.html">トップ</a><span class="sep">›</span><a href="../{area_slug}.html">{area_name}の宿一覧</a><span class="sep">›</span><span class="current">{pref}の宿一覧</span></nav>
 <h1>{pref}のサウナ付き客室とプライベートサウナのある宿</h1>
