@@ -194,6 +194,14 @@ COUPLE_VERIFIED = {
     "iza-omimaiko": ["貸切ヴィラ2棟とも専用サウナ付き（凪 最大10名／波 最大9名）"],
     "jp-house-obusa": ["一棟貸し最大8名・ヒノキ卵型サウナ付き"],
     "kanatanosato-wakayama": ["プライベートサウナ付き一棟貸しヴィラ定員1〜6名"],
+    "kanoa-yamanakako": ["全室客室サウナ付き・定員1〜6名"],
+    "kanon-soma": ["全8室サウナ付き（ロウリュ可）・定員6名／10名"],
+    "lemon-farm-glamping": ["サウナ付き2棟（サウナスイートヴィラ／サウナパノラマドーム）定員5名"],
+    "marinetopia-suite": ["デラックススイートにプライベートサウナ・定員6名"],
+    "miratio-onna": ["全11棟サウナ付き（セルフロウリュ・24時間）定員12名"],
+    "koshikano-onsen-glamping": ["サウナ付きグランピング2タイプ・定員2名〜（温泉旅館グランピング）"],
+    "kuriya-suizan": ["檜内風呂＆サウナ付特別客室122㎡・定員最大6名"],
+    "kusatsu-now": ["バレルサウナ＆露天風呂付ツイン定員2名"],
 }
 
 def couple_candidates(text):
