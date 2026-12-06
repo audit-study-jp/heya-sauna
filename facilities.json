@@ -390,8 +390,10 @@
    "prefecture": "北海道",
    "location": "北海道函館市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "ウェルネス棟スイート定員1〜2名・HUUM製プライベートサウナと水風呂"
+   ],
    "url": "hotel/biaclyn-hakodate.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1872,8 +1874,10 @@
    "prefecture": "新潟県",
    "location": "新潟県妙高市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全9棟プライベートサウナ・基本定員1〜5名"
+   ],
    "url": "hotel/hotel-soboku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1904,8 +1908,10 @@
    "prefecture": "福井県",
    "location": "福井県あわら市（あわら温泉）",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ・水風呂付き客室「瑠璃」11階2室・1室2名利用（公式客室ページ／運営発表）"
+   ],
    "url": "hotel/housen-ruri.html",
    "price_band": "over50000",
    "price_min": 83600,
@@ -2222,8 +2228,10 @@
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町仙石原934-29",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "客室「しおん」2名1室・ロウリュ可能な客室サウナと専用水風呂"
+   ],
    "url": "hotel/kitanokaze-saryo.html",
    "price_band": "over50000",
    "price_min": 125000,
