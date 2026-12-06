@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 60,
+ "price_confirmed": 61,
  "by_price_band": {
   "under15000": 1,
   "15000-30000": 10,
   "30000-50000": 16,
-  "over50000": 32,
-  "unknown": 205
+  "over50000": 33,
+  "unknown": 204
  },
  "facilities": [
   {
@@ -1670,7 +1670,8 @@
    "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
-    "テラスにととのい椅子2脚"
+    "テラスにととのい椅子2脚",
+    "サウナツイン「ととのえ」は定員1〜3名"
    ],
    "url": "hotel/hokkaido-hotel.html",
    "price_band": "over50000",
@@ -2490,9 +2491,12 @@
     "サウナ付き2棟（サウナスイートヴィラ／サウナパノラマドーム）定員5名"
    ],
    "url": "hotel/lemon-farm-glamping.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 77000,
+   "price_basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
+   "price_note": "1名あたり表示のため、5名利用時の合計 77,000円〜を1棟の目安として掲載。運営ポータル一覧では「1人あたり 15,400円〜／4名利用時」と条件表記が異なるため、施設詳細表の5名条件を正とした",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "lentement-awaji",
@@ -2715,7 +2719,8 @@
    "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
-    "テラスにリクライニングチェア2台"
+    "テラスにリクライニングチェア2台",
+    "サウナ付き特別室は定員2〜4名"
    ],
    "url": "hotel/milione-jozankei.html",
    "price_band": "unknown",
@@ -3555,7 +3560,8 @@
    "couple_fit": true,
    "couple_basis": [
     "インフィニティチェア2台（晩翠・花京院）",
-    "水風呂と湯船の2槽"
+    "水風呂と湯船の2槽",
+    "サウナ付き客室は定員1〜2名／ロイヤルSaunaツイン花京院は定員1〜4名"
    ],
    "url": "hotel/richmond-sendai.html",
    "price_band": "unknown",
