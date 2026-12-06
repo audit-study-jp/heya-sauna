@@ -66,4 +66,8 @@
 
 ## 5. push・公開確認
 
-- （push 後に追記）
+- push: コミット `00d59342baf0175a382be57f706906b824224fdd`（11ファイル: price-data.json／generate_site_data.py／facilities.json／build-budget.py／index.html／articles/budget-*.html×3／sitemap.xml／brushup-ledger.md／本記録）。
+- 公開確認（2026-12-06）: ハブ2本を実取得で確認済み。
+  - https://saunaoyado.com/articles/budget-under-30000.html （9軒・最安順・公式表記と換算注記を表示）
+  - https://saunaoyado.com/articles/budget-30000-50000.html （9軒・同上）
+  - budget-over-50000.html は push 直後の取得で 404（Pages 反映ラグ）→ 他2本の反映後に再確認する申し送り。トップページの取得キャッシュも push 前のスナップショットのまま更新されず、セクション表示の実取得確認は次回ブラウザ機会へ申し送る（リポジトリ反映はコミットで確認済み）。
