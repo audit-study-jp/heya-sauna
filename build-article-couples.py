@@ -73,7 +73,8 @@ main = f"""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">カップル・夫婦で楽しむサウナ付き客室</span></nav>
 <h1>カップル・夫婦で楽しむサウナ付き客室</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。掲載内容は各施設ページの公式確認日時点の情報です。</p>
-<div class="conclusion">サウナの良さは、もう知っているはずです。だからこの特集で見るのは「客室にサウナがあると、2人の滞在がどう変わるか」。熱くなったら扉を開けて数歩で水風呂へ、休む場所には椅子が2台並んでいて、誰の目も気にせず、2人のペースで夜が進む——その形が最初から部屋に用意されている宿だけを集めました。掲載{total}軒のうち、下の3つの根拠のいずれかを公式情報で確認できた{N}軒です。</div>
+<p class="catch-copy">日々の喧騒を忘れて、大切な人と最高のととのいを。</p>
+<div class="conclusion">ふつうのサウナは男女別で、特に異性どうしでは、入る場所も、ととのう時間も、別々になってしまう。客室にサウナがある宿なら、誰の目も気にすることなく、大切な人と二人きりで、一緒にサウナに入って、並んでととのえる。この特集で見るのは、その「2人で一緒に」が無理なく叶う宿の形です。熱くなったら扉を開けて数歩で水風呂へ、休む場所には椅子が2台並んでいて、2人のペースで夜が進む——その形が最初から部屋に用意されている宿だけを集めました。掲載{total}軒のうち、下の3つの根拠のいずれかを公式情報で確認できた{N}軒です。</div>
 <h2>この特集の選び方（根拠は3つだけ）</h2>
 <p>「カップル向け」と名乗るだけの宿は入れていません。各施設ページのスペック表で、次のいずれかを確認できた宿だけを選んでいます。</p>
 <ul>
@@ -101,9 +102,11 @@ with io.open(BASE + 'articles/' + slug + '.html', 'w', encoding='utf-8') as fh:
     fh.write(head + KH + main + KF)
 print('wrote article:', slug, 'facilities:', N)
 
-# sitemap
+# sitemap (冪等: 既にあれば何もしない)
 sm = open(BASE + 'sitemap.xml', encoding='utf-8').read()
-assert slug not in sm
-sm = sm.replace('</urlset>', f'<url><loc>https://saunaoyado.com/articles/{slug}.html</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority></url>\n</urlset>')
-open(BASE + 'sitemap.xml', 'w', encoding='utf-8').write(sm)
-print('sitemap updated')
+if slug not in sm:
+    sm = sm.replace('</urlset>', f'<url><loc>https://saunaoyado.com/articles/{slug}.html</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority></url>\n</urlset>')
+    open(BASE + 'sitemap.xml', 'w', encoding='utf-8').write(sm)
+    print('sitemap updated')
+else:
+    print('sitemap: already present, skipped')

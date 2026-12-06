@@ -597,3 +597,23 @@ footer.site .foot-bottom{border-top-color:rgba(43,33,26,.14)}
 .band-v8{position:relative;overflow:hidden}
 .band-v8-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
 .band-v8-inner{position:relative}
+
+
+/* ============================================================
+   絞り込みフィルター (2026-12-06: カップル/予算 その場で絞り込み)
+   色はすべて CSS 変数経由 (テーマ反転に追随)。filter.js と対。
+   ============================================================ */
+button.chip{font:inherit;cursor:pointer}
+.chip.is-active{background:var(--green);color:#fff;border-color:transparent}
+.chip.is-active:hover{background:var(--green-deep);color:#fff}
+.filter-status{font-size:13.5px;font-weight:700;color:var(--green-deep);margin:10px 2px 0}
+.filter-empty{font-size:14px;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:14px 16px;margin:12px 0}
+.fac-list{list-style:none;margin:14px 0 6px;padding:0;border-top:1px solid var(--line)}
+.fac-item{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 4px;border-bottom:1px solid var(--line-soft)}
+.fac-item .fac-name{font-weight:700;font-size:15.5px;color:var(--ink);text-decoration:none}
+.fac-item .fac-name:hover{color:var(--green);text-decoration:underline}
+.fac-item .fac-meta{font-size:13px;color:var(--muted)}
+.fac-item .fac-badge{font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;line-height:1.7}
+.fac-item .fac-badge.couple{background:var(--wood-soft);color:var(--green-deep)}
+.fac-item .fac-badge.price{background:var(--blue-soft);color:var(--ink)}
+.catch-copy{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.6;color:var(--green-deep);margin:14px 0 6px;letter-spacing:.02em}

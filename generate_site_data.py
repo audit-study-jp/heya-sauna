@@ -182,7 +182,22 @@ def gen_pref_pages(data):
                 if not hp.exists(): return ""
                 m = re.search(r'href="(https://px\.a8\.net/[^"]+)"', hp.read_text(encoding="utf-8"))
                 return f'<p><a href="{m.group(1)}" target="_blank" rel="sponsored noopener">agodaで総額を確認</a></p>' if m else ""
-            rows = "".join(f'<div class="card"><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{a8link(f)}</div>\n' for f in lst)
+            PRICE_GROUP = {"under15000": "u30", "15000-30000": "u30", "30000-50000": "mid", "over50000": "o50"}
+            def fac_attrs(f):
+                a = f' data-fac-item data-price-group="{PRICE_GROUP.get(f.get("price_band"), "none")}"'
+                if f.get("couple_fit"): a += ' data-couple="1"'
+                return a
+            rows = "".join(f'<div class="card"{fac_attrs(f)}><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{a8link(f)}</div>\n' for f in lst)
+            n_couple = sum(1 for f in lst if f.get("couple_fit"))
+            if n_couple:
+                filter_open = ('<div data-filter-root>\n'
+                    '<div class="filter-bar"><span class="filter-label">絞り込み</span>'
+                    f'<button type="button" class="chip is-active" data-filter-scene="all" aria-pressed="true">すべて（{len(lst)}軒）</button>'
+                    f'<button type="button" class="chip" data-filter-scene="couple" aria-pressed="false">カップル・夫婦で（{n_couple}軒）</button></div>\n'
+                    '<p class="filter-status" data-filter-status aria-live="polite"></p>\n')
+                filter_close = '</div>\n'
+            else:
+                filter_open = ""; filter_close = ""
             page_url = f"https://saunaoyado.com/area/{area_slug}/{PREF_SLUG[pref]}.html"
             page_title = f"{pref}のサウナ付き客室とプライベートサウナのあるホテル・宿｜サウなお宿"
             page_desc = f"{pref}でサウナ付き客室のあるホテル・旅館と、館内で貸切利用できるプライベートサウナのある宿{len(lst)}軒を、公式情報の確認ベースで紹介します。対象客室・ロウリュ可否・水風呂の形まで確認できます。"
@@ -203,12 +218,12 @@ def gen_pref_pages(data):
 <p>{pref}で泊まれる、客室そのものにサウナが付いた「サウナ付き客室」の宿と、館内で貸切利用できるプライベートサウナのある宿、計{len(lst)}軒を掲載しています（{area_name}エリア）。各施設ページで対象客室・ロウリュ可否・水風呂の形と公式確認日を確認できます。</p>
 <p class="hub-links">全国から探す: <a href="../../articles/sauna-rooms-nationwide.html">サウナ付き客室のある宿 全国まとめ</a>｜<a href="../../articles/private-sauna-hotels.html">プライベートサウナのあるホテル・宿まとめ</a></p>
 <div class="pr-slot">このページにはアフィリエイト広告（PR）を含む場合があります。</div>
-<div class="grid">
+{filter_open}<div class="grid">
 {rows}</div>
-<nav class="area-next"><a href="../{area_slug}.html">← {area_name}の都道府県一覧へ戻る</a></nav>
+{filter_close}<nav class="area-next"><a href="../{area_slug}.html">← {area_name}の都道府県一覧へ戻る</a></nav>
 </main>
 <footer class="site"><div class="foot-inner"><div class="foot-bottom"><span>サウなお宿 編集部</span><span><a href="../../about.html">運営者情報</a>｜<a href="../../privacy.html">プライバシーポリシー</a>｜<a href="../../disclosure.html">広告・PR表記について</a>｜<a href="../../contact.html">お問い合わせ</a></span></div></div></footer>
-<script src="../../motion.js" defer></script></body></html>
+<script src="../../motion.js" defer></script><script src="../../filter.js" defer></script></body></html>
 """
             out = ROOT/"area"/area_slug/f"{PREF_SLUG[pref]}.html"
             out.parent.mkdir(exist_ok=True); out.write_text(html, encoding="utf-8"); made.append(f"area/{area_slug}/{PREF_SLUG[pref]}.html")
