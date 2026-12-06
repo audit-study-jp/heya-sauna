@@ -54,7 +54,7 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 148,
+ "agoda_linked": 155,
  "by_area": {
   "hokkaido": 20,
   "tohoku": 17,
@@ -3065,7 +3065,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都港区虎ノ門2-10-4",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "ヘリテージルーム定員1〜3名・全室スチームサウナ"
@@ -3133,7 +3133,7 @@
    "area_name": "九州",
    "prefecture": "佐賀県",
    "location": "佐賀県武雄市（武雄温泉）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "室内サウナ付き客室 定員2〜4名"
@@ -3150,7 +3150,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "〒905-0406 沖縄県国頭郡今帰仁村古宇利2451",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "プールヴィラスイート定員3名・洞窟サウナ"
@@ -3273,7 +3273,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町山川473-3",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大9名・プールサイドのバレルサウナ"
@@ -3290,7 +3290,7 @@
    "area_name": "九州",
    "prefecture": "熊本県",
    "location": "熊本県上天草市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/rakuten-stay-house-amakusa.html",
@@ -3305,7 +3305,7 @@
    "area_name": "中国",
    "prefecture": "島根県",
    "location": "島根県出雲市大社町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室プライベート低温サウナ付き・定員最大6名"
@@ -3324,7 +3324,7 @@
    "area_name": "九州",
    "prefecture": "熊本県",
    "location": "熊本県阿蘇郡南小国町・黒川温泉エリア",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全棟プライベートサウナ付き 定員6名"
