@@ -2240,7 +2240,7 @@
    "price_min": 40000,
    "price_basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
    "price_note": "全施設1組貸切の1泊料金（土曜・特日は60,000円〜・税抜）。サウナは事前予約制で薪代1回1,000円",
-   "price_unit": "1泊あたり",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
    "price_budget_eligible": true
   },
   {
@@ -3342,8 +3342,10 @@
    "prefecture": "北海道",
    "location": "北海道富良野市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き客室A〜Eタイプ 定員8〜10名・客室付きサウナ（水風呂はAタイプのみ）"
+   ],
    "url": "hotel/rakuten-stay-villa-furano.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4565,8 +4567,10 @@
    "prefecture": "兵庫県",
    "location": "兵庫県南あわじ市松帆西路368-1。神戸淡路鳴門自動車道 西淡三原ICから車で2分。各棟に無料駐車場",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "定員2〜3名・全3棟にバレルサウナと専用水風呂"
+   ],
    "url": "hotel/yudo-awaji.html",
    "price_band": "unknown",
    "price_min": null,

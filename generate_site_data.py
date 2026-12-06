@@ -27,6 +27,8 @@ SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西カ�
 #      確認したものだけを採用し、根拠URL・記載は couple-expand-record-20261206.md に記録)
 # 機械パターンは新規候補の検出専用で、VERIFIED に無いヒットは警告のみ (自動採用しない)。
 COUPLE_VERIFIED = {
+    "rakuten-stay-villa-furano": ["サウナ付き客室A〜Eタイプ 定員8〜10名・客室付きサウナ（水風呂はAタイプのみ）"],
+    "yudo-awaji": ["定員2〜3名・全3棟にバレルサウナと専用水風呂"],
     "kasumi-hanazumi": ["両テントあわせて最大4名・全施設1組貸切でサウナ小屋もその組だけ"],
     "mifuneyama-rakuen": ["本館サウナ付新客室205・206 定員2名・客室付きプライベートサウナと水風呂"],
     "musiro-yokote": ["一棟貸し定員4名・一日一組限定のプライベートサウナ付き"],
