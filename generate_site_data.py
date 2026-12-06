@@ -27,6 +27,7 @@ SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西カ�
 #      確認したものだけを採用し、根拠URL・記載は couple-expand-record-20261206.md に記録)
 # 機械パターンは新規候補の検出専用で、VERIFIED に無いヒットは警告のみ (自動採用しない)。
 COUPLE_VERIFIED = {
+    "dotonbori-crystal3": ["サウナ付きスイートルーム（75㎡）定員1〜8名・客室バルコニーのプライベートサウナでセルフロウリュ（公式客室ページのスイートルーム定員表示。公式予約Triplaの当該客室情報と広さ・寝具構成が一致）"],
     "dotonbori-crystal2-bekkan": ["サウナ付き客室（Annex Sauna）定員最大4名・セルフロウリュ（公式予約Triplaウィジェットの客室情報）"],
     "rakuten-stay-house-amakusa": ["定員6名・客室専用バレルサウナと水風呂（Rakuten STAY公式の客室詳細）"],
     "villa-luar-awaji": ["一棟貸し2〜6名の人数別料金設定・プールとサウナ（公式料金表）"],

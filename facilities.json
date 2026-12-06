@@ -880,8 +880,10 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市中央区・道頓堀",
    "has_agoda_a8": true,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付きスイートルーム（75㎡）定員1〜8名・客室バルコニーのプライベートサウナでセルフロウリュ（公式客室ページのスイートルーム定員表示。公式予約Triplaの当該客室情報と広さ・寝具構成が一致）"
+   ],
    "url": "hotel/dotonbori-crystal3.html",
    "price_band": "unknown",
    "price_min": null,
