@@ -54,7 +54,7 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 171,
+ "agoda_linked": 175,
  "by_area": {
   "hokkaido": 20,
   "tohoku": 17,
@@ -3695,7 +3695,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市生穂2961-2（大阪湾を望む東向きの高台。神戸から車で約60分・大阪から約90分＝公式発表）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付きキャビン定員4名／6名"
@@ -3712,7 +3712,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道虻田郡ニセコ町ニセコ170-4（一休.comの施設提供情報）。チェックイン15:00〜24:00／チェックアウト11:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室プライベートサウナ完備・CABIN MOSS Large 定員最大6名"
@@ -3821,7 +3821,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県長野市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "スイート／ジュニアスイートに部屋付きサウナ・定員最大6名／2名"
@@ -3872,7 +3872,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都台東区浅草1-34-2",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付き客室定員4名／6名"
