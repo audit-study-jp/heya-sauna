@@ -636,3 +636,20 @@ button.chip{font:inherit;cursor:pointer}
 .stats-note{color:#7a6a5c;font-size:.85em;text-align:center;margin:8px 0 0}
 .en-note{max-width:1120px;margin:16px auto 0;padding:0 20px;color:#7a6a5c;font-size:.9em}
 .card-label{display:inline-block;padding:1px 8px;border:1px solid #b3540e;border-radius:4px;color:#b3540e;font-size:.75em;margin-bottom:6px}
+
+/* === Phase2 (2026-12-06, Fable design) === */
+.quick-filter{border:1px solid var(--line,#e0d2ba);background:var(--surface,#fffdf8);padding:16px;margin:16px 0}
+.quick-filter__row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.quick-filter__axis{font-weight:700;min-width:3em}
+.quick-filter__all{display:inline-block;margin-top:8px;font-weight:700}
+.pref-jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pref-jump a{border:1px solid var(--line,#e0d2ba);padding:6px 10px;text-decoration:none}
+.area-fac-list{list-style:none;padding:0;margin:0 0 24px}
+.area-fac{border-bottom:1px solid var(--line2,#eadfc9);padding:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.area-fac-loc{color:var(--muted,#7a6a5c);font-size:.9em}
+.search-bar{position:sticky;top:0;z-index:5;background:var(--bg,#f7f1e5);padding:10px 0}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.fac-photos{margin:20px 0}
+.fac-photos .fac-photo-main{width:100%;height:auto;display:block}
+.fac-photos .fac-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin-top:8px}
+.fac-photos .fac-gallery img{width:100%;height:auto;display:block}

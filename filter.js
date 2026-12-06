@@ -22,7 +22,12 @@
     if (!items.length) return;
     var status = root.querySelector('[data-filter-status]');
     var empty = root.querySelector('[data-filter-empty]');
-    var state = { scene: 'all', price: 'all', area: 'all', showUnknown: false };
+    var state = { scene: 'all', price: 'all', area: 'all', type: 'all', showUnknown: false, showTypeUnknown: false };
+    // Phase2: URL query persistence (who/price/area/type/unknown) — spec in phase2-design-output.md P1-1/P1-2
+    var QMAP = { who: 'scene', price: 'price', area: 'area', type: 'type' };
+    var QALLOWED = { who: ['couple'], price: ['u30','mid','o50'], area: Object.keys(AREA_LABEL), type: ['room','villa','private','other'] };
+    (function(){ var q = new URLSearchParams(location.search); for (var k in QMAP){ var v=q.get(k); if(v && QALLOWED[k].indexOf(v)>=0){ state[QMAP[k]] = (k==='who' ? 'couple' : v); } } if(q.get('unknown')==='1') state.showUnknown=true; })();
+    function writeQuery(){ var q=new URLSearchParams(); for(var k in QMAP){ var v=state[QMAP[k]]; if(v && v!=='all') q.set(k, k==='who'?'couple':v); } if(state.showUnknown) q.set('unknown','1'); try{ history.replaceState(null,'', q.toString()? '?'+q.toString() : location.pathname); }catch(e){} }
 
     // 料金未確認バッジを未確認アイテムへ付ける (予算選択中のみ CSS で表示される)
     items.forEach(function (it) {
@@ -42,6 +47,7 @@
     toggleWrap.innerHTML = '<input type="checkbox" data-filter-unknown> 料金未確認の宿も表示する（<span data-unknown-count>0</span>軒）' +
       '<span class="price-unknown-note">料金未確認の宿は、選んだ予算に合うか分かりません。</span>';
     var toggleBox = toggleWrap.querySelector('[data-filter-unknown]');
+    if (state.showUnknown) toggleBox.checked = true;
     var unknownCount = toggleWrap.querySelector('[data-unknown-count]');
     if (status && status.parentNode) {
       status.parentNode.insertBefore(toggleWrap, status.nextSibling);
@@ -50,7 +56,7 @@
     }
     toggleBox.addEventListener('change', function () {
       state.showUnknown = toggleBox.checked;
-      apply();
+      apply(); writeQuery();
     });
 
     function apply() {
@@ -60,8 +66,11 @@
       var priceOn = state.price !== 'all';
       items.forEach(function (it) {
         var okScene = state.scene === 'all' || it.getAttribute('data-couple') === '1';
+        var stAttr = it.getAttribute('data-sauna-type') || '';
+        var okType = state.type === 'all' || (stAttr.split(' ').indexOf(state.type) >= 0) || (state.showTypeUnknown && stAttr.split(' ').indexOf('unknown') >= 0);
+        var okScene2 = okScene && okType;
         var okArea = state.area === 'all' || it.getAttribute('data-area') === state.area;
-        var okOther = okScene && okArea;
+        var okOther = okScene2 && okArea;
         var g = it.getAttribute('data-price-group');
         var show;
         if (!priceOn) {
@@ -92,6 +101,7 @@
             var labels = [];
             if (state.scene === 'couple') labels.push('カップル・夫婦向け');
             if (state.area !== 'all') labels.push(AREA_LABEL[state.area] || '');
+            if (state.type !== 'all') labels.push('サウナ種別');
             status.textContent = labels.join('・') + 'の宿 ' + shown + '軒を表示中（全' + total + '軒）';
           }
         } else {
@@ -112,21 +122,25 @@
 
     function wire(attr, key) {
       var btns = Array.prototype.slice.call(root.querySelectorAll('[' + attr + ']'));
+      function sync(){ btns.forEach(function(b){ var on = b.getAttribute(attr) === state[key]; b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); }); }
       btns.forEach(function (btn) {
         btn.addEventListener('click', function () {
           state[key] = btn.getAttribute(attr);
-          btns.forEach(function (b) {
-            var on = b === btn;
-            b.classList.toggle('is-active', on);
-            b.setAttribute('aria-pressed', on ? 'true' : 'false');
-          });
-          apply();
+          sync();
+          apply(); writeQuery(); syncTypeNote();
         });
       });
+      sync();
     }
+    var typeNote = root.querySelector('#type-unknown-note');
+    var typeToggle = root.querySelector('#type-unknown-toggle');
+    function syncTypeNote(){ if(typeNote) typeNote.hidden = state.type === 'all'; }
+    if (typeToggle) typeToggle.addEventListener('click', function(){ state.showTypeUnknown = !state.showTypeUnknown; typeToggle.setAttribute('aria-pressed', state.showTypeUnknown ? 'true':'false'); apply(); });
+    syncTypeNote();
     wire('data-filter-scene', 'scene');
     wire('data-filter-price', 'price');
     wire('data-filter-area', 'area');
+    wire('data-filter-type', 'type');
     apply();
   }
 
