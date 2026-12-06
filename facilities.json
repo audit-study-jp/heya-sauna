@@ -141,7 +141,9 @@
    "url": "hotel/aiken-villa-itoshima.html",
    "price_band": "over50000",
    "price_min": 66000,
-   "price_basis": "66,000円〜／棟（素泊まり・公式）"
+   "price_basis": "66,000円〜／棟（素泊まり・公式）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "androoms-naha",
@@ -312,7 +314,9 @@
    "url": "hotel/awana-awaji.html",
    "price_band": "over50000",
    "price_min": 160000,
-   "price_basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）"
+   "price_basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "awaumi-kawaguchiko",
@@ -414,7 +418,9 @@
    "url": "hotel/boxy-awaji.html",
    "price_band": "over50000",
    "price_min": 90000,
-   "price_basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）"
+   "price_basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "canalis-baycourt",
@@ -670,7 +676,9 @@
    "price_band": "30000-50000",
    "price_min": 36000,
    "price_basis": "18,000円〜／名（2〜4名時・公式）",
-   "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載"
+   "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "coral-resort-atsuhama",
@@ -804,7 +812,9 @@
    "url": "hotel/dandan-yokoze.html",
    "price_band": "30000-50000",
    "price_min": 32000,
-   "price_basis": "32,000円〜110,000円（公式Price Range）"
+   "price_basis": "32,000円〜110,000円（公式Price Range）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "dansetsu-sapporo",
@@ -953,7 +963,9 @@
    "url": "hotel/earthboat-minakami-hodaigi.html",
    "price_band": "30000-50000",
    "price_min": 44000,
-   "price_basis": "44,000円〜（2名利用時・運営発表）"
+   "price_basis": "44,000円〜（2名利用時・運営発表）",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
   },
   {
    "slug": "earthboat-nasu",
@@ -1106,7 +1118,9 @@
    "url": "hotel/eni-suite-tennoji.html",
    "price_band": "30000-50000",
    "price_min": 40000,
-   "price_basis": "40,000円／泊〜（公式）"
+   "price_basis": "40,000円／泊〜（公式）",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
   },
   {
    "slug": "enishi-nara-sanjo",
@@ -1123,7 +1137,9 @@
    "url": "hotel/enishi-nara-sanjo.html",
    "price_band": "30000-50000",
    "price_min": 40000,
-   "price_basis": "40,000円から（運営会社の公式発表）"
+   "price_basis": "40,000円から（運営会社の公式発表）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "erusa-rusutsu",
@@ -1140,7 +1156,9 @@
    "url": "hotel/erusa-rusutsu.html",
    "price_band": "over50000",
    "price_min": 94500,
-   "price_basis": "1室 94,500円〜（運営の公式物件一覧表示）"
+   "price_basis": "1室 94,500円〜（運営の公式物件一覧表示）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "essence-karuizawa",
@@ -1208,7 +1226,9 @@
    "url": "hotel/fav-lux-miyazaki.html",
    "price_band": "15000-30000",
    "price_min": 29000,
-   "price_basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）"
+   "price_basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "fav-lux-nagasaki",
@@ -1376,7 +1396,9 @@
    "url": "hotel/glamday-kawanone.html",
    "price_band": "over50000",
    "price_min": 190000,
-   "price_basis": "190,000円〜（運営発表）"
+   "price_basis": "190,000円〜（運営発表）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "glamday-yamanofumoto",
@@ -1393,7 +1415,9 @@
    "url": "hotel/glamday-yamanofumoto.html",
    "price_band": "over50000",
    "price_min": 190000,
-   "price_basis": "190,000円〜（運営発表）"
+   "price_basis": "190,000円〜（運営発表）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "glammare-awaji",
@@ -1410,7 +1434,9 @@
    "url": "hotel/glammare-awaji.html",
    "price_band": "over50000",
    "price_min": 99000,
-   "price_basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）"
+   "price_basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "gokan-kotohira",
@@ -1462,7 +1488,9 @@
    "price_band": "over50000",
    "price_min": 107250,
    "price_basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
-   "price_note": "1名あたり表示のため、5名利用時の合計 107,250円〜を1棟の目安として掲載。シーズンにより変動"
+   "price_note": "1名あたり表示のため、5名利用時の合計 107,250円〜を1棟の目安として掲載。シーズンにより変動",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "grandome-shimonoseki",
@@ -1480,7 +1508,9 @@
    "price_band": "over50000",
    "price_min": 67200,
    "price_basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
-   "price_note": "サウナ付き最安のオーシャンスイート【サウナ付き】。1名あたり表示のため、4名利用時の合計 67,200円〜を1棟の目安として掲載"
+   "price_note": "サウナ付き最安のオーシャンスイート【サウナ付き】。1名あたり表示のため、4名利用時の合計 67,200円〜を1棟の目安として掲載",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "grappa-namerikawa",
@@ -1498,7 +1528,9 @@
    "price_band": "30000-50000",
    "price_min": 49600,
    "price_basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
-   "price_note": "1名あたり表示のため、2名利用時の合計 49,600円〜を1棟の目安として掲載（2026-12-06に換算漏れを是正）。サウナ利用は宿泊料と別料金"
+   "price_note": "1名あたり表示のため、2名利用時の合計 49,600円〜を1棟の目安として掲載（2026-12-06に換算漏れを是正）。サウナ利用は宿泊料と別料金",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "hagiumi",
@@ -1547,7 +1579,9 @@
    "url": "hotel/hakone-fuga.html",
    "price_band": "30000-50000",
    "price_min": 35640,
-   "price_basis": "記念プラン 35,640円〜／1名（運営発表）"
+   "price_basis": "記念プラン 35,640円〜／1名（運営発表）",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "hakuunsou-yugawara",
@@ -1598,7 +1632,9 @@
    "url": "hotel/higenos-gujo.html",
    "price_band": "over50000",
    "price_min": 50000,
-   "price_basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）"
+   "price_basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
   },
   {
    "slug": "hitaru-ishibashitei",
@@ -1630,7 +1666,9 @@
    "url": "hotel/hokkaido-hotel.html",
    "price_band": "over50000",
    "price_min": 57000,
-   "price_basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）"
+   "price_basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
+   "price_unit": "1泊あたり（税込・公式表記）",
+   "price_budget_eligible": true
   },
   {
    "slug": "hotel-anaga-totonou",
@@ -1834,7 +1872,9 @@
    "url": "hotel/hotel-nansui.html",
    "price_band": "over50000",
    "price_min": 75000,
-   "price_basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）"
+   "price_basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "hotel-nuqu",
@@ -1851,7 +1891,9 @@
    "url": "hotel/hotel-nuqu.html",
    "price_band": "15000-30000",
    "price_min": 15990,
-   "price_basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）"
+   "price_basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
+   "price_unit": "1泊あたり（税込・公式表記）",
+   "price_budget_eligible": true
   },
   {
    "slug": "hotel-sails-osaka",
@@ -1918,7 +1960,9 @@
    "price_band": "over50000",
    "price_min": 83600,
    "price_basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
-   "price_note": "2名合計 83,600円を1室の目安として掲載"
+   "price_note": "2名合計 83,600円を1室の目安として掲載",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "il-azzurri",
@@ -2003,7 +2047,9 @@
    "url": "hotel/ishinoya-atami.html",
    "price_band": "15000-30000",
    "price_min": 26400,
-   "price_basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）"
+   "price_basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "iza-omimaiko",
@@ -2122,7 +2168,9 @@
    "url": "hotel/kanoa-yamanakako.html",
    "price_band": "over50000",
    "price_min": 50000,
-   "price_basis": "50,000〜200,000円（公式Price Range）"
+   "price_basis": "50,000〜200,000円（公式Price Range）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "kanohotel-soga",
@@ -2171,7 +2219,9 @@
    "url": "hotel/kasan-kirishima.html",
    "price_band": "over50000",
    "price_min": 74800,
-   "price_basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）"
+   "price_basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "kasumi-hanazumi",
@@ -2237,7 +2287,9 @@
    "url": "hotel/kitanokaze-saryo.html",
    "price_band": "over50000",
    "price_min": 125000,
-   "price_basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）"
+   "price_basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "konjakuso-nara",
@@ -2288,7 +2340,9 @@
    "url": "hotel/koshikano-onsen-glamping.html",
    "price_band": "30000-50000",
    "price_min": 44000,
-   "price_basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）"
+   "price_basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "koyo-kaminoyama",
@@ -2490,7 +2544,9 @@
    "url": "hotel/lien-tono.html",
    "price_band": "15000-30000",
    "price_min": 26000,
-   "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）"
+   "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
   },
   {
    "slug": "maikovilla-kobe",
@@ -2558,7 +2614,9 @@
    "url": "hotel/marinetopia-suite.html",
    "price_band": "over50000",
    "price_min": 158000,
-   "price_basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）"
+   "price_basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "mark-grand-hotel",
@@ -2658,7 +2716,9 @@
    "url": "hotel/minamikan-matsue.html",
    "price_band": "15000-30000",
    "price_min": 28160,
-   "price_basis": "朝食付きプラン 1名 ¥28,160〜（公式予約表示例、2026年12月5日確認）"
+   "price_basis": "朝食付きプラン 1名 ¥28,160〜（公式予約表示例、2026年12月5日確認）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "minato-toranomon",
@@ -2709,7 +2769,9 @@
    "url": "hotel/mitoyotsuru-toji.html",
    "price_band": "15000-30000",
    "price_min": 29700,
-   "price_basis": "基本プラン 29,700円／2名〜（公式）"
+   "price_basis": "基本プラン 29,700円／2名〜（公式）",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
   },
   {
    "slug": "mizutokaze-kumejima",
@@ -2759,7 +2821,9 @@
    "price_band": "over50000",
    "price_min": 90500,
    "price_basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
-   "price_note": "1名あたり表示のため、5名利用時の合計 90,500円〜を1棟の目安として掲載（サウナ付き最安棟 DREAM VILLA・定員5名）"
+   "price_note": "1名あたり表示のため、5名利用時の合計 90,500円〜を1棟の目安として掲載（サウナ付き最安棟 DREAM VILLA・定員5名）",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "musiro-yokote",
@@ -2822,7 +2886,9 @@
    "price_band": "over50000",
    "price_min": 127500,
    "price_basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
-   "price_note": "従来収録の125,220円〜（2025年1月運営発表時点）を現行の公式予約表示へ是正"
+   "price_note": "従来収録の125,220円〜（2025年1月運営発表時点）を現行の公式予約表示へ是正",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "nasu-utopia",
@@ -2907,7 +2973,9 @@
    "url": "hotel/oarai-park-hotel.html",
    "price_band": "15000-30000",
    "price_min": 24750,
-   "price_basis": "記念プラン 24,750円〜／1名（運営発表）"
+   "price_basis": "記念プラン 24,750円〜／1名（運営発表）",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "ocean-bridge-awaji",
@@ -2971,7 +3039,9 @@
    "url": "hotel/ohtaya-toba.html",
    "price_band": "15000-30000",
    "price_min": 24500,
-   "price_basis": "1泊2食 24,500円／人〜（公式）"
+   "price_basis": "1泊2食 24,500円／人〜（公式）",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "okura-tokyo-heritage",
@@ -3073,7 +3143,9 @@
    "url": "hotel/onesuite-the-grand.html",
    "price_band": "over50000",
    "price_min": 149300,
-   "price_basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）"
+   "price_basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "osakaya-en",
@@ -3107,7 +3179,9 @@
    "url": "hotel/otanisanso.html",
    "price_band": "over50000",
    "price_min": 99000,
-   "price_basis": "¥99,000〜156,200（公式客室比較表、2026年12月5日確認）"
+   "price_basis": "¥99,000〜156,200（公式客室比較表、2026年12月5日確認）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "others-iseshima",
@@ -3173,7 +3247,9 @@
    "url": "hotel/platanus-shinyokohama.html",
    "price_band": "under15000",
    "price_min": 11200,
-   "price_basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）"
+   "price_basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "privatepool-villa-motobu",
@@ -3222,7 +3298,9 @@
    "url": "hotel/rakuten-stay-izumo.html",
    "price_band": "30000-50000",
    "price_min": 30000,
-   "price_basis": "30,000円〜／室（運営発表）"
+   "price_basis": "30,000円〜／室（運営発表）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "rakuten-stay-villa-aso-kurokawa",
@@ -3305,7 +3383,9 @@
    "url": "hotel/rakuten-terrace-hakone-kowakudani.html",
    "price_band": "30000-50000",
    "price_min": 46000,
-   "price_basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）"
+   "price_basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "rakuten-villa-hakone-gora",
@@ -3356,7 +3436,9 @@
    "url": "hotel/rakuten-villa-kamogawa.html",
    "price_band": "30000-50000",
    "price_min": 35000,
-   "price_basis": "スタンダード 35,000円〜（運営発表）"
+   "price_basis": "スタンダード 35,000円〜（運営発表）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "rakuten-villa-kinugawa",
@@ -3390,7 +3472,9 @@
    "url": "hotel/rakuten-villa-kusatsu.html",
    "price_band": "over50000",
    "price_min": 50000,
-   "price_basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）"
+   "price_basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "ransui-kamogawa",
@@ -3645,7 +3729,9 @@
    "price_band": "over50000",
    "price_min": 68276,
    "price_basis": "4名利用時 1名 17,069円〜（運営発表）",
-   "price_note": "4名合計 68,276円〜を1棟の目安として掲載"
+   "price_note": "4名合計 68,276円〜を1棟の目安として掲載",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "sauna-cottage-akiu",
@@ -3679,7 +3765,9 @@
    "url": "hotel/sauna-in-myoko.html",
    "price_band": "over50000",
    "price_min": 50000,
-   "price_basis": "1室 50,000円〜（運営発表例）"
+   "price_basis": "1室 50,000円〜（運営発表例）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "sauna-villa-tamayura",
@@ -3696,7 +3784,9 @@
    "url": "hotel/sauna-villa-tamayura.html",
    "price_band": "over50000",
    "price_min": 88000,
-   "price_basis": "平日総額 88,000円（公式サイト）"
+   "price_basis": "平日総額 88,000円（公式サイト）",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
   },
   {
    "slug": "sauna-villa-zen",
@@ -3815,7 +3905,9 @@
    "url": "hotel/sengokuhara-cocon.html",
    "price_band": "over50000",
    "price_min": 72000,
-   "price_basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）"
+   "price_basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "sepia-hiruzen",
@@ -3833,7 +3925,9 @@
    "price_band": "30000-50000",
    "price_min": 39400,
    "price_basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
-   "price_note": "公式料金表の最安プランを1棟の目安として掲載（2026-12-06に特別プランの存在を確認し是正）"
+   "price_note": "公式料金表の最安プランを1棟の目安として掲載（2026-12-06に特別プランの存在を確認し是正）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "setre-himeji",
@@ -3935,7 +4029,9 @@
    "url": "hotel/sss-katsuura.html",
    "price_band": "over50000",
    "price_min": 100000,
-   "price_basis": "4名まで 100,000円〜〔+TAX〕（公式）"
+   "price_basis": "4名まで 100,000円〜〔+TAX〕（公式）",
+   "price_unit": "単位未確認（公式表記に単位の明記なし）",
+   "price_budget_eligible": false
   },
   {
    "slug": "star-seven-itoshima",
@@ -4082,7 +4178,9 @@
    "url": "hotel/the-panali-miyako.html",
    "price_band": "over50000",
    "price_min": 158400,
-   "price_basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）"
+   "price_basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "totonoi-base-hiroshima",
@@ -4182,7 +4280,9 @@
    "url": "hotel/tsumunagi-kitaken.html",
    "price_band": "over50000",
    "price_min": 75000,
-   "price_basis": "75,000円（税込）〜／2名（公式）"
+   "price_basis": "75,000円（税込）〜／2名（公式）",
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_budget_eligible": true
   },
   {
    "slug": "tsuruko-kanazawa",
@@ -4248,7 +4348,9 @@
    "url": "hotel/ureshino88.html",
    "price_band": "over50000",
    "price_min": 81900,
-   "price_basis": "離れ棟 81,900円〜／名（運営発表）"
+   "price_basis": "離れ棟 81,900円〜／名（運営発表）",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "villa-fontaine-shinjuku",
@@ -4297,7 +4399,9 @@
    "url": "hotel/villa-makino.html",
    "price_band": "over50000",
    "price_min": 162000,
-   "price_basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）"
+   "price_basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "villa-matilda",
@@ -4315,7 +4419,9 @@
    "price_band": "15000-30000",
    "price_min": 29800,
    "price_basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
-   "price_note": "サウナ付き棟の最安。本邸は39,800円〜、別邸・薪は34,800円〜"
+   "price_note": "サウナ付き棟の最安。本邸は39,800円〜、別邸・薪は34,800円〜",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "villa-mon-temps-awaji",
@@ -4383,7 +4489,9 @@
    "url": "hotel/wakatsuki-tsuwano.html",
    "price_band": "30000-50000",
    "price_min": 43000,
-   "price_basis": "43,000円〜／室（運営発表）"
+   "price_basis": "43,000円〜／室（運営発表）",
+   "price_unit": "1室あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "waraku-bettei",
@@ -4515,7 +4623,9 @@
    "url": "hotel/yutoriba-atami.html",
    "price_band": "30000-50000",
    "price_min": 40000,
-   "price_basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）"
+   "price_basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "zumi-terrace-miyako",
