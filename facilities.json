@@ -54,7 +54,7 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 43,
+ "agoda_linked": 132,
  "by_area": {
   "hokkaido": 20,
   "tohoku": 17,
@@ -99,7 +99,7 @@
    "area_name": "中部",
    "prefecture": "山梨県",
    "location": "山梨県北杜市高根町村山北割。中央自動車道・長坂ICから車で約15分、JR中央本線・長坂駅からタクシーで約20分（発表）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大8名・プライベートサウナ"
@@ -116,7 +116,7 @@
    "area_name": "関西",
    "prefecture": "滋賀県",
    "location": "滋賀県高島市勝野",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸切・ベッド計8名分・棟内サウナ"
@@ -133,7 +133,7 @@
    "area_name": "九州",
    "prefecture": "福岡県",
    "location": "福岡県糸島市志摩野北",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員2〜6名・完全プライベートサウナ"
@@ -236,7 +236,7 @@
    "area_name": "中部",
    "prefecture": "岐阜県",
    "location": "岐阜県下呂市（下呂温泉）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付き客室定員2〜4名"
@@ -270,7 +270,7 @@
    "area_name": "中部",
    "prefecture": "静岡県",
    "location": "静岡県熱海市梅園町16-8。熱海駅から車で約15分、来宮駅から無料送迎あり（要予約。公式・運営会社発表）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "客室内バレルサウナ付きツイン 定員3名"
@@ -338,7 +338,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県神戸市中央区中山手通3-1-19（トアロード沿い）。JR三ノ宮・阪急神戸三宮・阪神三宮から徒歩約7分、地下鉄三宮から徒歩約5分。駐車場なし（公式サイト）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "SAUNA QUEEN ROOM 定員2名・クイーンベッド"
@@ -406,7 +406,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市釜口",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員8名・バレルサウナ"
@@ -440,7 +440,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県南城市知念安座真1124-1",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸切・セミダブル6台・屋上プライベートサウナ"
@@ -457,7 +457,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県中頭郡読谷村長浜",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸切・セミダブル6台・屋上サウナ"
@@ -508,7 +508,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全棟プライベートサウナ付きヴィラ定員1〜6名"
@@ -525,7 +525,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道小樽市・朝里川温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "低温サウナ付き客室定員2名（最大5名）"
@@ -542,7 +542,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "個室サウナ付スイート定員4名まで／スパリビング定員2名まで"
@@ -559,7 +559,7 @@
    "area_name": "九州",
    "prefecture": "福岡県",
    "location": "福岡県糸島市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し最大14名・プライベートサウナ"
@@ -576,7 +576,7 @@
    "area_name": "関東",
    "prefecture": "群馬県",
    "location": "群馬県吾妻郡嬬恋村鎌原（北軽井沢）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大10名・プライベートサウナ"
@@ -593,7 +593,7 @@
    "area_name": "関東",
    "prefecture": "千葉県",
    "location": "千葉県長生郡一宮町東浪見",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し最大10名・プライベートサウナ"
@@ -627,7 +627,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡今帰仁村字崎山450-13。那覇空港から車でおよそ1時間半、沖縄自動車道・許田ICから約35分。美ら海水族館まで車で約15分、古宇利島へもアクセス良好（公式サイト）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大12名・プライベートサウナ"
@@ -679,7 +679,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県洲本市中川原町厚浜751。神戸から約60分・大阪から約90分（公式サイト）。津名一宮ICから約15分、淡路島中央ICから約11分（一休.com）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "SANGO宿泊定員5名・屋外プライベートサウナ完備"
@@ -696,7 +696,7 @@
    "area_name": "中部",
    "prefecture": "三重県",
    "location": "〒517-0701 三重県志摩市志摩町片田1397-14（伊勢志摩国立公園内）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "HAMAAGE定員4名・客室プライベートサウナ付き"
@@ -713,7 +713,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県南城市知念（あざまサンサンビーチまで徒歩圏）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "D棟定員4名・バレルサウナ付き一棟貸切"
@@ -730,7 +730,7 @@
    "area_name": "関西",
    "prefecture": "和歌山県",
    "location": "和歌山県西牟婁郡白浜町堅田",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "各棟定員12名・全棟サウナ完備の一棟貸し"
@@ -747,7 +747,7 @@
    "area_name": "関西",
    "prefecture": "和歌山県",
    "location": "和歌山県西牟婁郡白浜町堅田",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "a棟定員10名・サウナ付き"
@@ -764,7 +764,7 @@
    "area_name": "関西",
    "prefecture": "和歌山県",
    "location": "和歌山県西牟婁郡白浜町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "A〜C棟定員14名・全棟1棟貸し切りサウナ付き"
@@ -781,7 +781,7 @@
    "area_name": "東北",
    "prefecture": "岩手県",
    "location": "岩手県下閉伊郡岩泉町乙茂大向10-3",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/cymbals-iwaizumi.html",
@@ -862,7 +862,7 @@
    "area_name": "関西",
    "prefecture": "大阪府",
    "location": "大阪府大阪市中央区・道頓堀",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/dotonbori-crystal3.html",
@@ -877,7 +877,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県北安曇郡白馬村。チェックイン15:00／チェックアウト10:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員3名・専用薪サウナ"
@@ -911,7 +911,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県上水内郡信濃町（黒姫）。チェックイン15:00／チェックアウト10:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員3名・プライベート薪サウナ"
@@ -928,7 +928,7 @@
    "area_name": "関東",
    "prefecture": "群馬県",
    "location": "群馬県利根郡みなかみ町藤原。チェックイン15:00／チェックアウト10:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員3名・専用薪サウナ"
@@ -945,7 +945,7 @@
    "area_name": "関東",
    "prefecture": "群馬県",
    "location": "群馬県利根郡みなかみ町（宝台樹スキー場）。チェックイン15:00／チェックアウト10:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員3名・プライベート薪サウナ"
@@ -962,7 +962,7 @@
    "area_name": "関東",
    "prefecture": "栃木県",
    "location": "栃木県那須郡那須町湯本",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員3名・全室プライベートサウナ備え付け"
@@ -996,7 +996,7 @@
    "area_name": "関東",
    "prefecture": "埼玉県",
    "location": "埼玉県比企郡川島町鳥羽井新田258-1（鳥羽井沼自然公園内）。圏央道・川島ICから車で約5分。チェックイン15:00／チェックアウト10:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室専用サウナ付き・定員4名"
@@ -1030,7 +1030,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県長野市戸隠（戸隠高原）。チェックイン14:00／チェックアウト10:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員3名・専用薪サウナ"
@@ -1047,7 +1047,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県上田市。チェックイン15:00／チェックアウト10:00（公式サイト）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員3名・プライベート薪サウナ"
@@ -1064,7 +1064,7 @@
    "area_name": "東北",
    "prefecture": "山形県",
    "location": "山形県米沢市・滑川温泉エリア",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員6名／3名・HARVIAサウナと水風呂"
@@ -1098,7 +1098,7 @@
    "area_name": "関西",
    "prefecture": "大阪府",
    "location": "大阪府大阪市阿倍野区・天王寺エリア",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "貸切一軒家最大16名・プライベートサウナ"
@@ -1115,7 +1115,7 @@
    "area_name": "関西",
    "prefecture": "奈良県",
    "location": "奈良県奈良市三条町593-1（JR奈良駅から徒歩7分）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大14名・客室内プライベートサウナ"
@@ -1132,7 +1132,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道虻田郡留寿都村。ルスツリゾートまで車で約2〜4分、無料送迎あり（運営の公式物件一覧）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大6名・専用サウナ"
@@ -1166,7 +1166,7 @@
    "area_name": "中部",
    "prefecture": "岐阜県",
    "location": "岐阜県高山市花里町6-101／JR高山駅から徒歩約3分（運営会社発表）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナスイート定員8名・客室内サウナ"
@@ -1183,7 +1183,7 @@
    "area_name": "九州",
    "prefecture": "鹿児島県",
    "location": "鹿児島県鹿児島市山之口町7-30（運営発表）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "客室内プライベートサウナ付き・定員2名／4名"
@@ -1200,7 +1200,7 @@
    "area_name": "九州",
    "prefecture": "宮崎県",
    "location": "宮崎県宮崎市（大淀川沿い・全室リバービュー）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "40㎡キング・定員2名のサウナ付き客室"
@@ -1217,7 +1217,7 @@
    "area_name": "九州",
    "prefecture": "長崎県",
    "location": "長崎県長崎市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナスイート定員6名"
@@ -1234,7 +1234,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "〒060-0062 北海道札幌市中央区南6条西7丁目2-2／市営地下鉄「すすきの」駅4番出口から徒歩約10分（公式サイト）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "専用サウナ付きスイート定員6名"
@@ -1251,7 +1251,7 @@
    "area_name": "中部",
    "prefecture": "静岡県",
    "location": "静岡県沼津市戸田",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室サウナ付き・2名様から利用可（運営発表）"
@@ -1268,7 +1268,7 @@
    "area_name": "中部",
    "prefecture": "山梨県",
    "location": "山梨県南都留郡富士河口湖町大石880。チェックイン15:00／チェックアウト11:00（運営発表）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し最大7名・貸切バレルサウナ"
@@ -1285,7 +1285,7 @@
    "area_name": "中国",
    "prefecture": "島根県",
    "location": "島根県松江市末次本町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室遠赤外線サウナ付き・客室定員1〜2名／1〜6名"
@@ -1302,7 +1302,7 @@
    "area_name": "関西",
    "prefecture": "大阪府",
    "location": "大阪府池田市・伏尾温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸切・定員2〜15名／専用バレルサウナ"
@@ -1319,7 +1319,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都目黒区下目黒1-8-1。目黒駅・目黒川の桜並木から徒歩数分（ヒルトン公式サイト）。チェックイン15:00／チェックアウト12:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室客室内プライベートサウナ・定員3〜4名"
@@ -1336,7 +1336,7 @@
    "area_name": "九州",
    "prefecture": "大分県",
    "location": "大分県由布市・由布院温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員2名ヴィラ「二藍」「琥珀」・室内サウナ"
@@ -1368,7 +1368,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県北佐久郡軽井沢町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "川ノ音（SARASARA／SOUSOU）2〜6名・バスルームにサウナ完備"
@@ -1385,7 +1385,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県北佐久郡軽井沢町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "山ノ麓 CEDAR 定員2〜7名・プライベートサウナ＋外気浴スペース"
@@ -1419,7 +1419,7 @@
    "area_name": "四国",
    "prefecture": "香川県",
    "location": "香川県仲多度郡琴平町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "WOOD棟 定員最大4名・客室専用ヒノキ製プライベートサウナ"
@@ -1453,7 +1453,7 @@
    "area_name": "中部",
    "prefecture": "山梨県",
    "location": "山梨県南都留郡忍野村",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "ヴィラフォレスタ 最大6名・ヴィラ専用薪サウナ（セルフロウリュ可）"
@@ -1507,7 +1507,7 @@
    "area_name": "中国",
    "prefecture": "山口県",
    "location": "山口県萩市今魚店町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大6名・離れに専用サウナ"
@@ -1539,7 +1539,7 @@
    "area_name": "関東",
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町仙石原1246-773",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "テラスにととのいチェア2脚"
@@ -1556,7 +1556,7 @@
    "area_name": "関東",
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡湯河原町宮上716-1",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/hakuunsou-yugawara.html",
@@ -1571,7 +1571,7 @@
    "area_name": "東北",
    "prefecture": "福島県",
    "location": "福島県須賀川市梅田岩瀬85。チェックイン15:00／チェックアウト10:00、予約は電話受付（公式サイト）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "完全貸切サウナグランピング・バレルサウナ付き"
@@ -1605,7 +1605,7 @@
    "area_name": "中国",
    "prefecture": "広島県",
    "location": "広島県山県郡北広島町大朝",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/hitaru-ishibashitei.html",
@@ -1637,7 +1637,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県淡路島・鳴門海峡を望む立地（公式）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "TOTONOUスイート ～澄～ 定員1〜3名・客室内プライベートサウナ"
@@ -1688,7 +1688,7 @@
    "area_name": "関東",
    "prefecture": "茨城県",
    "location": "茨城県結城市結城12099-1",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し専用バレルサウナ定員2〜4名"
@@ -1739,7 +1739,7 @@
    "area_name": "関西",
    "prefecture": "奈良県",
    "location": "〒630-8122 奈良県奈良市三条本町7-21／JR奈良駅徒歩5分",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "ロウリュサウナ付きスイート定員8名"
@@ -1773,7 +1773,7 @@
    "area_name": "九州",
    "prefecture": "福岡県",
    "location": "福岡県福岡市中央区",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付き客室「SAUNA」定員2名・水風呂付き"
@@ -1790,7 +1790,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都港区東麻布2-26-9",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室プライベートサウナ付き・スタンダードクイーン定員1〜2名"
@@ -1807,7 +1807,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都港区西麻布1-13-17",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室プライベートサウナ付き・定員1〜2名"
@@ -1824,7 +1824,7 @@
    "area_name": "四国",
    "prefecture": "高知県",
    "location": "高知県高知市上町1丁目7-12（公式サイト記載）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "Premium Sauna Suite 86㎡・定員2名（全33室中1室）"
@@ -1841,7 +1841,7 @@
    "area_name": "中部",
    "prefecture": "愛知県",
    "location": "愛知県弥富市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "バレルサウナ付きサウナスイート Room101 定員2名"
@@ -1858,7 +1858,7 @@
    "area_name": "関西",
    "prefecture": "大阪府",
    "location": "大阪府大阪市港区築港3丁目6番5号（大阪メトロ中央線 大阪港駅3番出口から徒歩1分）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/hotel-sails-osaka.html",
@@ -1873,7 +1873,7 @@
    "area_name": "中部",
    "prefecture": "新潟県",
    "location": "新潟県妙高市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全9棟プライベートサウナ・基本定員1〜5名"
@@ -1907,7 +1907,7 @@
    "area_name": "中部",
    "prefecture": "福井県",
    "location": "福井県あわら市（あわら温泉）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ・水風呂付き客室「瑠璃」11階2室・1室2名利用（公式客室ページ／運営発表）"
@@ -1925,7 +1925,7 @@
    "area_name": "中部",
    "prefecture": "静岡県",
    "location": "静岡県賀茂郡西伊豆町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "アズーリスイート最大6名・客室プライベートサウナ＋水風呂"
@@ -1942,7 +1942,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町具志堅1993",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員3〜6名・専用サウナ"
@@ -1959,7 +1959,7 @@
    "area_name": "中国",
    "prefecture": "鳥取県",
    "location": "鳥取県岩美郡岩美町・浦富海岸前",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し最大5名・海見えプライベートサウナ"
@@ -2010,7 +2010,7 @@
    "area_name": "関西",
    "prefecture": "滋賀県",
    "location": "滋賀県大津市南小松・近江舞子",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "貸切ヴィラ2棟とも専用サウナ付き（凪 最大10名／波 最大9名）"
@@ -2078,7 +2078,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市郡家4405（運営会社の開業資料）。チェックイン・アウトはKAMOME SLOW HOTEL（淡路市郡家字大谷北1111）のフロントで行う。駐車場は施設内約4台（公式サイト）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員6名・サウナ付き"
@@ -2095,7 +2095,7 @@
    "area_name": "関西",
    "prefecture": "和歌山県",
    "location": "和歌山県和歌山市矢田・四季の郷公園内",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "プライベートサウナ付き一棟貸しヴィラ定員1〜6名"
@@ -2163,7 +2163,7 @@
    "area_name": "九州",
    "prefecture": "鹿児島県",
    "location": "鹿児島県霧島市霧島大窪471-1（JR霧島神宮駅から徒歩1分）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/kasan-kirishima.html",
@@ -2178,7 +2178,7 @@
    "area_name": "四国",
    "prefecture": "愛媛県",
    "location": "愛媛県東温市河之内",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/kasumi-hanazumi.html",
@@ -2227,7 +2227,7 @@
    "area_name": "関東",
    "prefecture": "神奈川県",
    "location": "神奈川県足柄下郡箱根町仙石原934-29",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "客室「しおん」2名1室・ロウリュ可能な客室サウナと専用水風呂"
@@ -2244,7 +2244,7 @@
    "area_name": "関西",
    "prefecture": "奈良県",
    "location": "奈良県奈良市福智院町・ならまち",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸切最大16名・完全プライベートサウナ"
@@ -2261,7 +2261,7 @@
    "area_name": "関西",
    "prefecture": "大阪府",
    "location": "大阪府大阪市西成区・通天閣エリア",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大12名・貸切サウナ"
@@ -2278,7 +2278,7 @@
    "area_name": "九州",
    "prefecture": "鹿児島県",
    "location": "鹿児島県霧島市隼人町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付きグランピング2タイプ・定員2名〜（温泉旅館グランピング）"
@@ -2329,7 +2329,7 @@
    "area_name": "関西",
    "prefecture": "京都府",
    "location": "京都府与謝郡伊根町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/kurashi-ine-ohara.html",
@@ -2344,7 +2344,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "檜内風呂＆サウナ付特別客室122㎡・定員最大6名"
@@ -2378,7 +2378,7 @@
    "area_name": "関西",
    "prefecture": "滋賀県",
    "location": "滋賀県彦根市松原",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大14名・プライベートサウナ"
@@ -2395,7 +2395,7 @@
    "area_name": "東北",
    "prefecture": "福島県",
    "location": "福島県郡山市湖南町・猪苗代湖畔",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸切最大12名・プライベートサウナ"
@@ -2412,7 +2412,7 @@
    "area_name": "中国",
    "prefecture": "広島県",
    "location": "広島県尾道市瀬戸田町・生口島",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付き2棟（サウナスイートヴィラ／サウナパノラマドーム）定員5名"
@@ -2463,7 +2463,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県中頭郡北谷町字美浜34番地2（公式サイト記載）／アメリカンビレッジ内",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "バレルサウナ付きスイート定員最大8名"
@@ -2480,7 +2480,7 @@
    "area_name": "東北",
    "prefecture": "岩手県",
    "location": "岩手県遠野市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "1泊2名まで・1日1組の古民家"
@@ -2514,7 +2514,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都千代田区神田神保町2-5-13",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "定員最大5名・2人用個室サウナ"
@@ -2531,7 +2531,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市殿内410-8。海岸が目の前で、ビーチへのアクセスが良い立地（施設ページ）。チェックイン15:00〜18:00／チェックアウト10:30。スタッフ常駐なし（到着時に鍵渡しと説明）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し最大6名・バレルサウナ"
@@ -2582,7 +2582,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町（詳細住所は予約確定後に案内される形）。美ら海水族館まで車で約5分、ジャングリア沖縄まで約23分（プレスリリース）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸しサウナ付きヴィラ定員6名"
