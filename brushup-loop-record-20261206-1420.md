@@ -41,5 +41,6 @@ AIっぽさ点検: 実施。体験想像の点検: 実施（本文変更なし�
 - AIっぽさ点検: 実施（各節は施設固有の事実＝24㎡・温度調整可／客室タイプ名「SAUNA」26.56㎡／個室岩盤サウナ／天然地下水／チラー付き1名用水風呂／100℃超＋アイスバス＋66,000円〜等で書き分け）。体験想像の点検: 実施（天神で食事して戻ってからもうひと汗、糸島でテラスの動線が外で完結する場面など、確認済み事実の範囲で描写）。
 
 ## push・公開確認
-- push: （push後に記入）
+- push: コミット `6c7e2167`（71ファイル: generate_site_data.py／price-data.json／facilities.json／index.html／en/index.html／sitemap.xml／build-article-fukuoka.py／articles 5本（福岡新規・カップル・予算3本）／area 56ページ／本記録・台帳・脳ノートstaging）。head d7c5d29e の上に競合なし・forceなし。
+- 公開確認: 全URL HTTP 200（福岡記事は初回404→再確認200・タイトル表示確認）。トップのチップ「カップル・夫婦で（147軒）」、カップル特集147軒表示、予算ハブ50,000円〜帯に霞燦・SEPIA掲載を実取得で確認。
 - a8mat 文字列（4BGK7W+GFT3SY+4X1W+BW8O2）は変更なし。有料申込なし。Search Console 操作なし。
