@@ -36,5 +36,6 @@ AIっぽさ点検: 実施（根拠ラベルは施設ごとの公式記載その�
 - 使ったスキル: frontend-design／ui-ux-pro-max（表示数字と実データの一致を監査観点に）。変えた箇所: ハブ2本の件数表記のみ。
 
 ## push・公開確認
-- push: 後続の記録にコミットSHAを追記する。
+- push: コミット `c99c42ba`（71ファイル: generate_site_data.py／facilities.json／index.html／en/index.html／articles 4本／build-article-nagano.py／build-article-couples.py／build-filter.py／sitemap.xml／area 56ページ／台帳・本記録・脳ノートstaging）。head 2042617e の上に積み直しなしで成功（競合なし・forceなし）。
+- 公開確認: 長野記事は初回404（ライブブラウザでも13:25時点で404）→ 直後の再取得で表示確認済み（タイトル・11軒表記・全節を確認、Pages反映ラグの既知パターンで解消）。カップル特集ハブは取得サービスのキャッシュが push 前スナップショット（125軒表記）を返し続けたため、公開側の131軒表示の実取得確認は次回機会への申し送り（ローカル生成物とリポジトリ反映はコミットで確定済み）。トップ・全国まとめ等の data-gen 実数化は生成器で機械確認済み。
 - a8mat 文字列（4BGK7W+GFT3SY+4X1W+BW8O2）は変更なし。有料申込なし。Search Console 操作なし。
