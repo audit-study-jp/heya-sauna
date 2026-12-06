@@ -117,8 +117,10 @@
    "prefecture": "滋賀県",
    "location": "滋賀県高島市勝野",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸切・ベッド計8名分・棟内サウナ"
+   ],
    "url": "hotel/acoa-takashima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -284,8 +286,10 @@
    "prefecture": "兵庫県",
    "location": "兵庫県洲本市由良",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸しヴィラ・プライベートサウナ（2棟合計最大10名）"
+   ],
    "url": "hotel/awaji-mare.html",
    "price_band": "unknown",
    "price_min": null,
@@ -431,8 +435,10 @@
    "prefecture": "沖縄県",
    "location": "沖縄県南城市知念安座真1124-1",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸切・セミダブル6台・屋上プライベートサウナ"
+   ],
    "url": "hotel/celevi-nanjo.html",
    "price_band": "unknown",
    "price_min": null,
@@ -446,8 +452,10 @@
    "prefecture": "沖縄県",
    "location": "沖縄県中頭郡読谷村長浜",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸切・セミダブル6台・屋上サウナ"
+   ],
    "url": "hotel/celevi-yomitan.html",
    "price_band": "unknown",
    "price_min": null,
@@ -542,8 +550,10 @@
    "prefecture": "福岡県",
    "location": "福岡県糸島市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し最大14名・プライベートサウナ"
+   ],
    "url": "hotel/coco-villa-itoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -574,8 +584,10 @@
    "prefecture": "千葉県",
    "location": "千葉県長生郡一宮町東浪見",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し最大10名・プライベートサウナ"
+   ],
    "url": "hotel/coco-villa-kujukuri.html",
    "price_band": "unknown",
    "price_min": null,
