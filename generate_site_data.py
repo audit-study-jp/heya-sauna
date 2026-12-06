@@ -21,9 +21,18 @@ def main():
     # slug -> area
     slug_area = {}
     for slug in AREAS:
-        text = (ROOT/"area"/f"{slug}.html").read_text(encoding="utf-8")
-        for s in set(re.findall(r'href="\.\./hotel/([\w-]+)\.html"', text)):
-            slug_area[s] = slug
+        texts = [(ROOT/"area"/f"{slug}.html").read_text(encoding="utf-8")]
+        sub = ROOT/"area"/slug
+        if sub.exists(): texts += [q.read_text(encoding="utf-8") for q in sub.glob("*.html")]
+        for text in texts:
+            for s in set(re.findall(r'href="(?:\.\./)+hotel/([\w-]+)\.html"', text)):
+                slug_area[s] = slug
+    # v8: 施設ページ自身のパンくずのエリアリンクも正本に使う (都道府県不明施設の救済)
+    for path in sorted((ROOT/"hotel").glob("*.html")):
+        t0 = path.read_text(encoding="utf-8")
+        cm = re.search(r'class="crumb".*?href="\.\./area/([a-z]+)\.html"', t0, re.S)
+        m0 = cm
+        if m0 and m0.group(1) in AREAS: slug_area.setdefault(path.stem, m0.group(1))
     facilities = []
     for path in sorted((ROOT/"hotel").glob("*.html")):
         slug = path.stem
@@ -72,8 +81,76 @@ def main():
         for slug, cnt in by_area.items():
             t = re.sub(rf'(<[^>]*data-gen-area="{slug}"[^>]*>)[^<]*', rf'\g<1>{cnt}', t)
         p.write_text(t, encoding="utf-8")
+    gen_pref_pages(data)
     print(json.dumps({k: data[k] for k in ["individual_pages","supplementary","total","areas","prefectures","agoda_linked","by_area"]}, ensure_ascii=False))
     return 0
+
+
+PREF_SLUG = {"北海道":"hokkaido","青森県":"aomori","岩手県":"iwate","宮城県":"miyagi","秋田県":"akita","山形県":"yamagata","福島県":"fukushima","茨城県":"ibaraki","栃木県":"tochigi","群馬県":"gunma","埼玉県":"saitama","千葉県":"chiba","東京都":"tokyo","神奈川県":"kanagawa","新潟県":"niigata","富山県":"toyama","石川県":"ishikawa","福井県":"fukui","山梨県":"yamanashi","長野県":"nagano","岐阜県":"gifu","静岡県":"shizuoka","愛知県":"aichi","三重県":"mie","滋賀県":"shiga","京都府":"kyoto","大阪府":"osaka","兵庫県":"hyogo","奈良県":"nara","和歌山県":"wakayama","鳥取県":"tottori","島根県":"shimane","岡山県":"okayama","広島県":"hiroshima","山口県":"yamaguchi","徳島県":"tokushima","香川県":"kagawa","愛媛県":"ehime","高知県":"kochi","福岡県":"fukuoka","佐賀県":"saga","長崎県":"nagasaki","熊本県":"kumamoto","大分県":"oita","宮崎県":"miyazaki","鹿児島県":"kagoshima","沖縄県":"okinawa"}
+
+def esc(x): return x.replace("&","&amp;").replace("<","&lt;")
+
+def gen_pref_pages(data):
+    """v8: 都道府県ページ生成 + エリアページを都道府県一覧へ階層化 + sitemap更新"""
+    facs = data["facilities"]
+    made = []
+    for area_slug, area_name in AREAS.items():
+        prefs = sorted({f["prefecture"] for f in facs if f["area"]==area_slug and f["prefecture"]})
+        # 都道府県ページ
+        for pref in prefs:
+            lst = [f for f in facs if f["area"]==area_slug and f["prefecture"]==pref]
+            def a8link(f):
+                hp = ROOT/"hotel"/f'{f["slug"]}.html'
+                if not hp.exists(): return ""
+                m = re.search(r'href="(https://px\.a8\.net/[^"]+)"', hp.read_text(encoding="utf-8"))
+                return f'<p><a href="{m.group(1)}" target="_blank" rel="sponsored noopener">agodaで総額を確認</a></p>' if m else ""
+            rows = "".join(f'<div class="card"><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{a8link(f)}</div>\n' for f in lst)
+            html = f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{pref}の客室サウナ付きホテル｜サウなお宿</title><meta name="description" content="{pref}で客室・プライベートサウナ付きの宿{len(lst)}軒を、公式情報の確認ベースで紹介します。">
+<link rel="stylesheet" href="../../style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><link rel="canonical" href="https://saunaoyado.com/area/{area_slug}/{PREF_SLUG[pref]}.html"></head><body>
+<header class="site"><div class="bar"><a class="logo" href="../../index.html"><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a><nav><a href="../{area_slug}.html">{area_name}</a><a href="../../about.html">運営者情報</a><span class="lang-switch"><a href="../../index.html">日本語</a><a href="../../en/index.html" hreflang="en">English</a></span></nav></div></header>
+<main>
+<nav class="crumb" aria-label="パンくず"><a href="../../index.html">トップ</a><span class="sep">›</span><a href="../{area_slug}.html">{area_name}の宿一覧</a><span class="sep">›</span><span class="current">{pref}の宿一覧</span></nav>
+<h1>{pref}の客室サウナ付きホテル</h1>
+<p>{area_name}エリア・{pref}の掲載は{len(lst)}軒です。各施設ページで対象客室・ロウリュ可否・水風呂の形と公式確認日を確認できます。</p>
+<div class="pr-slot">このページにはアフィリエイト広告（PR）を含む場合があります。</div>
+<div class="grid">
+{rows}</div>
+<nav class="area-next"><a href="../{area_slug}.html">← {area_name}の都道府県一覧へ戻る</a></nav>
+</main>
+<footer class="site"><div class="foot-inner"><div class="foot-bottom"><span>サウなお宿 編集部</span><span><a href="../../about.html">運営者情報</a>｜<a href="../../privacy.html">プライバシーポリシー</a>｜<a href="../../disclosure.html">広告・PR表記について</a>｜<a href="../../contact.html">お問い合わせ</a></span></div></div></footer>
+<script src="../../motion.js" defer></script></body></html>
+"""
+            out = ROOT/"area"/area_slug/f"{PREF_SLUG[pref]}.html"
+            out.parent.mkdir(exist_ok=True); out.write_text(html, encoding="utf-8"); made.append(f"area/{area_slug}/{PREF_SLUG[pref]}.html")
+        # エリアページ: 施設表/既存pref-list を都道府県一覧へ差し替え
+        ap = ROOT/"area"/f"{area_slug}.html"
+        if ap.exists() and prefs:
+            t = ap.read_text(encoding="utf-8")
+            items = ""
+            for pref in prefs:
+                lst = [f for f in facs if f["area"]==area_slug and f["prefecture"]==pref]
+                names = "、".join(esc(f["name"].split("（")[0]) for f in lst[:3])
+                items += f'<div class="card"><span class="badge">{len(lst)}軒</span><h3><a href="{area_slug}/{PREF_SLUG[pref]}.html">{pref}</a></h3><p>{names}{" ほか" if len(lst)>3 else ""}</p></div>\n'
+            block = f'<h2>都道府県から探す</h2><div class="grid pref-list">\n{items}</div>'
+            if '<div class="grid pref-list">' in t:
+                t = re.sub(r'<h2>都道府県から探す</h2><div class="grid pref-list">.*?</div>\s*(?=<p class="filter-note">|<aside|<nav class="area-next")', block+"\n", t, flags=re.S)
+            elif '<div class="table-wrap">' in t:
+                t = re.sub(r'<div class="table-wrap">.*?</table></div>', block, t, flags=re.S, count=1)
+            t = t.replace("../index.html#compare", f"{area_slug}.html")
+            ap.write_text(t, encoding="utf-8")
+    # sitemap に都道府県ページを追加
+    sm = ROOT/"sitemap.xml"
+    if sm.exists():
+        t = sm.read_text(encoding="utf-8")
+        for rel in made:
+            loc = f"https://saunaoyado.com/{rel}"
+            if loc not in t:
+                t = t.replace("</urlset>", f'<url><loc>{loc}</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>' + chr(10) + '</urlset>')
+        sm.write_text(t, encoding="utf-8")
+    print("pref pages generated:", len(made))
+    return made
 
 if __name__ == "__main__":
     sys.exit(main())

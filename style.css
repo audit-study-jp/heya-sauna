@@ -532,3 +532,35 @@ footer.site{background:#0f0b09;color:var(--muted)} footer.site .foot-logo{color:
 .feature-main p,.feature-small p{color:var(--muted);font-size:14.5px;line-height:1.9}
 .feature-side{display:grid;gap:1px;background:var(--line)}
 @media(max-width:860px){.stats-v7{grid-template-columns:1fr 1fr}.feature-grid{grid-template-columns:1fr}.hero h1{font-size:32px}}
+
+/* ============================================================
+   v8 デザイン第4次改善 2026-12-06 (Juice構成への作り替え)
+   骨格: 全幅ヒーロー / 非対称の導入 / 3連リズム写真 / 特集バンド / 数字 / 地域の編集的並び
+   階層: トップ → エリア → 都道府県 → 施設 (都道府県ページは generate_site_data.py が生成)
+   ============================================================ */
+.hero-v8{position:relative;margin:-28px -20px 0;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden;background:#0f0b09}
+.hero-v8-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero-v8-inner{position:relative;padding:64px 40px 56px;max-width:1120px}
+.hero-v8 h1{font-family:"Noto Serif JP",serif;font-size:clamp(44px,7.2vw,88px);line-height:1.25;font-weight:900;color:#f5efe6;margin:14px 0 18px}
+.hero-v8 h1 .accent{color:var(--wood)}
+.hero-v8 .kicker{color:#e8b06a;letter-spacing:.14em;font-size:13px}
+.hero-v8-sub{font-family:"Noto Serif JP",serif;font-size:clamp(18px,2.4vw,24px);color:#f5efe6;margin:0 0 28px}
+.intro-v8{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:center;margin:72px 0}
+.intro-v8-media img{width:100%;height:100%;object-fit:cover;display:block}
+.intro-v8-text h2{font-size:clamp(26px,3.4vw,38px);line-height:1.5}
+.intro-v8-note{font-family:"Noto Serif JP",serif;color:var(--muted);margin-top:20px}
+.rhythm-v8{margin:72px 0}
+.rhythm-v8-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rhythm-v8 figure{margin:0}
+.rhythm-v8 figure img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.rhythm-v8 figcaption{padding:14px 4px;color:var(--muted);line-height:1.8}
+.rhythm-v8 figcaption strong{display:block;font-family:"Noto Serif JP",serif;font-size:20px;color:var(--ink)}
+.band-v8{background:var(--surface);border:1px solid var(--line);margin:72px 0;padding:56px 40px}
+.band-v8 h2{font-size:clamp(28px,4vw,44px);border:none;padding:0}
+.regions-v8{margin:24px 0 64px}
+.region-row{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.region-row h3{font-family:"Noto Serif JP",serif;font-size:30px;margin:6px 0}
+.region-row p{color:var(--muted)}
+.region-prefs{font-size:14px;line-height:2}
+.pr-note{font-size:12.5px;color:var(--muted);margin:40px 0 0}
+@media (max-width:860px){.intro-v8{grid-template-columns:1fr}.rhythm-v8-grid{grid-template-columns:1fr}.region-row{grid-template-columns:1fr}.hero-v8-inner{padding:48px 20px 40px}}
