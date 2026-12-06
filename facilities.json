@@ -863,8 +863,10 @@
    "prefecture": "大阪府",
    "location": "大阪府大阪市中央区・道頓堀",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き客室（Annex Sauna）定員最大4名・セルフロウリュ（公式予約Triplaウィジェットの客室情報）"
+   ],
    "url": "hotel/dotonbori-crystal2-bekkan.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3300,8 +3302,10 @@
    "prefecture": "熊本県",
    "location": "熊本県上天草市",
    "has_agoda_a8": true,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "定員6名・客室専用バレルサウナと水風呂（Rakuten STAY公式の客室詳細）"
+   ],
    "url": "hotel/rakuten-stay-house-amakusa.html",
    "price_band": "unknown",
    "price_min": null,
