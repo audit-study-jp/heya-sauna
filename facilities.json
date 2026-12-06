@@ -54,7 +54,7 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 175,
+ "agoda_linked": 204,
  "by_area": {
   "hokkaido": 20,
   "tohoku": 17,
@@ -3976,7 +3976,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県姫路市広嶺山224-26",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "プライベートサウナ付き客室TOTONOI定員7名"
@@ -3993,7 +3993,7 @@
    "area_name": "九州",
    "prefecture": "大分県",
    "location": "大分県別府市扇山",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全室プライベートサウナ付き離れ・定員最大4名"
@@ -4010,7 +4010,7 @@
    "area_name": "中部",
    "prefecture": "静岡県",
    "location": "静岡県伊東市（伊豆高原）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付きスイート2室・最大定員5名"
@@ -4097,7 +4097,7 @@
    "area_name": "中部",
    "prefecture": "長野県",
    "location": "長野県大町市（青木湖畔）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員4名・棟専用プライベートサウナ"
@@ -4114,7 +4114,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/suigan-honkan.html",
@@ -4129,7 +4129,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道札幌市南区・定山渓温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ＆展望風呂付洋室75㎡・定員4名"
@@ -4146,7 +4146,7 @@
    "area_name": "四国",
    "prefecture": "香川県",
    "location": "香川県高松市庵治町。砂浜まで徒歩30秒〜1分、最寄りは八栗駅で車での来訪をホストが推奨。スーパー・マルナカ八栗店まで車で約6分、ファミリーマート高松庵治店まで徒歩約10分。チェックイン16:00／チェックアウト11:00、無人運営のため荷物の事前受取・預かりは不可",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/sunset-spa-aji.html",
@@ -4210,7 +4210,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市城辺保良1139-2",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大10名・完全貸切バレルサウナ"
@@ -4229,7 +4229,7 @@
    "area_name": "中国",
    "prefecture": "広島県",
    "location": "広島県広島市南区京橋町・広島駅徒歩圏",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/totonoi-base-hiroshima.html",
@@ -4244,7 +4244,7 @@
    "area_name": "四国",
    "prefecture": "香川県",
    "location": "香川県小豆郡土庄町甲2473（公式サイト記載）／土庄港から車で約8分",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "tou 定員3名・醤油樽を改装したサウナと4つの温冷浴槽のあるテラス"
@@ -4261,7 +4261,7 @@
    "area_name": "中部",
    "prefecture": "新潟県",
    "location": "新潟県新潟市中央区本町通6番町1117-1",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "Room E・F 定員10名・プライベートサウナと外気浴までつながるスイート"
@@ -4278,7 +4278,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道虻田郡洞爺湖町・洞爺湖温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "特別室（温泉展望風呂付）定員4名・専用展望サウナ「saunoa room」コネクティング"
@@ -4295,7 +4295,7 @@
    "area_name": "中部",
    "prefecture": "山梨県",
    "location": "山梨県南都留郡富士河口湖町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全棟プライベートサウナ・定員最大6名"
@@ -4312,7 +4312,7 @@
    "area_name": "四国",
    "prefecture": "香川県",
    "location": "香川県三豊市詫間町",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "KITAKEN棟 定員14名・土壁の洞窟フィンランドサウナとプール"
@@ -4331,7 +4331,7 @@
    "area_name": "中部",
    "prefecture": "石川県",
    "location": "石川県金沢市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "サウナ付き客室定員4名（幸聚・慈白）"
@@ -4348,7 +4348,7 @@
    "area_name": "関西",
    "prefecture": "奈良県",
    "location": "奈良県山辺郡山添村片平452（運営: 株式会社梅守本店）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
    "url": "hotel/ume-yamazoe.html",
@@ -4363,7 +4363,7 @@
    "area_name": "九州",
    "prefecture": "長崎県",
    "location": "長崎県雲仙市・雲仙温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "離れA／B（各約90㎡）定員4名・露天温泉とサウナ付き"
@@ -4380,7 +4380,7 @@
    "area_name": "九州",
    "prefecture": "佐賀県",
    "location": "佐賀県嬉野市",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "ラグジュアリースイート 定員4名・茶アロマのセルフロウリュプライベートサウナと水風呂"
@@ -4399,7 +4399,7 @@
    "area_name": "関東",
    "prefecture": "東京都",
    "location": "東京都新宿区（歌舞伎町）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "客室プライベートサウナ付き 定員3名"
@@ -4416,7 +4416,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県南あわじ市福良丙772-24。福良湾を見下ろす高台。うずしおクルーズの発着する福良港のエリア",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し2〜6名の人数別料金設定・プールとサウナ（公式料金表）"
@@ -4433,7 +4433,7 @@
    "area_name": "関西",
    "prefecture": "滋賀県",
    "location": "滋賀県高島市マキノ町・琵琶湖湖西エリア",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大8名・プライベートサウナ"
@@ -4452,7 +4452,7 @@
    "area_name": "中国",
    "prefecture": "広島県",
    "location": "広島県廿日市市吉和",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し各棟定員6〜10名・棟専用サウナと露天風呂"
@@ -4472,7 +4472,7 @@
    "area_name": "関西",
    "prefecture": "兵庫県",
    "location": "兵庫県淡路市楠本374-1。淡路ICから国道28号線で約6分（運営会社の発表）。チェックイン15:00／チェックアウト11:00",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "1日1組一棟貸し定員2〜8名・プライベートサウナ"
@@ -4489,7 +4489,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県国頭郡本部町新里115番地1",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員1〜8名・棟専用バレルサウナ"
@@ -4523,7 +4523,7 @@
    "area_name": "中国",
    "prefecture": "島根県",
    "location": "島根県鹿足郡津和野町後田",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "壱乃庵 定員3名・専有庭と建物内のプライベートサウナ"
@@ -4574,7 +4574,7 @@
    "area_name": "九州",
    "prefecture": "大分県",
    "location": "大分県日田市・日田温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "全8室サウナスイート・基本2名／最大4名（政・宗は最大5名）"
@@ -4625,7 +4625,7 @@
    "area_name": "北海道",
    "prefecture": "北海道",
    "location": "北海道登別市・登別温泉",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "特別室（70㎡）2名1室・客室内の天然温泉とセルフロウリュサウナ"
@@ -4659,7 +4659,7 @@
    "area_name": "中部",
    "prefecture": "静岡県",
    "location": "静岡県熱海市海光町8-11。JR熱海駅から徒歩約10分。室内禁煙、ペット不可",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "一棟貸し定員最大8名・専用サウナ"
@@ -4678,7 +4678,7 @@
    "area_name": "沖縄",
    "prefecture": "沖縄県",
    "location": "沖縄県宮古島市下地字与那覇／宮古空港から車で15分（運営発表）",
-   "has_agoda_a8": false,
+   "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
     "バレルサウナは定員2名推奨"
