@@ -46,5 +46,5 @@
 
 ## 5. 公開
 
-- push: GitHub Push トークン経路（audit-study-jp/heya-sauna）で実施（下記に結果を追記）。
-- 公開確認: https://saunaoyado.com/ で表示確認（下記に結果を追記）。
+- push: GitHub Push トークン経路（audit-study-jp/heya-sauna）で実施。結果: 成功、commit `5adf37e0219b9675437b68be508e027e762ddf68`、22ファイル。
+- 公開確認: https://saunaoyado.com/ および /en/ のHTMLが新画像参照に切替済みであること、新規画像7点すべてが HTTP 200 で配信されることを確認（初回確認時はデプロイ反映前で404、約1分後の再確認で200）。トップのHTML内に「イラスト」の文言は残っていない（alt・キャプション含む）。記事 loyly-guide のヘッダーも rhythm-loyly.jpg に切替済み。
