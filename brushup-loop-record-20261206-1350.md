@@ -41,5 +41,6 @@ AIっぽさ点検: 実施。体験想像の点検: 実施（本文変更なし�
 - AIっぽさ点検: 実施（各節は施設固有の事実＝110℃・チラー10℃以下・薪＋地下天然水・棟ごとに違うサウナ等で書き分け）。体験想像の点検: 実施（海から戻って棟の中で熱と水を往復する場面など、確認済み事実の範囲で描写）。
 
 ## push・公開確認
-- push: 本記録のpush節にコミットを追記する（head確認済み 038e5ee4…、forceなし）。
+- push: コミット `90e064ee`（73ファイル: generate_site_data.py／price-data.json／facilities.json／index.html／en/index.html／articles 5本（千葉新規・カップル・予算3本）／build-article-chiba.py／sitemap.xml／area 56ページ／本記録・脳ノートstaging）。head 038e5ee4 の上に競合なし・forceなし。
+- 公開確認: 千葉記事は初回404（Pages反映ラグ）→再確認で200・タイトル表示確認。カップル特集は140軒表示、予算ハブ〜30,000円にNUQU掲載、トップのチップ「カップル・夫婦で（140軒）」を実取得で確認。全URL HTTP 200。
 - a8mat 文字列（4BGK7W+GFT3SY+4X1W+BW8O2）は変更なし。有料申込なし。Search Console 操作なし。
