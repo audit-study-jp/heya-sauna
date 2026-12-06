@@ -1,0 +1,1 @@
+{"_note":"Cloudflare Web Analytics のサイトトークンをここに入れてから insert-analytics.py を実行する。トークンは公開ページのソースにも露出する公開値（秘密情報ではない）。発行手順は analytics-record-20261206.md を参照。","cloudflare_web_analytics_token":""}
