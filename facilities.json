@@ -1770,8 +1770,10 @@
    "prefecture": "福岡県",
    "location": "福岡県福岡市中央区",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ付き客室「SAUNA」定員2名・水風呂付き"
+   ],
    "url": "hotel/hotel-mei-fukuoka.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1785,8 +1787,10 @@
    "prefecture": "東京都",
    "location": "東京都港区東麻布2-26-9",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室プライベートサウナ付き・スタンダードクイーン定員1〜2名"
+   ],
    "url": "hotel/hotel-minato-azabujuban.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1800,8 +1804,10 @@
    "prefecture": "東京都",
    "location": "東京都港区西麻布1-13-17",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "全室プライベートサウナ付き・定員1〜2名"
+   ],
    "url": "hotel/hotel-minato-nishiazabu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1832,8 +1838,10 @@
    "prefecture": "愛知県",
    "location": "愛知県弥富市",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "バレルサウナ付きサウナスイート Room101 定員2名"
+   ],
    "url": "hotel/hotel-nuqu.html",
    "price_band": "15000-30000",
    "price_min": 15990,
@@ -1910,8 +1918,10 @@
    "prefecture": "静岡県",
    "location": "静岡県賀茂郡西伊豆町",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "アズーリスイート最大6名・客室プライベートサウナ＋水風呂"
+   ],
    "url": "hotel/il-azzurri.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1942,8 +1952,10 @@
    "prefecture": "鳥取県",
    "location": "鳥取県岩美郡岩美町・浦富海岸前",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し最大5名・海見えプライベートサウナ"
+   ],
    "url": "hotel/indigo-geo-house.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1957,8 +1969,10 @@
    "prefecture": "広島県",
    "location": "広島県三原市鷺浦町・佐木島",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "1日1組の一棟貸し最大6名・バレルサウナ付き"
+   ],
    "url": "hotel/infinity-setouchi.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1989,8 +2003,10 @@
    "prefecture": "滋賀県",
    "location": "滋賀県大津市南小松・近江舞子",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "貸切ヴィラ2棟とも専用サウナ付き（凪 最大10名／波 最大9名）"
+   ],
    "url": "hotel/iza-omimaiko.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2021,8 +2037,10 @@
    "prefecture": "岡山県",
    "location": "岡山県美作市小房",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "一棟貸し最大8名・ヒノキ卵型サウナ付き"
+   ],
    "url": "hotel/jp-house-obusa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2070,8 +2088,10 @@
    "prefecture": "和歌山県",
    "location": "和歌山県和歌山市矢田・四季の郷公園内",
    "has_agoda_a8": false,
-   "couple_fit": false,
-   "couple_basis": [],
+   "couple_fit": true,
+   "couple_basis": [
+    "プライベートサウナ付き一棟貸しヴィラ定員1〜6名"
+   ],
    "url": "hotel/kanatanosato-wakayama.html",
    "price_band": "unknown",
    "price_min": null,

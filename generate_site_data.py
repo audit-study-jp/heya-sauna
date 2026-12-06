@@ -184,6 +184,16 @@ COUPLE_VERIFIED = {
     "richmond-premier-tokyo-schole": ["専用サウナ付きSpaツイン定員4名"],
     "rusutsu-resort-wellness": ["客室内サウナ付きウェルネスルーム最大定員2名"],
     "villa-virgin-valley-awaji": ["一棟貸し専用サウナ定員8名"],
+    "hotel-mei-fukuoka": ["サウナ付き客室「SAUNA」定員2名・水風呂付き"],
+    "hotel-minato-azabujuban": ["全室プライベートサウナ付き・スタンダードクイーン定員1〜2名"],
+    "hotel-minato-nishiazabu": ["全室プライベートサウナ付き・定員1〜2名"],
+    "hotel-nuqu": ["バレルサウナ付きサウナスイート Room101 定員2名"],
+    "il-azzurri": ["アズーリスイート最大6名・客室プライベートサウナ＋水風呂"],
+    "indigo-geo-house": ["一棟貸し最大5名・海見えプライベートサウナ"],
+    "infinity-setouchi": ["1日1組の一棟貸し最大6名・バレルサウナ付き"],
+    "iza-omimaiko": ["貸切ヴィラ2棟とも専用サウナ付き（凪 最大10名／波 最大9名）"],
+    "jp-house-obusa": ["一棟貸し最大8名・ヒノキ卵型サウナ付き"],
+    "kanatanosato-wakayama": ["プライベートサウナ付き一棟貸しヴィラ定員1〜6名"],
 }
 
 def couple_candidates(text):
