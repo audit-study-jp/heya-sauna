@@ -165,7 +165,7 @@
 
 - **方針（恒常ルール）: サイト共通のイメージ写真は実写（Juice生成またはライセンス確認済みストック）を自前ホストする。施設固有の写真は楽天API等の正規ルートのみ。**
 - 2026-12-06 の実施: Juice（tryjuice.ai）で確定ブリーフにより生成したが、Juice利用規約が生成物の商用利用を事前の書面許可制としていたため、商用サイトである当サイトの主要配置には使わず、第二選択の Pexels（商用利用可・ライセンス確認済み）を採用した。詳細は `photos-real-record-20261206.md`。
-- 差し替え後の共通イメージ写真は `assets/hero-real.jpg`／`intro-room.jpg`／`rhythm-loyly.jpg`／`rhythm-coldbath.jpg`／`rhythm-rest.jpg`／`winter-real.jpg`／`closing-real.jpg`（Pexels 由来の実写を自前ホスト。`intro-room.jpg` のみ 2026-12-06 に PAKUTASO 由来へ差し替え——旧 `intro-real.jpg` は暗く古びて見えるため廃止、詳細は `photo-replace-record-20261206.md`）。旧イラスト素材（hero-sauna.jpg／dusk-totonoi.jpg）はトップ・記事ヘッダーでは使わない。ogp.jpg は文字主体のOGPとして据え置き、施設ページの og:image でも共用のため変更しない。
+- 差し替え後の共通イメージ写真は `assets/hero-real.jpg`／`intro-room.jpg`／`rhythm-loyly.jpg`／`rhythm-coldbath.jpg`／`rhythm-bed.jpg`／`winter-real.jpg`／`closing-real.jpg`（Pexels 由来の実写を自前ホスト。`intro-room.jpg` のみ 2026-12-06 に PAKUTASO 由来へ差し替え——旧 `intro-real.jpg` は暗く古びて見えるため廃止、詳細は `photo-replace-record-20261206.md`。`rhythm-bed.jpg` は 2026-12-06 に差し替え——旧 `rhythm-rest.jpg` はテラスのラウンジチェアで「そのままベッドへ」のキャプションと写真が一致しないため廃止、詳細は `photo-bed-replace-record-20261206.md`）。旧イラスト素材（hero-sauna.jpg／dusk-totonoi.jpg）はトップ・記事ヘッダーでは使わない。ogp.jpg は文字主体のOGPとして据え置き、施設ページの og:image でも共用のため変更しない。
 - イメージ写真は特定の実在施設の写真と誤認させない配置に限る（施設ページの個別写真には使わない）。
 
 ## 「ここ、行ってみたい」を作る原則（2026-12-06 まお指示・恒常ルール／マーケスキル適用）
