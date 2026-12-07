@@ -37,7 +37,7 @@ COUPLE_VERIFIED = {
     "rakuten-stay-villa-furano": ["サウナ付き客室A〜Eタイプ 定員8〜10名・客室付きサウナ（水風呂はAタイプのみ）"],
     "yudo-awaji": ["定員2〜3名・全3棟にバレルサウナと専用水風呂"],
     "kasumi-hanazumi": ["両テントあわせて最大4名・全施設1組貸切でサウナ小屋もその組だけ"],
-    "mifuneyama-rakuen": ["本館サウナ付新客室205・206 定員2名・客室付きプライベートサウナと水風呂"],
+    "mifuneyama-rakuen": ["本館サウナ付新客室205・206 定員2名・客室付きプライベートサウナ（水風呂は確認中）"],
     "musiro-yokote": ["一棟貸し定員4名・一日一組限定のプライベートサウナ付き"],
     "hakuunsou-yugawara": ["客室定員2〜4名・露天風呂と専用サウナ付き客室（漱石／藤村）"],
     "root2-hotel-kyoto": ["一棟貸し定員最大14名・客室内専用フィンランド式サウナと井戸水の水風呂"],
@@ -373,6 +373,13 @@ def main():
             if pd.get("price_note"): f["price_note"] = pd["price_note"]
             f["price_unit"] = pd.get("price_unit", "")
             f["price_budget_eligible"] = pd.get("price_budget_eligible", True)
+            # F-P1-2: 宿泊対象期間を過ぎた時限価格は生成時に自動で予算対象外へ落とす
+            _vu = pd.get("price_valid_until")
+            if _vu:
+                import datetime as _dt
+                f["price_valid_until"] = _vu
+                if _vu < _dt.date.today().isoformat():
+                    f["price_budget_eligible"] = False
         else:
             f["price_band"] = "unknown"
             f["price_min"] = None

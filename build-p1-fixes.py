@@ -117,9 +117,10 @@ def hotel_pages(price_map, tm, facs):
         stype = rows.get("サウナ種別", "") or type_label(slug, tm)
         if "data-room-confirm" not in t:
             if room:
-                parts = [room]
-                detail = "・".join(x for x in [size, stype] if x)
-                label = f'予約するのはこの部屋：{esc(room)}' + (f'（{esc(detail)}）' if detail else "")
+                # F-P1-4 (Fable 2026-12-07): スペック（広さ・種別）を連結しない。
+                # 客室名として読める範囲（最初の文まで）だけをラベルにする。
+                room_short = re.split(r"[。]", room)[0].strip()
+                label = f'予約するのはこの部屋：{esc(room_short)}'
                 block = (f'<div class="room-confirm" data-room-confirm><p>{label}</p>'
                          f'<p>予約画面で、この客室名を選んでください。</p></div>\n')
                 t = re.sub(r'<div class="cta-slot">', block + '<div class="cta-slot">', t)
