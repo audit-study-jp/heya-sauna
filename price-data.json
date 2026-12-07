@@ -101,11 +101,11 @@
    "price_unit": "1棟あたり"
   },
   "cymbals-iwaizumi": {
-   "price_band": "under30000",
+   "price_band": "under15000",
    "price_basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
    "price_budget_eligible": true,
-   "price_min": 5500,
-   "price_note": "1名あたり表示。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
+   "price_min": 11000,
+   "price_note": "1名あたり5,500円〜の表示のため、2名利用時の合計 11,000円〜を目安として掲載（換算）。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
    "price_unit": "1名あたり"
   },
   "dandan-yokoze": {
@@ -199,17 +199,18 @@
   "grappa-namerikawa": {
    "price_band": "30000-50000",
    "price_basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 49600,
-   "price_note": "1名あたり表示のため、2名利用時の合計 49,600円〜を1棟の目安として掲載（2026-12-06に換算漏れを是正）。サウナ利用は宿泊料と別料金",
+   "price_note": "2名利用時の合計 49,600円〜は宿泊料のみで、サウナ利用は別料金（金額は公式確認できていません）。サウナ込みの合計が確定できないため、予算帯の判定対象外としています",
    "price_unit": "1名あたり"
   },
   "hakone-fuga": {
-   "price_band": "30000-50000",
+   "price_band": "over50000",
    "price_basis": "記念プラン 35,640円〜／1名（運営発表）",
    "price_budget_eligible": true,
-   "price_min": 35640,
-   "price_unit": "1名あたり"
+   "price_min": 71280,
+   "price_unit": "1名あたり",
+   "price_note": "記念プランの1名料金 35,640円〜のため、2名合計 71,280円〜を目安として掲載（換算）。対象はバレルサウナ＋露天風呂付客室"
   },
   "hakuunsou-yugawara": {
    "price_band": "over50000",
@@ -354,9 +355,10 @@
   "lien-tono": {
    "price_band": "15000-30000",
    "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 26000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）"
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_note": "宿泊料26,000円（1泊2名まで）にサウナ小屋体験料が含まれず、サウナ込みの合計が公式確認できないため、予算帯の判定対象外としています"
   },
   "marinetopia-suite": {
    "price_band": "over50000",
@@ -366,11 +368,11 @@
    "price_unit": "1室あたり"
   },
   "mifuneyama-rakuen": {
-   "price_band": "30000-50000",
+   "price_band": "over50000",
    "price_basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
    "price_budget_eligible": true,
-   "price_min": 39930,
-   "price_note": "1名あたりの参考料金表示。対象は本館のサウナ付新客室のみ",
+   "price_min": 79860,
+   "price_note": "1名あたり39,930円〜（1泊2食の参考料金）の表示のため、対象客室（本館サウナ付新客室205・206・定員2名）の2名合計 79,860円〜を目安として掲載（換算）",
    "price_unit": "1名あたり"
   },
   "minamikan-matsue": {
@@ -397,19 +399,19 @@
    "price_unit": "1名あたり"
   },
   "musiro-yokote": {
-   "price_band": "15000-30000",
+   "price_band": "30000-50000",
    "price_basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
    "price_budget_eligible": true,
-   "price_min": 24000,
-   "price_note": "一棟貸切プランの1名利用時の表示。日程により変動する旨が公式に併記されている",
+   "price_min": 35000,
+   "price_note": "公式予約プランに明記された2名利用時の合計 35,000円〜を目安として掲載（1名利用時は24,000円〜／名）。日程により変動する旨が公式に併記されている",
    "price_unit": "1名あたり"
   },
   "nasu-bettei-kai": {
    "price_band": "over50000",
    "price_basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
    "price_budget_eligible": true,
-   "price_min": 127500,
-   "price_note": "従来収録の125,220円〜（2025年1月運営発表時点）を現行の公式予約表示へ是正",
+   "price_min": 255000,
+   "price_note": "2名1室利用時の1名料金 127,500円〜（1泊2食）のため、2名合計 255,000円〜を目安として掲載（換算）。対象は戸建て客室「其の十」",
    "price_unit": "1名あたり"
   },
   "nest-biwako": {
@@ -420,18 +422,20 @@
    "price_unit": "1棟あたり"
   },
   "oarai-park-hotel": {
-   "price_band": "15000-30000",
+   "price_band": "30000-50000",
    "price_basis": "記念プラン 24,750円〜／1名（運営発表）",
    "price_budget_eligible": true,
-   "price_min": 24750,
-   "price_unit": "1名あたり"
+   "price_min": 49500,
+   "price_unit": "1名あたり",
+   "price_note": "記念プランの1名料金 24,750円〜のため、2名合計 49,500円〜を目安として掲載（換算）。対象はサウナ付きヴィラ"
   },
   "ohtaya-toba": {
    "price_band": "15000-30000",
    "price_basis": "1泊2食 24,500円／人〜（公式）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 24500,
-   "price_unit": "1名あたり"
+   "price_unit": "1名あたり",
+   "price_note": "1名あたり表示で、対象客室の2名利用条件が公式確認できていないため、予算帯の判定対象外としています"
   },
   "onesuite-the-grand": {
    "price_band": "over50000",
@@ -523,9 +527,9 @@
   "shuntou-an-beppu": {
    "price_band": "under15000",
    "price_basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 10000,
-   "price_note": "1名あたり表示。最少利用人数の明記は公式プラン一覧になし。全14室すべてがプライベートサウナ・水風呂付き離れのため、おまかせプランでも対象客室になる",
+   "price_note": "1名あたり表示で最少利用人数が公式プラン一覧に明記されておらず、2名利用時の合計を確定できないため、予算帯の判定対象外としています",
    "price_unit": "1名あたり"
   },
   "soratomori": {
@@ -569,8 +573,9 @@
    "price_band": "over50000",
    "price_basis": "離れ棟 81,900円〜／名（運営発表）",
    "price_budget_eligible": true,
-   "price_min": 81900,
-   "price_unit": "1名あたり"
+   "price_min": 163800,
+   "price_unit": "1名あたり",
+   "price_note": "1名あたり81,900円〜の表示のため、2名合計 163,800円〜を目安として掲載（換算）。対象はラグジュアリースイート"
   },
   "villa-makino": {
    "price_band": "over50000",

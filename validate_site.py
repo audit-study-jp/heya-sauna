@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""公開前検査 (P1-3, Astra 2026-12-07 で新設)。
+生成後の HTML を対象に、入口表示件数 = 実データ / 遷移先の結果数を機械照合する。
+使い方: python3 validate_site.py  -> 不一致があれば一覧を出し exit 1。
+検査:
+ 1. 「266軒」の残存 (掲載数は個別ページ数 265 が正。補欠込み総数を掲載数として出さない)
+ 2. 「2人OK」「2人で入れることを確認した宿」の残存 (P1-1 の意味混線表現)
+ 3. 検索ページの説明文の件数 (料金確認済み / 予算判定可能) が facilities.json 実数と一致
+ 4. 予算ハブ3ページのカード数・ナビ件数・内訳 (確認済み = 判定可能 + 対象外) が実数と一致し、
+    3帯の合計 = 判定可能数 になる
+ 5. カップル特集の title/description の軒数が couple_fit 実数と一致
+ 6. 全 HTML の JSON-LD が構文的に正しく、ItemList の numberOfItems が実要素数と一致
+ 7. 内部リンク切れ 0 件 (相対リンクの実在チェック)
+ 8. a8mat 文字列が施設ページで欠落していない (アフィリリンク保全)
+"""
+import glob, json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+A8 = "4BGK7W+GFT3SY+4X1W+BW8O2"
+errors = []
+
+data = json.loads((ROOT / "facilities.json").read_text(encoding="utf-8"))
+facs = data["facilities"]
+PAGES = data["individual_pages"]
+CONFIRMED = data["price_confirmed"]
+ELIG = [f for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
+BANDS = {
+    "budget-under-30000": sum(1 for f in ELIG if f["price_band"] in ("under15000", "15000-30000", "under30000")),
+    "budget-30000-50000": sum(1 for f in ELIG if f["price_band"] == "30000-50000"),
+    "budget-over-50000": sum(1 for f in ELIG if f["price_band"] == "over50000"),
+}
+COUPLE = sum(1 for f in facs if f.get("couple_fit"))
+
+html_files = [p for p in ROOT.rglob("*.html")
+              if not any(part in ("preview", "build", "critical-review-20261206",
+                                  "critical-review-20261207-astra", "critical-review-20261207-fable")
+                         for part in p.relative_to(ROOT).parts)]
+texts = {p: p.read_text(encoding="utf-8", errors="ignore") for p in html_files}
+
+# 1-2. 陳腐化・混線表現
+for p, t in texts.items():
+    rel = p.relative_to(ROOT)
+    if "266軒" in t:
+        errors.append(f"{rel}: 「266軒」残存 (掲載数は {PAGES}軒 が正)")
+    if "2人OK" in t:
+        errors.append(f"{rel}: 「2人OK」残存 (2名宿泊可 / サウナ2名同時利用可 に分離済みのはず)")
+    if "2人で入れることを確認した宿" in t:
+        errors.append(f"{rel}: 「2人で入れることを確認した宿」残存")
+
+# 3. 検索ページ
+s = texts[ROOT / "search" / "index.html"]
+m = re.search(r"公式確認できた(\d+)軒のうち", s)
+if not m or int(m.group(1)) != CONFIRMED:
+    errors.append(f"search/index.html: 料金確認済み件数 {m.group(1) if m else 'なし'} != 実数 {CONFIRMED}")
+m = re.search(r"比べられる(\d+)軒だけが対象", s)
+if not m or int(m.group(1)) != len(ELIG):
+    errors.append(f"search/index.html: 予算判定可能件数 {m.group(1) if m else 'なし'} != 実数 {len(ELIG)}")
+n_items = s.count("data-fac-item")
+if n_items != PAGES:
+    errors.append(f"search/index.html: 結果アイテム {n_items} != 掲載 {PAGES}")
+for slug, n in BANDS.items():
+    for mm in re.finditer(re.escape(slug) + r"\.html\">1泊[^<]*?（(\d+)軒）", s):
+        if int(mm.group(1)) != n:
+            errors.append(f"search/index.html: 予算ナビ {slug} {mm.group(1)} != 実数 {n}")
+
+# 4. 予算ハブ
+for slug, n in BANDS.items():
+    p = ROOT / "articles" / f"{slug}.html"
+    t = texts[p]
+    cards = t.count('<p class="card-price">')
+    if cards != n:
+        errors.append(f"articles/{slug}.html: カード {cards} != 実数 {n}")
+    m = re.search(r"この帯は(\d+)軒", t)
+    if not m or int(m.group(1)) != n:
+        errors.append(f"articles/{slug}.html: 本文の帯件数 {m.group(1) if m else 'なし'} != 実数 {n}")
+if sum(BANDS.values()) != len(ELIG):
+    errors.append(f"予算帯合計 {sum(BANDS.values())} != 判定可能 {len(ELIG)}")
+hub = texts[ROOT / "articles" / "budget-under-30000.html"]
+m = re.search(r"料金を公式確認できたのは(\d+)軒。そのうち、[^。]*比べられる(\d+)軒だけを予算帯に掲載しています。残りの(\d+)軒", hub)
+if not m or (int(m.group(1)), int(m.group(2)), int(m.group(3))) != (CONFIRMED, len(ELIG), CONFIRMED - len(ELIG)):
+    errors.append(f"budget-under-30000: 内訳文が実数と不一致: {m.groups() if m else 'なし'} (実数 {CONFIRMED}/{len(ELIG)}/{CONFIRMED-len(ELIG)})")
+
+# 5. カップル特集
+c = texts[ROOT / "articles" / "couples-sauna-rooms.html"]
+m = re.search(r"公式で確認した(\d+)軒", c)
+if not m or int(m.group(1)) != COUPLE:
+    errors.append(f"couples: title軒数 {m.group(1) if m else 'なし'} != 実数 {COUPLE}")
+m = re.search(r"掲載(\d+)軒のうち、確認できた(\d+)軒", c)
+if not m or (int(m.group(1)), int(m.group(2))) != (PAGES, COUPLE):
+    errors.append(f"couples: description軒数 {m.groups() if m else 'なし'} != 実数 {PAGES}/{COUPLE}")
+
+# 6. JSON-LD
+for p, t in texts.items():
+    rel = p.relative_to(ROOT)
+    for mm in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
+        raw = mm.group(1).strip()
+        if raw in ("", "None"):
+            errors.append(f"{rel}: 空の JSON-LD")
+            continue
+        try:
+            ld = json.loads(raw)
+        except Exception as e:
+            errors.append(f"{rel}: JSON-LD 構文エラー {e}")
+            continue
+        if isinstance(ld, dict) and ld.get("@type") == "ItemList" and "numberOfItems" in ld:
+            n_el = len(ld.get("itemListElement") or [])
+            if int(ld["numberOfItems"]) != n_el:
+                errors.append(f"{rel}: ItemList numberOfItems {ld['numberOfItems']} != 要素数 {n_el}")
+
+# 7. 内部リンク
+for p, t in texts.items():
+    rel = p.relative_to(ROOT)
+    for href in re.findall(r'href="([^"#]+)(?:#[^"]*)?"', t):
+        if href.startswith(("http://", "https://", "mailto:", "tel:", "//")):
+            continue
+        href = href.split("?")[0]
+        if not href:
+            continue
+        target = (p.parent / href).resolve()
+        try:
+            target.relative_to(ROOT.resolve())
+        except ValueError:
+            continue
+        if href.endswith("/"):
+            target = target / "index.html"
+        if not target.exists():
+            errors.append(f"{rel}: リンク切れ {href}")
+
+# 8. a8mat 保全 (元々あったページで欠落していないか)
+for f in facs:
+    t = texts.get(ROOT / f["url"], "")
+    if f.get("has_agoda_a8") and A8 not in t:
+        errors.append(f"{f['url']}: a8mat 欠落")
+
+print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
+if errors:
+    print(f"不一致 {len(errors)} 件:")
+    for e in errors[:60]:
+        print(" -", e)
+    sys.exit(1)
+print("不一致 0 件 / 内部リンク切れ 0 件")
