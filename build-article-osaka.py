@@ -9,7 +9,7 @@ SLUG='osaka-sauna-rooms'
 TITLE='大阪で客室サウナ付きの宿を選ぶ｜全16室の南港、道頓堀の水風呂15℃、天王寺の一軒家、貝塚のチラー水風呂'
 DESC='大阪府内の客室サウナ掲載11軒（CANALIS南港、CINQSなんば、道頓堀クリスタルⅡ別館・Ⅲ、eni.suite天王寺、今昔荘通天閣、不死王閣別邸悠然、大坂屋縁、HOTEL SAILS、SAKURA GARDEN、Sanrriott USJ周辺）を、公式確認できた事実だけで比べます。客室型と館内・屋上型の区別もそのまま書きます。'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":"大阪で客室サウナ付きの宿を選ぶ — 全16室の南港、道頓堀の水風呂15℃、天王寺の一軒家、貝塚のチラー水風呂","url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-06"},ensure_ascii=False)
-ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"大阪で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
+ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://saunaoyado.com/#read"},{"@type":"ListItem","position":3,"name":"大阪で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
 HEAD=f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}｜サウなお宿</title><meta name="description" content="{DESC}">
@@ -29,7 +29,7 @@ MAIN="""<main>
 <h2>池田と貝塚: 市外に出ると温泉とチラー水風呂</h2>
 <p><a href="../hotel/fushio-kaku-yuzen.html">伏尾温泉 不死王閣 別邸 悠然</a>は池田市の伏尾温泉にある一棟貸切の別邸です。公式は専用バレルサウナを「プライベートサウナ」として紹介し、「ロウリュをはじめ自分スタイルで」と案内しています。棟内にはシルキージャグジーと温泉露天風呂もあり、サウナのあとに温泉へ移れる構成です。<a href="../hotel/osakaya-en.html">Hotel＆Sauna 大坂屋 －縁－</a>は貝塚市の一棟貸し（宿泊定員最大8名）で、屋外のチラー付き水風呂は夏14℃設定／冬は約8〜10℃と、温度設定まで公式に出ています。庭園を望む屋外の外気浴スペースと、Harviaヒーターでのロウリュも明記あり。日帰りの個室サウナも行う施設なので、宿泊は「一棟貸しでサウナと一体」の形だと理解して予約してください。</p>
 <h2>客室の外にある2軒: 屋上と館内（区別して書きます）</h2>
-<p><a href="../hotel/hotel-sails-osaka.html">HOTEL SAILS</a>は大阪港駅の目の前で、サウナは客室ではなく屋上にあります。宿泊者だけが屋上を貸し切れて、テントサウナと屋外ジャグジーが使えます。水風呂はなく、クールダウンはヘッドシャワーが公式の案内です。その割り切りでよければ、海遊館観光とサウナを同じ1日に収められます。<a href="../hotel/sakura-garden-hotel-osaka.html">SAKURA GARDEN HOTEL</a>は桜ノ宮駅から徒歩6分、大阪駅まで電車で5分の立地で、館内に宿泊者限定のプライベートサウナがあります。水風呂や料金は公式サイトのトップでは確認できなかったため確認中としています。仕事や観光の拠点にサウナを1枠足す使い方の宿です。</p>
+<p><a href="../hotel/hotel-sails-osaka.html">HOTEL SAILS</a>は大阪港駅の目の前で、サウナは客室ではなく屋上にあります。宿泊者だけが屋上を貸し切れて、テントサウナと屋外ジャグジーが使えます。水風呂はなく、クールダウンはヘッドシャワーが公式の案内です。その割り切りでよければ、海遊館観光とサウナを同じ1日に収められます。<a href="../hotel/sakura-garden-hotel-osaka.html">SAKURA GARDEN HOTEL</a>は桜ノ宮駅から徒歩6分、大阪駅まで電車で5分の立地で、館内に宿泊者限定のプライベートサウナがあります。水風呂や料金は公式サイトのトップでは確認できなかったため、確認中として載せている。仕事や観光の拠点にサウナを1枠足す使い方の宿です。</p>
 <h2>USJ周辺: 棟の取り違えに注意</h2>
 <p><a href="../hotel/sanrriott-south-villa.html">Universal front villa Sanrriott SOUTH Villa</a>は桜島（USJ周辺）の一棟で、公式に「サウナ・エアブローバスを備えた」と明記されています。注意点は棟の区別で、NORTH Villaは岩盤浴のため対象外。予約時は SOUTH 側であることを必ず確認してください。</p>
 <h2>選び方: 形の違いから入る</h2>

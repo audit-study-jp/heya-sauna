@@ -10,7 +10,7 @@ TITLE='箱根・湯河原で客室サウナ付きの宿を選ぶ — 温泉地�
 DESC='箱根・湯河原エリアで客室サウナ付きの宿7軒を、公式確認ベースで整理。全室型・タイプ限定型・バレル型など形の違いと、温泉地ならではの選び方（湯と熱の配分、水風呂の有無の見分け方）を解説します。'
 SLUG='hakone-yugawara-sauna-rooms'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":TITLE,"url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-06"},ensure_ascii=False)
-ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":TITLE,"item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
+ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://saunaoyado.com/#read"},{"@type":"ListItem","position":3,"name":TITLE,"item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
 HEAD=f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}｜サウなお宿</title><meta name="description" content="{DESC}">
@@ -40,7 +40,7 @@ MAIN=f"""<main>
 <li><a href="../hotel/hakuunsou-yugawara.html">万葉の里 白雲荘</a> — サウナ付きは「漱石」「藤村」「東雲」。水風呂は東雲＝あり、藤村＝なし、漱石＝内風呂で代用と、公式が部屋ごとに分けています。水風呂必須なら東雲、と指名できる宿です。</li>
 </ul>
 <h2>温泉地での配分の考え方</h2>
-<p>箱根・湯河原は大浴場や客室の温泉そのものが強いエリアです。編集部の組み立て方は、到着日は温泉を主役にして部屋のサウナは軽く1回、翌朝はチェックアウト前に部屋のサウナで締める、という配分です。客室サウナは「いつでも入れる」ことが価値なので、大浴場の混む時間帯を避ける道具としても使えます。逆に、部屋に温泉・サウナ・水風呂が全部ある宿（結唯や強羅Bタイプ）では、外に出ない滞在も成立します。どちらを求めるかで、選ぶ宿は変わります。</p>
+<p>箱根・湯河原は大浴場や客室の温泉そのものが強いエリアです。編集部の組み立て方は、到着日は温泉を主役にして部屋のサウナは軽く1回、翌朝はチェックアウト前に部屋のサウナで締める、という配分です。客室サウナは「いつでも入れる」ことが価値なので、大浴場の混む時間帯を避ける道具としても使えます。逆に、部屋に温泉・サウナ・水風呂が全部ある宿（結唯や強羅Bタイプ）なら、外に出ない滞在も成立する。どちらを求めるかで、選ぶ宿は変わります。</p>
 <h2>予約前に見る順番</h2>
 <ol>
 <li>この記事で形（全室型／タイプ限定型）を決める</li>
