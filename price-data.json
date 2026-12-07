@@ -65,7 +65,7 @@
    "price_basis": "18,000円〜／名（2〜4名時・公式）",
    "price_budget_eligible": true,
    "price_min": 36000,
-   "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載",
+   "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載。通常シーズンは5〜6名利用時16,000円〜／名が1名あたりの最安（公式料金ページ）",
    "price_unit": "1名あたり"
   },
   "cymbals-iwaizumi": {
@@ -295,11 +295,12 @@
    "price_unit": "1名あたり"
   },
   "minamikan-matsue": {
-   "price_band": "15000-30000",
-   "price_basis": "朝食付きプラン 1名 ¥28,160〜（公式予約表示例、2026年12月5日確認）",
-   "price_budget_eligible": false,
-   "price_min": 28160,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）"
+   "price_band": "over50000",
+   "price_basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
+   "price_budget_eligible": true,
+   "price_min": 56320,
+   "price_note": "1名あたり表示のため、2名利用時の合計 56,320円〜を1室の目安として掲載。1泊2食付の最安は31,900円〜／名",
+   "price_unit": "1名あたり"
   },
   "mitoyotsuru-toji": {
    "price_band": "15000-30000",
@@ -362,10 +363,11 @@
   },
   "otanisanso": {
    "price_band": "over50000",
-   "price_basis": "¥99,000〜156,200（公式客室比較表、2026年12月5日確認）",
-   "price_budget_eligible": false,
-   "price_min": 99000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）"
+   "price_basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
+   "price_budget_eligible": true,
+   "price_min": 180400,
+   "price_note": "1名あたり表示のため、2名利用時の合計 180,400円〜を1室の目安として掲載。サウナ付きを明示した1泊2食付プランは101,200円〜／名",
+   "price_unit": "1名あたり"
   },
   "platanus-shinyokohama": {
    "price_band": "under15000",
@@ -542,6 +544,22 @@
    "price_budget_eligible": true,
    "price_min": 67800,
    "price_unit": "1室あたり"
+  },
+  "soratomori": {
+   "price_band": "30000-50000",
+   "price_basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
+   "price_budget_eligible": true,
+   "price_min": 39400,
+   "price_note": "1名あたり表示のため、2名利用時の合計 39,400円〜を1室の目安として掲載",
+   "price_unit": "1名あたり"
+  },
+  "hakuunsou-yugawara": {
+   "price_band": "over50000",
+   "price_basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
+   "price_budget_eligible": true,
+   "price_min": 61600,
+   "price_note": "1名あたり表示のため、2名利用時の合計 61,600円〜を1室の目安として掲載",
+   "price_unit": "1名あたり"
   }
  },
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
