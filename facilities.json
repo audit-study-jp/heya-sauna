@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 79,
+ "price_confirmed": 82,
  "by_price_band": {
   "under15000": 3,
   "15000-30000": 12,
   "30000-50000": 20,
-  "over50000": 43,
-  "unknown": 186
+  "over50000": 46,
+  "unknown": 183
  },
  "facilities": [
   {
@@ -758,9 +758,12 @@
     "各棟定員12名・全棟サウナ完備の一棟貸し"
    ],
    "url": "hotel/crystal-villa-shirahama-parkside.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 200000,
+   "price_basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+   "price_note": "開業時（2025年2月）の公式発表の通常料金。公式サイトに料金改定の記載はなかった。約・幅表示のため目安として掲載し、予算ハブの対象には含めない",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": false
   },
   {
    "slug": "crystal-villa-shirahama",
@@ -775,9 +778,12 @@
     "a棟定員10名・サウナ付き"
    ],
    "url": "hotel/crystal-villa-shirahama.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 100100,
+   "price_basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
+   "price_note": "サウナ付き7棟（a・b・c・h・i・k・m）の中での最安。サウナなし棟は対象外",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "crystal-villa-shirarahama",
@@ -792,9 +798,12 @@
     "A〜C棟定員14名・全棟1棟貸し切りサウナ付き"
    ],
    "url": "hotel/crystal-villa-shirarahama.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 124998,
+   "price_basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
+   "price_note": "全5棟（A〜E棟）ともサウナ付き対象。別邸・F棟は当サイトの対象外のため含めない",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "cymbals-iwaizumi",
