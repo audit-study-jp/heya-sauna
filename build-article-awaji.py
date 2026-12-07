@@ -23,7 +23,7 @@ MAIN="""<main>
 <h2>北東の高台: SANU 2nd Home 淡路島1st</h2>
 <p>2026年10月に開業した<a href="../hotel/sanu-awajishima-1st.html">SANU 2nd Home 淡路島1st</a>は、会員制セカンドホームの拠点です。全室にプライベートサウナと半露天風呂があり、棟は定員4名のMedium（全5棟）と6名のLarge（全2棟）。会員登録なしで1泊から泊まれるStayプランがあるので、「通う家」ではなく1泊の宿としても選べます。淡路市生穂は大阪湾側で、朝日の方角です。</p>
 <h2>洲本の東海岸: 海まで数歩の一棟貸し</h2>
-<p>洲本市由良の<a href="../hotel/hous-agal-awaji.html">HOUS_AGAL Beach Club &amp; Villa 淡路</a>は、Pool VillaとDog Villaの2棟だけの一棟貸し。各棟1日1組・最大8名で、サウナと露天風呂が付きます。海まで数歩という立地なので、サウナは「海で遊んだ日の締め」に置かれます。同じ洲本では<a href="../hotel/awaji-mare.html">Residence Villa Awaji Mare</a>も掲載しています。由良側と市街側で、海との距離が違います。</p>
+<p>洲本市由良の<a href="../hotel/hous-agal-awaji.html">HOUS_AGAL Beach Club &amp; Villa 淡路</a>は、Pool VillaとDog Villaの2棟だけの一棟貸し。各棟1日1組・最大8名で、サウナと露天風呂が付きます。海まで数歩という立地なので、サウナは「海で遊んだ日の締め」に置かれます。同じ洲本では<a href="../hotel/awaji-mare.html">Residence Villa Awaji Mare</a>もある。由良側と市街側で、海との距離が違う。</p>
 <h2>南あわじ: 温泉地のホテル型と、静かな一棟型</h2>
 <p>島の南では、<a href="../hotel/hotel-anaga-totonou.html">ホテルアナガの「TOTONOUスイート ～澄～」</a>が客室型の代表です。1室限定のスイートに専用サウナがあり、ホテルの食事と組み合わさります。一棟型では<a href="../hotel/awana-awaji.html">淡凪 -Awana-</a>、島の入口寄りでは<a href="../hotel/sasasauna-awaji.html">サササウナ</a>と<a href="../hotel/boxy-awaji.html">THE BOXY AWAJI</a>を掲載しています。</p>
 <h2>選び方: 島の「どこ」と「誰と」で決める</h2>
