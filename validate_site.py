@@ -160,10 +160,46 @@ for slug, v in _price.items():
         if not managed:
             errors.append(f"price-data:{slug}: 時限価格に期限管理 (valid_until/recheck_by) がない (F-P1-2)")
 
+
+# 10. 文章の単調さチェック (2026-12-07 文体ルール / 知識適用の実物検証 第1号)
+# 警告 (エラーではない): (a) 同一文末パターンの3連続 (b) 施設紹介段落がスペック列挙のみで場面の一文を含まない疑い
+warnings = []
+_END_PATTERNS = ["ください","でした","ました","です","ます","ません","あります","います","なります","されます","できます","だ","である"]
+_SCENE_WORDS = ("窓","眺","景色","展望","湖","森","海","空","風","朝","夕","夜","テラス","屋上","庭","蔵","洞窟","井戸","仕込み","湯気","蒸気","火","光","静け","香り","フレグランス","渓谷","島","プール","温泉","露天")
+_EDITORIAL_WORDS = ("思う","嬉しい","いい","たまらない","ぐっと","行きたい","驚","頼もしい","魅力","理由","ポイント","おすすめ","外せません","正解","安心感","贅沢","非日常","印象")
+def _ending(sentence):
+    st = sentence.strip().rstrip("。！？!?")
+    for pat in _END_PATTERNS:
+        if st.endswith(pat):
+            return pat
+    return "その他"
+def _plain(html_frag):
+    return re.sub(r"<[^>]+>", "", html_frag)
+for ap in sorted((ROOT / "articles").glob("*.html")):
+    at = texts.get(ap, "")
+    paras = re.findall(r"<p[^>]*>(.*?)</p>", at, re.S)
+    for pi, frag in enumerate(paras):
+        plain = _plain(frag)
+        sents = [x for x in re.split(r"(?<=[。！？])", plain) if x.strip()]
+        ends = [_ending(x) for x in sents]
+        run = 1
+        for i in range(1, len(ends)):
+            run = run + 1 if ends[i] == ends[i-1] and ends[i] != "その他" else 1
+            if run == 3:
+                warnings.append(f"articles/{ap.name} 段落{pi+1}: 文末「{ends[i]}」が3連続")
+        if 'href="../hotel/' in frag or "href='../hotel/" in frag:
+            has_spec = bool(re.search(r"\d+\s*(℃|㎡|室|棟|名|分|%)|定員|水深", plain))
+            has_scene = any(w in plain for w in _SCENE_WORDS) or any(w in plain for w in _EDITORIAL_WORDS)
+            if has_spec and not has_scene:
+                warnings.append(f"articles/{ap.name} 段落{pi+1}: 施設紹介がスペック列挙のみの疑い (場面の一文なし)")
+
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:
     print(f"不一致 {len(errors)} 件:")
     for e in errors[:60]:
         print(" -", e)
     sys.exit(1)
+print(f"単調さ警告 {len(warnings)} 件:")
+for w in warnings[:80]:
+    print(" - [warn]", w)
 print("不一致 0 件 / 内部リンク切れ 0 件")
