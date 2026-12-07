@@ -621,6 +621,14 @@
    "price_budget_eligible": true,
    "price_min": 40000,
    "price_unit": "1棟あたり"
+  },
+  "coral-resort-atsuhama": {
+   "price_band": "over50000",
+   "price_basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+   "price_budget_eligible": true,
+   "price_min": 105875,
+   "price_note": "1名あたり表示のため、5名利用時の合計 105,875円〜を1棟・1室の目安として掲載（換算）。ポータル表示は施設の最安で、対象のヴィラルーム名までは特定できない。予約時はサウナ付きのヴィラルーム（SANGO／HOSHI／NAMI／SORA）を選ぶこと",
+   "price_unit": "1名あたり"
   }
  },
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",

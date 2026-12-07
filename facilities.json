@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 82,
+ "price_confirmed": 83,
  "by_price_band": {
   "under15000": 4,
   "15000-30000": 10,
   "30000-50000": 20,
-  "over50000": 48,
-  "unknown": 183
+  "over50000": 49,
+  "unknown": 182
  },
  "facilities": [
   {
@@ -743,9 +743,12 @@
    ],
    "sauna_pair_ok": false,
    "url": "hotel/coral-resort-atsuhama.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "over50000",
+   "price_min": 105875,
+   "price_basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+   "price_note": "1名あたり表示のため、5名利用時の合計 105,875円〜を1棟・1室の目安として掲載（換算）。ポータル表示は施設の最安で、対象のヴィラルーム名までは特定できない。予約時はサウナ付きのヴィラルーム（SANGO／HOSHI／NAMI／SORA）を選ぶこと",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "cova-kakuda",
