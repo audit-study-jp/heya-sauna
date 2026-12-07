@@ -41,7 +41,7 @@ MAIN="""<main class="wrap">
 <p><a href="../hotel/maikovilla-kobe.html">シーサイドホテル舞子ビラ神戸</a>の新館SPAタワーのプライベートサウナ設置客室は、ハルビア社製ストーブでセルフロウリュができ、チラー付き水風呂を備えます（公式発表ベース）。サウナマットとハットは無料、冷蔵庫内のドリンクも無料という発表です。</p>
 <p><a href="../hotel/dansetsu-sapporo.html">暖雪 札幌</a>はサウナ付き客室が2タイプ計14室あり、チラー付き水風呂があるのはサウナ付きスイートです。プレミアツインの水風呂は公式表記を確認できていないので、冷たさ狙いならスイートを選んでください。</p>
 <h2>条件つきの4軒 — 棟・タイプ・季節で変わる</h2>
-<p><a href="../hotel/miratio-onna.html">MIRATIO</a>（沖縄・恩納村）は全11棟にサウナがありますが、チラー付き水風呂は4号棟だけです。<a href="../hotel/rakuten-villa-hakone-togendai.html">Rakuten STAY VILLA 箱根桃源台</a>は全10室にプライベートサウナがあり、チラー付き水風呂と外気浴デッキがあるのはAタイプです。どちらも、予約のときに棟とタイプまで指定する宿です。</p>
+<p><a href="../hotel/miratio-onna.html">MIRATIO</a>（沖縄・恩納村）は全11棟にサウナがありますが、チラー付き水風呂は4号棟だけです。<a href="../hotel/rakuten-villa-hakone-togendai.html">Rakuten STAY VILLA 箱根桃源台</a>は全10室にプライベートサウナがあり、チラー付き水風呂と外気浴デッキまで付くのはAタイプだけ。どちらも、予約のときに棟とタイプまで指定する宿です。</p>
 <p><a href="../hotel/coco-villa-kitakaruizawa.html">COCO VILLA 北軽井沢01</a>のチラー付き水風呂は、冬季（11〜3月）は利用できません。<a href="../hotel/sauna-cottage-akiu.html">サウナコテージ秋保</a>（宮城・秋保温泉）のチラー付き水風呂も12〜3月は休止です。冬に行くなら、この2軒の水は「ないもの」として計画してください。</p>
 <h2>シャワーで冷やす1軒</h2>
 <p><a href="../hotel/fav-lux-kagoshima.html">FAV LUX 鹿児島天文館</a>のSAUNAGE®付き客室には水風呂ではなく、チラー付きのオーバーヘッドシャワーがあります。浸かる冷たさではなく、頭から浴びる冷たさ。館内には水風呂付きの貸切サウナも2室あるので、浸かりたい日はそちらと使い分けられます。</p>
