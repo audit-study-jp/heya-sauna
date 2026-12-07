@@ -42,7 +42,7 @@ area_desc = {"hokkaido":"札幌・函館・阿寒湖・帯広・知床。温泉�
 region_rows = ""
 for slug, name in AREAS.items():
     prefs = sorted({f["prefecture"] for f in facs if f["area"] == slug and f.get("prefecture")})
-    pref_links = "・".join(f'<a href="area/{slug}/{PREF_SLUG[p]}.html">{p}</a>' for p in prefs[:6])
+    pref_links = "・".join(f'<a href="area/{slug}/{PREF_SLUG[p]}.html">{p}</a>' for p in prefs)
     region_rows += f'<div class="region-row"><div class="region-main"><span class="badge"><span data-gen-area="{slug}"></span>軒</span><h3><a href="area/{slug}.html">{name}</a></h3><p>{area_desc[slug]}</p></div><p class="region-prefs">{pref_links}</p></div>\n'
 new_main = f"""<main>
 <section class="hero-v8"><img class="hero-v8-bg" src="assets/hero-sauna.jpg" alt="客室に備えられた木のサウナブースと湯船のイラスト"><div class="hero-v8-inner"><p class="kicker">SAUNA OYADO — サウナ付き客室の図鑑</p><h1>自分だけのサウナで<br><span class="accent">泊まる</span>。</h1><p class="hero-v8-sub">部屋でととのう宿だけを、集めました。</p><div class="hero-cta"><a class="btn" href="#areas">エリアから探す</a><a class="btn ghost" href="#feature">まず見てほしい3軒</a></div></div></section>
