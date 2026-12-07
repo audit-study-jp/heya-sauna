@@ -30,6 +30,10 @@
     var PREF_AREA = {};
     try { PREF_AREA = JSON.parse(root.getAttribute('data-pref-area') || '{}'); } catch (e) {}
     var range = root.querySelector('[data-filter-price-range]');
+    var minRange = root.querySelector('[data-filter-price-min-range]');
+    var peopleSel = root.querySelector('[data-filter-people-select]');
+    var areaSel = root.querySelector('[data-filter-area-select]');
+    var prefSel = root.querySelector('[data-filter-pref-select]');
     var output = root.querySelector('[data-price-output]');
     var minTag = root.querySelector('[data-price-min-tag]');
     var unknownBox = root.querySelector('[data-filter-unknown-price]');
@@ -92,16 +96,26 @@
       for (var i = 0; i < STOPS.length; i++) if (STOPS[i] >= max) return i;
       return STOPS.length;
     }
+    function minIndexFor(min) {
+      if (min === null) return 0;
+      for (var i = 0; i < STOPS.length; i++) if (STOPS[i] >= min) return i + 1;
+      return STOPS.length;
+    }
     function fmt(n) { return n.toLocaleString('ja-JP'); }
     function syncPriceControls() {
-      if (!range) return;
-      var idx = stopIndexFor(state.max);
-      range.value = idx;
-      var label = state.max === null ? '上限なし' : '〜' + fmt(state.max) + '円まで';
-      if (state.min !== null) label += '（' + fmt(state.min) + '円以上）';
-      range.setAttribute('aria-valuetext', label);
-      range.style.setProperty('--fill', (STOPS.length ? (idx / STOPS.length) * 100 : 100) + '%');
-      if (output) output.textContent = state.max === null ? (state.min !== null ? fmt(state.min) + '円以上（上限なし）' : '上限なし') : '〜' + fmt(state.max) + '円';
+      if (range) {
+        var idx = stopIndexFor(state.max);
+        range.value = idx;
+        range.setAttribute('aria-valuetext', state.max === null ? '上限なし' : fmt(state.max) + '円まで');
+        range.style.setProperty('--fill', (STOPS.length ? (idx / STOPS.length) * 100 : 100) + '%');
+      }
+      if (minRange) {
+        var midx = minIndexFor(state.min);
+        minRange.value = midx;
+        minRange.setAttribute('aria-valuetext', state.min === null ? '下限なし' : fmt(state.min) + '円以上');
+        minRange.style.setProperty('--fill', (STOPS.length ? (midx / STOPS.length) * 100 : 0) + '%');
+      }
+      if (output) output.textContent = (state.min === null ? '下限なし' : fmt(state.min) + '円') + ' 〜 ' + (state.max === null ? '上限なし' : fmt(state.max) + '円');
       if (minTag) {
         minTag.hidden = state.min === null;
         if (state.min !== null) minTag.textContent = fmt(state.min) + '円以上 ×';
@@ -109,6 +123,18 @@
       if (unknownBox) {
         unknownBox.disabled = !priceOn();
         unknownBox.checked = !priceOn() || state.unknown;
+      }
+    }
+    function syncSelects() {
+      if (peopleSel && peopleSel.value !== String(state.people)) peopleSel.value = String(state.people);
+      if (areaSel && areaSel.value !== String(state.area)) areaSel.value = String(state.area);
+      if (prefSel) {
+        Array.prototype.forEach.call(prefSel.options, function (o) {
+          var oa = o.getAttribute('data-area');
+          var hide = state.area !== 'all' && oa && oa !== state.area;
+          o.hidden = hide; o.disabled = hide;
+        });
+        if (prefSel.value !== String(state.pref)) prefSel.value = String(state.pref);
       }
     }
 
@@ -145,7 +171,22 @@
       });
       root.classList.toggle('is-budget-filtered', on);
       if (unknownCount) unknownCount.textContent = u;
-      if (empty) empty.hidden = shown !== 0;
+      if (empty) {
+        empty.hidden = shown !== 0;
+        if (shown === 0) {
+          var hint = empty.querySelector('[data-filter-empty-hint]');
+          if (hint) {
+            var parts = [];
+            if (on) parts.push('予算（' + (state.min === null ? '下限なし' : fmt(state.min) + '円') + ' 〜 ' + (state.max === null ? '上限なし' : fmt(state.max) + '円') + '）');
+            if (state.people !== 'all') parts.push('人数（' + (PEOPLE_LABEL[state.people] || '') + '）');
+            if (state.pref !== 'all') parts.push('都道府県');
+            else if (state.area !== 'all') parts.push('地域（' + (AREA_LABEL[state.area] || '') + '）');
+            if (state.type !== 'all') parts.push('サウナの種類');
+            hint.textContent = parts.length ? 'いま重なっている条件は ' + parts.join('・') + ' です。まず1つだけ外すと候補が戻ります。' : '';
+          }
+        }
+      }
+      syncSelects();
       if (status) {
         var total = items.length;
         var labels = [];
@@ -156,6 +197,10 @@
           var prefName = '';
           var pb = root.querySelector('[data-filter-pref="' + state.pref + '"]');
           if (pb) prefName = pb.textContent.replace(/[0-9０-９]+\s*$/, '').trim();
+          if (!prefName && prefSel) {
+            var po = prefSel.querySelector('option[value="' + state.pref + '"]');
+            if (po) prefName = po.textContent.replace(/（\d+軒）\s*$/, '').trim();
+          }
           if (prefName) labels.push(prefName);
         }
         if (state.type !== 'all') labels.push('サウナ種別');
@@ -214,14 +259,35 @@
       range.addEventListener('input', function () {
         var idx = parseInt(range.value, 10);
         state.max = idx >= STOPS.length ? null : STOPS[idx];
-        if (state.max !== null && state.min !== null && state.min > state.max) state.min = null;
+        if (state.max !== null && state.min !== null && state.min > state.max) state.min = state.max;
         apply();
       });
       range.addEventListener('change', function () { writeQuery(); });
     }
+    if (minRange) {
+      minRange.addEventListener('input', function () {
+        var idx = parseInt(minRange.value, 10);
+        state.min = idx <= 0 ? null : STOPS[idx - 1];
+        if (state.min !== null && state.max !== null && state.min > state.max) state.max = state.min;
+        apply();
+      });
+      minRange.addEventListener('change', function () { writeQuery(); });
+    }
+    if (peopleSel) peopleSel.addEventListener('change', function () { state.people = peopleSel.value; apply(); writeQuery(); });
+    if (areaSel) areaSel.addEventListener('change', function () { state.area = areaSel.value; state.pref = 'all'; apply(); writeQuery(); });
+    if (prefSel) prefSel.addEventListener('change', function () {
+      state.pref = prefSel.value;
+      if (state.pref !== 'all') {
+        var po = prefSel.querySelector('option[value="' + state.pref + '"]');
+        if (po && po.getAttribute('data-area')) state.area = po.getAttribute('data-area');
+      }
+      apply(); writeQuery();
+    });
     if (sortSel) sortSel.addEventListener('change', function () { state.sort = sortSel.value; apply(); });
     var clearPriceBtn = root.querySelector('[data-clear-price]');
     if (clearPriceBtn) clearPriceBtn.addEventListener('click', function () { state.min = null; state.max = null; apply(); writeQuery(); });
+    var clearAreaBtn = root.querySelector('[data-clear-area]');
+    if (clearAreaBtn) clearAreaBtn.addEventListener('click', function () { state.area = 'all'; state.pref = 'all'; apply(); writeQuery(); });
     var clearPeopleBtn = root.querySelector('[data-clear-people]');
     if (clearPeopleBtn) clearPeopleBtn.addEventListener('click', function () {
       state.people = 'all'; state.scene = 'all';

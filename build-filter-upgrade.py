@@ -134,25 +134,25 @@ def main():
                 badges += '<span class="fac-badge stype">条件が揃わないため予算フィルタ対象外</span>'
         items.append(f'<li class="fac-item"{attrs}><a class="fac-name" href="../{f["url"]}">{esc(f["name"])}</a><span class="fac-meta">{esc(f.get("prefecture") or f.get("area_name") or "")}</span>{badges}</li>')
 
-    # unit21: 1人で と 2人で の件数が同一の間は 1人で チップを出さない（同一結果の重複軸を隠す。JS側の people=1 受け口は残す）
+    # unit21: 1人で と 2人で の件数が同一の間は 1人で を出さない（同一結果の重複軸を隠す。JS側の people=1 受け口は残す）
+    # search-ux 2026-12-07: 人数・地域・都道府県はチップでなくセレクト（プルダウン）にする。
     people_axis = [(n, label) for n, label in [(1,"1人で"),(2,"2人で"),(3,"3人で"),(4,"4人以上")]
                    if not (n == 1 and people_counts[1] == people_counts[2])]
-    people_chips = "".join(
-        f'<button type="button" class="chip" data-filter-people="{n}" aria-pressed="false">{label}（{people_counts[n]}軒）</button>'
+    people_options = f'<option value="all">指定なし（全{total}軒）</option>' + "".join(
+        f'<option value="{n}">{label}（{people_counts[n]}軒）</option>'
         for n, label in people_axis)
-    area_chips = "".join(f'<button type="button" class="chip" data-filter-area="{a}" aria-pressed="false">{AREA_LABEL[a]}（{sum(1 for f in facs if f["area"]==a)}）</button>' for a in AREA_ORDER)
-    # pref sub-rows
-    sub_rows = []
+    area_options = f'<option value="all">すべての地域（全{total}軒）</option>' + "".join(
+        f'<option value="{a}">{AREA_LABEL[a]}（{sum(1 for f in facs if f["area"]==a)}軒）</option>' for a in AREA_ORDER)
+    pref_options = '<option value="all">すべての都道府県</option>'
     for a in AREA_ORDER:
         prefs_in = []
         for f in facs:
             if f["area"] == a and f["prefecture"] not in prefs_in: prefs_in.append(f["prefecture"])
-        if len(prefs_in) <= 1: continue
-        chips = "".join(
-            f'<button type="button" class="chip chip--sub" data-filter-pref="{pref_slug.get((a,p),"")}" aria-pressed="false">{esc(p)}<span class="chip-n">{sum(1 for f in facs if f["area"]==a and f["prefecture"]==p)}</span></button>'
-            for p in prefs_in)
-        sub_rows.append(f'<div class="filter-row chip-sub" data-sub-for="{a}" hidden><span class="filter-label">{AREA_LABEL[a]}の都道府県</span><button type="button" class="chip chip--sub is-active" data-filter-pref="all" aria-pressed="true">{AREA_LABEL[a]}すべて</button>{chips}</div>')
-    sub_html = "\n".join(sub_rows)
+        for p in prefs_in:
+            slug_p = pref_slug.get((a, p), "")
+            if not slug_p: continue
+            pref_options += f'<option value="{slug_p}" data-area="{a}">{esc(p)}（{sum(1 for f in facs if f["area"]==a and f["prefecture"]==p)}軒）</option>'
+    sub_html = ""
     # unit17 (2026-12-07): "other" was fully reclassified to 0; drop empty type chips
     type_chips = "".join(f'<button type="button" class="chip" data-filter-type="{v}" aria-pressed="false">{label}（{tc.get(v,0)}）</button>' for v,label in [("room","場所：客室内"),("villa","場所：棟・敷地内専用"),("private","利用条件：貸切・プライベート"),("other","その他の形式")] if tc.get(v,0) > 0)
     # P2-2 (Astra): 種別確認中が0軒の間は、選んでも候補が増えないトグルを生成しない
@@ -177,17 +177,16 @@ def main():
 <div data-filter-root data-price-stops="{stops_json}" data-pref-area="{pref_area_json}">
 <div class="filter-bar search-bar">
 <div class="filter-row"><span class="filter-label">サウナ</span><button type="button" class="chip is-active" data-filter-type="all" aria-pressed="true">すべて</button>{type_chips}</div>
-<div class="filter-row"><span class="filter-label">地域</span><button type="button" class="chip is-active" data-filter-area="all" aria-pressed="true">すべて</button>{area_chips}</div>
-{sub_html}
-<div class="filter-row"><span class="filter-label">人数（宿泊）</span><button type="button" class="chip is-active" data-filter-people="all" aria-pressed="true">すべて</button>{people_chips}<span class="filter-note-inline">対象客室の定員を公式で確認できた宿から絞ります。「2人で」は2名で泊まれる宿で、サウナに2名同時に入れる宿とは別です（同時利用が確認できた宿には「サウナ2名同時利用可」と表示しています）</span></div>
-<div class="filter-row filter-price"><label class="filter-label" for="f-price">予算の上限</label><input type="range" id="f-price" data-filter-price-range min="0" max="{len(STOPS)}" step="1" value="{len(STOPS)}" aria-valuetext="上限なし"><output id="f-price-out" data-price-output for="f-price">上限なし</output><button type="button" class="price-min-tag" data-price-min-tag hidden></button></div>
+<div class="filter-row ux-row"><label class="filter-label" for="f-area">地域</label><select id="f-area" data-filter-area-select>{area_options}</select><label class="filter-label" for="f-pref">都道府県</label><select id="f-pref" data-filter-pref-select>{pref_options}</select><span class="filter-note-inline">地域を選ぶと、その地域の都道府県だけが選べるようになります。</span></div>
+<div class="filter-row ux-row"><label class="filter-label" for="f-people">人数（宿泊）</label><select id="f-people" data-filter-people-select>{people_options}</select><span class="filter-note-inline">対象客室の定員を公式で確認できた宿から絞ります。「2人で」は2名で泊まれる宿で、サウナに2名同時に入れる宿とは別です（同時利用が確認できた宿には「サウナ2名同時利用可」と表示しています）</span></div>
+<div class="filter-row filter-price ux-price"><span class="filter-label" id="f-price-label">予算（1泊の確認額）</span><div class="dual-range" role="group" aria-labelledby="f-price-label"><label class="dual-range__lab" for="f-price-min">下限</label><input type="range" id="f-price-min" data-filter-price-min-range min="0" max="{len(STOPS)}" step="1" value="0" aria-valuetext="下限なし"><label class="dual-range__lab" for="f-price-max">上限</label><input type="range" id="f-price-max" data-filter-price-range min="0" max="{len(STOPS)}" step="1" value="{len(STOPS)}" aria-valuetext="上限なし"></div><output id="f-price-out" data-price-output for="f-price-min f-price-max">下限なし 〜 上限なし</output><button type="button" class="price-min-tag" data-price-min-tag hidden></button></div>
 <div class="filter-row"><label class="check"><input type="checkbox" data-filter-unknown-price checked disabled> 料金未確認の宿も含める（<span data-unknown-price-count>{total-len(prices)}</span>軒）</label><span class="filter-note-inline">料金を確認できたのは{len(prices)}軒。そのうち、対象客室・人数条件・サウナ追加料の扱いが揃い、金額を比べられる{len(elig)}軒だけが予算の対象です。</span></div>
 <div class="filter-row"><label class="filter-label" for="f-sort">並び替え</label><select id="f-sort" data-filter-sort><option value="default">予約リンク・料金確認済みを優先</option><option value="price">確認額が安い順（予算対象の宿が先）</option></select></div>
 </div>
 {type_unknown_note}
 <p class="filter-status" data-filter-status aria-live="polite"></p>
 <p><a href="../search/">条件をすべて外す</a></p>
-<div data-filter-empty hidden><p>この条件に合う宿はまだありません。次の操作で候補が戻ります。</p><p><button type="button" data-clear-price>予算の上限だけ外す</button> <button type="button" data-clear-people>人数の条件だけ外す</button> <a href="../search/">すべての条件を外す</a></p></div>
+<div data-filter-empty hidden><p>この条件に合う宿はまだありません。<span data-filter-empty-hint></span></p><p><button type="button" data-clear-price>予算の条件だけ外す</button> <button type="button" data-clear-people>人数の条件だけ外す</button> <button type="button" data-clear-area>地域・都道府県の条件だけ外す</button> <a href="../search/">すべての条件を外す</a></p></div>
 <ul class="fac-list">
 {chr(10).join(items)}
 </ul>
@@ -227,19 +226,33 @@ def main():
     idx = idxp.read_text(encoding="utf-8")
     m = re.search(r"<!-- browse-section:start -->.*?<!-- browse-section:end -->", idx, re.S)
     assert m, "browse markers not found in index.html"
-    area_links = "".join(f'<a class="chip" href="search/?area={a}">{AREA_LABEL[a]}</a>' for a in AREA_ORDER)
-    people_links = "".join(f'<a class="chip" href="search/?people={n}">{label}</a>' for n, label in people_axis)
+    # search-ux 2026-12-07: トップも検索ページと同じ操作感にする。
+    # 人数・地域・都道府県はセレクト、予算は下限〜上限の双方向スライダー。
+    # ライブ件数は quick-search.js が下記 JSON (実データ由来) で数える。数値のハードコードなし。
+    qf_data = [{"p": (f["price_min"] if (f.get("price_min") is not None and f.get("price_budget_eligible", True)) else None),
+                "c": (f["_eff"] or 0), "a": f["area"], "s": (f["_pref_slug"] or "")} for f in facs]
+    qf_json = html.escape(json.dumps({"stops": STOPS, "facs": qf_data}, ensure_ascii=False), quote=True)
     quick = f"""<!-- browse-section:start -->
 <section class="browse-v8" id="browse" aria-label="条件で探す">
 <h2>日々の喧騒を忘れて、大切な人と最高のととのいを。</h2>
 <p class="section-lead">ふつうのサウナは男女別で、せっかくの旅行でも、ととのう時間まで別々になってしまう。泊まる部屋や棟に専用のサウナがあれば、誰の目も気にすることなく、ふたりのペースで熱と水を行き来できる。サウナ室に2人同時に入れるかどうかは宿ごとに違うため、公式確認できた宿には「サウナ2名同時利用可」と分けて表示しています。条件に合う宿は、検索ページでそのまま絞り込めます。</p>
-<nav class="quick-filter" aria-label="条件で探す">
+<form class="quick-filter qf" id="quick-filter" data-qf="{qf_json}" aria-label="条件で探す">
 <p class="quick-filter__label">条件で探す</p>
-<div class="quick-filter__row"><span class="quick-filter__axis">人数</span>{people_links}</div>
-<div class="quick-filter__row"><span class="quick-filter__axis">予算</span><a class="chip" href="search/?maxprice=30000">〜30,000円（{band_counts['u30']}軒）</a><a class="chip" href="articles/budget-30000-50000.html">30,000〜50,000円（{band_counts['mid']}軒）</a><a class="chip" href="articles/budget-over-50000.html">50,000円〜（{band_counts['o50']}軒）</a><span class="filter-note-inline">料金の単位まで確認できた{len(elig)}軒から</span></div>
-<div class="quick-filter__row"><span class="quick-filter__axis">地域</span>{area_links}</div>
-<a class="quick-filter__all" href="search/">全{total}軒から探す</a>
-</nav>
+<div class="qf-grid">
+<div class="qf-field"><label for="qf-people">人数</label><select id="qf-people">{people_options}</select></div>
+<div class="qf-field"><label for="qf-area">地域</label><select id="qf-area">{area_options}</select></div>
+<div class="qf-field"><label for="qf-pref">都道府県</label><select id="qf-pref">{pref_options}</select></div>
+</div>
+<div class="qf-field qf-price"><span class="qf-price-label" id="qf-price-label">予算（1泊の確認額）</span>
+<div class="dual-range" role="group" aria-labelledby="qf-price-label"><label class="dual-range__lab" for="qf-price-min">下限</label><input type="range" id="qf-price-min" min="0" max="{len(STOPS)}" step="1" value="0" aria-valuetext="下限なし"><label class="dual-range__lab" for="qf-price-max">上限</label><input type="range" id="qf-price-max" min="0" max="{len(STOPS)}" step="1" value="{len(STOPS)}" aria-valuetext="上限なし"></div>
+<p class="qf-price-out"><output id="qf-price-out" for="qf-price-min qf-price-max">下限なし 〜 上限なし</output><span class="filter-note-inline">金額を比べられるのは料金の単位まで確認できた{len(elig)}軒です</span></p>
+<label class="check"><input type="checkbox" id="qf-unknown" checked> 料金未確認の宿も含める</label>
+</div>
+<p class="qf-count" aria-live="polite">この条件で <strong id="qf-count">{total}</strong> 軒</p>
+<p class="qf-zero" id="qf-zero" hidden>この条件に合う宿はまだありません。予算の幅を広げるか、都道府県を「すべての都道府県」に戻すと候補が戻ります。</p>
+<a class="btn qf-go" id="qf-go" href="search/">この条件で探す</a>
+</form>
+<script src="quick-search.js?v=20261207" defer></script>
 <h3>サウナの場所が違う3軒を比べる</h3>
 <p class="filter-note">客室内・棟専用・館内貸切では、部屋を出ずに入れるかどうかが変わります。場所の違う代表3軒を置いています。全件は検索ページにあります。</p>
 <ul class="fac-list">
