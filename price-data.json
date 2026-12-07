@@ -584,6 +584,14 @@
    "price_min": 34000,
    "price_note": "公式サイトに「※料金は変動します」との注記あり。開始価格の静的明示として収録",
    "price_unit": "1棟あたり"
+  },
+  "iluvio-motobu": {
+   "price_band": "over50000",
+   "price_basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
+   "price_budget_eligible": true,
+   "price_min": 140001,
+   "price_note": "1名あたり表示のため、3名利用時の合計 140,001円〜を1棟の目安として掲載。対象プランの宿泊可能期間は2026/11/07〜2027/03/31",
+   "price_unit": "1名あたり"
   }
  },
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
