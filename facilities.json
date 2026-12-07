@@ -66,13 +66,13 @@
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 77,
+ "price_confirmed": 78,
  "by_price_band": {
   "under15000": 3,
   "15000-30000": 12,
-  "30000-50000": 19,
+  "30000-50000": 20,
   "over50000": 42,
-  "unknown": 188
+  "unknown": 187
  },
  "facilities": [
   {
@@ -2419,9 +2419,12 @@
     "一棟貸し定員2〜6名・プライベートサウナ"
    ],
    "url": "hotel/kumo-lodge-hanamaki.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": ""
+   "price_band": "30000-50000",
+   "price_min": 34000,
+   "price_basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
+   "price_note": "公式サイトに「※料金は変動します」との注記あり。開始価格の静的明示として収録",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": true
   },
   {
    "slug": "kurashi-ine-ohara",

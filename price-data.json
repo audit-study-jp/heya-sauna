@@ -576,6 +576,14 @@
    "price_budget_eligible": true,
    "price_min": 40000,
    "price_unit": "1棟あたり"
+  },
+  "kumo-lodge-hanamaki": {
+   "price_band": "30000-50000",
+   "price_basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
+   "price_budget_eligible": true,
+   "price_min": 34000,
+   "price_note": "公式サイトに「※料金は変動します」との注記あり。開始価格の静的明示として収録",
+   "price_unit": "1棟あたり"
   }
  },
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
