@@ -36,7 +36,8 @@
    "price_basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
    "price_budget_eligible": true,
    "price_min": 160000,
-   "price_unit": "1棟あたり"
+   "price_unit": "1棟あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "awaumi-kawaguchiko": {
    "price_band": "30000-50000",
@@ -59,7 +60,8 @@
    "price_basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
    "price_budget_eligible": true,
    "price_min": 90000,
-   "price_unit": "1棟あたり"
+   "price_unit": "1棟あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "canalis-baycourt": {
    "price_band": "under15000",
@@ -120,7 +122,8 @@
    "price_basis": "44,000円〜（2名利用時・運営発表）",
    "price_budget_eligible": true,
    "price_min": 44000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）"
+   "price_unit": "1泊あたり（公式表記の条件どおり）",
+   "price_recheck_by": "2027-06-30"
   },
   "echo-yonezawa": {
    "price_band": "15000-30000",
@@ -273,7 +276,8 @@
    "price_budget_eligible": true,
    "price_min": 83600,
    "price_note": "2名合計 83,600円を1室の目安として掲載",
-   "price_unit": "1名あたり"
+   "price_unit": "1名あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "iluvio-motobu": {
    "price_band": "over50000",
@@ -472,14 +476,16 @@
    "price_basis": "30,000円〜／室（運営発表）",
    "price_budget_eligible": true,
    "price_min": 30000,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "rakuten-terrace-hakone-kowakudani": {
    "price_band": "30000-50000",
    "price_basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
    "price_budget_eligible": true,
    "price_min": 46000,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "rakuten-villa-kamogawa": {
    "price_band": "30000-50000",
@@ -508,7 +514,8 @@
    "price_basis": "1室 50,000円〜（運営発表例）",
    "price_budget_eligible": true,
    "price_min": 50000,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "sauna-villa-tamayura": {
    "price_band": "over50000",
@@ -569,7 +576,8 @@
    "price_basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
    "price_budget_eligible": true,
    "price_min": 158400,
-   "price_unit": "1棟あたり"
+   "price_unit": "1棟あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "tsumunagi-kitaken": {
    "price_band": "over50000",
@@ -584,7 +592,8 @@
    "price_budget_eligible": true,
    "price_min": 163800,
    "price_unit": "1名あたり",
-   "price_note": "1名あたり81,900円〜の表示のため、2名合計 163,800円〜を目安として掲載（換算）。対象はラグジュアリースイート"
+   "price_note": "1名あたり81,900円〜の表示のため、2名合計 163,800円〜を目安として掲載（換算）。対象はラグジュアリースイート",
+   "price_recheck_by": "2027-06-30"
   },
   "villa-makino": {
    "price_band": "over50000",
@@ -623,14 +632,16 @@
    "price_basis": "43,000円〜／室（運営発表）",
    "price_budget_eligible": true,
    "price_min": 43000,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "yutoriba-atami": {
    "price_band": "30000-50000",
    "price_basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
    "price_budget_eligible": true,
    "price_min": 40000,
-   "price_unit": "1棟あたり"
+   "price_unit": "1棟あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "coral-resort-atsuhama": {
    "price_band": "over50000",
