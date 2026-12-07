@@ -76,6 +76,30 @@
    "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載。通常シーズンは5〜6名利用時16,000円〜／名が1名あたりの最安（公式料金ページ）",
    "price_unit": "1名あたり"
   },
+  "crystal-villa-shirahama": {
+   "price_band": "over50000",
+   "price_basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
+   "price_budget_eligible": true,
+   "price_min": 100100,
+   "price_note": "サウナ付き7棟（a・b・c・h・i・k・m）の中での最安。サウナなし棟は対象外",
+   "price_unit": "1棟あたり"
+  },
+  "crystal-villa-shirahama-parkside": {
+   "price_band": "over50000",
+   "price_basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+   "price_budget_eligible": false,
+   "price_min": 200000,
+   "price_note": "開業時（2025年2月）の公式発表の通常料金。公式サイトに料金改定の記載はなかった。約・幅表示のため目安として掲載し、予算ハブの対象には含めない",
+   "price_unit": "1棟あたり"
+  },
+  "crystal-villa-shirarahama": {
+   "price_band": "over50000",
+   "price_basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
+   "price_budget_eligible": true,
+   "price_min": 124998,
+   "price_note": "全5棟（A〜E棟）ともサウナ付き対象。別邸・F棟は当サイトの対象外のため含めない",
+   "price_unit": "1棟あたり"
+  },
   "cymbals-iwaizumi": {
    "price_band": "under30000",
    "price_basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
@@ -245,6 +269,14 @@
    "price_note": "2名合計 83,600円を1室の目安として掲載",
    "price_unit": "1名あたり"
   },
+  "iluvio-motobu": {
+   "price_band": "over50000",
+   "price_basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
+   "price_budget_eligible": true,
+   "price_min": 140001,
+   "price_note": "1名あたり表示のため、3名利用時の合計 140,001円〜を1棟の目安として掲載。対象プランの宿泊可能期間は2026/11/07〜2027/03/31",
+   "price_unit": "1名あたり"
+  },
   "ishinoya-atami": {
    "price_band": "15000-30000",
    "price_basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
@@ -294,6 +326,14 @@
    "price_budget_eligible": true,
    "price_min": 44000,
    "price_unit": "1室あたり"
+  },
+  "kumo-lodge-hanamaki": {
+   "price_band": "30000-50000",
+   "price_basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
+   "price_budget_eligible": true,
+   "price_min": 34000,
+   "price_note": "公式サイトに「※料金は変動します」との注記あり。開始価格の静的明示として収録",
+   "price_unit": "1棟あたり"
   },
   "lake-villa-chitose": {
    "price_band": "over50000",
@@ -576,22 +616,6 @@
    "price_budget_eligible": true,
    "price_min": 40000,
    "price_unit": "1棟あたり"
-  },
-  "kumo-lodge-hanamaki": {
-   "price_band": "30000-50000",
-   "price_basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
-   "price_budget_eligible": true,
-   "price_min": 34000,
-   "price_note": "公式サイトに「※料金は変動します」との注記あり。開始価格の静的明示として収録",
-   "price_unit": "1棟あたり"
-  },
-  "iluvio-motobu": {
-   "price_band": "over50000",
-   "price_basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
-   "price_budget_eligible": true,
-   "price_min": 140001,
-   "price_note": "1名あたり表示のため、3名利用時の合計 140,001円〜を1棟の目安として掲載。対象プランの宿泊可能期間は2026/11/07〜2027/03/31",
-   "price_unit": "1名あたり"
   }
  },
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
