@@ -51,7 +51,7 @@
    "price_basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
    "price_budget_eligible": true,
    "price_min": 44000,
-   "price_note": "1名あたり表示のため、4名利用時の合計 44,000円〜を1棟の目安として掲載。同ポータルの一覧ページでは16,000円〜／名と表示が食い違うため、施設詳細ページの料金表を正とした",
+   "price_note": "1名あたり表示のため、4名利用時の合計 44,000円〜を1棟の目安として掲載。同ポータルの一覧ページでは16,000円〜／名と表示が食い違うため、施設詳細ページの料金表の金額で掲載しています",
    "price_unit": "1名あたり"
   },
   "boxy-awaji": {
@@ -161,9 +161,9 @@
   "fuji-seiran": {
    "price_band": "over50000",
    "price_basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 360000,
-   "price_note": "料金を明示した最新の公式発表（2025年5月）の金額。2025年11月のグランドオープン発表に料金改定の記載はなかった",
+   "price_note": "料金を明示した最新の公式発表（2025年5月）の金額。2025年11月のグランドオープン発表に料金改定の記載はなかった この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
    "price_unit": "1室あたり"
   },
   "glamday-yamanofumoto": {
@@ -178,7 +178,9 @@
    "price_basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
    "price_budget_eligible": true,
    "price_min": 99000,
-   "price_unit": "1棟あたり"
+   "price_unit": "1棟あたり",
+   "price_note": "モルトドーム限定プランの金額です（他の棟は対象外）。2027年6月までに公式で現行性を確認し直します",
+   "price_recheck_by": "2027-06-30"
   },
   "grandome-oshino": {
    "price_band": "over50000",
@@ -207,10 +209,10 @@
   "hakone-fuga": {
    "price_band": "over50000",
    "price_basis": "記念プラン 35,640円〜／1名（運営発表）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 71280,
    "price_unit": "1名あたり",
-   "price_note": "記念プランの1名料金 35,640円〜のため、2名合計 71,280円〜を目安として掲載（換算）。対象はバレルサウナ＋露天風呂付客室"
+   "price_note": "記念プランの1名料金 35,640円〜のため、2名合計 71,280円〜を目安として掲載（換算）。対象はバレルサウナ＋露天風呂付客室 この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）"
   },
   "hakuunsou-yugawara": {
    "price_band": "over50000",
@@ -239,7 +241,9 @@
    "price_basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
    "price_budget_eligible": true,
    "price_min": 67800,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_valid_until": "2027-02-28",
+   "price_note": "開業2周年記念プランの金額です。宿泊対象期間は2026年9月1日〜2027年2月28日で、期間を過ぎたら予算の比べる対象から外します"
   },
   "hotel-hoqa": {
    "price_band": "15000-30000",
@@ -251,9 +255,10 @@
   "hotel-nansui": {
    "price_band": "over50000",
    "price_basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 75000,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）"
   },
   "hotel-nuqu": {
    "price_band": "15000-30000",
@@ -276,7 +281,8 @@
    "price_budget_eligible": true,
    "price_min": 140001,
    "price_note": "1名あたり表示のため、3名利用時の合計 140,001円〜を1棟の目安として掲載。対象プランの宿泊可能期間は2026/11/07〜2027/03/31",
-   "price_unit": "1名あたり"
+   "price_unit": "1名あたり",
+   "price_valid_until": "2027-03-31"
   },
   "ishinoya-atami": {
    "price_band": "15000-30000",
@@ -317,9 +323,10 @@
   "kitanokaze-saryo": {
    "price_band": "over50000",
    "price_basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 125000,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）"
   },
   "koshikano-onsen-glamping": {
    "price_band": "30000-50000",
@@ -349,7 +356,7 @@
    "price_basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
    "price_budget_eligible": true,
    "price_min": 77000,
-   "price_note": "1名あたり表示のため、5名利用時の合計 77,000円〜を1棟の目安として掲載。運営ポータル一覧では「1人あたり 15,400円〜／4名利用時」と条件表記が異なるため、施設詳細表の5名条件を正とした",
+   "price_note": "1名あたり表示のため、5名利用時の合計 77,000円〜を1棟の目安として掲載。運営ポータル一覧では「1人あたり 15,400円〜／4名利用時」と条件表記が異なるため、施設詳細の料金表（5名利用時）の金額で掲載しています",
    "price_unit": "1名あたり"
   },
   "lien-tono": {
@@ -424,10 +431,10 @@
   "oarai-park-hotel": {
    "price_band": "30000-50000",
    "price_basis": "記念プラン 24,750円〜／1名（運営発表）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 49500,
    "price_unit": "1名あたり",
-   "price_note": "記念プランの1名料金 24,750円〜のため、2名合計 49,500円〜を目安として掲載（換算）。対象はサウナ付きヴィラ"
+   "price_note": "記念プランの1名料金 24,750円〜のため、2名合計 49,500円〜を目安として掲載（換算）。対象はサウナ付きヴィラ この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）"
   },
   "ohtaya-toba": {
    "price_band": "15000-30000",
@@ -440,9 +447,10 @@
   "onesuite-the-grand": {
    "price_band": "over50000",
    "price_basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
-   "price_budget_eligible": true,
+   "price_budget_eligible": false,
    "price_min": 149300,
-   "price_unit": "1室あたり"
+   "price_unit": "1室あたり",
+   "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）"
   },
   "otanisanso": {
    "price_band": "over50000",
@@ -521,8 +529,9 @@
    "price_basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
    "price_budget_eligible": true,
    "price_min": 39400,
-   "price_note": "公式料金表の最安プランを1棟の目安として掲載（2026-12-06に特別プランの存在を確認し是正）",
-   "price_unit": "1棟あたり"
+   "price_note": "公式料金表の最安プランを1棟の目安として掲載（公式料金表で確認）",
+   "price_unit": "1棟あたり",
+   "price_recheck_by": "2027-06-30"
   },
   "shuntou-an-beppu": {
    "price_band": "under15000",
@@ -598,7 +607,8 @@
    "price_budget_eligible": true,
    "price_min": 150000,
    "price_note": "運営会社グッディの公式発表（2026年11月）に基づく現行プランの金額。対象日・人数に条件があるため、通常日の目安として内訳を併記",
-   "price_unit": "1棟あたり"
+   "price_unit": "1棟あたり",
+   "price_recheck_by": "2027-05-31"
   },
   "villa-virgin-valley-awaji": {
    "price_band": "over50000",

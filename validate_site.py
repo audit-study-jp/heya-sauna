@@ -134,6 +134,32 @@ for f in facs:
     if f.get("has_agoda_a8") and A8 not in t:
         errors.append(f"{f['url']}: a8mat 欠落")
 
+# 9. 時限・発表時点価格の期限切れ検知 (F-P1-2, Fable 2026-12-07 / 期限管理を機械化 2026-12-07 13:50便)
+# - price_valid_until: 宿泊対象期間の終了日。過ぎたら予算判定可能のまま置いてはいけない
+#   (generate_site_data.py も生成時に自動で対象外へ落とす)。
+# - price_recheck_by: 終了日が明記されない時限プラン (アニバーサリー等) の再確認期限。
+#   過ぎたら再確認するまでエラーにする。
+# - 時限キーワードを含む価格は、上記いずれかがあるか、予算対象外＋「発表時点」の
+#   注記があるものだけを許す。
+import datetime as _dt
+_TODAY = _dt.date.today().isoformat()
+TIMEBOUND_KW = ("記念プラン", "開業時", "開業記念", "新設記念", "完成発表",
+                "限定プラン", "アニバーサリー", "特別プラン")
+_price = json.loads((ROOT / "price-data.json").read_text(encoding="utf-8"))["facilities"]
+for slug, v in _price.items():
+    basis = v.get("price_basis") or ""
+    note = v.get("price_note") or ""
+    vu = v.get("price_valid_until")
+    rb = v.get("price_recheck_by")
+    if vu and vu < _TODAY and v.get("price_budget_eligible"):
+        errors.append(f"price-data:{slug}: 期限切れ価格 (〜{vu}) が予算判定可能なまま (F-P1-2)")
+    if rb and rb < _TODAY:
+        errors.append(f"price-data:{slug}: 再確認期限 ({rb}) を過ぎている (F-P1-2)")
+    if any(k in basis for k in TIMEBOUND_KW):
+        managed = bool(vu or rb) or (not v.get("price_budget_eligible") and "発表時点" in note)
+        if not managed:
+            errors.append(f"price-data:{slug}: 時限価格に期限管理 (valid_until/recheck_by) がない (F-P1-2)")
+
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:
     print(f"不一致 {len(errors)} 件:")
