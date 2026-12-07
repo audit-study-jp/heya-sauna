@@ -17,7 +17,7 @@ import json, re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-DATE = "2026-12-06"
+DATE = "2026-12-07"
 BASE = "https://saunaoyado.com"
 
 HUBS = [
@@ -52,11 +52,10 @@ HEADER = """<header class="site"><div class="bar"><a class="logo" href="../index
 FOOTER = """<footer class="site"><div class="foot-inner"><div class="foot-grid"><div><a class="foot-logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="34" height="34" loading="lazy">サウな<em>お宿</em></a><p class="foot-desc">サウナ付き客室の図鑑として、泊まる客室そのものにサウナが付いている宿と、館内で貸切利用できるプライベートサウナのある宿だけを、公式情報の確認ベースで紹介します。</p></div><div><h2>エリアから探す</h2><ul><li><a href="../area/hokkaido.html">北海道</a></li><li><a href="../area/tohoku.html">東北</a></li><li><a href="../area/kanto.html">関東</a></li><li><a href="../area/chubu.html">中部</a></li><li><a href="../area/kansai.html">関西</a></li><li><a href="../area/chugoku.html">中国</a></li><li><a href="../area/shikoku.html">四国</a></li><li><a href="../area/kyushu.html">九州</a></li><li><a href="../area/okinawa.html">沖縄</a></li></ul></div><div><h2>このサイトについて</h2><ul><li><a href="../about.html">運営者情報</a></li><li><a href="../privacy.html">プライバシーポリシー</a></li><li><a href="../disclosure.html">広告・PR表記について</a></li><li><a href="../contact.html">お問い合わせ</a></li></ul></div></div><div class="foot-bottom"><span>サウなお宿 編集部</span><span>掲載情報は各ページ記載の公式確認日時点のものです</span></div></div></footer><script src="../motion.js" defer></script></body></html>"""
 
 BASIS_NOTE = """<h2>料金の見方</h2>
-<p>金額は、各施設の公式サイト・運営発表・公式予約表示で確認した、サウナ付き対象客室の1泊最安の目安です。1名あたりの表示で最少利用人数が併記されている施設は、その人数で合計した1室あたりの金額を目安にしています（カードに内訳を併記）。料金は時期・曜日・プランで変わります。実際の総額は各施設ページのリンク先、公式サイトと予約画面でご確認ください。</p>
-<p>このページに載っているのは、料金を公式確認でき、価格の単位（1名あたり／1室あたり／1棟あたり等）も公式表記で確認できた施設だけです。単位を確認できない施設は、金額の単位が揃わないまま比べないため、この予算ページには入れていません（各施設ページと検索カードには金額の根拠を表示しています）。表示は公式サイトの料金で、Agodaの総額は日程・人数・税の扱いで異なります。</p>
-<p>このページに載っているのは、料金を公式確認できた施設だけです。掲載全{total}軒のうち{confirmed}軒が対象で、残りの施設は料金を確認中です（確認でき次第、このページに追加します）。料金未確認の施設は<a href="sauna-rooms-nationwide.html">全国まとめ</a>や<a href="../index.html#areas">エリアから探す</a>でご覧ください。目的からの選び方は<a href="choose-by-purpose-and-budget.html">目的別・予算別に選ぶサウナ付き客室</a>にまとめています。</p>"""
+<p>カード先頭の「確認額」は、このページの予算判定に使った金額です。対象客室について公式サイト・運営発表・公式予約表示で確認した1泊の目安で、1名あたり表示の施設は、対象客室の利用人数で合計した金額にそろえています（公式の原表記と換算の内訳はカードに併記）。サウナ利用が別料金で、その金額まで確認できない施設は、合計が確定しないため予算帯には入れていません。料金は時期・曜日・プランで変わります。実際の総額は、各施設ページのリンク先で、同じ日付・人数・対象客室を指定してご確認ください。</p>
+<p>内訳（{DATE}集計）: 掲載全{total}軒のうち、料金を公式確認できたのは{confirmed}軒。そのうち、対象客室・人数条件・サウナ追加料の扱いが揃い、同じ条件で比べられる{eligible}軒だけを予算帯に掲載しています。残りの{excluded}軒は、単位や人数条件が確定しないため帯の外に置いています（各施設ページと検索カードには公式表記を表示）。料金未確認の施設は<a href="sauna-rooms-nationwide.html">全国まとめ</a>や<a href="../index.html#areas">エリアから探す</a>でご覧ください。目的からの選び方は<a href="choose-by-purpose-and-budget.html">目的別・予算別に選ぶサウナ付き客室</a>にまとめています。表示は公式サイトの料金で、Agodaの総額は日程・人数・税の扱いで異なります。</p>"""
 
-def hub_page(hub, facs, total, confirmed):
+def hub_page(hub, facs, total, confirmed, eligible_n=0, excluded_n=0):
     items = sorted([f for f in facs if f["price_band"] in hub["bands"] and f.get("price_budget_eligible", True)], key=lambda f: f["price_min"])
     n = len(items)
     title = f"サウナ付き客室を予算から探す｜{hub['label_long']}の宿 {n}軒｜サウなお宿"
@@ -77,13 +76,14 @@ def hub_page(hub, facs, total, confirmed):
                              "url": f"{BASE}/{f['url']}"} for i, f in enumerate(items)]}, ensure_ascii=False)
     cards = []
     for f in items:
-        note = f"<p>{esc(f['price_basis'])}</p>"
+        note = f"<p>公式表記：{esc(f['price_basis'])}</p>"
         if f.get("price_note"):
             note += f"<p>{esc(f['price_note'])}</p>"
         cards.append(
             f'<div class="card"><h3><a href="../{f["url"]}">{esc(f["name"])}</a></h3>'
-            f"<p>{esc(f['location'])}</p>{note}</div>")
-    header = HEADER.format(u30=sum(1 for f in facs if f['price_band'] in ('under15000','15000-30000') and f.get('price_budget_eligible', True)), mid=sum(1 for f in facs if f['price_band']=='30000-50000' and f.get('price_budget_eligible', True)), o50=sum(1 for f in facs if f['price_band']=='over50000' and f.get('price_budget_eligible', True)))
+            f"<p>{esc(f['location'])}</p>"
+            f'<p class="card-price"><strong>確認額 {f["price_min"]:,}円〜</strong>（対象客室の1泊目安）</p>{note}</div>')
+    header = HEADER.format(u30=sum(1 for f in facs if f['price_band'] in ('under15000','15000-30000','under30000') and f.get('price_budget_eligible', True)), mid=sum(1 for f in facs if f['price_band']=='30000-50000' and f.get('price_budget_eligible', True)), o50=sum(1 for f in facs if f['price_band']=='over50000' and f.get('price_budget_eligible', True)))
     others = [h for h in HUBS if h["file"] != hub["file"]]
     others_html = "・".join(f'<a href="{h["file"]}">{h["label"]}</a>' for h in others)
     return f"""<!DOCTYPE html>
@@ -94,12 +94,12 @@ def hub_page(hub, facs, total, confirmed):
 <main>
 <nav class="crumb" aria-label="パンくず"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">予算から探す｜{hub['label_long']}</span></nav>
 <h1>予算から探す｜{hub['label_long']}のサウナ付き客室</h1>
-<p>{hub['lead']}このページの宿は、料金を公式確認できた順ではなく、<strong>対象客室の1泊最安の目安が安い順</strong>に並べています（{DATE}時点・全{confirmed}軒中{n}軒）。</p>
+<p>{hub['lead']}このページの宿は、<strong>予算判定に使う確認額が安い順</strong>に並べています（{DATE}集計・料金確認済み{confirmed}軒のうち、同じ条件で比べられる{eligible_n}軒から、この帯は{n}軒）。</p>
 <div class="grid">
 {chr(10).join(cards)}
 </div>
 <p>ほかの予算帯: {others_html}</p>
-{BASIS_NOTE.format(total=total, confirmed=confirmed)}
+{BASIS_NOTE.format(total=total, confirmed=confirmed, eligible=eligible_n, excluded=excluded_n, DATE=DATE)}
 <p>掲載情報は各施設ページ記載の公式確認日時点のものです。最新の料金と空室は各施設の公式サイトと予約先でご確認ください。</p>
 </main>
 {FOOTER}
@@ -108,11 +108,13 @@ def hub_page(hub, facs, total, confirmed):
 def main():
     data = json.loads((ROOT / "facilities.json").read_text(encoding="utf-8"))
     facs = data["facilities"]
-    total = data["total"]
+    total = data["individual_pages"]
     confirmed = data["price_confirmed"]
+    eligible_n = sum(1 for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True))
+    excluded_n = confirmed - eligible_n
     for hub in HUBS:
         out = ROOT / "articles" / hub["file"]
-        out.write_text(hub_page(hub, facs, total, confirmed), encoding="utf-8")
+        out.write_text(hub_page(hub, facs, total, confirmed, eligible_n, excluded_n), encoding="utf-8")
         n = sum(1 for f in facs if f["price_band"] in hub["bands"] and f.get("price_budget_eligible", True))
         print("wrote", out.name, n)
 

@@ -68,10 +68,10 @@
  },
  "price_confirmed": 82,
  "by_price_band": {
-  "under15000": 3,
-  "15000-30000": 12,
+  "under15000": 4,
+  "15000-30000": 10,
   "30000-50000": 20,
-  "over50000": 46,
+  "over50000": 48,
   "unknown": 183
  },
  "facilities": [
@@ -87,6 +87,7 @@
    "couple_basis": [
     "サウナ付きツイン／クイーン定員1〜2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/9hotel-tenjin.html",
    "price_band": "unknown",
    "price_min": null,
@@ -104,6 +105,7 @@
    "couple_basis": [
     "一棟貸し定員最大8名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/a-frame-villa-yatsugatake.html",
    "price_band": "unknown",
    "price_min": null,
@@ -121,6 +123,7 @@
    "couple_basis": [
     "一棟貸切・ベッド計8名分・棟内サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/acoa-takashima.html",
    "price_band": "15000-30000",
    "price_min": 28600,
@@ -139,8 +142,9 @@
    "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
-    "一棟貸し定員2〜6名・完全プライベートサウナ"
+    "一棟貸し定員1〜6名・完全プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/aiken-villa-itoshima.html",
    "price_band": "over50000",
    "price_min": 66000,
@@ -160,6 +164,7 @@
    "couple_basis": [
     "サウナ付きプレミアツイン定員3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/androoms-naha.html",
    "price_band": "unknown",
    "price_min": null,
@@ -178,6 +183,7 @@
     "プレミアツイン定員2名",
     "貸切個室サウナも定員2名"
    ],
+   "sauna_pair_ok": true,
    "url": "hotel/androoms-sapporo.html",
    "price_band": "unknown",
    "price_min": null,
@@ -195,6 +201,7 @@
    "couple_basis": [
     "全棟客室内低温サウナ・定員最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/annex-umine.html",
    "price_band": "unknown",
    "price_min": null,
@@ -212,6 +219,7 @@
    "couple_basis": [
     "全室サウナ付きスイート定員1〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/arima-nebi.html",
    "price_band": "unknown",
    "price_min": null,
@@ -229,6 +237,7 @@
    "couple_basis": [
     "一棟貸し定員9名・棟専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/arkwood-terrace-zao.html",
    "price_band": "over50000",
    "price_min": 53740,
@@ -249,6 +258,7 @@
    "couple_basis": [
     "サウナ付き客室定員2〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/armeria-rozeo.html",
    "price_band": "unknown",
    "price_min": null,
@@ -266,6 +276,7 @@
    "couple_basis": [
     "プライベートサウナ付きスイート定員10名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/asunowa-fukui.html",
    "price_band": "unknown",
    "price_min": null,
@@ -283,6 +294,7 @@
    "couple_basis": [
     "客室内バレルサウナ付きツイン 定員3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/atami-fuga.html",
    "price_band": "unknown",
    "price_min": null,
@@ -300,6 +312,7 @@
    "couple_basis": [
     "一棟貸しヴィラ・プライベートサウナ（2棟合計最大10名）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/awaji-mare.html",
    "price_band": "unknown",
    "price_min": null,
@@ -317,6 +330,7 @@
    "couple_basis": [
     "一棟貸し定員1〜10名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/awana-awaji.html",
    "price_band": "over50000",
    "price_min": 160000,
@@ -336,6 +350,7 @@
    "couple_basis": [
     "各棟専用サウナ・スイートヴィラ定員2〜5名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/awaumi-kawaguchiko.html",
    "price_band": "30000-50000",
    "price_min": 42000,
@@ -356,6 +371,7 @@
    "couple_basis": [
     "SAUNA QUEEN ROOM 定員2名・クイーンベッド"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/base-layer-kobe.html",
    "price_band": "unknown",
    "price_min": null,
@@ -373,6 +389,7 @@
    "couple_basis": [
     "サウナキング定員2名／サウナツイン定員4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/base-layer-nagoya.html",
    "price_band": "unknown",
    "price_min": null,
@@ -390,6 +407,7 @@
    "couple_basis": [
     "専用バレルサウナ付きヴィラ定員6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/bayfront-villa-tamate.html",
    "price_band": "30000-50000",
    "price_min": 44000,
@@ -410,6 +428,7 @@
    "couple_basis": [
     "ウェルネス棟スイート定員1〜2名・HUUM製プライベートサウナと水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/biaclyn-hakodate.html",
    "price_band": "unknown",
    "price_min": null,
@@ -427,6 +446,7 @@
    "couple_basis": [
     "一棟貸し定員8名・バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/boxy-awaji.html",
    "price_band": "over50000",
    "price_min": 90000,
@@ -446,6 +466,7 @@
    "couple_basis": [
     "客室専用サウナ付きキングスタジオ定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/canalis-baycourt.html",
    "price_band": "under15000",
    "price_min": 13950,
@@ -465,6 +486,7 @@
    "couple_basis": [
     "一棟貸切・セミダブル6台・屋上プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/celevi-nanjo.html",
    "price_band": "unknown",
    "price_min": null,
@@ -482,6 +504,7 @@
    "couple_basis": [
     "一棟貸切・セミダブル6台・屋上サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/celevi-yomitan.html",
    "price_band": "unknown",
    "price_min": null,
@@ -499,6 +522,7 @@
    "couple_basis": [
     "特別室は52.6㎡・各定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/ci-koriyama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -516,6 +540,7 @@
    "couple_basis": [
     "サウナ付きスイート／ファミリールーム定員最大4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/cinqs-hotel.html",
    "price_band": "unknown",
    "price_min": null,
@@ -533,6 +558,7 @@
    "couple_basis": [
     "全棟プライベートサウナ付きヴィラ定員1〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/class-the-first.html",
    "price_band": "unknown",
    "price_min": null,
@@ -550,6 +576,7 @@
    "couple_basis": [
     "低温サウナ付き客室定員2名（最大5名）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/classe-hotel-otaru.html",
    "price_band": "unknown",
    "price_min": null,
@@ -567,6 +594,7 @@
    "couple_basis": [
     "個室サウナ付スイート定員4名まで／スパリビング定員2名まで"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/club-jozankei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -584,6 +612,7 @@
    "couple_basis": [
     "一棟貸し最大14名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/coco-villa-itoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -601,6 +630,7 @@
    "couple_basis": [
     "一棟貸し定員最大10名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/coco-villa-kitakaruizawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -618,6 +648,7 @@
    "couple_basis": [
     "一棟貸し最大10名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/coco-villa-kujukuri.html",
    "price_band": "unknown",
    "price_min": null,
@@ -635,6 +666,7 @@
    "couple_basis": [
     "一棟貸し最大10名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/coco-villa-minakami.html",
    "price_band": "unknown",
    "price_min": null,
@@ -652,6 +684,7 @@
    "couple_basis": [
     "一棟貸し定員最大12名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/coco-villa-okinawa-nakijin.html",
    "price_band": "unknown",
    "price_min": null,
@@ -669,6 +702,7 @@
    "couple_basis": [
     "一棟貸し最大8名・テラスのバレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/code-rooms-itoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -686,6 +720,7 @@
    "couple_basis": [
     "一棟貸し最大6名・専用バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/coral-resort-aoshima.html",
    "price_band": "30000-50000",
    "price_min": 36000,
@@ -706,6 +741,7 @@
    "couple_basis": [
     "SANGO宿泊定員5名・屋外プライベートサウナ完備"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/coral-resort-atsuhama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -723,6 +759,7 @@
    "couple_basis": [
     "HAMAAGE定員4名・客室プライベートサウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/cova-kakuda.html",
    "price_band": "unknown",
    "price_min": null,
@@ -740,6 +777,7 @@
    "couple_basis": [
     "D棟定員4名・バレルサウナ付き一棟貸切"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/crystal-villa-nanjo.html",
    "price_band": "unknown",
    "price_min": null,
@@ -757,6 +795,7 @@
    "couple_basis": [
     "各棟定員12名・全棟サウナ完備の一棟貸し"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/crystal-villa-shirahama-parkside.html",
    "price_band": "over50000",
    "price_min": 200000,
@@ -777,6 +816,7 @@
    "couple_basis": [
     "a棟定員10名・サウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/crystal-villa-shirahama.html",
    "price_band": "over50000",
    "price_min": 100100,
@@ -797,6 +837,7 @@
    "couple_basis": [
     "A〜C棟定員14名・全棟1棟貸し切りサウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/crystal-villa-shirarahama.html",
    "price_band": "over50000",
    "price_min": 124998,
@@ -817,11 +858,12 @@
    "couple_basis": [
     "客室andtime定員1〜6名・室内サウナ／グランピング定員1〜4名・バレルサウナ（公式予約エンジン）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/cymbals-iwaizumi.html",
-   "price_band": "under30000",
-   "price_min": 5500,
+   "price_band": "under15000",
+   "price_min": 11000,
    "price_basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
-   "price_note": "1名あたり表示。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
+   "price_note": "1名あたり5,500円〜の表示のため、2名利用時の合計 11,000円〜を目安として掲載（換算）。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
   },
@@ -837,6 +879,7 @@
    "couple_basis": [
     "一棟貸し利用定員最大5名・専用フィンランド式サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/dandan-yokoze.html",
    "price_band": "30000-50000",
    "price_min": 32000,
@@ -856,6 +899,7 @@
    "couple_basis": [
     "サウナ付きプレミアツイン（39㎡）が定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/dansetsu-sapporo.html",
    "price_band": "unknown",
    "price_min": null,
@@ -873,6 +917,7 @@
    "couple_basis": [
     "全室完全個室・最大5名・宿泊可能な個室サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/dd-sauna-okayama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -890,6 +935,7 @@
    "couple_basis": [
     "サウナ付き客室（Annex Sauna）定員最大4名・セルフロウリュ（公式予約Triplaウィジェットの客室情報）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/dotonbori-crystal2-bekkan.html",
    "price_band": "unknown",
    "price_min": null,
@@ -907,6 +953,7 @@
    "couple_basis": [
     "サウナ付きスイートルーム（75㎡）定員1〜8名・客室バルコニーのプライベートサウナでセルフロウリュ（公式客室ページのスイートルーム定員表示。公式予約Triplaの当該客室情報と広さ・寝具構成が一致）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/dotonbori-crystal3.html",
    "price_band": "unknown",
    "price_min": null,
@@ -924,6 +971,7 @@
    "couple_basis": [
     "定員3名・専用薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-hakuba.html",
    "price_band": "unknown",
    "price_min": null,
@@ -941,6 +989,7 @@
    "couple_basis": [
     "定員2〜4名・全室プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-kitakaruizawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -958,6 +1007,7 @@
    "couple_basis": [
     "定員3名・プライベート薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-kurohime.html",
    "price_band": "unknown",
    "price_min": null,
@@ -975,6 +1025,7 @@
    "couple_basis": [
     "定員3名・専用薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-minakami-fujiwara.html",
    "price_band": "unknown",
    "price_min": null,
@@ -992,6 +1043,7 @@
    "couple_basis": [
     "定員3名・プライベート薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-minakami-hodaigi.html",
    "price_band": "30000-50000",
    "price_min": 44000,
@@ -1011,6 +1063,7 @@
    "couple_basis": [
     "定員3名・全室プライベートサウナ備え付け"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-nasu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1028,6 +1081,7 @@
    "couple_basis": [
     "定員3名・専用薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-nojiriko.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1045,6 +1099,7 @@
    "couple_basis": [
     "全室専用サウナ付き・定員4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-saitama-kawajima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1062,6 +1117,7 @@
    "couple_basis": [
     "定員3名・棟専用薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-shirakabako.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1079,6 +1135,7 @@
    "couple_basis": [
     "定員3名・専用薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-togakushi.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1096,6 +1153,7 @@
    "couple_basis": [
     "定員3名・プライベート薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/earthboat-ueda-onsen.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1113,6 +1171,7 @@
    "couple_basis": [
     "一棟貸し定員6名／3名・HARVIAサウナと水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/echo-yonezawa.html",
    "price_band": "15000-30000",
    "price_min": 20000,
@@ -1133,6 +1192,7 @@
    "couple_basis": [
     "サウナ付きキング定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/edit-seven-gotemba.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1150,6 +1210,7 @@
    "couple_basis": [
     "貸切一軒家最大16名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/eni-suite-tennoji.html",
    "price_band": "30000-50000",
    "price_min": 40000,
@@ -1169,6 +1230,7 @@
    "couple_basis": [
     "一棟貸し定員最大14名・客室内プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/enishi-nara-sanjo.html",
    "price_band": "30000-50000",
    "price_min": 40000,
@@ -1188,6 +1250,7 @@
    "couple_basis": [
     "一棟貸し定員最大6名・専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/erusa-rusutsu.html",
    "price_band": "over50000",
    "price_min": 94500,
@@ -1207,6 +1270,7 @@
    "couple_basis": [
     "全室プライベートサウナ・定員最大3名（essence suite 84㎡は3名スイート／comfort suite 66㎡は2名スイート・運営発表）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/essence-karuizawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1224,6 +1288,7 @@
    "couple_basis": [
     "サウナスイート定員8名・客室内サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fav-lux-hida-takayama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1241,6 +1306,7 @@
    "couple_basis": [
     "客室内プライベートサウナ付き・定員2名／4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fav-lux-kagoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1258,6 +1324,7 @@
    "couple_basis": [
     "40㎡キング・定員2名のサウナ付き客室"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fav-lux-miyazaki.html",
    "price_band": "15000-30000",
    "price_min": 29000,
@@ -1277,6 +1344,7 @@
    "couple_basis": [
     "サウナスイート定員6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fav-lux-nagasaki.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1294,6 +1362,7 @@
    "couple_basis": [
     "専用サウナ付きスイート定員6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fav-lux-sapporo-susukino.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1311,6 +1380,7 @@
    "couple_basis": [
     "全室サウナ付き・2名様から利用可（運営発表）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fuji-seiran.html",
    "price_band": "over50000",
    "price_min": 360000,
@@ -1331,6 +1401,7 @@
    "couple_basis": [
     "一棟貸し最大7名・貸切バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fuji-villa-go.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1348,6 +1419,7 @@
    "couple_basis": [
     "全室遠赤外線サウナ付き・客室定員1〜2名／1〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fumai-sauna-inn.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1365,6 +1437,7 @@
    "couple_basis": [
     "一棟貸切・定員2〜15名／専用バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/fushio-kaku-yuzen.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1382,6 +1455,7 @@
    "couple_basis": [
     "全室客室内プライベートサウナ・定員3〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/gajoen-tokyo-lxr.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1399,6 +1473,7 @@
    "couple_basis": [
     "定員2名ヴィラ「二藍」「琥珀」・室内サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/gekkoju-yufuin.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1414,6 +1489,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/giraffe-nakasu-haku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1431,6 +1507,7 @@
    "couple_basis": [
     "川ノ音（SARASARA／SOUSOU）定員最大6名（公式サイトのご宿泊人数2〜6名・公式予約エンジンでも最大6名）・バスルームにサウナ完備"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/glamday-kawanone.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1448,6 +1525,7 @@
    "couple_basis": [
     "山ノ麓 CEDAR 定員2〜7名・プライベートサウナ＋外気浴スペース"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/glamday-yamanofumoto.html",
    "price_band": "over50000",
    "price_min": 190000,
@@ -1467,6 +1545,7 @@
    "couple_basis": [
     "モルトドーム定員4〜10名・専用プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/glammare-awaji.html",
    "price_band": "over50000",
    "price_min": 99000,
@@ -1486,6 +1565,7 @@
    "couple_basis": [
     "WOOD棟 定員最大4名・客室専用ヒノキ製プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/gokan-kotohira.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1503,6 +1583,7 @@
    "couple_basis": [
     "ガーデンビューテラスルーム定員2名・1日1室限定"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/good-nature-kyoto.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1520,6 +1601,7 @@
    "couple_basis": [
     "ヴィラフォレスタ 最大6名・ヴィラ専用薪サウナ（セルフロウリュ可）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/grandome-oshino.html",
    "price_band": "over50000",
    "price_min": 107250,
@@ -1540,6 +1622,7 @@
    "couple_basis": [
     "サウナ付き3棟 定員5〜10名・客室専用プライベートバレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/grandome-shimonoseki.html",
    "price_band": "over50000",
    "price_min": 67200,
@@ -1560,13 +1643,14 @@
    "couple_basis": [
     "全棟 定員4名／デラックス6名・各棟専用バレルサウナ＆水風呂（24時間）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/grappa-namerikawa.html",
    "price_band": "30000-50000",
    "price_min": 49600,
    "price_basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
-   "price_note": "1名あたり表示のため、2名利用時の合計 49,600円〜を1棟の目安として掲載（2026-12-06に換算漏れを是正）。サウナ利用は宿泊料と別料金",
+   "price_note": "2名利用時の合計 49,600円〜は宿泊料のみで、サウナ利用は別料金（金額は公式確認できていません）。サウナ込みの合計が確定できないため、予算帯の判定対象外としています",
    "price_unit": "1名あたり",
-   "price_budget_eligible": true
+   "price_budget_eligible": false
   },
   {
    "slug": "hagiumi",
@@ -1580,6 +1664,7 @@
    "couple_basis": [
     "一棟貸し定員最大6名・離れに専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hagiumi.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1595,6 +1680,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/hakkei-yubara.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1613,10 +1699,12 @@
     "テラスにととのいチェア2脚",
     "バレルサウナ＋露天風呂付客室 定員3名（洋室）／4名（和洋室）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hakone-fuga.html",
-   "price_band": "30000-50000",
-   "price_min": 35640,
+   "price_band": "over50000",
+   "price_min": 71280,
    "price_basis": "記念プラン 35,640円〜／1名（運営発表）",
+   "price_note": "記念プランの1名料金 35,640円〜のため、2名合計 71,280円〜を目安として掲載（換算）。対象はバレルサウナ＋露天風呂付客室",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
   },
@@ -1632,6 +1720,7 @@
    "couple_basis": [
     "客室定員2〜4名・露天風呂と専用サウナ付き客室（漱石／藤村）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hakuunsou-yugawara.html",
    "price_band": "over50000",
    "price_min": 61600,
@@ -1652,6 +1741,7 @@
    "couple_basis": [
     "完全貸切サウナグランピング・バレルサウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hibiki-no-yado.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1669,6 +1759,7 @@
    "couple_basis": [
     "一棟貸し最大4名・専用バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/higenos-gujo.html",
    "price_band": "over50000",
    "price_min": 50000,
@@ -1686,6 +1777,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/hitaru-ishibashitei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1704,6 +1796,7 @@
     "テラスにととのい椅子2脚",
     "サウナツイン「ととのえ」は定員1〜3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hokkaido-hotel.html",
    "price_band": "over50000",
    "price_min": 57000,
@@ -1723,6 +1816,7 @@
    "couple_basis": [
     "TOTONOUスイート ～澄～ 定員1〜3名・客室内プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-anaga-totonou.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1740,6 +1834,7 @@
    "couple_basis": [
     "プライベートサウナ付きスイート定員1〜3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-ao-kanazawa.html",
    "price_band": "over50000",
    "price_min": 67800,
@@ -1759,6 +1854,7 @@
    "couple_basis": [
     "個室サウナ付きスイート定員2名・最大3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-great-morning.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1776,6 +1872,7 @@
    "couple_basis": [
     "一棟貸し専用バレルサウナ定員2〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-h365.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1793,6 +1890,7 @@
    "couple_basis": [
     "全室サウナ付き・定員2名〜"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-hisoca-ikebukuro.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1810,6 +1908,7 @@
    "couple_basis": [
     "301号室「よめいり」定員最大2名（大人2名・添い寝6歳以下1名）・個室セルフロウリュサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-hoqa.html",
    "price_band": "15000-30000",
    "price_min": 15980,
@@ -1829,6 +1928,7 @@
    "couple_basis": [
     "ロウリュサウナ付きスイート定員8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-mai-sakura-miyabi.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1846,6 +1946,7 @@
    "couple_basis": [
     "サウナツイン定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-mazarium.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1863,6 +1964,7 @@
    "couple_basis": [
     "サウナ付き客室「SAUNA」定員2名・水風呂付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-mei-fukuoka.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1880,6 +1982,7 @@
    "couple_basis": [
     "全室プライベートサウナ付き・スタンダードクイーン定員1〜2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-minato-azabujuban.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1897,6 +2000,7 @@
    "couple_basis": [
     "全室プライベートサウナ付き・定員1〜2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-minato-nishiazabu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1914,6 +2018,7 @@
    "couple_basis": [
     "Premium Sauna Suite 86㎡・定員2名（全33室中1室）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-nansui.html",
    "price_band": "over50000",
    "price_min": 75000,
@@ -1933,6 +2038,7 @@
    "couple_basis": [
     "バレルサウナ付きサウナスイート Room101 定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-nuqu.html",
    "price_band": "15000-30000",
    "price_min": 15990,
@@ -1950,6 +2056,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-sails-osaka.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1967,6 +2074,7 @@
    "couple_basis": [
     "全9棟プライベートサウナ・基本定員1〜5名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hotel-soboku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -1984,6 +2092,7 @@
    "couple_basis": [
     "一棟貸し定員最大8名・専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/hous-agal-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2001,6 +2110,7 @@
    "couple_basis": [
     "サウナ・水風呂付き客室「瑠璃」11階2室・1室2名利用（公式客室ページ／運営発表）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/housen-ruri.html",
    "price_band": "over50000",
    "price_min": 83600,
@@ -2021,6 +2131,7 @@
    "couple_basis": [
     "アズーリスイート最大6名・客室プライベートサウナ＋水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/il-azzurri.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2038,6 +2149,7 @@
    "couple_basis": [
     "一棟貸し定員3〜6名・専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/iluvio-motobu.html",
    "price_band": "over50000",
    "price_min": 140001,
@@ -2058,6 +2170,7 @@
    "couple_basis": [
     "一棟貸し最大5名・海見えプライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/indigo-geo-house.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2075,6 +2188,7 @@
    "couple_basis": [
     "1日1組の一棟貸し最大6名・バレルサウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/infinity-setouchi.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2092,6 +2206,7 @@
    "couple_basis": [
     "サウナ定員2名"
    ],
+   "sauna_pair_ok": true,
    "url": "hotel/ishinoya-atami.html",
    "price_band": "15000-30000",
    "price_min": 26400,
@@ -2111,6 +2226,7 @@
    "couple_basis": [
     "貸切ヴィラ2棟とも専用サウナ付き（凪 最大10名／波 最大9名）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/iza-omimaiko.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2128,6 +2244,7 @@
    "couple_basis": [
     "一棟貸切定員2〜8名・バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/j-island-awaji.html",
    "price_band": "over50000",
    "price_min": 79200,
@@ -2147,6 +2264,7 @@
    "couple_basis": [
     "一棟貸し最大8名・ヒノキ卵型サウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/jp-house-obusa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2164,6 +2282,7 @@
    "couple_basis": [
     "客室内サウナ・水風呂付き客室 定員6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kahou-tsukioka.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2181,6 +2300,7 @@
    "couple_basis": [
     "一棟貸し定員6名・サウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kamome-pool-house.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2198,6 +2318,7 @@
    "couple_basis": [
     "プライベートサウナ付き一棟貸しヴィラ定員1〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kanatanosato-wakayama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2215,6 +2336,7 @@
    "couple_basis": [
     "全室客室サウナ付き・定員1〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kanoa-yamanakako.html",
    "price_band": "over50000",
    "price_min": 50000,
@@ -2234,6 +2356,7 @@
    "couple_basis": [
     "プライベートサウナ付き客室定員1〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kanohotel-soga.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2251,6 +2374,7 @@
    "couple_basis": [
     "全8室サウナ付き（ロウリュ可）・定員6名／10名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kanon-soma.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2268,6 +2392,7 @@
    "couple_basis": [
     "1階101・102 定員2名・サウナと水風呂（運営会社公式発表の客室情報表）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kasan-kirishima.html",
    "price_band": "over50000",
    "price_min": 74800,
@@ -2287,6 +2412,7 @@
    "couple_basis": [
     "両テントあわせて最大4名・全施設1組貸切でサウナ小屋もその組だけ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kasumi-hanazumi.html",
    "price_band": "30000-50000",
    "price_min": 40000,
@@ -2307,6 +2433,7 @@
    "couple_basis": [
     "特別室客室内サウナ定員2〜3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kirinosato.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2324,6 +2451,7 @@
    "couple_basis": [
     "サウナ付きスイート定員4名・専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kitakobushi-shiretoko.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2341,6 +2469,7 @@
    "couple_basis": [
     "客室「しおん」2名1室・ロウリュ可能な客室サウナと専用水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kitanokaze-saryo.html",
    "price_band": "over50000",
    "price_min": 125000,
@@ -2360,6 +2489,7 @@
    "couple_basis": [
     "一棟貸切最大16名・完全プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/konjakuso-nara.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2377,6 +2507,7 @@
    "couple_basis": [
     "一棟貸し定員最大12名・貸切サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/konjakuso-tsutenkaku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2394,6 +2525,7 @@
    "couple_basis": [
     "サウナ付きグランピング2タイプ・定員2名〜（温泉旅館グランピング）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/koshikano-onsen-glamping.html",
    "price_band": "30000-50000",
    "price_min": 44000,
@@ -2413,6 +2545,7 @@
    "couple_basis": [
     "サウナ付きプレミアムスイート定員2〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/koyo-kaminoyama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2430,6 +2563,7 @@
    "couple_basis": [
     "一棟貸し定員2〜6名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kumo-lodge-hanamaki.html",
    "price_band": "30000-50000",
    "price_min": 34000,
@@ -2448,6 +2582,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/kurashi-ine-ohara.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2465,6 +2600,7 @@
    "couple_basis": [
     "檜内風呂＆サウナ付特別客室122㎡・定員最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kuriya-suizan.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2482,6 +2618,7 @@
    "couple_basis": [
     "バレルサウナ＆露天風呂付ツイン定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/kusatsu-now.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2499,6 +2636,7 @@
    "couple_basis": [
     "一棟貸し定員最大14名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/lake-villa-chitose.html",
    "price_band": "over50000",
    "price_min": 220000,
@@ -2519,6 +2657,7 @@
    "couple_basis": [
     "一棟貸切最大12名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/lakehide-konan.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2536,6 +2675,7 @@
    "couple_basis": [
     "サウナ付き2棟（サウナスイートヴィラ／サウナパノラマドーム）定員5名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/lemon-farm-glamping.html",
    "price_band": "over50000",
    "price_min": 77000,
@@ -2556,6 +2696,7 @@
    "couple_basis": [
     "一日一組ヴィラ最大6名・専用プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/lentement-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2573,6 +2714,7 @@
    "couple_basis": [
     "全室客室内フィンランドサウナ・定員1〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/lepo-chahal.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2590,6 +2732,7 @@
    "couple_basis": [
     "バレルサウナ付きスイート定員最大8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/lequ-okinawa-chatan.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2607,12 +2750,14 @@
    "couple_basis": [
     "1泊2名まで・1日1組の古民家"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/lien-tono.html",
    "price_band": "15000-30000",
    "price_min": 26000,
    "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
+   "price_note": "宿泊料26,000円（1泊2名まで）にサウナ小屋体験料が含まれず、サウナ込みの合計が公式確認できないため、予算帯の判定対象外としています",
    "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_budget_eligible": true
+   "price_budget_eligible": false
   },
   {
    "slug": "maikovilla-kobe",
@@ -2626,6 +2771,7 @@
    "couple_basis": [
     "サウナ付き客室定員1〜3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/maikovilla-kobe.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2643,6 +2789,7 @@
    "couple_basis": [
     "定員最大5名・2人用個室サウナ"
    ],
+   "sauna_pair_ok": true,
    "url": "hotel/manga-art-room-jimbocho.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2660,6 +2807,7 @@
    "couple_basis": [
     "一棟貸し最大6名・バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/marine-base-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2677,6 +2825,7 @@
    "couple_basis": [
     "デラックススイートにプライベートサウナ・定員6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/marinetopia-suite.html",
    "price_band": "over50000",
    "price_min": 158000,
@@ -2696,6 +2845,7 @@
    "couple_basis": [
     "プライベートサウナ付き客室定員4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/mark-grand-hotel.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2713,6 +2863,7 @@
    "couple_basis": [
     "一棟貸しサウナ付きヴィラ定員6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/merivas-motobu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2730,11 +2881,12 @@
    "couple_basis": [
     "本館サウナ付新客室205・206 定員2名・客室付きプライベートサウナと水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/mifuneyama-rakuen.html",
-   "price_band": "30000-50000",
-   "price_min": 39930,
+   "price_band": "over50000",
+   "price_min": 79860,
    "price_basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
-   "price_note": "1名あたりの参考料金表示。対象は本館のサウナ付新客室のみ",
+   "price_note": "1名あたり39,930円〜（1泊2食の参考料金）の表示のため、対象客室（本館サウナ付新客室205・206・定員2名）の2名合計 79,860円〜を目安として掲載（換算）",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
   },
@@ -2750,6 +2902,7 @@
    "couple_basis": [
     "特別室定員5名・客室内スチームサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/mikiya-kinosaki.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2768,6 +2921,7 @@
     "テラスにリクライニングチェア2台",
     "サウナ付き特別室は定員2〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/milione-jozankei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2785,6 +2939,7 @@
    "couple_basis": [
     "プライベートサウナ付きスイート定員2〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/minamikan-matsue.html",
    "price_band": "over50000",
    "price_min": 56320,
@@ -2805,6 +2960,7 @@
    "couple_basis": [
     "全室プライベートサウナ付き定員1〜2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/minato-toranomon.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2822,6 +2978,7 @@
    "couple_basis": [
     "全11棟サウナ付き（セルフロウリュ・24時間）定員12名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/miratio-onna.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2839,6 +2996,7 @@
    "couple_basis": [
     "完全一棟貸し定員最大11名・酒蔵サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/mitoyotsuru-toji.html",
    "price_band": "15000-30000",
    "price_min": 29700,
@@ -2858,6 +3016,7 @@
    "couple_basis": [
     "一棟貸し定員1〜6名・サウナ（公式FACILITYページ）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/mizutokaze-kumejima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2875,6 +3034,7 @@
    "couple_basis": [
     "プライベートサウナ付き客室定員2〜5名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/moana-coast.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2892,6 +3052,7 @@
    "couple_basis": [
     "全4棟に棟専用フィンランド式サウナ・定員5〜10名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/moon-and-sun-atami.html",
    "price_band": "over50000",
    "price_min": 90500,
@@ -2912,11 +3073,12 @@
    "couple_basis": [
     "一棟貸し定員4名・一日一組限定のプライベートサウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/musiro-yokote.html",
-   "price_band": "15000-30000",
-   "price_min": 24000,
+   "price_band": "30000-50000",
+   "price_min": 35000,
    "price_basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
-   "price_note": "一棟貸切プランの1名利用時の表示。日程により変動する旨が公式に併記されている",
+   "price_note": "公式予約プランに明記された2名利用時の合計 35,000円〜を目安として掲載（1名利用時は24,000円〜／名）。日程により変動する旨が公式に併記されている",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
   },
@@ -2930,6 +3092,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/nagisato-villa-clover.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2945,6 +3108,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/namiji-notta.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2962,11 +3126,12 @@
    "couple_basis": [
     "戸建て客室「其の十」定員2〜6名・プライベートサウナ「サ房」"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/nasu-bettei-kai.html",
    "price_band": "over50000",
-   "price_min": 127500,
+   "price_min": 255000,
    "price_basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
-   "price_note": "従来収録の125,220円〜（2025年1月運営発表時点）を現行の公式予約表示へ是正",
+   "price_note": "2名1室利用時の1名料金 127,500円〜（1泊2食）のため、2名合計 255,000円〜を目安として掲載（換算）。対象は戸建て客室「其の十」",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
   },
@@ -2982,6 +3147,7 @@
    "couple_basis": [
     "プライベートサウナルーム定員最大4名・専用バレルサウナと水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/nasu-utopia.html",
    "price_band": "unknown",
    "price_min": null,
@@ -2999,6 +3165,7 @@
    "couple_basis": [
     "一棟貸切定員2〜5名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/nest-biwako.html",
    "price_band": "over50000",
    "price_min": 68000,
@@ -3018,6 +3185,7 @@
    "couple_basis": [
     "プライベートサウナ付き貴賓室 定員2〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/new-akan-hotel.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3035,6 +3203,7 @@
    "couple_basis": [
     "定員2名・客室プライベートサウナ付きデラックススイート60㎡"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/niseko-northern-annupuri.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3052,10 +3221,12 @@
    "couple_basis": [
     "サウナ付きヴィラ定員最大6名・棟専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/oarai-park-hotel.html",
-   "price_band": "15000-30000",
-   "price_min": 24750,
+   "price_band": "30000-50000",
+   "price_min": 49500,
    "price_basis": "記念プラン 24,750円〜／1名（運営発表）",
+   "price_note": "記念プランの1名料金 24,750円〜のため、2名合計 49,500円〜を目安として掲載（換算）。対象はサウナ付きヴィラ",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
   },
@@ -3071,6 +3242,7 @@
    "couple_basis": [
     "各棟定員2〜8名・棟専用バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/ocean-bridge-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3086,6 +3258,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/ocean-retreat-naruto.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3103,6 +3276,7 @@
    "couple_basis": [
     "一棟貸し定員最大8名（大人6名まで・添い寝の6歳以下を含む）・貸切サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/ohm-nirasaki.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3118,16 +3292,18 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/ohtaya-toba.html",
    "price_band": "15000-30000",
    "price_min": 24500,
    "price_basis": "1泊2食 24,500円／人〜（公式）",
+   "price_note": "1名あたり表示で、対象客室の2名利用条件が公式確認できていないため、予算帯の判定対象外としています",
    "price_unit": "1名あたり",
-   "price_budget_eligible": true
+   "price_budget_eligible": false
   },
   {
    "slug": "okura-tokyo-heritage",
-   "name": "The Okura Tokyo ヘリテージウイング",
+   "name": "The Okura Tokyo",
    "area": "kanto",
    "area_name": "関東",
    "prefecture": "東京都",
@@ -3137,6 +3313,7 @@
    "couple_basis": [
     "ヘリテージルーム定員1〜3名・全室スチームサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/okura-tokyo-heritage.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3154,6 +3331,7 @@
    "couple_basis": [
     "本館サウナ付き客室 定員2〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/okuyugawara-yui.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3171,6 +3349,7 @@
    "couple_basis": [
     "全室サウナ付き客室 定員最大8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/old-rookie-kisarazu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3188,6 +3367,7 @@
    "couple_basis": [
     "1棟貸しサウナ付きヴィラ 定員最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/oll-toyama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3205,6 +3385,7 @@
    "couple_basis": [
     "室内サウナ付き客室 定員2〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/ond-hotel.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3222,6 +3403,7 @@
    "couple_basis": [
     "プールヴィラスイート定員3名・洞窟サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/onesuite-the-grand.html",
    "price_band": "over50000",
    "price_min": 149300,
@@ -3241,6 +3423,7 @@
    "couple_basis": [
     "一棟貸切サウナと宿泊一体 定員最大8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/osakaya-en.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3258,6 +3441,7 @@
    "couple_basis": [
     "プライベートサウナ付きスイート定員2〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/otanisanso.html",
    "price_band": "over50000",
    "price_min": 180400,
@@ -3278,6 +3462,7 @@
    "couple_basis": [
     "1棟貸しヴィラ棟専用サウナ 定員10名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/others-iseshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3293,6 +3478,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/oyu-kaike.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3310,6 +3496,7 @@
    "couple_basis": [
     "一棟貸しヴィラ専用屋上サウナ 定員7名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/panipani-miyako.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3327,6 +3514,7 @@
    "couple_basis": [
     "サウナ付きツイン定員1〜3名・客室内サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/platanus-shinyokohama.html",
    "price_band": "under15000",
    "price_min": 11200,
@@ -3346,6 +3534,7 @@
    "couple_basis": [
     "一棟貸し定員最大9名・プールサイドのバレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/privatepool-villa-motobu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3363,6 +3552,7 @@
    "couple_basis": [
     "定員6名・客室専用バレルサウナと水風呂（Rakuten STAY公式の客室詳細）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-stay-house-amakusa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3380,6 +3570,7 @@
    "couple_basis": [
     "全室プライベート低温サウナ付き・定員最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-stay-izumo.html",
    "price_band": "30000-50000",
    "price_min": 30000,
@@ -3399,6 +3590,7 @@
    "couple_basis": [
     "全棟プライベートサウナ付き 定員6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-stay-villa-aso-kurokawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3416,6 +3608,7 @@
    "couple_basis": [
     "サウナ付き客室A〜Eタイプ 定員8〜10名・客室付きサウナ（水風呂はAタイプのみ）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-stay-villa-furano.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3433,6 +3626,7 @@
    "couple_basis": [
     "全室サウナ付き・定員最大10名のメゾネット"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-stay-villa-kawaguchiko-mori.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3450,6 +3644,7 @@
    "couple_basis": [
     "一棟ヴィラ定員8名・各棟専用プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-stay-villa-nikko.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3467,6 +3662,7 @@
    "couple_basis": [
     "サウナ付き客室は定員4〜10名（Gタイプ207を除く）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-terrace-hakone-kowakudani.html",
    "price_band": "30000-50000",
    "price_min": 46000,
@@ -3486,6 +3682,7 @@
    "couple_basis": [
     "サウナ付きヴィラ定員8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-villa-hakone-gora.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3503,6 +3700,7 @@
    "couple_basis": [
     "全室プライベートサウナ付き・定員8〜10名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-villa-hakone-togendai.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3520,6 +3718,7 @@
    "couple_basis": [
     "全16棟サウナ付き・定員10〜12名の一棟貸し"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-villa-kamogawa.html",
    "price_band": "30000-50000",
    "price_min": 35000,
@@ -3539,6 +3738,7 @@
    "couple_basis": [
     "サウナ付き客室は定員6〜10名（Eタイプは岩盤浴のみ）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-villa-kinugawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3556,6 +3756,7 @@
    "couple_basis": [
     "サウナ付きA〜Dタイプは定員6〜12名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rakuten-villa-kusatsu.html",
    "price_band": "over50000",
    "price_min": 50000,
@@ -3575,6 +3776,7 @@
    "couple_basis": [
     "全6棟に異なるプライベートサウナ・定員最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/ransui-kamogawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3592,6 +3794,7 @@
    "couple_basis": [
     "専用サウナ付きSpaツイン定員4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/richmond-premier-tokyo-schole.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3599,7 +3802,7 @@
   },
   {
    "slug": "richmond-sendai",
-   "name": "リッチモンドホテル仙台（仙台）",
+   "name": "リッチモンドホテル仙台",
    "area": "tohoku",
    "area_name": "東北",
    "prefecture": "宮城県",
@@ -3611,6 +3814,7 @@
     "水風呂と湯船の2槽",
     "サウナ付き客室は定員1〜2名／ロイヤルSaunaツイン花京院は定員1〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/richmond-sendai.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3628,6 +3832,7 @@
    "couple_basis": [
     "客室タイプA定員最大6名・大きめの専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rmogami-tozawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3645,6 +3850,7 @@
    "couple_basis": [
     "一棟貸し定員最大14名・客室内専用フィンランド式サウナと井戸水の水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/root2-hotel-kyoto.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3662,6 +3868,7 @@
    "couple_basis": [
     "一棟貸し最大6名・専用アースバッグサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rosh-nankoku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3679,6 +3886,7 @@
    "couple_basis": [
     "客室内サウナ付きウェルネスルーム最大定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/rusutsu-resort-wellness.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3694,6 +3902,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/sakura-garden-hotel-osaka.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3711,6 +3920,7 @@
    "couple_basis": [
     "1日1組貸切最大8名・専用蔵サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sakura-moana.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3728,6 +3938,7 @@
    "couple_basis": [
     "一棟貸し定員最大10名・専用舟形サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sand-beige-sanuki.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3745,6 +3956,7 @@
    "couple_basis": [
     "一棟貸切SOUTH Villa定員12名・棟専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sanrriott-south-villa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3762,6 +3974,7 @@
    "couple_basis": [
     "サウナ付きキャビン定員4名／6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sanu-awajishima-1st.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3779,6 +3992,7 @@
    "couple_basis": [
     "全室プライベートサウナ完備・CABIN MOSS Large 定員最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sanu-niseko-1st.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3796,6 +4010,7 @@
    "couple_basis": [
     "一棟貸切定員8名・プライベートサウナ小屋"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sasasauna-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3813,6 +4028,7 @@
    "couple_basis": [
     "棟専用サウナ2か所（屋外＋建物内）・定員7名の一棟貸し"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/satoyama-jujo-sen.html",
    "price_band": "over50000",
    "price_min": 68276,
@@ -3833,6 +4049,7 @@
    "couple_basis": [
     "一棟貸切コテージ専用バレルサウナ・最大5名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sauna-cottage-akiu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3850,6 +4067,7 @@
    "couple_basis": [
     "サウナ付きは永久・永遠の2室のみ・定員最大12名／6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sauna-in-myoko.html",
    "price_band": "over50000",
    "price_min": 50000,
@@ -3869,6 +4087,7 @@
    "couple_basis": [
     "完全貸切のサウナヴィラ・定員2〜5名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sauna-villa-tamayura.html",
    "price_band": "over50000",
    "price_min": 88000,
@@ -3888,6 +4107,7 @@
    "couple_basis": [
     "スイート／ジュニアスイートに部屋付きサウナ・定員最大6名／2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sauna-villa-zen.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3905,6 +4125,7 @@
    "couple_basis": [
     "専用サウナ付き貸切スイート 定員最大4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sauna9-kitasando.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3922,6 +4143,7 @@
    "couple_basis": [
     "完全貸切・宿泊定員最大6名・専用薪サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sauna9-okutama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3939,6 +4161,7 @@
    "couple_basis": [
     "サウナ付き客室定員4名／6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/saunaland-asakusa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3956,6 +4179,7 @@
    "couple_basis": [
     "1日1組一棟貸し定員2〜6名・専用バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/scene88-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3973,6 +4197,7 @@
    "couple_basis": [
     "ヴィラ棟に完全プライベートサウナ・定員2〜8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/seaside-terrace-kamogawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -3990,6 +4215,7 @@
    "couple_basis": [
     "全室プライベートサウナ付きスイート定員3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sengokuhara-cocon.html",
    "price_band": "over50000",
    "price_min": 72000,
@@ -4009,6 +4235,7 @@
    "couple_basis": [
     "一棟貸しコテージ棟内にバレルサウナ・最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sepia-hiruzen.html",
    "price_band": "30000-50000",
    "price_min": 39400,
@@ -4029,6 +4256,7 @@
    "couple_basis": [
     "プライベートサウナ付き客室TOTONOI定員7名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/setre-himeji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4046,13 +4274,14 @@
    "couple_basis": [
     "全室プライベートサウナ付き離れ・定員最大4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/shuntou-an-beppu.html",
    "price_band": "under15000",
    "price_min": 10000,
    "price_basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
-   "price_note": "1名あたり表示。最少利用人数の明記は公式プラン一覧になし。全14室すべてがプライベートサウナ・水風呂付き離れのため、おまかせプランでも対象客室になる",
+   "price_note": "1名あたり表示で最少利用人数が公式プラン一覧に明記されておらず、2名利用時の合計を確定できないため、予算帯の判定対象外としています",
    "price_unit": "1名あたり",
-   "price_budget_eligible": true
+   "price_budget_eligible": false
   },
   {
    "slug": "sky-hill-izukogen",
@@ -4066,6 +4295,7 @@
    "couple_basis": [
     "サウナ付きスイート2室・最大定員5名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sky-hill-izukogen.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4083,6 +4313,7 @@
    "couple_basis": [
     "サウナスイート定員最大4名／2名（水風呂・露天風呂付き）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/soratomori.html",
    "price_band": "30000-50000",
    "price_min": 39400,
@@ -4103,6 +4334,7 @@
    "couple_basis": [
     "1日1組のサウナ付き貸切ホテル・最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sou-rifu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4120,6 +4352,7 @@
    "couple_basis": [
     "貸切サウナ宿 定員8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sss-katsuura.html",
    "price_band": "over50000",
    "price_min": 100000,
@@ -4139,6 +4372,7 @@
    "couple_basis": [
     "一棟貸し定員最大8名・棟専用バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/star-seven-itoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4156,6 +4390,7 @@
    "couple_basis": [
     "一棟貸し定員4名・棟専用プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/sui-hakuba.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4173,6 +4408,7 @@
    "couple_basis": [
     "露天風呂＆サウナ付客室（101・102）定員1〜4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/suigan-honkan.html",
    "price_band": "over50000",
    "price_min": 90200,
@@ -4193,6 +4429,7 @@
    "couple_basis": [
     "サウナ＆展望風呂付洋室75㎡・定員4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/suizan-tei-jozankei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4208,6 +4445,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/sunset-spa-aji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4225,6 +4463,7 @@
    "couple_basis": [
     "一棟貸し定員8名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/taniike-so.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4242,6 +4481,7 @@
    "couple_basis": [
     "スイート定員2名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/tennojaku-amakusa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4257,6 +4497,7 @@
    "has_agoda_a8": false,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/the-hive-tateyama.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4274,6 +4515,7 @@
    "couple_basis": [
     "一棟貸し定員最大10名・完全貸切バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/the-panali-miyako.html",
    "price_band": "over50000",
    "price_min": 158400,
@@ -4291,6 +4533,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/totonoi-base-hiroshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4308,6 +4551,7 @@
    "couple_basis": [
     "tou 定員3名・醤油樽を改装したサウナと4つの温冷浴槽のあるテラス"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/tou-shodoshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4325,6 +4569,7 @@
    "couple_basis": [
     "Room E・F 定員10名・プライベートサウナと外気浴までつながるスイート"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/tovilla-niigata-honcho.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4342,6 +4587,7 @@
    "couple_basis": [
     "特別室（温泉展望風呂付）定員4名・専用展望サウナ「saunoa room」コネクティング"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/toya-manseikaku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4359,6 +4605,7 @@
    "couple_basis": [
     "全棟プライベートサウナ・定員最大6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/tsumugi-kawaguchiko.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4376,6 +4623,7 @@
    "couple_basis": [
     "KITAKEN棟 定員14名・土壁の洞窟フィンランドサウナとプール"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/tsumunagi-kitaken.html",
    "price_band": "over50000",
    "price_min": 75000,
@@ -4395,6 +4643,7 @@
    "couple_basis": [
     "サウナ付き客室定員4名（幸聚・慈白）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/tsuruko-kanazawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4410,6 +4659,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/ume-yamazoe.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4427,6 +4677,7 @@
    "couple_basis": [
     "離れA／B（各約90㎡）定員4名・露天温泉とサウナ付き"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/unzen-kyushu-hanare.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4444,10 +4695,12 @@
    "couple_basis": [
     "ラグジュアリースイート 定員4名・茶アロマのセルフロウリュプライベートサウナと水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/ureshino88.html",
    "price_band": "over50000",
-   "price_min": 81900,
+   "price_min": 163800,
    "price_basis": "離れ棟 81,900円〜／名（運営発表）",
+   "price_note": "1名あたり81,900円〜の表示のため、2名合計 163,800円〜を目安として掲載（換算）。対象はラグジュアリースイート",
    "price_unit": "1名あたり",
    "price_budget_eligible": true
   },
@@ -4463,6 +4716,7 @@
    "couple_basis": [
     "客室プライベートサウナ付き 定員3名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/villa-fontaine-shinjuku.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4480,6 +4734,7 @@
    "couple_basis": [
     "一棟貸し定員最大6名（公式料金表に2名〜6名の人数別料金設定）・プールとサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/villa-luar-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4497,6 +4752,7 @@
    "couple_basis": [
     "一棟貸し定員最大8名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/villa-makino.html",
    "price_band": "over50000",
    "price_min": 162000,
@@ -4516,6 +4772,7 @@
    "couple_basis": [
     "一棟貸し各棟定員6〜10名・棟専用サウナと露天風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/villa-matilda.html",
    "price_band": "15000-30000",
    "price_min": 29800,
@@ -4536,6 +4793,7 @@
    "couple_basis": [
     "1日1組一棟貸し定員2〜8名・プライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/villa-mon-temps-awaji.html",
    "price_band": "over50000",
    "price_min": 150000,
@@ -4556,6 +4814,7 @@
    "couple_basis": [
     "一棟貸し定員1〜8名・棟専用バレルサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/villa-motobu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4573,6 +4832,7 @@
    "couple_basis": [
     "一棟貸し専用サウナ定員8名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/villa-virgin-valley-awaji.html",
    "price_band": "over50000",
    "price_min": 90000,
@@ -4593,6 +4853,7 @@
    "couple_basis": [
     "壱乃庵 定員3名・専有庭と建物内のプライベートサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/wakatsuki-tsuwano.html",
    "price_band": "30000-50000",
    "price_min": 43000,
@@ -4612,6 +4873,7 @@
    "couple_basis": [
     "別邸5棟すべてプライベートサウナ・定員2〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/waraku-bettei.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4627,6 +4889,7 @@
    "has_agoda_a8": true,
    "couple_fit": false,
    "couple_basis": [],
+   "sauna_pair_ok": false,
    "url": "hotel/y-hotel-hiroshima.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4644,6 +4907,7 @@
    "couple_basis": [
     "全8室サウナスイート・基本2名／最大4名（政・宗は最大5名）"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/yorozuya-hita.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4661,6 +4925,7 @@
    "couple_basis": [
     "定員2〜3名・全3棟にバレルサウナと専用水風呂"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/yudo-awaji.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4678,6 +4943,7 @@
    "couple_basis": [
     "サウナ付きコテージ定員4名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/yuluumu-mito.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4695,6 +4961,7 @@
    "couple_basis": [
     "特別室（70㎡）2名1室・客室内の天然温泉とセルフロウリュサウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/yumoto-noboribetsu.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4712,6 +4979,7 @@
    "couple_basis": [
     "客室サウナ特別室定員2〜6名"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/yumotoso-kurokawa.html",
    "price_band": "unknown",
    "price_min": null,
@@ -4729,6 +4997,7 @@
    "couple_basis": [
     "一棟貸し定員最大8名・専用サウナ"
    ],
+   "sauna_pair_ok": false,
    "url": "hotel/yutoriba-atami.html",
    "price_band": "30000-50000",
    "price_min": 40000,
@@ -4748,6 +5017,7 @@
    "couple_basis": [
     "バレルサウナは定員2名推奨"
    ],
+   "sauna_pair_ok": true,
    "url": "hotel/zumi-terrace-miyako.html",
    "price_band": "unknown",
    "price_min": null,

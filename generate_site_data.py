@@ -174,7 +174,7 @@ COUPLE_VERIFIED = {
     "earthboat-nojiriko": ["定員3名・専用薪サウナ"],
     "fav-lux-sapporo-susukino": ["専用サウナ付きスイート定員6名"],
     "rakuten-villa-hakone-gora": ["サウナ付きヴィラ定員8名"],
-    "aiken-villa-itoshima": ["一棟貸し定員2〜6名・完全プライベートサウナ"],
+    "aiken-villa-itoshima": ["一棟貸し定員1〜6名・完全プライベートサウナ"],
     "coco-villa-minakami": ["一棟貸し最大10名・プライベートサウナ"],
     "earthboat-saitama-kawajima": ["全室専用サウナ付き・定員4名"],
     "fav-lux-nagasaki": ["サウナスイート定員6名"],
@@ -278,6 +278,21 @@ COUPLE_VERIFIED = {
     "sou-rifu": ["1日1組のサウナ付き貸切ホテル・最大6名"],
 }
 
+# P1-1 (Astra 2026-12-07): 「サウナ2名同時利用可」は、対象サウナ自体の定員・
+# 同時利用人数が公式記載で確認できた場合だけ立てる。「2名で泊まれる」
+# (couple_fit) とは別フィールドとして保持し、混ぜない。椅子2台・風呂2槽は
+# 人数の根拠にしない。
+SAUNA_PAIR_PATTERNS = [
+    r"サウナ定員\s*2名", r"サウナ室.{0,12}定員\s*2名", r"バレルサウナは定員\s*2名",
+    r"2人用.{0,6}サウナ", r"個室サウナも定員\s*2名", r"貸切個室サウナも定員\s*2名",
+    r"サウナ.{0,10}2名同時", r"2名.{0,6}同時.{0,6}サウナ",
+]
+
+def sauna_pair(basis):
+    """couple_basis の公式記載から、サウナ2名同時利用の明記があるか判定する。"""
+    s = " ".join(basis or [])
+    return any(re.search(p, s) for p in SAUNA_PAIR_PATTERNS)
+
 def couple_candidates(text):
     """機械検出 (候補のみ)。施設ページHTMLから couple らしい記載を探す。"""
     t = re.sub(r"<script.*?</script>", " ", text, flags=re.S)
@@ -340,6 +355,7 @@ def main():
             "has_agoda_a8": "a8mat" in text,
             "couple_fit": bool(basis),
             "couple_basis": basis,
+            "sauna_pair_ok": sauna_pair(basis),
             "url": f"hotel/{slug}.html",
         })
     # 料金データ (price-data.json が正本。手作業でキュレーションした公式確認済み料金のみ)
@@ -383,8 +399,11 @@ def main():
     (ROOT/"facilities.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # data-gen 属性の数字を実数へ差し替える
+    # P1-3 (Astra 2026-12-07): 公開面の「掲載数」は個別ページのある軒数
+    # (individual_pages) を正とする。補欠掲載1軒を含む総数は data["total"]
+    # として台帳側にだけ保持し、掲載数としては表示しない (266/265 不整合の解消)。
     repl = {
-        "total": str(data["total"]), "pages": str(data["individual_pages"]),
+        "total": str(data["individual_pages"]), "pages": str(data["individual_pages"]),
         "supplementary": str(SUPPLEMENTARY), "areas": str(data["areas"]),
         "prefectures": str(data["prefectures"]), "agoda": str(data["agoda_linked"]),
         "couple": str(sum(1 for f in facilities if f.get("couple_fit"))), "price": str(data["price_confirmed"]),
@@ -402,9 +421,9 @@ def main():
     # 単位20: 件数ハードコードの生成化 (2026-12-07)
     # 本文・メタ中の「総数/カップル数」を指す定型の数字は、再生成のたびに実数へ寄せる。
     # 対象は総数を指すことが文型で確定できる箇所だけに限定する (記事固有の部分集合の数字は触らない)。
-    total_s = str(data["total"]); pages_s = str(data["individual_pages"])
+    total_s = str(data["individual_pages"]); pages_s = str(data["individual_pages"])
     _elig = [f for f in facilities if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
-    _bc = {"u30": sum(1 for f in _elig if f["price_band"] in ("under15000","15000-30000")),
+    _bc = {"u30": sum(1 for f in _elig if f["price_band"] in ("under15000","15000-30000","under30000")),
            "mid": sum(1 for f in _elig if f["price_band"] == "30000-50000"),
            "o50": sum(1 for f in _elig if f["price_band"] == "over50000")}
     couple_s = str(sum(1 for f in facilities if f.get("couple_fit")))
@@ -420,6 +439,8 @@ def main():
         (r'のある宿\d+軒を、人数・予算', f'のある宿{pages_s}軒を、人数・予算'),
         (r'のある宿\d+軒を条件で絞り込めます', f'のある宿{pages_s}軒を条件で絞り込めます'),
         (r'<p>\d+軒を、人数・予算・地域・サウナの種類で絞れます。</p>', f'<p>{pages_s}軒を、人数・予算・地域・サウナの種類で絞れます。</p>'),
+        (r'掲載\d+軒から', f'掲載{total_s}軒から'),
+        (r'掲載\d+軒のうち', f'掲載{total_s}軒のうち'),
         (r'1泊30,000円未満（\d+軒）', f'1泊30,000円未満（{_bc["u30"]}軒）'),
         (r'1泊30,000円以上50,000円未満（\d+軒）', f'1泊30,000円以上50,000円未満（{_bc["mid"]}軒）'),
         (r'1泊50,000円以上（\d+軒）', f'1泊50,000円以上（{_bc["o50"]}軒）'),
@@ -461,7 +482,13 @@ def gen_pref_pages(data):
                 if f.get("couple_fit"): a += ' data-couple="1"'
                 return a
             lst = sorted(lst, key=lambda f: (0 if f.get("has_agoda_a8") and f.get("price_min") is not None else 1 if f.get("has_agoda_a8") else 2 if f.get("price_min") is not None else 3, f["name"]))
-            rows = "".join(f'<div class="card"{fac_attrs(f)}><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{("<p><span class=\"fac-badge agoda\">Agoda予約可</span></p>" if f.get("has_agoda_a8") else "")}{a8link(f)}</div>\n' for f in lst)
+            def badges_for(f):
+                b = ""
+                if f.get("has_agoda_a8"): b += '<span class="fac-badge agoda">Agodaで空室・総額を確認</span>'
+                if f.get("couple_fit"): b += '<span class="fac-badge couple">2名宿泊可</span>'
+                if f.get("sauna_pair_ok"): b += '<span class="fac-badge couple">サウナ2名同時利用可</span>'
+                return f"<p>{b}</p>" if b else ""
+            rows = "".join(f'<div class="card"{fac_attrs(f)}><h3><a href="../../hotel/{f["slug"]}.html">{esc(f["name"])}</a></h3><p>{esc(f["location"])}</p>{badges_for(f)}{a8link(f)}</div>\n' for f in lst)
             n_couple = sum(1 for f in lst if f.get("couple_fit"))
             if n_couple:
                 filter_open = ('<div data-filter-root>\n'
@@ -484,7 +511,7 @@ def gen_pref_pages(data):
             _AREAS_P2G = [('hokkaido','北海道'),('tohoku','東北'),('kanto','関東'),('chubu','中部'),('kansai','関西'),('chugoku','中国'),('shikoku','四国'),('kyushu','九州'),('okinawa','沖縄')]
             _areas_p2g = ''.join(f'<a href="../../area/{s}.html"{" aria-current=\"true\"" if s==area_slug else ""}>{n}</a>' for s,n in _AREAS_P2G)
             _elig2 = [f for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
-            _u30 = sum(1 for f in _elig2 if f["price_band"] in ("under15000","15000-30000")); _mid = sum(1 for f in _elig2 if f["price_band"]=="30000-50000"); _o50 = sum(1 for f in _elig2 if f["price_band"]=="over50000")
+            _u30 = sum(1 for f in _elig2 if f["price_band"] in ("under15000","15000-30000","under30000")); _mid = sum(1 for f in _elig2 if f["price_band"]=="30000-50000"); _o50 = sum(1 for f in _elig2 if f["price_band"]=="over50000")
             _bands_p2g = f'<a href="../../articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a><a href="../../articles/budget-under-30000.html">1泊30,000円未満（{_u30}軒）</a><a href="../../articles/budget-30000-50000.html">1泊30,000円以上50,000円未満（{_mid}軒）</a><a href="../../articles/budget-over-50000.html">1泊50,000円以上（{_o50}軒）</a>'
             nav_html = ('<nav aria-label="メインメニュー"><a href="../../search/">探す</a>'
                 '<details class="nav-areas is-current"><summary>エリア</summary><div class="nav-areas-panel">' + _areas_p2g + '<a class="all" href="../../index.html#areas">すべてのエリア</a></div></details>'

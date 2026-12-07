@@ -8,7 +8,7 @@ HEADER=src[src.index('<header'):src.index('<main>')]
 FOOTER=src[src.index('</main>')+len('</main>'):]
 SLUG='booking-checklist-sauna-room'
 TITLE='客室サウナ付きの宿、予約前に確認したい7つのこと｜対象客室・ロウリュ・水風呂・利用時間で失敗が決まる'
-DESC='客室サウナ付きの宿で予約後に気づく行き違いは、だいたい7か所に集まります。対象客室の範囲、サウナの置き場所、ロウリュの可否、水風呂の有無と水温、利用できる時間帯、温まるまでの準備時間、総額の出方。掲載239軒超を公式確認してきた編集部のチェック順です。'
+DESC='客室サウナ付きの宿で予約後に気づく行き違いは、だいたい7か所に集まります。対象客室の範囲、サウナの置き場所、ロウリュの可否、水風呂の有無と水温、利用できる時間帯、温まるまでの準備時間、総額の出方。客室サウナ付きの宿を公式情報で確認してきた編集部のチェック順です。'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":"客室サウナ付きの宿、予約前に確認したい7つのこと","url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-06"},ensure_ascii=False)
 ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"客室サウナ付きの宿、予約前に確認したい7つのこと","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
 HEAD=f"""<!DOCTYPE html>

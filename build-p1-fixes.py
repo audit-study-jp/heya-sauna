@@ -100,7 +100,7 @@ def hotel_pages(price_map, tm, facs):
         fac = fac_by_slug.get(slug)
         if fac and fac.get("couple_fit") and fac.get("couple_basis") and "data-couple-confirm" not in t:
             basis = "／".join(fac["couple_basis"])
-            block = (f'<p class="couple-confirm" data-couple-confirm><span class="fac-badge couple">2人OK</span> '
+            block = (f'<p class="couple-confirm" data-couple-confirm><span class="fac-badge couple">2名宿泊可</span> '
                      f'カップル・夫婦での利用について、公式情報で確認できたこと：{esc(basis)}。'
                      f'<a href="../articles/couples-sauna-rooms.html">カップル・夫婦で楽しむサウナ付き客室の特集へ戻る</a></p>\n')
             m = re.search(r"</table>", t)
@@ -131,8 +131,10 @@ def hotel_pages(price_map, tm, facs):
             note = m.group(0)
             if ("など" in note or "または" in note or "スペック表「対象客室」欄に記載" in note) and room:
                 stats["notes_fixed"] += 1
-                short = re.split(r"[。／]", room)[0][:80]
-                return f'※リンク先は宿全体のページです。ご予約の際は、サウナ付きの対象客室「{esc(short)}」を選んでください。'
+                # P1-4 (Astra 2026-12-07): 対象が複数タイプある宿で先頭だけに
+                # 短縮しない。全タイプを「／」区切りのまま列挙する。
+                short = re.split(r"[。]", room)[0][:160]
+                return f'※リンク先は宿全体のページです。ご予約の際は、サウナ付きの対象客室「{esc(short)}」のいずれかを選んでください。'
             return note
         t = re.sub(r"※リンク先は宿全体のページです[^<]*", fix_note, t)
         # unit 13: price-difference line near first CTA (agoda pages only, once)

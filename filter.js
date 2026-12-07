@@ -35,7 +35,9 @@
     var unknownBox = root.querySelector('[data-filter-unknown-price]');
     var unknownCount = root.querySelector('[data-unknown-price-count]');
 
-    var state = { people: 'all', scene: 'all', min: null, max: null, area: 'all', pref: 'all', type: 'all', unknown: false, showTypeUnknown: false };
+    var state = { people: 'all', scene: 'all', min: null, max: null, area: 'all', pref: 'all', type: 'all', unknown: false, showTypeUnknown: false, sort: 'default' };
+    var sortSel = root.querySelector('[data-filter-sort]');
+    var origOrder = items.slice();
 
     function intOrNull(v) { var n = parseInt(v, 10); return (isFinite(n) && n > 0) ? n : null; }
     (function readURL() {
@@ -167,6 +169,17 @@
         }
       }
       syncPriceControls();
+      if (sortSel) {
+        var ordered = state.sort === 'price' ? items.slice().sort(function (a, b) {
+          var pa = a.getAttribute('data-price-min'), pb = b.getAttribute('data-price-min');
+          if (pa === null && pb === null) return origOrder.indexOf(a) - origOrder.indexOf(b);
+          if (pa === null) return 1;
+          if (pb === null) return -1;
+          return (parseInt(pa, 10) - parseInt(pb, 10)) || (origOrder.indexOf(a) - origOrder.indexOf(b));
+        }) : origOrder;
+        var parent = items[0] && items[0].parentNode;
+        if (parent) ordered.forEach(function (it) { parent.appendChild(it); });
+      }
       root.querySelectorAll('[data-sub-for]').forEach(function (row) {
         row.hidden = row.getAttribute('data-sub-for') !== state.area;
       });
@@ -206,6 +219,15 @@
       });
       range.addEventListener('change', function () { writeQuery(); });
     }
+    if (sortSel) sortSel.addEventListener('change', function () { state.sort = sortSel.value; apply(); });
+    var clearPriceBtn = root.querySelector('[data-clear-price]');
+    if (clearPriceBtn) clearPriceBtn.addEventListener('click', function () { state.min = null; state.max = null; apply(); writeQuery(); });
+    var clearPeopleBtn = root.querySelector('[data-clear-people]');
+    if (clearPeopleBtn) clearPeopleBtn.addEventListener('click', function () {
+      state.people = 'all'; state.scene = 'all';
+      root.querySelectorAll('[data-filter-people]').forEach(function (b) { var on2 = b.getAttribute('data-filter-people') === 'all'; b.classList.toggle('is-active', on2); b.setAttribute('aria-pressed', on2 ? 'true' : 'false'); });
+      apply(); writeQuery();
+    });
     if (minTag) minTag.addEventListener('click', function () { state.min = null; apply(); writeQuery(); });
     if (unknownBox) unknownBox.addEventListener('change', function () { state.unknown = unknownBox.checked; apply(); writeQuery(); });
     window.addEventListener('pageshow', function () { apply(); });

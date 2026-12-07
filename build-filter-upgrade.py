@@ -52,8 +52,26 @@ def main():
     def type_label(slug):
         parts = type_map_global.get(slug, "").split()
         return "＋".join(TYPE_LABEL.get(x, x) for x in parts) if parts else ""
+    # P1-5 (Astra 2026-12-07): 表示は「場所」と「利用条件」の2軸に分ける。
+    # room=客室内 / villa=棟・敷地内専用 (場所), private=貸切利用 (条件)。
+    # private のみで場所が特定できない場合は、場所を「専用スペース（場所は施設ページで確認）」とする。
+    def type_badges(slug):
+        parts = type_map_global.get(slug, "").split()
+        out = []
+        places = []
+        if "room" in parts: places.append("客室内")
+        if "villa" in parts: places.append("棟・敷地内専用")
+        if places:
+            out.append(f'<span class="fac-badge stype">場所：{"・".join(places)}</span>')
+        elif "private" in parts:
+            out.append('<span class="fac-badge stype">場所：専用スペース（詳細は施設ページ）</span>')
+        if "private" in parts:
+            out.append('<span class="fac-badge stype">利用条件：貸切・プライベート</span>')
+        if "other" in parts:
+            out.append('<span class="fac-badge stype">その他の形式</span>')
+        return "".join(out)
     elig = [f for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
-    band_counts = {"u30": sum(1 for f in elig if f["price_band"] in ("under15000","15000-30000")),
+    band_counts = {"u30": sum(1 for f in elig if f["price_band"] in ("under15000","15000-30000","under30000")),
                    "mid": sum(1 for f in elig if f["price_band"] == "30000-50000"),
                    "o50": sum(1 for f in elig if f["price_band"] == "over50000")}
 
@@ -98,18 +116,22 @@ def main():
         if f.get("couple_fit"): attrs += ' data-couple="1"'
         badges = ""
         if f.get("has_agoda_a8"):
-            badges += '<span class="fac-badge agoda">Agoda予約可</span>'
-        tl = type_label(f["slug"])
-        if tl:
-            badges += f'<span class="fac-badge stype">{esc(tl)}</span>'
+            badges += '<span class="fac-badge agoda">Agodaで空室・総額を確認</span>'
+        badges += type_badges(f["slug"])
         if f.get("couple_fit") and f.get("couple_basis"):
             b = f["couple_basis"][0] + (" ほか" if len(f["couple_basis"])>1 else "")
-            badges += f'<span class="fac-badge couple">2人OK｜{esc(b)}</span>'
+            badges += f'<span class="fac-badge couple">2名宿泊可｜{esc(b)}</span>'
+        if f.get("sauna_pair_ok"):
+            badges += '<span class="fac-badge couple">サウナ2名同時利用可（公式確認）</span>'
         if f.get("price_min") is not None:
-            # P1 unit13: show the official basis (unit/conditions), not a bare amount
-            badges += f'<span class="fac-badge price">1泊最安の目安 {esc(f.get("price_basis") or str(f["price_min"]))}</span>'
-            if not f.get("price_budget_eligible", True):
-                badges += '<span class="fac-badge stype">単位未確認のため予算フィルタ対象外</span>'
+            # P1 unit13 + P1-2/P2-3 (Astra): 予算判定に使う比較額を先頭に出し、
+            # 公式の原表記 (単位・条件) をその後に続ける。判定対象外の施設は
+            # 比較額を主価格として出さない。
+            if f.get("price_budget_eligible", True):
+                badges += f'<span class="fac-badge price">確認額 {f["price_min"]:,}円〜｜公式表記：{esc(f.get("price_basis") or "")}</span>'
+            else:
+                badges += f'<span class="fac-badge price">料金の公式表記：{esc(f.get("price_basis") or "")}</span>'
+                badges += '<span class="fac-badge stype">条件が揃わないため予算フィルタ対象外</span>'
         items.append(f'<li class="fac-item"{attrs}><a class="fac-name" href="../{f["url"]}">{esc(f["name"])}</a><span class="fac-meta">{esc(f.get("prefecture") or f.get("area_name") or "")}</span>{badges}</li>')
 
     # unit21: 1人で と 2人で の件数が同一の間は 1人で チップを出さない（同一結果の重複軸を隠す。JS側の people=1 受け口は残す）
@@ -132,7 +154,9 @@ def main():
         sub_rows.append(f'<div class="filter-row chip-sub" data-sub-for="{a}" hidden><span class="filter-label">{AREA_LABEL[a]}の都道府県</span><button type="button" class="chip chip--sub is-active" data-filter-pref="all" aria-pressed="true">{AREA_LABEL[a]}すべて</button>{chips}</div>')
     sub_html = "\n".join(sub_rows)
     # unit17 (2026-12-07): "other" was fully reclassified to 0; drop empty type chips
-    type_chips = "".join(f'<button type="button" class="chip" data-filter-type="{v}" aria-pressed="false">{label}（{tc.get(v,0)}）</button>' for v,label in [("room","客室にサウナ"),("villa","棟・ヴィラ専用"),("private","貸切・プライベート"),("other","その他の形式")] if tc.get(v,0) > 0)
+    type_chips = "".join(f'<button type="button" class="chip" data-filter-type="{v}" aria-pressed="false">{label}（{tc.get(v,0)}）</button>' for v,label in [("room","場所：客室内"),("villa","場所：棟・敷地内専用"),("private","利用条件：貸切・プライベート"),("other","その他の形式")] if tc.get(v,0) > 0)
+    # P2-2 (Astra): 種別確認中が0軒の間は、選んでも候補が増えないトグルを生成しない
+    type_unknown_note = (f'<p class="filter-note" id="type-unknown-note" hidden>サウナ種別を確認中の宿が{n_type_unknown}軒あります。 <button type="button" id="type-unknown-toggle" aria-pressed="false">確認中も表示</button></p>' if n_type_unknown > 0 else "")
     stops_json = json.dumps(STOPS)
     pref_area = {}
     for f in facs:
@@ -149,24 +173,25 @@ def main():
 <nav class="crumb" aria-label="パンくず"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">条件で探す</span></nav>
 <h1>条件で探す</h1>
 <p>{total}軒を、人数・予算・地域・サウナの種類で絞れます。</p>
-<p class="filter-note">並び順は、Agodaの予約リンクがあり料金も確認できている宿を前にしています（おすすめ順ではなく、予約と料金がその場で確認できる順です）。条件を指定すると、その条件の中でも同じ考え方で並びます。</p>
+<p class="filter-note">並び順：予約リンク・料金確認済みを優先（おすすめ順ではありません）。下の「並び替え」で、予算判定に使う確認額が安い順にもできます。</p>
 <div data-filter-root data-price-stops="{stops_json}" data-pref-area="{pref_area_json}">
 <div class="filter-bar search-bar">
-<div class="filter-row"><span class="filter-label">人数</span><button type="button" class="chip is-active" data-filter-people="all" aria-pressed="true">すべて</button>{people_chips}<span class="filter-note-inline">公式で定員を確認できた宿から絞ります</span></div>
-<div class="filter-row filter-price"><label class="filter-label" for="f-price">予算の上限</label><input type="range" id="f-price" data-filter-price-range min="0" max="{len(STOPS)}" step="1" value="{len(STOPS)}" aria-valuetext="上限なし"><output id="f-price-out" data-price-output for="f-price">上限なし</output><button type="button" class="price-min-tag" data-price-min-tag hidden></button></div>
-<div class="filter-row"><label class="check"><input type="checkbox" data-filter-unknown-price checked disabled> 料金未確認の宿も含める（<span data-unknown-price-count>{total-len(prices)}</span>軒）</label><span class="filter-note-inline">料金を確認できたのは{len(prices)}軒（{prices[0]:,}円〜{prices[-1]:,}円）。上限を決めると、この中から探します。</span></div>
+<div class="filter-row"><span class="filter-label">サウナ</span><button type="button" class="chip is-active" data-filter-type="all" aria-pressed="true">すべて</button>{type_chips}</div>
 <div class="filter-row"><span class="filter-label">地域</span><button type="button" class="chip is-active" data-filter-area="all" aria-pressed="true">すべて</button>{area_chips}</div>
 {sub_html}
-<div class="filter-row"><span class="filter-label">サウナ</span><button type="button" class="chip is-active" data-filter-type="all" aria-pressed="true">すべて</button>{type_chips}</div>
+<div class="filter-row"><span class="filter-label">人数（宿泊）</span><button type="button" class="chip is-active" data-filter-people="all" aria-pressed="true">すべて</button>{people_chips}<span class="filter-note-inline">対象客室の定員を公式で確認できた宿から絞ります。「2人で」は2名で泊まれる宿で、サウナに2名同時に入れる宿とは別です（同時利用が確認できた宿には「サウナ2名同時利用可」と表示しています）</span></div>
+<div class="filter-row filter-price"><label class="filter-label" for="f-price">予算の上限</label><input type="range" id="f-price" data-filter-price-range min="0" max="{len(STOPS)}" step="1" value="{len(STOPS)}" aria-valuetext="上限なし"><output id="f-price-out" data-price-output for="f-price">上限なし</output><button type="button" class="price-min-tag" data-price-min-tag hidden></button></div>
+<div class="filter-row"><label class="check"><input type="checkbox" data-filter-unknown-price checked disabled> 料金未確認の宿も含める（<span data-unknown-price-count>{total-len(prices)}</span>軒）</label><span class="filter-note-inline">料金を確認できたのは{len(prices)}軒。そのうち、対象客室・人数条件・サウナ追加料の扱いが揃い、金額を比べられる{len(elig)}軒だけが予算の対象です。</span></div>
+<div class="filter-row"><label class="filter-label" for="f-sort">並び替え</label><select id="f-sort" data-filter-sort><option value="default">予約リンク・料金確認済みを優先</option><option value="price">確認額が安い順（予算対象の宿が先）</option></select></div>
 </div>
-<p class="filter-note" id="type-unknown-note" hidden>サウナ種別を確認中の宿が{n_type_unknown}軒あります。 <button type="button" id="type-unknown-toggle" aria-pressed="false">確認中も表示</button></p>
+{type_unknown_note}
 <p class="filter-status" data-filter-status aria-live="polite"></p>
 <p><a href="../search/">条件をすべて外す</a></p>
-<p data-filter-empty hidden>この条件に合う宿はまだありません。条件をひとつ外してみてください。</p>
+<div data-filter-empty hidden><p>この条件に合う宿はまだありません。次の操作で候補が戻ります。</p><p><button type="button" data-clear-price>予算の上限だけ外す</button> <button type="button" data-clear-people>人数の条件だけ外す</button> <a href="../search/">すべての条件を外す</a></p></div>
 <ul class="fac-list">
 {chr(10).join(items)}
 </ul>
-<p class="filter-note">人数の対象は、対象客室の定員を公式情報で確認できた宿だけです（2人で入れることが確認できた宿は「2人で」まで対象）。定員を確認できていない宿は、人数を指定すると表示されません。予算は対象客室の1泊最安の目安で、公式確認できた{len(prices)}軒のうち、価格の単位（1名あたり／1室あたり／1棟あたり等）が公式表記で確認できる{len(elig)}軒だけが対象です。単位を確認できない宿はカードに金額の根拠を表示しますが、予算フィルタには入れていません。表示は公式サイトの料金で、Agodaの総額は日程・人数・税の扱いで異なります。</p>
+<p class="filter-note">人数の対象は、対象客室の定員を公式情報で確認できた宿だけです。定員を確認できていない宿は、人数を指定すると表示されません。「2人で」は2名で泊まれることの確認で、サウナ室に2名同時に入れることの確認ではありません（同時利用は別表示）。予算は、公式確認できた{len(prices)}軒のうち、対象客室・人数条件・サウナ追加料の扱いが揃い、同じ条件で比べられる{len(elig)}軒だけが対象です。比べられない宿はカードに公式表記を表示しますが、予算フィルタには入れていません。カードの「確認額」は予算判定に使う金額で、公式の原表記（単位・条件）を併記しています。表示は公式サイトの料金で、Agodaの総額は日程・人数・税の扱いで異なります。</p>
 </div>
 </main>
 <footer class="site"><div class="foot-inner"><p class="foot-desc">サウナ付き客室の図鑑として、泊まる客室そのものにサウナが付いている宿と、館内で貸切利用できるプライベートサウナのある宿だけを、公式情報の確認ベースで紹介します。</p><p><a href="../index.html">トップへ戻る</a></p></div></footer>
@@ -177,14 +202,24 @@ def main():
     (ROOT/"search"/"index.html").write_text(search_html, encoding="utf-8")
     print("search/index.html regenerated")
 
+    # P2-1/導線 (Astra): トップの3軒は「Agoda順の先頭3軒」ではなく、サウナの
+    # 場所が違う代表として選ぶ (客室内 / 棟・敷地内専用 / 貸切)。地域も分ける。
+    rep_pool = [x for x in facs if x.get("has_agoda_a8") and x.get("price_min") is not None and x.get("price_budget_eligible", True)]
     rep_items = []
-    for f in [x for x in facs if x.get("has_agoda_a8") and x.get("price_min") is not None and x.get("price_budget_eligible", True)][:3]:
+    picked = []
+    for want in ("room", "villa", "private"):
+        for f in rep_pool:
+            if f["slug"] in [p["slug"] for p in picked]: continue
+            if want not in type_map.get(f["slug"], "").split(): continue
+            if any(p["area"] == f["area"] for p in picked) and len(picked) < 2: continue
+            picked.append(f); break
+    for f in picked[:3]:
         b = ""
-        b += '<span class="fac-badge agoda">Agoda予約可</span>'
-        tl = type_label(f["slug"])
-        if tl: b += f'<span class="fac-badge stype">{esc(tl)}</span>'
-        if f.get("couple_fit") and f.get("couple_basis"): b += f'<span class="fac-badge couple">2人OK｜{esc(f["couple_basis"][0])}</span>'
-        b += f'<span class="fac-badge price">1泊最安の目安 {esc(f.get("price_basis") or "")}</span>'
+        b += '<span class="fac-badge agoda">Agodaで空室・総額を確認</span>'
+        b += type_badges(f["slug"])
+        if f.get("couple_fit") and f.get("couple_basis"): b += f'<span class="fac-badge couple">2名宿泊可｜{esc(f["couple_basis"][0])}</span>'
+        if f.get("sauna_pair_ok"): b += '<span class="fac-badge couple">サウナ2名同時利用可（公式確認）</span>'
+        b += f'<span class="fac-badge price">確認額 {f["price_min"]:,}円〜｜公式表記：{esc(f.get("price_basis") or "")}</span>'
         rep_items.append(f'<li class="fac-item"><a class="fac-name" href="{f["url"]}">{esc(f["name"])}</a><span class="fac-meta">{esc(f.get("prefecture") or "")}</span>{b}</li>')
 
     # ---- top quick filter ----
@@ -197,7 +232,7 @@ def main():
     quick = f"""<!-- browse-section:start -->
 <section class="browse-v8" id="browse" aria-label="条件で探す">
 <h2>日々の喧騒を忘れて、大切な人と最高のととのいを。</h2>
-<p class="section-lead">ふつうのサウナは男女別で、せっかくの旅行でも、ととのう時間まで別々になってしまう。客室にサウナがあれば、誰の目も気にすることなく、大切な人と二人きりで一緒にサウナに入れる。条件に合う宿は、検索ページでそのまま絞り込めます。</p>
+<p class="section-lead">ふつうのサウナは男女別で、せっかくの旅行でも、ととのう時間まで別々になってしまう。泊まる部屋や棟に専用のサウナがあれば、誰の目も気にすることなく、ふたりのペースで熱と水を行き来できる。サウナ室に2人同時に入れるかどうかは宿ごとに違うため、公式確認できた宿には「サウナ2名同時利用可」と分けて表示しています。条件に合う宿は、検索ページでそのまま絞り込めます。</p>
 <nav class="quick-filter" aria-label="条件で探す">
 <p class="quick-filter__label">条件で探す</p>
 <div class="quick-filter__row"><span class="quick-filter__axis">人数</span>{people_links}</div>
@@ -205,8 +240,8 @@ def main():
 <div class="quick-filter__row"><span class="quick-filter__axis">地域</span>{area_links}</div>
 <a class="quick-filter__all" href="search/">全{total}軒から探す</a>
 </nav>
-<h3>まず候補になる宿</h3>
-<p class="filter-note">Agodaの予約リンクがあり、料金の単位まで確認できている宿から3軒だけ置いています。全件は検索ページにあります。</p>
+<h3>サウナの場所が違う3軒を比べる</h3>
+<p class="filter-note">客室内・棟専用・館内貸切では、部屋を出ずに入れるかどうかが変わります。場所の違う代表3軒を置いています。全件は検索ページにあります。</p>
 <ul class="fac-list">
 {chr(10).join(rep_items)}
 </ul>
