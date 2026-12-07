@@ -46,6 +46,14 @@
    "price_note": "1名あたり表示のため、2名利用時の合計 42,000円〜を1棟の目安として掲載。全16棟サウナ付きで、プライベートキャビンは専用テントサウナ＋水風呂付き",
    "price_unit": "1名あたり"
   },
+  "bayfront-villa-tamate": {
+   "price_band": "30000-50000",
+   "price_basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
+   "price_budget_eligible": true,
+   "price_min": 44000,
+   "price_note": "1名あたり表示のため、4名利用時の合計 44,000円〜を1棟の目安として掲載。同ポータルの一覧ページでは16,000円〜／名と表示が食い違うため、施設詳細ページの料金表を正とした",
+   "price_unit": "1名あたり"
+  },
   "boxy-awaji": {
    "price_band": "over50000",
    "price_basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
@@ -126,6 +134,14 @@
    "price_min": 29000,
    "price_unit": "単位未確認（公式表記に単位の明記なし）"
   },
+  "fuji-seiran": {
+   "price_band": "over50000",
+   "price_basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
+   "price_budget_eligible": true,
+   "price_min": 360000,
+   "price_note": "料金を明示した最新の公式発表（2025年5月）の金額。2025年11月のグランドオープン発表に料金改定の記載はなかった",
+   "price_unit": "1室あたり"
+  },
   "glamday-yamanofumoto": {
    "price_band": "over50000",
    "price_basis": "190,000円〜（運営発表）",
@@ -171,6 +187,14 @@
    "price_min": 35640,
    "price_unit": "1名あたり"
   },
+  "hakuunsou-yugawara": {
+   "price_band": "over50000",
+   "price_basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
+   "price_budget_eligible": true,
+   "price_min": 61600,
+   "price_note": "1名あたり表示のため、2名利用時の合計 61,600円〜を1室の目安として掲載",
+   "price_unit": "1名あたり"
+  },
   "higenos-gujo": {
    "price_band": "over50000",
    "price_basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
@@ -184,6 +208,13 @@
    "price_budget_eligible": true,
    "price_min": 57000,
    "price_unit": "1泊あたり（税込・公式表記）"
+  },
+  "hotel-ao-kanazawa": {
+   "price_band": "over50000",
+   "price_basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
+   "price_budget_eligible": true,
+   "price_min": 67800,
+   "price_unit": "1室あたり"
   },
   "hotel-hoqa": {
    "price_band": "15000-30000",
@@ -449,6 +480,14 @@
    "price_note": "1名あたり表示。最少利用人数の明記は公式プラン一覧になし。全14室すべてがプライベートサウナ・水風呂付き離れのため、おまかせプランでも対象客室になる",
    "price_unit": "1名あたり"
   },
+  "soratomori": {
+   "price_band": "30000-50000",
+   "price_basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
+   "price_budget_eligible": true,
+   "price_min": 39400,
+   "price_note": "1名あたり表示のため、2名利用時の合計 39,400円〜を1室の目安として掲載",
+   "price_unit": "1名あたり"
+  },
   "sss-katsuura": {
    "price_band": "over50000",
    "price_basis": "4名まで 100,000円〜〔+TAX〕（公式）",
@@ -529,37 +568,6 @@
    "price_budget_eligible": true,
    "price_min": 40000,
    "price_unit": "1棟あたり"
-  },
-  "bayfront-villa-tamate": {
-   "price_band": "30000-50000",
-   "price_basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
-   "price_budget_eligible": true,
-   "price_min": 44000,
-   "price_note": "1名あたり表示のため、4名利用時の合計 44,000円〜を1棟の目安として掲載。同ポータルの一覧ページでは16,000円〜／名と表示が食い違うため、施設詳細ページの料金表を正とした",
-   "price_unit": "1名あたり"
-  },
-  "hotel-ao-kanazawa": {
-   "price_band": "over50000",
-   "price_basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
-   "price_budget_eligible": true,
-   "price_min": 67800,
-   "price_unit": "1室あたり"
-  },
-  "soratomori": {
-   "price_band": "30000-50000",
-   "price_basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
-   "price_budget_eligible": true,
-   "price_min": 39400,
-   "price_note": "1名あたり表示のため、2名利用時の合計 39,400円〜を1室の目安として掲載",
-   "price_unit": "1名あたり"
-  },
-  "hakuunsou-yugawara": {
-   "price_band": "over50000",
-   "price_basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
-   "price_budget_eligible": true,
-   "price_min": 61600,
-   "price_note": "1名あたり表示のため、2名利用時の合計 61,600円〜を1室の目安として掲載",
-   "price_unit": "1名あたり"
   }
  },
  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
