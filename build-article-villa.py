@@ -10,7 +10,7 @@ SLUG='private-villa-sauna-guide'
 TITLE='一棟貸しヴィラのサウナの選び方｜人数・水風呂・ロウリュで見分ける'
 DESC='一棟貸しヴィラのサウナは、棟ごとに設備がまったく違います。人数に合う棟の大きさ、水風呂の有無、ロウリュの可否の3点を、掲載施設の公式確認ベースで整理します。'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":"一棟貸しヴィラのサウナの選び方 — 人数・水風呂・ロウリュで見分ける","url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-06"},ensure_ascii=False)
-ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"一棟貸しヴィラのサウナの選び方","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
+ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://saunaoyado.com/#read"},{"@type":"ListItem","position":3,"name":"一棟貸しヴィラのサウナの選び方","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
 HEAD=f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}｜サウなお宿</title><meta name="description" content="{DESC}">
@@ -21,10 +21,10 @@ MAIN="""<main>
 <h1>一棟貸しヴィラのサウナの選び方 — 人数・水風呂・ロウリュで見分ける</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
 <figure class="article-hero"><img src="../assets/hero-sauna.jpg" alt="客室に備えられた木のサウナブースのイラスト"><figcaption>イラストはイメージです（当サイト制作）</figcaption></figure>
-<p>ホテルの客室サウナは「付いている部屋を選ぶ」話ですが、一棟貸しヴィラは違います。棟ごとにサウナの形も、水風呂の有無も、入れる人数もばらばらで、同じ施設の中でも棟を間違えると条件が変わります。この記事では、当サイトの掲載施設で公式確認できた範囲から、ヴィラ選びで外さないための3つの見方を整理します。</p>
+<p>ホテルの客室サウナは「付いている部屋を選ぶ」話ですが、一棟貸しヴィラは違います。棟ごとにサウナの形も、水風呂の有無も、入れる人数もばらばらで、同じ施設の中でも棟を間違えると条件が変わります。この記事では、当サイトの掲載施設で公式確認できた範囲から、ヴィラ選びで外さないための3つの見方を整理する。</p>
 <p class="lead">見る順番は、①人数（定員とサウナの対象範囲。棟の一部だけが対象の施設もあります）②水風呂（専用の水風呂があるか、プールで兼ねる形か、公式に確認できないか）③ロウリュの可否（公式に「可」と書かれているか）の3つです。写真の印象ではなく、各施設ページのスペック表のこの3行で判断してください。</p>
 <h2>見方1：人数は「棟の定員」と「サウナの対象」を別に見る</h2>
-<p>大人数で泊まれる棟でも、サウナが付くのは一部の棟だけ、という施設があります。反対に、<a href="../hotel/crystal-villa-nanjo.html">クリスタルヴィラ南城（沖縄・南城）</a>のようにA棟からG棟までの全7棟にサウナがあり、4名のD棟から12名のA・E棟まで人数で選べる施設もあります。グループの人数が決まっているなら、まず「その人数の棟にサウナがあるか」から確認するのが順序です。</p>
+<p>大人数で泊まれる棟でも、サウナが付くのは一部の棟だけ、という施設があります。反対に、<a href="../hotel/crystal-villa-nanjo.html">クリスタルヴィラ南城（沖縄・南城）</a>のようにA棟からG棟までの全7棟にサウナがあり、4名のD棟から12名のA・E棟まで人数で選べる施設もあります。グループの人数が決まっているなら、まず「その人数の棟にサウナがあるか」から確認するのが順序です。棟の数だけ入り方を選べるのが、この施設のポイントだ。</p>
 <p>1組限定のヴィラは、人数よりも「他の組と分け合わない」ことが価値になります。<a href="../hotel/iluvio-motobu.html">ILUVIO Resort Motobu（沖縄・本部）</a>は243㎡の1タイプだけで、サウナもプールもその1組のものです。時間を気にせず、自分たちの間合いで熱と水を往復できます。</p>
 <h2>見方2：水風呂は「専用か、兼用か、未確認か」</h2>
 <ul class="check">
@@ -50,9 +50,11 @@ idx=io.open(BASE+'index.html',encoding='utf-8').read()
 card='<div class="card rv"><h3><a href="articles/private-villa-sauna-guide.html">一棟貸しヴィラのサウナの選び方 — 人数・水風呂・ロウリュで見分ける</a></h3><p>棟ごとに設備が違うヴィラ型の見分け方を、人数・水風呂・ロウリュの3点で整理しました。新掲載の本部・南城のヴィラからリンクしています。</p></div>\n'
 anchor='<div class="card rv"><h3><a href="articles/hisoca-ikebukuro.html">'
 assert anchor in idx
-idx=idx.replace(anchor, card+anchor,1)
-io.open(BASE+'index.html','w',encoding='utf-8').write(idx); print('index card added')
+if SLUG not in idx:
+    idx=idx.replace(anchor, card+anchor,1)
+    io.open(BASE+'index.html','w',encoding='utf-8').write(idx); print('index card added')
 sm=io.open(BASE+'sitemap.xml',encoding='utf-8').read()
 add=f'<url><loc>https://saunaoyado.com/articles/{SLUG}.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>\n'
-sm=sm.replace('</urlset>', add+'</urlset>')
-io.open(BASE+'sitemap.xml','w',encoding='utf-8').write(sm); print('sitemap updated')
+if SLUG not in sm:
+    sm=sm.replace('</urlset>', add+'</urlset>')
+    io.open(BASE+'sitemap.xml','w',encoding='utf-8').write(sm); print('sitemap updated')
