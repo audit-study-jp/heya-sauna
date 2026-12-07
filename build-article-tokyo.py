@@ -9,7 +9,7 @@ SLUG='tokyo-sauna-rooms'
 TITLE='東京で客室サウナ付きの宿を選ぶ｜全室型のみなと3軒、池袋の全32室、北参道の貸切、奥多摩の薪サウナ'
 DESC='東京都内の客室サウナ掲載12軒（みなと虎ノ門・西麻布・麻布十番、hotel hisoca ikebukuro、雅叙園東京、オークラ、リッチモンド押上、ヴィラフォンテーヌ新宿、サウナランド浅草、マンガアート神保町、サウナイン北参道、サウナイン奥多摩）を、公式確認できた事実だけで比べます。全室型と一部客室型の区別、水風呂の確認状況もそのまま書きます。'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":"東京で客室サウナ付きの宿を選ぶ — 全室型のみなと3軒、池袋の全32室、北参道の貸切、奥多摩の薪サウナ","url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-06"},ensure_ascii=False)
-ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"東京で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
+ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://saunaoyado.com/#read"},{"@type":"ListItem","position":3,"name":"東京で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
 HEAD=f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}｜サウなお宿</title><meta name="description" content="{DESC}">
@@ -19,7 +19,7 @@ MAIN="""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">読みもの</span></nav>
 <h1>東京で客室サウナ付きの宿を選ぶ</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイトで確認できた施設だけです（2026年12月6日確認）。</p>
-<p class="lead">東京都内で客室サウナを確認できた掲載は<strong>12軒</strong>です。顔ぶれは温泉地と違います。全室サウナ付きの小規模ホテルが港区に3軒（みなと虎ノ門・西麻布・麻布十番）並び、池袋には全32室サウナ付きの専門型、押上・新宿・浅草・神保町には「泊まる理由」としてサウナを置いた宿が点在します。そして同じ東京都でも、西の端の奥多摩には薪サウナと湧水の水風呂を持つ古民家があります。都心で選ぶときの分かれ目は「全室型か、一部の客室だけか」。ここを取り違えると、予約した部屋にサウナが付いていません。</p>
+<p class="lead">東京都内で客室サウナを確認できた掲載は<strong>12軒</strong>です。顔ぶれは温泉地と違います。全室サウナ付きの小規模ホテルが港区に3軒（みなと虎ノ門・西麻布・麻布十番）並び、池袋には全32室サウナ付きの専門型、押上・新宿・浅草・神保町には「泊まる理由」としてサウナを置いた宿が点在します。そして同じ東京都でも、西の端の奥多摩には薪サウナと湧水の水風呂を持つ古民家がある。都心で選ぶときの分かれ目は「全室型か、一部の客室だけか」。ここを取り違えると、予約した部屋にサウナが付いていません。</p>
 <h2>港区の「みなと」3軒: 全室型が3つ並ぶ珍しい一角</h2>
 <p><a href="../hotel/minato-toranomon.html">HOTEL みなと 虎ノ門</a>は全室・全タイプにロウリュ可能なプライベートサウナと水風呂があり、全室55㎡以上、スイートは110〜130㎡。3時間／5時間のデイユースもあり、泊まらなくても部屋の熱を使えます。<a href="../hotel/hotel-minato-nishiazabu.html">HOTEL みなと 西麻布</a>は全11室、ドライサウナは最高110℃でアロマ水のセルフロウリュ可、水風呂と外気浴まで公式が明記しています。都内の客室サウナで最高温度を打ち出している宿は多くありません。<a href="../hotel/hotel-minato-azabujuban.html">HOTEL みなと 麻布十番</a>も全室プライベートサウナですが、水風呂・ロウリュの公式明記は確認できていないため、重視する人は予約前に客室ページで確認してください。同じ系列でも、仕様の公開度は店ごとに違います。</p>
 <h2>池袋・新宿・押上: 駅近の専門型とチェーン系</h2>
