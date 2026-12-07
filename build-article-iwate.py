@@ -9,7 +9,7 @@ SLUG='iwate-sauna-rooms'
 TITLE='岩手で客室サウナ付きの宿を選ぶ｜盛岡・花巻・遠野・岩泉の4軒'
 DESC='岩手県内の客室サウナ掲載4軒（盛岡のHOTEL MAZARIUM、花巻のKumo Lodge、遠野のLien遠野、岩泉のCYMBALS）を公式確認できた事実だけで比べます。水風呂と外気浴テラスまで客室で完結するサウナツイン、湖畔の古民家一棟貸し、サウナ小屋体験の古民家、タイプでサウナの形が変わる体験型リゾート。'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":"岩手で客室サウナ付きの宿を選ぶ — 盛岡・花巻・遠野・岩泉の4軒","url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-07"},ensure_ascii=False)
-ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"岩手で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
+ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://saunaoyado.com/#read"},{"@type":"ListItem","position":3,"name":"岩手で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
 HEAD=f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}｜サウなお宿</title><meta name="description" content="{DESC}">
@@ -27,7 +27,7 @@ MAIN="""<main>
 <h2>花巻の湖畔で: 古民家を丸ごと借りる</h2>
 <p><a href="../hotel/kumo-lodge-hanamaki.html">Kumo Lodge</a>（花巻市）は、湖畔の古民家の一棟貸しです。公式のSTAYページには「Sauna」の独立した項があり、プライベートサウナの完備が明記されています。新しいヴィラの均一な設備ではなく、建物に重なった時間ごと借りる滞在で、グループの拠点にもなります。ただし、水風呂・ロウリュ・外気浴の仕様は公式で確認できていません。熱のあとの冷やし方にこだわる人は、予約前に公式サイトで確認を。</p>
 <h2>遠野で: サウナは部屋付きではなく、小屋の体験として</h2>
-<p><a href="../hotel/lien-tono.html">Lien遠野</a>（遠野市）は、先に区別をはっきり書きます。この宿のサウナは客室内ではなく、敷地のサウナ小屋の体験で、宿泊とは別料金です。宿泊は築70年の古民家を1日1組で借りる形で、料金は公式の料金表で1泊2名まで26,000円（土曜・繁忙期28,000円）と明快です。焚き火と星空と熱を同じ夜に入れられるのが、この宿の個性です。部屋の中で完結するサウナを求めるなら、上の3軒から選んでください。</p>
+<p><a href="../hotel/lien-tono.html">Lien遠野</a>（遠野市）は、先に区別をはっきり書きます。この宿のサウナは客室内ではなく、敷地のサウナ小屋の体験で、宿泊とは別料金です。宿泊は築70年の古民家を1日1組で借りる形で、料金は公式の料金表で1泊2名まで26,000円（土曜・繁忙期28,000円）と明快です。焚き火と星空と熱を同じ夜にまとめられるのが、この宿らしさだ。部屋の中で完結するサウナを求めるなら、上の3軒から選んでください。</p>
 <h2>選び方: 完結度か、タイプの選択肢か、貸切の広さか、体験の物語か</h2>
 <ul class="check">
 <li>熱・水・外気浴まで部屋とテラスで完結させたいなら、HOTEL MAZARIUMのサウナツイン。対象はこのタイプだけです。</li>

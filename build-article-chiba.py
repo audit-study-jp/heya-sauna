@@ -9,7 +9,7 @@ SLUG='chiba-sauna-rooms'
 TITLE='千葉で客室サウナ付きの宿を選ぶ｜鴨川3軒、九十九里・木更津・勝浦・蘇我の7軒を場所で分ける'
 DESC='千葉県内の客室サウナ掲載7軒（鴨川のRakuten STAY VILLA・藍水・シーサイドテラス、九十九里のCOCO VILLA、木更津のオールドルーキー、勝浦のSSS、蘇我のかのほてる）を、公式確認できた事実だけで場所ごとに比べます。'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":"千葉で客室サウナ付きの宿を選ぶ — 鴨川3軒、九十九里・木更津・勝浦・蘇我","url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-06"},ensure_ascii=False)
-ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"千葉で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
+ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://saunaoyado.com/#read"},{"@type":"ListItem","position":3,"name":"千葉で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
 HEAD=f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{TITLE}｜サウなお宿</title><meta name="description" content="{DESC}">
@@ -29,7 +29,7 @@ MAIN="""<main>
 <h2>木更津: 全10室サウナ完備、水風呂は10℃以下まで</h2>
 <p><a href="../hotel/old-rookie-kisarazu.html">オールドルーキーサウナホテル木更津金田</a>は全10室にサウナがあり、最高110℃、アロマ水は約20種から選べます。水風呂は全室チラー付きで10℃以下まで設定でき、外気浴はバルコニー。温度の数字が公式にここまで具体的なのは7軒の中で際立っていて、「冷たい水」を基準に選ぶ人の受け皿です。</p>
 <h2>千葉市・蘇我: サウナ付き客室15室のホテル型</h2>
-<p><a href="../hotel/kanohotel-soga.html">かのほてる＆CABIN 千葉蘇我</a>は、サウナ付きの宿泊客室が15室あるホテル型です。別に時間貸しのサウナが6室あり、泊まらずに使う形も公式に用意されています。千葉市内で客室サウナ付きを探すなら、現状はここが受け皿です。</p>
+<p><a href="../hotel/kanohotel-soga.html">かのほてる＆CABIN 千葉蘇我</a>は、サウナ付きの宿泊客室が15室あるホテル型です。別に時間貸しのサウナが6室あり、泊まらずに使う形も公式に用意されています。千葉市内で客室サウナ付きを探すなら、現状はここが受け皿です。時間貸しで汗を流してから泊まる部屋へ上がる、という二段構えができるのが、このホテルのポイント。</p>
 <h2>選び方: 熱源と水の温度で分かれる</h2>
 <ul class="check">
 <li>薪サウナは勝浦のSSSだけ。電気・バレル・スチームの違いで選ぶなら鴨川の3軒が比べどころです。</li>
