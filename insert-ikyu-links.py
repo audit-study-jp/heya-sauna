@@ -117,6 +117,15 @@ LINKS = {
     "hotel-sails-osaka": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00082568%2F",
     "root2-hotel-kyoto": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051971%2F",
     "sou-rifu": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052409%2F",
+    "waraku-bettei": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051616%2F",
+    "wakatsuki-tsuwano": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051798%2F",
+    "mitoyotsuru-toji": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052006%2F",
+    "konjakuso-tsutenkaku": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052163%2F",
+    "konjakuso-nara": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051920%2F",
+    "hitaru-ishibashitei": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051600%2F",
+    "satoyama-jujo-sen": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00002026%2F",
+    "onesuite-the-grand": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00002924%2F",
+    "lentement-awaji": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051756%2F",
 }
 
 def ikyu_li(href):
