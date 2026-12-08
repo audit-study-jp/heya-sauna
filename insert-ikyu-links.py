@@ -19,6 +19,19 @@ LINKS = {
     "ishinoya-atami": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00002844%2F",
     "mifuneyama-rakuen": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00031090%2F",
     "nasu-bettei-kai": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00001830%2F",
+    "hakuunsou-yugawara": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00002058%2F",
+    "atami-fuga": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00031031%2F",
+    "minamikan-matsue": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00001329%2F",
+    "suigan-honkan": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003083%2F",
+    "housen-ruri": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00000813%2F",
+    "ureshino88": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003062%2F",
+    "new-akan-hotel": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00030778%2F",
+    "arima-nebi": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003498%2F",
+    "kahou-tsukioka": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00000751%2F",
+    "koyo-kaminoyama": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00000807%2F",
+    "sengokuhara-cocon": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003125%2F",
+    "mark-grand-hotel": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003330%2F",
+    "moana-coast": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00000320%2F",
 }
 
 def ikyu_li(href):
