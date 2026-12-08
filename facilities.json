@@ -115,7 +115,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fninehotel-tenjin%2Fhotel%2Ffukuoka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://9hotel-tenjin.jp/"
   },
   {
    "slug": "a-frame-villa-yatsugatake",
@@ -224,7 +225,8 @@
    "price_axis_label": "28,600円〜（〜3万円／2名・1室目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Facoa-villa-takashima%2Fhotel%2Ftakashima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://achangeofair.com/takashima/"
   },
   {
    "slug": "aiken-villa-itoshima",
@@ -290,7 +292,8 @@
    "price_axis_label": "66,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh79119212%2Fhotel%2Fall%2Ffukuoka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://itoshima-villa.com/"
   },
   {
    "slug": "androoms-naha",
@@ -332,7 +335,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-androoms-naha-port%2Fhotel%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hotel-androoms.com/anp/guestrooms/"
   },
   {
    "slug": "androoms-sapporo",
@@ -375,7 +379,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-androoms-sapporo-susukino%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hotel-androoms.com/asu/guestrooms/"
   },
   {
    "slug": "annex-umine",
@@ -417,7 +422,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fannex-umine%2Fhotel%2Fbeppu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://annex-umine.com/"
   },
   {
    "slug": "arima-nebi",
@@ -459,7 +465,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Farima-hot-spring-ryokan-nebi%2Fhotel%2Fkobe-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://arima-nebi.jp/rooms/"
   },
   {
    "slug": "arkwood-terrace-zao",
@@ -525,7 +532,8 @@
    "price_status": "confirmed",
    "price_axis_label": "53,740円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.tabinoteitaku.jp/miyagi/zao/arc-wood-terrace-villa/"
   },
   {
    "slug": "armeria-rozeo",
@@ -567,7 +575,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-kusakabe-armeria%2Fhotel%2Fgero-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://armeria.co.jp/"
   },
   {
    "slug": "asunowa-fukui",
@@ -609,7 +618,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fasunowa-h86464797%2Fhotel%2Ffukui-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://asunowa.jp/rooms/"
   },
   {
    "slug": "atami-fuga",
@@ -651,7 +661,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fatami-fuga%2Fhotel%2Fall%2Fatami-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.atami-fuga.com/room"
   },
   {
    "slug": "awaji-mare",
@@ -692,7 +703,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://en.rv-awajimare.com/spa-sauna/"
   },
   {
    "slug": "awana-awaji",
@@ -757,7 +769,8 @@
    "price_status": "confirmed",
    "price_axis_label": "160,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://awana-resort.com/"
   },
   {
    "slug": "awaumi-kawaguchiko",
@@ -824,7 +837,8 @@
    "price_axis_label": "42,000円〜（3〜5万円／2名・1室目安）",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fawaumi-fujikawaguchiko-resort-h42010286%2Fhotel%2Ffujikawaguchiko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.awaumi.site/spa/"
   },
   {
    "slug": "base-layer-kobe",
@@ -866,7 +880,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fbase-layer-hotel-kobe-sannomiya%2Fhotel%2Fkobe-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://baselayerhotel.com/kobesannomiya/rooms/"
   },
   {
    "slug": "base-layer-nagoya",
@@ -908,7 +923,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fbase-layer-hotel-nagoya%2Fhotel%2Fnagoya-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://baselayerhotel.com/nagoya/facility/"
   },
   {
    "slug": "bayfront-villa-tamate",
@@ -974,7 +990,8 @@
    "price_status": "confirmed",
    "price_axis_label": "44,000円〜（3〜5万円／2名・1室目安）",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.tokushima-private-villa.com/"
   },
   {
    "slug": "biaclyn-hakodate",
@@ -1015,7 +1032,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.biaclyn.com/wellness/"
   },
   {
    "slug": "boxy-awaji",
@@ -1081,11 +1099,12 @@
    "price_axis_label": "90,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fthe-boxy-awaji%2Fhotel%2Fkobe-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://theboxy-awaji.jp/"
   },
   {
    "slug": "canalis-baycourt",
-   "name": "CANALIS Baycourt Resort &amp; Spa Residence（大阪・南港）",
+   "name": "CANALIS Baycourt Resort & Spa Residence（大阪・南港）",
    "area": "kansai",
    "area_name": "関西地方",
    "prefecture": "大阪府",
@@ -1147,7 +1166,8 @@
    "price_axis_label": "13,950円〜（〜3万円／1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcanalis-baycourt-resort%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://canalisosaka.com/"
   },
   {
    "slug": "celevi-nanjo",
@@ -1189,7 +1209,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcelevi-nanjo%2Fhotel%2Fall%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://nanjo.celevi.jp/"
   },
   {
    "slug": "celevi-yomitan",
@@ -1231,11 +1252,12 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcelevi-yomitan%2Fhotel%2Fall%2Fjima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://yomitan.celevi.jp/en/facility/"
   },
   {
    "slug": "ci-koriyama",
-   "name": "HOTEL C&amp;I KORIYAMA（郡山）",
+   "name": "HOTEL C&I KORIYAMA（郡山）",
    "area": "tohoku",
    "area_name": "東北地方",
    "prefecture": "福島県",
@@ -1273,7 +1295,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-c-i%2Fhotel%2Ffukushima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.c-and-i.jp/room/"
   },
   {
    "slug": "cinqs-hotel",
@@ -1315,7 +1338,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcinqs-hotel%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://cinqs-hotel.com/rooms"
   },
   {
    "slug": "class-the-first",
@@ -1357,7 +1381,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fclass-the-first%2Fhotel%2Fgusukube-cho-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://classtheresort.jp"
   },
   {
    "slug": "classe-hotel-otaru",
@@ -1399,7 +1424,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fotaru-asari-classe-hotel%2Fhotel%2Fotaru-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://classe-hotel.com/"
   },
   {
    "slug": "club-jozankei",
@@ -1441,7 +1467,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsuizantei-club-jozankei%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.club-jyozankei.com/guestroom/"
   },
   {
    "slug": "coco-villa-itoshima",
@@ -1483,7 +1510,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcoco-villa-sauna%2Fhotel%2Fall%2Ffukuoka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://coco-villa.jp/villa/itoshima/"
   },
   {
    "slug": "coco-villa-kitakaruizawa",
@@ -1525,7 +1553,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcoco-villa-01-sauna%2Fhotel%2Fall%2Fkaruizawa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://coco-villa.jp/villa/kitakaruizawa-01/"
   },
   {
    "slug": "coco-villa-kujukuri",
@@ -1567,7 +1596,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcoco-villa-sauna%2Fhotel%2Fall%2Fchiba-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://coco-villa.jp/villa/kujukuri-ichinomiya/"
   },
   {
    "slug": "coco-villa-minakami",
@@ -1608,7 +1638,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
-   "photos": []
+   "photos": [],
+   "official_url": "https://coco-villa.jp/villa/minakami/"
   },
   {
    "slug": "coco-villa-okinawa-nakijin",
@@ -1650,7 +1681,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcoco-villa-okinawa-nakijin%2Fhotel%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://coco-villa.jp/villa/okinawa-nakijin/"
   },
   {
    "slug": "code-rooms-itoshima",
@@ -1691,7 +1723,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
-   "photos": []
+   "photos": [],
+   "official_url": "https://code-rooms.com/sauna/"
   },
   {
    "slug": "coral-resort-aoshima",
@@ -1757,7 +1790,8 @@
    "price_status": "confirmed",
    "price_axis_label": "36,000円〜（3〜5万円／2名・1室目安）",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://coral-resort.jp/aoshima/about-us/"
   },
   {
    "slug": "coral-resort-atsuhama",
@@ -1824,7 +1858,8 @@
    "price_axis_label": "105,875円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcoral-resort-villa-atsuhama%2Fhotel%2Fhyogo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://coral-resort.jp/atsuhama/"
   },
   {
    "slug": "cova-kakuda",
@@ -1866,7 +1901,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcova-kakuda%2Fhotel%2Fall%2Fshima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://cova-iseshima.jp/"
   },
   {
    "slug": "crystal-villa-nanjo",
@@ -1908,7 +1944,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh27822797%2Fhotel%2Fall%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://crystalvilla.jp/okinawa/rooms/"
   },
   {
    "slug": "crystal-villa-shirahama-parkside",
@@ -1975,7 +2012,8 @@
    "price_axis_label": "1泊 200,000円〜／棟",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcrystal-villa-shirahama-parkside%2Fhotel%2Fnishimuro-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://crystalvilla.jp/shirahama-parkside/"
   },
   {
    "slug": "crystal-villa-shirahama",
@@ -2042,7 +2080,8 @@
    "price_axis_label": "100,100円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcrystal-villa-shirahama-h77029459%2Fhotel%2Fnishimuro-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://crystalvilla.jp/shirahama/rooms/?s=sauna"
   },
   {
    "slug": "crystal-villa-shirarahama",
@@ -2109,7 +2148,8 @@
    "price_axis_label": "124,998円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh47129366%2Fhotel%2Fall%2Fshirahama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://crystalvilla.jp/shirarahama/"
   },
   {
    "slug": "cymbals-iwaizumi",
@@ -2176,7 +2216,8 @@
    "price_axis_label": "11,000円〜（〜3万円／2名・1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcymbals%2Fhotel%2Fmiyako-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.cymbals-irp.com/room.html"
   },
   {
    "slug": "dandan-yokoze",
@@ -2241,7 +2282,8 @@
    "price_status": "ref",
    "price_axis_label": "32,000円〜110,000円",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://dndn.space/"
   },
   {
    "slug": "dansetsu-sapporo",
@@ -2283,7 +2325,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fdansetsu-sapporo%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://dansetsu.solarehotels.com/sapporo/guestrooms/"
   },
   {
    "slug": "dd-sauna-okayama",
@@ -2365,7 +2408,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://crystalhotel.jp/lp/sauna/"
   },
   {
    "slug": "dotonbori-crystal3",
@@ -2407,7 +2451,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fdotonbori-crystal-hotel-iii-h37081353%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://crystalhotel.jp/lp/sauna/"
   },
   {
    "slug": "earthboat-hakuba",
@@ -2449,7 +2494,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthboat-village-hakuba%2Fhotel%2Fall%2Fhakuba-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/hakuba"
   },
   {
    "slug": "earthboat-kitakaruizawa",
@@ -2490,7 +2536,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/kitakaruizawa"
   },
   {
    "slug": "earthboat-kurohime",
@@ -2532,7 +2579,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthoat-village-kurohime%2Fhotel%2Fall%2Fnagano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/kurohime"
   },
   {
    "slug": "earthboat-minakami-fujiwara",
@@ -2574,7 +2622,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthboat-minakami-fujiwara%2Fhotel%2Fall%2Fminakami-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/minakami_fujiwara"
   },
   {
    "slug": "earthboat-minakami-hodaigi",
@@ -2640,7 +2689,8 @@
    "price_axis_label": "44,000円〜（3〜5万円／1室目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthboat-minakami-hodaigi%2Fhotel%2Fall%2Ftone-gun-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/minakami_hodaigi"
   },
   {
    "slug": "earthboat-nasu",
@@ -2682,7 +2732,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthboat-nasu%2Fhotel%2Fall%2Fnasu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/nasu"
   },
   {
    "slug": "earthboat-nojiriko",
@@ -2723,7 +2774,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/nojiriko"
   },
   {
    "slug": "earthboat-saitama-kawajima",
@@ -2765,7 +2817,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthboat-saitama-kawajima%2Fhotel%2Fall%2Fkawajima-machi-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/saitama_kawajima"
   },
   {
    "slug": "earthboat-shirakabako",
@@ -2806,7 +2859,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/shirakabako"
   },
   {
    "slug": "earthboat-togakushi",
@@ -2848,7 +2902,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthboat-togakushi%2Fhotel%2Fall%2Fnagano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/togakushi"
   },
   {
    "slug": "earthboat-ueda-onsen",
@@ -2890,7 +2945,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fearthboat-ueda-onsen%2Fhotel%2Fall%2Fnagano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://earthboat.jp/ueda_onsen"
   },
   {
    "slug": "echo-yonezawa",
@@ -2957,7 +3013,8 @@
    "price_axis_label": "20,000円〜（〜3万円／2名・1室目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fecho%2Fhotel%2Fyonezawa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://echo-toge.jp/stay"
   },
   {
    "slug": "edit-seven-gotemba",
@@ -2999,7 +3056,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-lux-fuji-gotemba%2Fhotel%2Fgotemba-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://editxseven.com/fujigotemba/sauna/"
   },
   {
    "slug": "eni-suite-tennoji",
@@ -3065,7 +3123,8 @@
    "price_axis_label": "40,000円〜（3〜5万円／1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Feni-suite-tennoji%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://go2eni.com/stay/suite-tennoji/"
   },
   {
    "slug": "enishi-nara-sanjo",
@@ -3197,7 +3256,8 @@
    "price_axis_label": "94,500円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ferusa-rusutsu%2Fhotel%2Fall%2Fniseko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hana-pj.com/"
   },
   {
    "slug": "essence-karuizawa",
@@ -3239,7 +3299,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fessence-karuizawa%2Fhotel%2Fall%2Fkaruizawa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://essencehotels.jp/karuizawa/rooms/"
   },
   {
    "slug": "fav-lux-hida-takayama",
@@ -3281,7 +3342,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-hotel-hidatakayama%2Fhotel%2Ftakayama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://fav-hotels.com/hotels/hida-takayama-east/"
   },
   {
    "slug": "fav-lux-kagoshima",
@@ -3323,7 +3385,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-lux-kagoshima-tenmonkan%2Fhotel%2Fkagoshima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.fav-lux.com/hotel/kagoshimatenmonkan/"
   },
   {
    "slug": "fav-lux-miyazaki",
@@ -3389,7 +3452,8 @@
    "price_axis_label": "¥29,000〜",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-lux-miyazaki-h81971344%2Fhotel%2Fmiyazaki-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://fav-hotels.com/hotels/lux/miyazaki/"
   },
   {
    "slug": "fav-lux-nagasaki",
@@ -3431,7 +3495,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-hotel%2Fhotel%2Fnagasaki-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://fav-hotels.com/hotels/lux/nagasaki/"
   },
   {
    "slug": "fav-lux-sapporo-susukino",
@@ -3473,7 +3538,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-lux-sapporo-susukino%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://fav-hotels.com/hotels/lux/sapporosusukino/"
   },
   {
    "slug": "fuji-seiran",
@@ -3540,7 +3606,8 @@
    "price_axis_label": "360,000円〜／室",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffuji-seiran%2Fhotel%2Fnumazu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://fujiseiran.jp/"
   },
   {
    "slug": "fuji-villa-go",
@@ -3582,7 +3649,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffuji-private-villa-go%2Fhotel%2Fall%2Ffujikawaguchiko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://fuji-villa-go.com/"
   },
   {
    "slug": "fumai-sauna-inn",
@@ -3624,7 +3692,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-sauna-fumai%2Fhotel%2Fall%2Fmatsue-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://fumaisauna.my.canva.site/"
   },
   {
    "slug": "fushio-kaku-yuzen",
@@ -3666,7 +3735,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fryokan-fushioukaku%2Fhotel%2Fminoh-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.bettei-yuzen.jp/"
   },
   {
    "slug": "gajoen-tokyo-lxr",
@@ -3708,7 +3778,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-gajoen-tokyo%2Fhotel%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hilton.com/ja/hotels/tyoolol-gajoen-tokyo/"
   },
   {
    "slug": "gekkoju-yufuin",
@@ -3750,7 +3821,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fgekkoju-yufuin%2Fhotel%2Fyufu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://gekkoju-yufuin.jp/"
   },
   {
    "slug": "giraffe-nakasu-haku",
@@ -3790,7 +3862,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fgiraffe-nakasu%2Fhotel%2Ffukuoka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://giraffe-stay.jp/haku/sauna/"
   },
   {
    "slug": "glamday-kawanone",
@@ -3832,7 +3905,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fglamdy-style-hotel-suite%2Fhotel%2Fall%2Fnagano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://gs-hotelsuite.jp/kawanone/"
   },
   {
    "slug": "glamday-yamanofumoto",
@@ -3898,7 +3972,8 @@
    "price_axis_label": "190,000円〜",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fglamdy-style-hotel-suite-h72823000%2Fhotel%2Fall%2Fnagano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://gs-hotelsuite.jp/yamanofumoto/"
   },
   {
    "slug": "glammare-awaji",
@@ -3964,7 +4039,8 @@
    "price_status": "confirmed",
    "price_axis_label": "99,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.glamping-awaji.com/"
   },
   {
    "slug": "gokan-kotohira",
@@ -4006,7 +4082,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fgokan-kotohira%2Fhotel%2Fall%2Fkotohira-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.chillnn.com/en/19173f94d6b1ae/room/1920449515360"
   },
   {
    "slug": "good-nature-kyoto",
@@ -4048,7 +4125,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fgood-nature-hotel-kyoto%2Fhotel%2Fkyoto-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://goodnaturehotels.com/ja/rooms-suites/sauna/"
   },
   {
    "slug": "grandome-oshino",
@@ -4115,7 +4193,8 @@
    "price_axis_label": "107,250円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh59715172%2Fhotel%2Fall%2Ffujikawaguchiko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://en.glamping-oshino.com/spa-sauna/"
   },
   {
    "slug": "grandome-shimonoseki",
@@ -4181,7 +4260,8 @@
    "price_status": "confirmed",
    "price_axis_label": "67,200円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.glamping-yamaguchi.com/"
   },
   {
    "slug": "grappa-namerikawa",
@@ -4247,7 +4327,8 @@
    "price_status": "ref",
    "price_axis_label": "24,800円〜／名",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.toyama-glamping.com/"
   },
   {
    "slug": "hagiumi",
@@ -4289,7 +4370,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhagiumi%2Fhotel%2Fall%2Fhagi-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.chillnn.com/181d8d21d1c211"
   },
   {
    "slug": "hakkei-yubara",
@@ -4329,7 +4411,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fyubara-onsen-hakkei%2Fhotel%2Fmaniwa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hakkei-yubara.jp/spa/"
   },
   {
    "slug": "hakone-fuga",
@@ -4397,7 +4480,8 @@
    "price_axis_label": "記念プラン 35,640円〜／1名",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhakone-fuga-adult-only%2Fhotel%2Fall%2Fhakone-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hakonefuga.com/"
   },
   {
    "slug": "hakuunsou-yugawara",
@@ -4464,7 +4548,8 @@
    "price_axis_label": "61,600円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fmanyou-no-sato-hakuunsou%2Fhotel%2Fyugawara-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hakuunsou.com/"
   },
   {
    "slug": "hibiki-no-yado",
@@ -4506,11 +4591,12 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fnihon-kaoku-hibikinoyado-h29538822%2Fhotel%2Fshirakawa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hibikinoyado.com/"
   },
   {
    "slug": "higenos-gujo",
-   "name": "一棟貸し sauna &amp; villa Higenos（郡上）",
+   "name": "一棟貸し sauna & villa Higenos（郡上）",
    "area": "chubu",
    "area_name": "中部地方",
    "prefecture": "岐阜県",
@@ -4571,7 +4657,8 @@
    "price_status": "confirmed",
    "price_axis_label": "50,000円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://higenos.booking.chillnn.com/ja/"
   },
   {
    "slug": "hitaru-ishibashitei",
@@ -4611,7 +4698,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhitaru-ishibashi-tei%2Fhotel%2Fall%2Fkitahiroshima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hitaru.jp/"
   },
   {
    "slug": "hokkaido-hotel",
@@ -4678,7 +4766,8 @@
    "price_axis_label": "57,000円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fspa-resort-in-the-forest-hokkaido-hotel%2Fhotel%2Ftokachi-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hokkaidohotel.co.jp/stay/room/deluxe_sauna.html"
   },
   {
    "slug": "hotel-anaga-totonou",
@@ -4720,7 +4809,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-anaga%2Fhotel%2Fkobe-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hotelanaga.com/en/rooms/"
   },
   {
    "slug": "hotel-ao-kanazawa",
@@ -4787,7 +4877,8 @@
    "price_axis_label": "67,800円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-ao-kanazawa%2Fhotel%2Fall%2Fkanazawa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotelao.jp/kanazawa/stay/"
   },
   {
    "slug": "hotel-great-morning",
@@ -4829,7 +4920,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-great-morning_2%2Fhotel%2Ffukuoka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotelgreatmorning.com/room/"
   },
   {
    "slug": "hotel-h365",
@@ -4871,7 +4963,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-h365%2Fhotel%2Fall%2Fyuki-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotel-h365-yuki.com/guestroom/deluxe/"
   },
   {
    "slug": "hotel-hisoca-ikebukuro",
@@ -4913,7 +5006,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-hisoca-ikebukuro%2Fhotel%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotelhisoca.com/"
   },
   {
    "slug": "hotel-hoqa",
@@ -4978,7 +5072,8 @@
    "price_status": "confirmed",
    "price_axis_label": "15,980円〜（〜3万円／1室目安）",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://nagoyahotel-hoqa.jp/"
   },
   {
    "slug": "hotel-mai-sakura-miyabi",
@@ -5020,7 +5115,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-maisakura-miyabi%2Fhotel%2Fall%2Fnara-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotel-maisakura-miyabi.jp/"
   },
   {
    "slug": "hotel-mazarium",
@@ -5062,7 +5158,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-mazarium-h76153167%2Fhotel%2Fmorioka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotelmazarium.com/"
   },
   {
    "slug": "hotel-mei-fukuoka",
@@ -5104,7 +5201,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsettsu%2Fhotel%2Ffukuoka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://mei.seven-garden.com/rooms"
   },
   {
    "slug": "hotel-minato-azabujuban",
@@ -5146,7 +5244,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-minato-h74325345%2Fhotel%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://minato-juban.com/"
   },
   {
    "slug": "hotel-minato-nishiazabu",
@@ -5188,7 +5287,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-minato%2Fhotel%2Fall%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotel-minato.com/"
   },
   {
    "slug": "hotel-nansui",
@@ -5255,7 +5355,8 @@
    "price_axis_label": "¥75,000〜／泊",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-nansui-h69423408%2Fhotel%2Fkochi-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://nansui.kochi.jp/"
   },
   {
    "slug": "hotel-nuqu",
@@ -5321,7 +5422,8 @@
    "price_axis_label": "15,990円〜（〜3万円／1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fnuqu%2Fhotel%2Fnagoya-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.nuqu.jp/"
   },
   {
    "slug": "hotel-sails-osaka",
@@ -5361,7 +5463,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-sails-h37753139%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.sails-osaka.com/"
   },
   {
    "slug": "hotel-soboku",
@@ -5403,11 +5506,12 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-soboku%2Fhotel%2Fniigata-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotel-soboku.com/"
   },
   {
    "slug": "hous-agal-awaji",
-   "name": "HOUS_AGAL Beach Club &amp; Villa 淡路（兵庫・洲本）",
+   "name": "HOUS_AGAL Beach Club & Villa 淡路（兵庫・洲本）",
    "area": "kansai",
    "area_name": "関西地方",
    "prefecture": "兵庫県",
@@ -5444,7 +5548,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://hous-ag-awaji.com/"
   },
   {
    "slug": "housen-ruri",
@@ -5511,7 +5616,8 @@
    "price_axis_label": "83,600円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fgrandia-housen_2%2Fhotel%2Fawara-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.g-housen.co.jp/"
   },
   {
    "slug": "il-azzurri",
@@ -5553,7 +5659,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fil-azzurri%2Fhotel%2Fall%2Fizu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://ilazzurri.by-onko-chishin.com/"
   },
   {
    "slug": "iluvio-motobu",
@@ -5620,7 +5727,8 @@
    "price_axis_label": "140,001円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Filuvio-resort-motobu%2Fhotel%2Fusambaru-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://iluvio.jp/iluvio-resort-motobu/"
   },
   {
    "slug": "indigo-geo-house",
@@ -5662,7 +5770,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Findigo-geo-house-ds1-h85378406%2Fhotel%2Fiwami-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://airhost.airhost.co/en/houses/123008"
   },
   {
    "slug": "infinity-setouchi",
@@ -5703,7 +5812,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://infinity-setouchi.com/"
   },
   {
    "slug": "ishinoya-atami",
@@ -5769,7 +5879,8 @@
    "price_axis_label": "素泊まり ¥26,400〜",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fishinoya-atami%2Fhotel%2Fatami-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://reserve.489ban.net/client/ishinoya-atami/0/plan/room/30743"
   },
   {
    "slug": "iza-omimaiko",
@@ -5917,7 +6028,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://jp-house.site/"
   },
   {
    "slug": "kahou-tsukioka",
@@ -5959,7 +6071,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fshiratamano-yu-kahou%2Fhotel%2Fniigata-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.kahou.com/room/sauna-wabed/"
   },
   {
    "slug": "kamome-pool-house",
@@ -6001,7 +6114,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkamome-slow-hotel%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kamome-slow-hotel.jp/villa/pool_house/"
   },
   {
    "slug": "kanatanosato-wakayama",
@@ -6043,7 +6157,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh48639857%2Fhotel%2Fwakayama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kanatanosato.jp/rooms/#sauna_villa"
   },
   {
    "slug": "kanoa-yamanakako",
@@ -6108,7 +6223,8 @@
    "price_status": "ref",
    "price_axis_label": "50,000〜200,000円",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.yamanashi-privatevilla.com/"
   },
   {
    "slug": "kanohotel-soga",
@@ -6150,7 +6266,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkanohotel-and-cabin-chiba-soga%2Fhotel%2Fall%2Fchiba-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kanohotel.jp/room/"
   },
   {
    "slug": "kanon-soma",
@@ -6191,7 +6308,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://soratoumi-kanon.com/room.html"
   },
   {
    "slug": "kasan-kirishima",
@@ -6324,7 +6442,8 @@
    "price_axis_label": "40,000円〜（3〜5万円／1室目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh67549778%2Fhotel%2Fall%2Fmatsuyama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kasumi.yours-llc.net/"
   },
   {
    "slug": "kirinosato",
@@ -6366,7 +6485,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkirishima-unkai-terrace-meisui-no-yado-kiri-no-sato%2Fhotel%2Fkirishima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kirinosato-kirishima.com/room/"
   },
   {
    "slug": "kitakobushi-shiretoko",
@@ -6408,7 +6528,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkitakobushi-shiretoko-hotel-resort%2Fhotel%2Fshari-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.shiretoko.co.jp/rooms/"
   },
   {
    "slug": "kitanokaze-saryo",
@@ -6517,7 +6638,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkonjaku-so-nara-naramachi-sauna-villa%2Fhotel%2Fnara-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://konjakuso.airhost.co/ja/houses/524171"
   },
   {
    "slug": "konjakuso-tsutenkaku",
@@ -6559,7 +6681,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkonjakuso-osaka-tsutenkaku-mushiburoya-sauna-villa%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://konjakuso.jp/faq"
   },
   {
    "slug": "koshikano-onsen-glamping",
@@ -6625,7 +6748,8 @@
    "price_axis_label": "44,000円〜（3〜5万円／1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh9348274%2Fhotel%2Fkirishima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://koshikano-onsen.com/glamping"
   },
   {
    "slug": "koyo-kaminoyama",
@@ -6667,7 +6791,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-koyo%2Fhotel%2Fyamagata-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.koyoga.com/rooms/roten.php"
   },
   {
    "slug": "kumo-lodge-hanamaki",
@@ -6733,7 +6858,8 @@
    "price_status": "confirmed",
    "price_axis_label": "34,000円〜（3〜5万円／1棟目安）",
    "spec_confirmed_score": 0,
-   "photos": []
+   "photos": [],
+   "official_url": "https://kumolodge.com/stay"
   },
   {
    "slug": "kurashi-ine-ohara",
@@ -6773,7 +6899,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh76073298%2Fhotel%2Fall%2Fkyoto-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kurashi-ineohara.com/"
   },
   {
    "slug": "kuriya-suizan",
@@ -6815,7 +6942,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkuriyasuizan%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "http://www.kuriyasuizan.com/"
   },
   {
    "slug": "kusatsu-now",
@@ -6856,7 +6984,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.kusatsu-now.jp/room/"
   },
   {
    "slug": "lake-villa-chitose",
@@ -6923,7 +7052,8 @@
    "price_axis_label": "220,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flake-villa-chitose%2Fhotel%2Fhikone-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://lake-villa-chitose.com/en/villa/"
   },
   {
    "slug": "lakehide-konan",
@@ -6965,7 +7095,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flakehide-konan%2Fhotel%2Fall%2Fkoriyama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.lakehide-konan.com/"
   },
   {
    "slug": "lemon-farm-glamping",
@@ -7032,7 +7163,8 @@
    "price_axis_label": "77,000円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flemon-farm-glamping-simanami%2Fhotel%2Fonomichi-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.resort-glamping.com/accommodation/lemon-farm/"
   },
   {
    "slug": "lentement-awaji",
@@ -7115,7 +7247,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-lepo-chahal_3%2Fhotel%2Fall%2Fmatsuyama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotel-lepo.jp/rooms/"
   },
   {
    "slug": "lequ-okinawa-chatan",
@@ -7157,7 +7290,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flequ-okinawa-chatan-spa-and-resort%2Fhotel%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.vessel-hotel.jp/lequ/okinawa/"
   },
   {
    "slug": "lien-tono",
@@ -7224,7 +7358,8 @@
    "price_axis_label": "1泊2名まで 26,000円",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flien-tono-h98943522%2Fhotel%2Fiwate-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.lien-tono.com/stay-in-tono/"
   },
   {
    "slug": "maikovilla-kobe",
@@ -7266,7 +7401,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fseaside-hotel-maiko-villa-kobe%2Fhotel%2Fkobe-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://maikovilla.co.jp/event/12084/"
   },
   {
    "slug": "manga-art-room-jimbocho",
@@ -7308,7 +7444,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fmanga-art-hotel-tokyo%2Fhotel%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://mangaarthotel.com/"
   },
   {
    "slug": "marine-base-awaji",
@@ -7415,7 +7552,8 @@
    "price_status": "confirmed",
    "price_axis_label": "158,000円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.marinetopia-suite.com/"
   },
   {
    "slug": "mark-grand-hotel",
@@ -7457,7 +7595,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-rafre-saitama%2Fhotel%2Fsaitama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://themarkgrand.com/rooms/grand/"
   },
   {
    "slug": "merivas-motobu",
@@ -7566,7 +7705,8 @@
    "price_axis_label": "79,860円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ftakeo-onsen-mifuneyama-rakuen-hotel-h93284705%2Fhotel%2Ftakeo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.mifuneyama.co.jp/en/faq.html"
   },
   {
    "slug": "mikiya-kinosaki",
@@ -7608,7 +7748,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkinosaki-onsen-mikiya-h98938494%2Fhotel%2Ftoyooka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kinosaki-mikiya.jp/room/room02/"
   },
   {
    "slug": "milione-jozankei",
@@ -7651,7 +7792,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fjozankei-manseikaku-hotel-milione%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.milione.jp/"
   },
   {
    "slug": "minamikan-matsue",
@@ -7718,7 +7860,8 @@
    "price_axis_label": "56,320円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fminami-kan%2Fhotel%2Fizumo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.minami-g.co.jp/minamikan/spa_suite/"
   },
   {
    "slug": "minato-toranomon",
@@ -7760,7 +7903,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-minato-toranomon%2Fhotel%2Fall%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://minato-toranomon.com/rooms/"
   },
   {
    "slug": "miratio-onna",
@@ -7802,7 +7946,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fmiratio-sauna-onna%2Fhotel%2Fall%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://villa-miratio.jp/"
   },
   {
    "slug": "mitoyotsuru-toji",
@@ -7867,7 +8012,8 @@
    "price_status": "confirmed",
    "price_axis_label": "29,700円〜（〜3万円／1室目安）",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.mitoyotsuru.com/toji/"
   },
   {
    "slug": "mizutokaze-kumejima",
@@ -7909,7 +8055,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh82837352-h82837352%2Fhotel%2Fkumejima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://mizutokaze.jp/"
   },
   {
    "slug": "moana-coast",
@@ -7951,7 +8098,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fresort-hotel-moana-coast%2Fhotel%2Fnaruto-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://moana.co.jp/room/"
   },
   {
    "slug": "moon-and-sun-atami",
@@ -8017,7 +8165,8 @@
    "price_status": "confirmed",
    "price_axis_label": "90,500円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://tuki-taiyou.com/"
   },
   {
    "slug": "musiro-yokote",
@@ -8084,7 +8233,8 @@
    "price_axis_label": "35,000円〜（3〜5万円／2名・1室目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fmusiro-sauna%2Fhotel%2Fall%2Fyuzawa-shi-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://camosiba.com"
   },
   {
    "slug": "nagisato-villa-clover",
@@ -8164,7 +8314,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fkoyado-namiji%2Fhotel%2Fall%2Fmatsue-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://en.daikonshima-sauna.com/"
   },
   {
    "slug": "nasu-bettei-kai",
@@ -8231,7 +8382,8 @@
    "price_axis_label": "255,000円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh81631133%2Fhotel%2Fall%2Fnasu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://bettei-kai.jp/"
   },
   {
    "slug": "nasu-utopia",
@@ -8273,7 +8425,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fnasu-utopia-minosawa-art-village-h98951762%2Fhotel%2Fnasu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://nasu-utopia.jp/"
   },
   {
    "slug": "nest-biwako",
@@ -8338,7 +8491,8 @@
    "price_status": "confirmed",
    "price_axis_label": "68,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 0,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.shiga-resortvilla.com/"
   },
   {
    "slug": "new-akan-hotel",
@@ -8380,7 +8534,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fnew-akan-hotel%2Fhotel%2Fkushiro-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.newakanhotel.co.jp/room/ss/"
   },
   {
    "slug": "niseko-northern-annupuri",
@@ -8422,7 +8577,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fniseko-northern-resort-annupuri%2Fhotel%2Fniseko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.niseko-northern.com/"
   },
   {
    "slug": "oarai-park-hotel",
@@ -8489,7 +8645,8 @@
    "price_axis_label": "記念プラン 24,750円〜／1名",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Foarai-park-hotel_3%2Fhotel%2Fall%2Fmito-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://ooarai.co.jp/"
   },
   {
    "slug": "ocean-bridge-awaji",
@@ -8571,7 +8728,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Focean-retreat-naruto%2Fhotel%2Fall%2Fhyogo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://ocean-retreat-naruto.com/"
   },
   {
    "slug": "ohm-nirasaki",
@@ -8613,7 +8771,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fohm-nirasaki-private-sauna-kominka-alps-view%2Fhotel%2Fall%2Fkofu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://ohm.villas"
   },
   {
    "slug": "ohtaya-toba",
@@ -8678,7 +8837,8 @@
    "price_axis_label": "1泊2食 24,500円／人〜",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fryokan-ohtaya%2Fhotel%2Ftoba-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://ryokan-ohtaya.com/"
   },
   {
    "slug": "okura-tokyo-heritage",
@@ -8720,7 +8880,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fthe-okura-heritage-tokyo%2Fhotel%2Fall%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://theokuratokyo.jp/"
   },
   {
    "slug": "okuyugawara-yui",
@@ -8761,7 +8922,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://okuyugawara.jp/"
   },
   {
    "slug": "old-rookie-kisarazu",
@@ -8802,7 +8964,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
-   "photos": []
+   "photos": [],
+   "official_url": "https://saunahotel-kk.oldrookiesauna.com/"
   },
   {
    "slug": "oll-toyama",
@@ -8843,7 +9006,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
-   "photos": []
+   "photos": [],
+   "official_url": "https://olltoyama.com/"
   },
   {
    "slug": "ond-hotel",
@@ -8885,7 +9049,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fond-hotel%2Fhotel%2Fall%2Ftakeo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://ondhotel.jp/"
   },
   {
    "slug": "onesuite-the-grand",
@@ -8952,7 +9117,8 @@
    "price_axis_label": "開業記念プラン 1室1泊 149,300円〜",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fone-suite-the-grand%2Fhotel%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://onesuite.thegrand.jp/"
   },
   {
    "slug": "osakaya-en",
@@ -8993,7 +9159,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.osakaya-en.com/"
   },
   {
    "slug": "otanisanso",
@@ -9060,7 +9227,8 @@
    "price_axis_label": "180,400円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fryokan-otani-sanso%2Fhotel%2Fnagato-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://otanisanso.co.jp/rooms/privatebath/otanisanso-suite/"
   },
   {
    "slug": "others-iseshima",
@@ -9101,7 +9269,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.others-iseshima-villa.com/"
   },
   {
    "slug": "oyu-kaike",
@@ -9141,11 +9310,12 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fou-hotel_3%2Fhotel%2Fyonago-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.ou-kaike.co.jp/sauna"
   },
   {
    "slug": "panipani-miyako",
-   "name": "J&amp;M RESORT PaniPani（沖縄・宮古島）",
+   "name": "J&M RESORT PaniPani（沖縄・宮古島）",
    "area": "okinawa",
    "area_name": "沖縄",
    "prefecture": "沖縄県",
@@ -9182,7 +9352,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.panipani-jmr.com/"
   },
   {
    "slug": "platanus-shinyokohama",
@@ -9248,7 +9419,8 @@
    "price_axis_label": "サウナ付きシングル ¥11,200〜",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-platanus-shin-yokohama%2Fhotel%2Fyokohama-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hotel-platanus.jp/room/"
   },
   {
    "slug": "privatepool-villa-motobu",
@@ -9290,7 +9462,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fprivate-pool-villa-motobu%2Fhotel%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://privatepoolvillamotobu.com/"
   },
   {
    "slug": "rakuten-stay-house-amakusa",
@@ -9332,7 +9505,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-house-x-will-style%2Fhotel%2Famakusa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/features/sotsugyo/"
   },
   {
    "slug": "rakuten-stay-izumo",
@@ -9398,7 +9572,8 @@
    "price_axis_label": "30,000円〜（3〜5万円／1室目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-izumo%2Fhotel%2Fizumo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/en/izumo/"
   },
   {
    "slug": "rakuten-stay-villa-aso-kurokawa",
@@ -9440,7 +9615,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa-aso-kurokawa%2Fhotel%2Fminamioguni-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/aso-kurokawa/"
   },
   {
    "slug": "rakuten-stay-villa-furano",
@@ -9482,7 +9658,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa%2Fhotel%2Ffurano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/"
   },
   {
    "slug": "rakuten-stay-villa-kawaguchiko-mori",
@@ -9524,7 +9701,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa-lake-kawaguchiko-forest-h31581954%2Fhotel%2Ffujikawaguchiko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/fuji-kawaguchiko-forest/"
   },
   {
    "slug": "rakuten-stay-villa-nikko",
@@ -9566,7 +9744,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa-nikko%2Fhotel%2Fnikko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/nikko/"
   },
   {
    "slug": "rakuten-terrace-hakone-kowakudani",
@@ -9632,7 +9811,8 @@
    "price_axis_label": "46,000円〜（3〜5万円／1室目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-terrace-hakone-kowakudani%2Fhotel%2Fgora-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/terrace/hakone-kowakudani/"
   },
   {
    "slug": "rakuten-villa-hakone-gora",
@@ -9674,7 +9854,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa%2Fhotel%2Fkanagawa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/hakone-gora/"
   },
   {
    "slug": "rakuten-villa-hakone-togendai",
@@ -9716,7 +9897,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa-hakone-tougendai%2Fhotel%2Fhakone-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/hakone-togendai/"
   },
   {
    "slug": "rakuten-villa-kamogawa",
@@ -9782,7 +9964,8 @@
    "price_axis_label": "スタンダード 35,000円〜",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa-kamogawa%2Fhotel%2Fonjuku-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/kamogawa/"
   },
   {
    "slug": "rakuten-villa-kinugawa",
@@ -9824,7 +10007,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa-kinugawa-riverside%2Fhotel%2Fnikko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/kinugawa/"
   },
   {
    "slug": "rakuten-villa-kusatsu",
@@ -9890,7 +10074,8 @@
    "price_axis_label": "C・Dタイプ 50,000円〜",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frakuten-stay-villa-kusatsu-onsen%2Fhotel%2Fkusatsu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://stay.rakuten.co.jp/villa/kusatsu-onsen/"
   },
   {
    "slug": "ransui-kamogawa",
@@ -9931,7 +10116,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.chiba-privatevilla.com/"
   },
   {
    "slug": "richmond-premier-tokyo-schole",
@@ -9973,7 +10159,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frichmond-hotel-premier-tokyo-oshiage%2Fhotel%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://richmondhotel.jp/tokyo-oshiage/"
   },
   {
    "slug": "richmond-sendai",
@@ -10017,7 +10204,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frichmond-hotel-sendai%2Fhotel%2Fsendai-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://richmondhotel.jp/sendai/rooms/"
   },
   {
    "slug": "rmogami-tozawa",
@@ -10059,7 +10247,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fr-mogami%2Fhotel%2Fall%2Ftsuruoka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.rmogami.com/room"
   },
   {
    "slug": "root2-hotel-kyoto",
@@ -10101,7 +10290,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fthe-root-2-hotel%2Fhotel%2Fkyoto-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://root2-inc.com/service/hotel"
   },
   {
    "slug": "rosh-nankoku",
@@ -10184,7 +10374,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Frusutsu-resort-hotel-convention%2Fhotel%2Fniseko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://rusutsu.com/rusutsu-wellness/"
   },
   {
    "slug": "sakura-garden-hotel-osaka",
@@ -10224,7 +10415,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsakura-garden-hotel%2Fhotel%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://sakuragarden-hotel.com/"
   },
   {
    "slug": "sakura-moana",
@@ -10266,7 +10458,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fmoana%2Fhotel%2Ffukaura-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.sakura-moana.com/"
   },
   {
    "slug": "sand-beige-sanuki",
@@ -10308,7 +10501,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsand-beige%2Fhotel%2Fsanuki-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://sand-beige-2025.com/"
   },
   {
    "slug": "sanrriott-south-villa",
@@ -10350,7 +10544,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Funiversal-front-villa-sanrriott%2Fhotel%2Fall%2Fosaka-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://universal-front-villa-sanrriott.com/"
   },
   {
    "slug": "sanu-awajishima-1st",
@@ -10392,7 +10587,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsanu-2nd-home-current-awajishima-h88139585%2Fhotel%2Fkobe-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.sa-nu.com/areas/awajishima/sites/awajishima1st"
   },
   {
    "slug": "sanu-niseko-1st",
@@ -10434,7 +10630,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsanu-2nd-home-niseko-1st%2Fhotel%2Fall%2Fniseko-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://2h.sa-nu.com/"
   },
   {
    "slug": "sasasauna-awaji",
@@ -10475,7 +10672,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.sasasauna.jp/"
   },
   {
    "slug": "satoyama-jujo-sen",
@@ -10541,7 +10739,8 @@
    "price_status": "ref",
    "price_axis_label": "4名利用時 1名 17,069円〜",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://satoyama-jujo.com/thehouse/"
   },
   {
    "slug": "sauna-cottage-akiu",
@@ -10582,7 +10781,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.chillnn.com/19236991542a0"
   },
   {
    "slug": "sauna-in-myoko",
@@ -10647,7 +10847,8 @@
    "price_status": "confirmed",
    "price_axis_label": "50,000円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 0,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.sauna9.com/"
   },
   {
    "slug": "sauna-villa-tamayura",
@@ -10712,7 +10913,8 @@
    "price_status": "confirmed",
    "price_axis_label": "88,000円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://saunavillatamayura.hp.peraichi.com/"
   },
   {
    "slug": "sauna-villa-zen",
@@ -10754,7 +10956,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsauna-villa%2Fhotel%2Fnagano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://villazen.jp/"
   },
   {
    "slug": "sauna9-kitasando",
@@ -10795,7 +10998,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.sauna9.com/"
   },
   {
    "slug": "sauna9-okutama",
@@ -10836,7 +11040,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.sauna9.com/"
   },
   {
    "slug": "saunaland-asakusa",
@@ -10878,7 +11083,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsaunaland-asakusa%2Fhotel%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://saunaland-asakusa.jp/"
   },
   {
    "slug": "scene88-awaji",
@@ -10919,7 +11125,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.villa-awaji-resort.com/"
   },
   {
    "slug": "seaside-terrace-kamogawa",
@@ -10960,7 +11167,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.glamping-chibakamogawa.com/"
   },
   {
    "slug": "sengokuhara-cocon",
@@ -11026,7 +11234,8 @@
    "price_axis_label": "フォレストビュースイート ¥72,000〜",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh46244411%2Fhotel%2Fhakone-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://cocongroup.jp/stay2/lp7/"
   },
   {
    "slug": "sepia-hiruzen",
@@ -11092,7 +11301,8 @@
    "price_status": "confirmed",
    "price_axis_label": "39,400円〜（3〜5万円／1棟目安）",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://hiruzen-peterpan.com/sepia/"
   },
   {
    "slug": "setre-himeji",
@@ -11134,7 +11344,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsetre-highland-villa-himeji%2Fhotel%2Fall%2Fhimeji-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://hotelsetre.com/himeji/"
   },
   {
    "slug": "shuntou-an-beppu",
@@ -11201,7 +11412,8 @@
    "price_axis_label": "10,000円〜／名",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh58593112%2Fhotel%2Fbeppu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://shuntou-an.com/rooms/"
   },
   {
    "slug": "sky-hill-izukogen",
@@ -11243,7 +11455,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsky-hill-hotel-izukogen%2Fhotel%2Fatami-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://id-village.jp/sky-hillhotel/"
   },
   {
    "slug": "soratomori",
@@ -11309,7 +11522,8 @@
    "price_status": "confirmed",
    "price_axis_label": "39,400円〜（3〜5万円／2名・1室目安）",
    "spec_confirmed_score": 4,
-   "photos": []
+   "photos": [],
+   "official_url": "https://soratomori.com/stay/"
   },
   {
    "slug": "sou-rifu",
@@ -11350,7 +11564,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.chillnn.com/ja/195386acfe9195/plan/19e714da071112"
   },
   {
    "slug": "sss-katsuura",
@@ -11415,7 +11630,8 @@
    "price_status": "ref",
    "price_axis_label": "4名まで 100,000円〜〔+TAX〕",
    "spec_confirmed_score": 4,
-   "photos": []
+   "photos": [],
+   "official_url": "https://shinichirou-sauna-shisetsu.com/"
   },
   {
    "slug": "star-seven-itoshima",
@@ -11456,7 +11672,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://itoshima.star-seven.jp/"
   },
   {
    "slug": "sui-hakuba",
@@ -11498,7 +11715,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flakeside-villa-sui-hakuba%2Fhotel%2Fall%2Fhakuba-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.tobira-group.com/sui/"
   },
   {
    "slug": "suigan-honkan",
@@ -11565,7 +11783,8 @@
    "price_axis_label": "90,200円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh41996827%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://suigan1.com/honkan/guestroom/"
   },
   {
    "slug": "suizan-tei-jozankei",
@@ -11607,7 +11826,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fjozankei-daiichi-hotel-suizantei%2Fhotel%2Fsapporo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.jozankei-daiichi.com/"
   },
   {
    "slug": "sunset-spa-aji",
@@ -11651,7 +11871,7 @@
   },
   {
    "slug": "taniike-so",
-   "name": "Private Pool &amp; Sauna Villa TANIIKE SO -谷池荘-（兵庫・南あわじ）",
+   "name": "Private Pool & Sauna Villa TANIIKE SO -谷池荘-（兵庫・南あわじ）",
    "area": "kansai",
    "area_name": "関西地方",
    "prefecture": "兵庫県",
@@ -11688,7 +11908,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.awaji-pool-villa.com/"
   },
   {
    "slug": "tennojaku-amakusa",
@@ -11729,7 +11950,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [],
+   "official_url": "https://amanojyaku.jp/rooms/"
   },
   {
    "slug": "the-hive-tateyama",
@@ -11768,7 +11990,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
-   "photos": []
+   "photos": [],
+   "official_url": "https://the-hive.jp/"
   },
   {
    "slug": "the-panali-miyako",
@@ -11834,7 +12057,8 @@
    "price_axis_label": "158,400円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fthe-panali%2Fhotel%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://panali.jp/en/"
   },
   {
    "slug": "totonoi-base-hiroshima",
@@ -11874,7 +12098,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ftotonoi-base-hiroshima%2Fhotel%2Fall%2Fhiroshima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://shinbi-hotels.com/totonoibase/"
   },
   {
    "slug": "tou-shodoshima",
@@ -11916,7 +12141,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffor-your-wellness-the-stay%2Fhotel%2Fall%2Fshodoshima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://1000olive-terrace.com/"
   },
   {
    "slug": "tovilla-niigata-honcho",
@@ -11958,7 +12184,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ftovilla-stay-niigata-honcho%2Fhotel%2Fall%2Fniigata-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://niigata-honcho.tovilla-stay.jp"
   },
   {
    "slug": "toya-manseikaku",
@@ -12000,7 +12227,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ftoyako-manseikaku-hotel-lakeside-terrace%2Fhotel%2Ftoyoura-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.toyamanseikaku.jp/"
   },
   {
    "slug": "tsumugi-kawaguchiko",
@@ -12042,7 +12270,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffuji-view-and-spa-resort%2Fhotel%2Fyamanashi-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://global-stays.jp/tsumugi/"
   },
   {
    "slug": "tsumunagi-kitaken",
@@ -12108,7 +12337,8 @@
    "price_axis_label": "75,000円〜（5万円〜／1室目安）",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ftsumunagi-kitaken-house%2Fhotel%2Fkanonji-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://tsumunagi.jp/kitaken/"
   },
   {
    "slug": "tsuruko-kanazawa",
@@ -12150,7 +12380,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh81041891%2Fhotel%2Fall%2Fkanazawa-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.tsuruko.net/"
   },
   {
    "slug": "ume-yamazoe",
@@ -12190,7 +12421,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fume-yamazoe-h85374912%2Fhotel%2Fuda-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.ume-yamazoe.com/"
   },
   {
    "slug": "unzen-kyushu-hanare",
@@ -12232,7 +12464,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Funzen-kyushu-hotel%2Fhotel%2Fall%2Funzen-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://kyushuhtl.co.jp/rooms"
   },
   {
    "slug": "ureshino88",
@@ -12299,7 +12532,8 @@
    "price_axis_label": "163,800円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fureshino-yadoya%2Fhotel%2Fureshino-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.ureshino88.jp/allinclusive/"
   },
   {
    "slug": "villa-fontaine-shinjuku",
@@ -12341,7 +12575,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-villa-fontaine-tokyo-shinjuku%2Fhotel%2Ftokyo-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.hvf.jp/shinjuku/"
   },
   {
    "slug": "villa-luar-awaji",
@@ -12516,7 +12751,8 @@
    "price_axis_label": "29,800円〜（〜3万円／1棟目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fvilla-matilda-h85395597%2Fhotel%2Fhiroshima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.villa-matilda.com/blog/family-trip-private-villa"
   },
   {
    "slug": "villa-mon-temps-awaji",
@@ -12583,7 +12819,8 @@
    "price_axis_label": "150,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fvilla-mon-temps-awaji-h49066957%2Fhotel%2Fkobe-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://villa-mon-temps.jp/"
   },
   {
    "slug": "villa-motobu",
@@ -12625,7 +12862,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcoldio-marina-motobu%2Fhotel%2Fokinawa-main-island-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://villa-motobu.com/"
   },
   {
    "slug": "villa-virgin-valley-awaji",
@@ -12691,7 +12929,8 @@
    "price_status": "confirmed",
    "price_axis_label": "90,000円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://villa.awaji-domeglamping.com/"
   },
   {
    "slug": "wakatsuki-tsuwano",
@@ -12757,7 +12996,8 @@
    "price_axis_label": "43,000円〜（3〜5万円／1室目安）",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh86400074%2Fhotel%2Fall%2Ftsuwano-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://waka-tsuki.jp/"
   },
   {
    "slug": "waraku-bettei",
@@ -12798,7 +13038,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.takumishuku-craftvalley.jp/"
   },
   {
    "slug": "y-hotel-hiroshima",
@@ -12838,11 +13079,12 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fy-hotel%2Fhotel%2Fall%2Fhiroshima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://y-hotel.jp/"
   },
   {
    "slug": "yorozuya-hita",
-   "name": "Ryokan &amp; Sauna Yorozuya Hita（大分・日田）",
+   "name": "Ryokan & Sauna Yorozuya Hita（大分・日田）",
    "area": "kyushu",
    "area_name": "九州地方",
    "prefecture": "大分県",
@@ -12880,7 +13122,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhitanoyado-yoroduya%2Fhotel%2Fhita-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://yorozuya-hita.com/rooms/"
   },
   {
    "slug": "yudo-awaji",
@@ -12921,7 +13164,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.saunaglamping-awaji.com/"
   },
   {
    "slug": "yuluumu-mito",
@@ -12962,7 +13206,8 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": []
+   "photos": [],
+   "official_url": "https://yuluumu.co.jp/stay/"
   },
   {
    "slug": "yumoto-noboribetsu",
@@ -13004,7 +13249,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-yumoto-noboribetsu%2Fhotel%2Fnoboribetsu-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "http://yumotonoboribetu.com/"
   },
   {
    "slug": "yumotoso-kurokawa",
@@ -13046,7 +13292,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fryokan-yumotosou%2Fhotel%2Fminamioguni-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://yumotoso.jp/sauna/"
   },
   {
    "slug": "yutoriba-atami",
@@ -13112,7 +13359,8 @@
    "price_axis_label": "40,000円〜（3〜5万円／1棟目安）",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fyutoribastay-atami%2Fhotel%2Fall%2Fatami-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://www.chillnn.com/ja/1a161edc8663de/"
   },
   {
    "slug": "zumi-terrace-miyako",
@@ -13154,7 +13402,8 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fzumi-terrace-uchinaamiya-resort%2Fhotel%2Fmiyakojima-jp.html",
-   "photos": []
+   "photos": [],
+   "official_url": "https://uchimiyaresorts.com/"
   }
  ]
 }

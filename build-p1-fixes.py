@@ -9,7 +9,8 @@ ROOT = Path(__file__).parent
 A8 = "4BGK7W+GFT3SY+4X1W+BW8O2"
 TYPE_LABEL = {"room": "客室サウナ", "villa": "棟・ヴィラ専用サウナ", "private": "貸切・プライベートサウナ",
               "other": "その他の形式", "unknown": "種別確認中"}
-def esc(x): return str(x).replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")
+import html as _html_lib
+def esc(x): return _html_lib.unescape(str(x)).replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")
 def type_label(slug, tm):
     parts = tm.get(slug, "").split()
     if not parts: return ""

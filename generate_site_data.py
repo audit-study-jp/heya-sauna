@@ -9,7 +9,7 @@
 施設追加手順 (DESIGN.md v7 にも明記):
   施設ページ追加 + エリアページ反映 -> python3 generate_site_data.py -> 件数一致を確認 -> push
 """
-import json, re, sys
+import html as _html_lib, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -334,10 +334,10 @@ def main():
         slug = path.stem
         text = path.read_text(encoding="utf-8")
         m = re.search(r"<title>([^<]+)</title>", text)
-        name = (m.group(1).split("｜")[0] if m else slug).strip()
+        name = _html_lib.unescape((m.group(1).split("｜")[0] if m else slug).strip())
         loc = ""
         lm = re.search(r"<th>所在地・アクセス</th><td>([^<]+)</td>", text)
-        if lm: loc = lm.group(1).strip()
+        if lm: loc = _html_lib.unescape(lm.group(1).strip())
         # 郵便番号等で始まる所在地でも拾えるよう、先頭24字以内で最も早く現れる都道府県名を採用
         cand = [(loc.find(p), p) for p in PREFS if 0 <= loc.find(p) <= 24]
         pref = min(cand)[1] if cand else ""
@@ -364,6 +364,7 @@ def main():
     # 料金データ (price-data.json が正本。手作業でキュレーションした公式確認済み料金のみ)
     # および写真データ (facilities.json の photos 配列) を facilities へマージする。
     # 再生成しても消えないよう、ここで毎回合成する。
+    prev_extra = {}
     prev_photos = {}
     fac_json_path = ROOT/"facilities.json"
     if fac_json_path.exists():
@@ -371,6 +372,7 @@ def main():
             for pf in json.loads(fac_json_path.read_text(encoding="utf-8")).get("facilities", []):
                 if isinstance(pf.get("photos"), list):
                     prev_photos[pf["slug"]] = pf["photos"]
+                prev_extra[pf["slug"]] = {k: v for k, v in pf.items() if k not in ("slug","name","area","area_name","prefecture","location","has_agoda_a8","couple_fit","couple_basis","sauna_pair_ok","url","photos","price_band","price_min","price_basis","price_note","price_unit","price_budget_eligible","price_valid_until","price_evidence","price_checked","price_recheck_by")}
         except Exception:
             pass
     price_path = ROOT/"price-data.json"
@@ -378,6 +380,7 @@ def main():
     if price_path.exists():
         price_map = json.loads(price_path.read_text(encoding="utf-8")).get("facilities", {})
     for f in facilities:
+        f.update(prev_extra.get(f["slug"], {}))
         f["photos"] = prev_photos.get(f["slug"], [])
         pd = price_map.get(f["slug"])
         if pd:
@@ -447,6 +450,18 @@ def main():
             t = re.sub(rf'(<[^>]*data-gen="{key}"[^>]*>)[^<]*', rf'\g<1>{val}', t)
         for slug, cnt in by_area.items():
             t = re.sub(rf'(<[^>]*data-gen-area="{slug}"[^>]*>)[^<]*', rf'\g<1>{cnt}', t)
+        # agy-round5: read-cat 見出し件数を実カード数に自動同期
+        if rel == "index.html" and 'class="read-cat"' in t:
+            _rs = t.find('<h2 id="read">')
+            _re = t.find('<section class="closing', _rs + 10) if _rs != -1 else -1
+            if _rs != -1 and _re != -1:
+                _seg = t[_rs:_re]
+                _chunks = re.split(r'(<h3 class="read-cat">[^<]*</h3>)', _seg)
+                for _ci in range(1, len(_chunks), 2):
+                    _body_c = _chunks[_ci + 1] if _ci + 1 < len(_chunks) else ''
+                    _nc = len(re.findall(r'<div class="card\b', _body_c))
+                    _chunks[_ci] = re.sub(r'（\d+本）', f'（{_nc}本）', _chunks[_ci])
+                t = t[:_rs] + ''.join(_chunks) + t[_re:]
         p.write_text(t, encoding="utf-8")
 
     # 単位20: 件数ハードコードの生成化 (2026-12-07)
@@ -491,7 +506,7 @@ def main():
 
 PREF_SLUG = {"北海道":"hokkaido","青森県":"aomori","岩手県":"iwate","宮城県":"miyagi","秋田県":"akita","山形県":"yamagata","福島県":"fukushima","茨城県":"ibaraki","栃木県":"tochigi","群馬県":"gunma","埼玉県":"saitama","千葉県":"chiba","東京都":"tokyo","神奈川県":"kanagawa","新潟県":"niigata","富山県":"toyama","石川県":"ishikawa","福井県":"fukui","山梨県":"yamanashi","長野県":"nagano","岐阜県":"gifu","静岡県":"shizuoka","愛知県":"aichi","三重県":"mie","滋賀県":"shiga","京都府":"kyoto","大阪府":"osaka","兵庫県":"hyogo","奈良県":"nara","和歌山県":"wakayama","鳥取県":"tottori","島根県":"shimane","岡山県":"okayama","広島県":"hiroshima","山口県":"yamaguchi","徳島県":"tokushima","香川県":"kagawa","愛媛県":"ehime","高知県":"kochi","福岡県":"fukuoka","佐賀県":"saga","長崎県":"nagasaki","熊本県":"kumamoto","大分県":"oita","宮崎県":"miyazaki","鹿児島県":"kagoshima","沖縄県":"okinawa"}
 
-def esc(x): return x.replace("&","&amp;").replace("<","&lt;")
+def esc(x): return _html_lib.unescape(str(x)).replace("&","&amp;").replace("<","&lt;")
 
 def gen_pref_pages(data):
     """v8: 都道府県ページ生成 + エリアページを都道府県一覧へ階層化 + sitemap更新"""
