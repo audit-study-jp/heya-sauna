@@ -1620,3 +1620,52 @@ footer.site .foot-bottom a{
   }
 }
 /* photo-gallery:end */
+
+/* agy-round4-fixes:start */
+/* ============================================================
+   agy Round 4 Fixes (2026-12-08)
+   1. /search/ フィルタバー (.search-bar): モバイル (max-width: 768px) で position: sticky を解除し
+      高さ1,228pxのバーによる画面遮蔽を解消（PC表示の sticky は現行維持）
+   2. /search/ 並び替えセレクト (#f-sort): タップ領域 min-height: 44px を確保
+   3. 施設ページ FVパネル (.hotel-spec6-panel): 確認済み2軸・4軸時のデスクトップ2列均等配置
+   ============================================================ */
+.search-bar select,
+#f-sort {
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink, #2b211a);
+  background: var(--surface, #fffdf8);
+  border: 1px solid var(--line, #e0d2ba);
+  border-radius: 4px;
+  padding: 8px 36px 8px 12px;
+  max-width: 100%;
+  cursor: pointer;
+}
+.search-bar select:focus-visible,
+#f-sort:focus-visible {
+  outline: 2px solid var(--accent, #9e4709);
+  outline-offset: 2px;
+}
+
+.hotel-spec6-panel--c2 .hotel-spec6-grid,
+.hotel-spec6-panel--c4 .hotel-spec6-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+  .filter-bar.search-bar,
+  .search-bar {
+    position: static;
+    top: auto;
+    z-index: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .hotel-spec6-panel--c2 .hotel-spec6-grid,
+  .hotel-spec6-panel--c4 .hotel-spec6-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* agy-round4-fixes:end */

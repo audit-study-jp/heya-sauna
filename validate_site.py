@@ -152,6 +152,8 @@ for p, t in texts.items():
     for href in re.findall(r'href="([^"#]+)(?:#[^"]*)?"', t):
         if href.startswith(("http://", "https://", "mailto:", "tel:", "//")):
             continue
+        if "{{" in href:
+            continue  # TEMPLATE-hotel.html のプレースホルダは対象外
         href = href.split("?")[0]
         if not href:
             continue
@@ -347,6 +349,26 @@ for f in facs:
             if ("イメージ" not in alt_s) and ("イメージ" not in cap_s) and ("イメージ" not in html_cap_plain):
                 errors.append(f"{pfx}: source_type=illustration ですが alt またはキャプションに「イメージ」を含みません")
 # photo-gallery-check:end
+
+# agy-round4-checks:start
+# 13. href 全角・非ASCII文字混入検査 & div 開閉整合検査 & 内部「準備中」メモ露出検査 (Round 4 / 2026-12-08 追加):
+# - 全HTMLの href 属性値に全角文字（（）、・、日本語等）が含まれていたら不一致とする
+# - 全HTMLで <div> と </div> の開閉数が一致しない箇所があれば不一致とする
+for p, t in texts.items():
+    rel = p.relative_to(ROOT)
+    t_no_comment = re.sub(r"<!--.*?-->", "", t, flags=re.S)
+    t_no_script = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", t_no_comment, flags=re.S | re.I)
+    for hm in re.finditer(r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')""", t_no_script, re.I):
+        href_val = hm.group(1) if hm.group(1) is not None else hm.group(2)
+        if any(ord(ch) > 127 for ch in href_val):
+            errors.append(f"{rel}: href 属性値に全角・非ASCII文字が含まれています ({href_val[:90]})")
+    div_opens = len(re.findall(r"<div\b[^>]*>", t_no_script, re.I))
+    div_closes = len(re.findall(r"</div\s*>", t_no_script, re.I))
+    if div_opens != div_closes:
+        errors.append(f"{rel}: <div> 開閉数不一致 (<div={div_opens} != </div>={div_closes})")
+    if str(rel).startswith("hotel/") and "agodaリンクは準備中" in t_no_script:
+        errors.append(f"{rel}: 内部文言「agodaリンクは準備中」が残存しています")
+# agy-round4-checks:end
 
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:

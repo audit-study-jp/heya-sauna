@@ -230,3 +230,74 @@
 - うまくいった点: 5万円超特集の未処理14軒を消化し切り、特集掲載軒は全軒処理済みになった。変換前の入れ子div確認と変換後の旧文言機械検索（第4波の教訓）を実施し、残存なしで push できた。
 - 詰まった点: push直後のテキスト取得（browser.open）はキャッシュ由来の旧表示で、ライブ確認との切り分けが必要だった。
 - 次回変えること: 公開確認はライブブラウザでの確認を正とし、テキスト取得の旧表示は反映待ちとして扱う。
+
+## 12. 一休リンク組み込み 第6波（2026-12-08 16:25–16:39、ラン: sauna-ikyu-embed-wave6-20261208）
+
+- 対象選定: 未処理186軒からホテル・旅館系18軒を一休.comサイト内検索で実在確認（16:25–16:33）。**掲載あり18軒／掲載なし0軒**。
+  | 施設 | 一休URL | サイト側slug | 備考 |
+  |---|---|---|---|
+  | 雅叙園東京 LXRホテルズ＆リゾーツ | https://www.ikyu.com/00003530/ | gajoen-tokyo-lxr | Agodaのみ→reserve-list化 |
+  | The Okura Tokyo（オークラ東京） | https://www.ikyu.com/00002620/ | okura-tokyo-heritage | Agodaのみ→reserve-list化。ヘリテージウイングは同ページ内の棟として掲載 |
+  | 草津ナウリゾートホテル | https://www.ikyu.com/00002206/ | kusatsu-now | ctaが公式サイトリンク（Agodaなし）のため、公式サイト＋一休のreserve-listを手動新設（公式リンクをAgodaと誤表示しないため通常変換を使わず） |
+  | レクー沖縄北谷スパ＆リゾート | https://www.ikyu.com/00002854/ | lequ-okinawa-chatan | Agodaのみ→reserve-list化 |
+  | 城崎温泉 三木屋 | https://www.ikyu.com/00002006/ | mikiya-kinosaki | Agodaのみ→reserve-list化 |
+  | 定山渓万世閣ホテルミリオーネ | https://www.ikyu.com/00030433/ | milione-jozankei | Agodaのみ→reserve-list化 |
+  | ニセコノーザンリゾート・アンヌプリ | https://www.ikyu.com/00000934/ | niseko-northern-annupuri | Agodaのみ→reserve-list化 |
+  | 大洗パークホテル | https://www.ikyu.com/00031351/ | oarai-park-hotel | Agodaのみ→reserve-list化 |
+  | 洞爺湖万世閣ホテルレイクサイドテラス | https://www.ikyu.com/00030990/ | toya-manseikaku | Agodaのみ→reserve-list化 |
+  | 定山渓第一寶亭留 翠山亭 | https://www.ikyu.com/00000988/ | suizan-tei-jozankei | Agodaのみ→reserve-list化 |
+  | ホテルゆもと登別 | https://www.ikyu.com/00001873/ | yumoto-noboribetsu | Agodaのみ→reserve-list化 |
+  | リッチモンドホテルプレミア東京スコーレ | https://www.ikyu.com/00081056/ | richmond-premier-tokyo-schole | Agodaのみ→reserve-list化 |
+  | ホテル ヴィラフォンテーヌ 東京新宿 | https://www.ikyu.com/00080635/ | villa-fontaine-shinjuku | Agodaのみ→reserve-list化 |
+  | FAV LUX 飛騨高山 | https://www.ikyu.com/00082552/ | fav-lux-hida-takayama | Agodaのみ→reserve-list化 |
+  | FAV LUX 鹿児島天文館 | https://www.ikyu.com/00082637/ | fav-lux-kagoshima | Agodaのみ→reserve-list化 |
+  | FAV LUX 宮崎 | https://www.ikyu.com/00082769/ | fav-lux-miyazaki | Agodaのみ→reserve-list化 |
+  | FAV LUX 長崎 | https://www.ikyu.com/00082587/ | fav-lux-nagasaki | Agodaのみ→reserve-list化 |
+  | FAV LUX 札幌すすきの | https://www.ikyu.com/00082678/ | fav-lux-sapporo-susukino | Agodaのみ→reserve-list化 |
+- リンク生成: VC MyLinkと同一形式（sid=3791743、pid=892769613、vc_url=一休URL）で18軒分を生成し insert-ikyu-links.py の LINKS に追加して組み込み。変換前に cta-slot 内の入れ子 div が無いことを確認し、変換後に「準備中」「リンクなし」残存なしを機械検索で確認。a8mat 4BGK7W+GFT3SY+4X1W+BW8O2 は不変。Agoda先頭固定（草津ナウのみ公式サイト先頭＋一休）。
+- 検証: validate_site.py → 不一致0件／内部リンク切れ0件／単調さ警告0件。
+- push: head 0c859a46a7bf7a6627c567efcd8b7ac0ac16b0da を確認のうえ push、commit 13cddd0e83cfe1bc2b92ea4d94396f08050e0810（19ファイル＝対象18ページ＋insert-ikyu-links.py）。
+- 公開ページ確認: push直後の初回確認（16:35）では旧表示→約3分後の再確認（16:38）で、雅叙園東京（vc_url=00003530）・草津ナウリゾートホテル（vc_url=00002206）・FAV LUX 飛騨高山（vc_url=00082552）とも一休リンク表示をライブ実確認。
+- **進捗数値: 処理済み（一休リンク設置）70軒／一休掲載なし確定27軒／残軒168軒（全265軒）**。
+- 後継: 第7波 runonce ジョブ sauna-ikyu-embed-wave7-20261208 を起票（残168軒を継続）。
+- 有料申込・支払い: なし。
+
+## 振り返り（第6波）
+
+- うまくいった点: ホテル系18軒は全軒一休掲載ありで、掲載なし0軒と効率よく進んだ。草津ナウリゾートホテルは cta が Agoda ではなく公式サイトリンクだったため、通常変換（Agodaと誤表示になる）を避けて公式＋一休の reserve-list を手動で組めた。
+- 詰まった点: push直後の公開確認は今回も初回が旧表示で、約3分の再確認で反映を確認した（4波連続の同パターン）。
+- 次回変えること: cta変換前に「btn gold のリンク先が Agoda かどうか」も確認項目に加える。公開確認は数分置いた再確認を前提とする運用を継続する。
+
+## 13. 一休リンク組み込み 第7波（2026-12-08 17:12–17:22、ラン: sauna-ikyu-embed-wave7-20261208）
+
+- 対象選定: 未処理168軒からホテル・旅館系18軒を一休.comサイト内検索で実在確認（17:12–17:17）。**掲載あり14軒／掲載なし4軒**。
+  | 施設 | 一休URL | サイト側slug | 備考 |
+  |---|---|---|---|
+  | HOTEL BIACLYN HAKODATE | https://www.ikyu.com/00003368/ | biaclyn-hakodate | 一休掲載名「HOTEL 白林 HAKODATE」。ctaが公式サイトリンク（Agodaなし）のため、公式サイト＋一休のreserve-listを手動新設（公式リンクをAgodaと誤表示しないため通常変換を使わず） |
+  | 月洸樹 由布院 | https://www.ikyu.com/00003187/ | gekkoju-yufuin | Agodaのみ→reserve-list化 |
+  | 箱根風雅 | https://www.ikyu.com/00031181/ | hakone-fuga | Agodaのみ→reserve-list化 |
+  | HOTEL ANAGA | https://www.ikyu.com/00000817/ | hotel-anaga-totonou | 一休掲載名「ホテルアナガ＜淡路島＞」。Agodaのみ→reserve-list化 |
+  | Hotel Mei | https://www.ikyu.com/00081949/ | hotel-mei-fukuoka | 一休掲載名「Hotel Mei福岡天神」。Agodaのみ→reserve-list化 |
+  | HOTEL みなと 麻布十番 | https://www.ikyu.com/00082282/ | hotel-minato-azabujuban | Agodaのみ→reserve-list化 |
+  | きたの風茶寮 | https://www.ikyu.com/00001768/ | kitanokaze-saryo | 一休掲載名「和乃オーベルジュ～きたの風茶寮」。Agodaのみ→reserve-list化 |
+  | 厨翠山 | https://www.ikyu.com/00002457/ | kuriya-suizan | Agodaのみ→reserve-list化 |
+  | 奥湯河原 結唯 -YUI- | https://www.ikyu.com/00001700/ | okuyugawara-yui | Agodaリンク自体が無い「準備中」ページ（cta-title入れ子div）のため、一休単独のreserve-listを手動新設し、旧「準備中」表記を除去 |
+  | ルスツリゾートホテル | https://www.ikyu.com/00000810/ | rusutsu-resort-wellness | 一休掲載名「ルスツリゾートホテル＆コンベンション」。Agodaのみ→reserve-list化 |
+  | SAKURA GARDEN HOTEL | https://www.ikyu.com/00081213/ | sakura-garden-hotel-osaka | Agodaのみ→reserve-list化 |
+  | SKY-HILL HOTEL伊豆高原 | https://www.ikyu.com/00031323/ | sky-hill-izukogen | Agodaのみ→reserve-list化 |
+  | 旅館 つる幸 | https://www.ikyu.com/00003366/ | tsuruko-kanazawa | 一休掲載名「つる幸」。Agodaのみ→reserve-list化 |
+  | 雲仙九州ホテル | https://www.ikyu.com/00001108/ | unzen-kyushu-hanare | 一休掲載名「Mt.Resort 雲仙九州ホテル」。Agodaのみ→reserve-list化 |
+- **一休掲載なし（対象外として確定・計4軒）**: 道頓堀クリスタルホテルⅢ（dotonbori-crystal3、「道頓堀クリスタルホテル」「道頓堀クリスタルホテル3」でも0件）／道頓堀クリスタルホテルⅡ 別館（dotonbori-crystal2-bekkan、母体名でも0件）／伏尾温泉 不死王閣 別邸 悠然（fushio-kaku-yuzen、「不死王閣」「伏尾温泉」でも0件）／HOTEL みなと 西麻布（hotel-minato-nishiazabu、「みなと西麻布」等は麻布十番館へフォールバックし西麻布館は表示されず、エリア検索上位にもなし）。
+- リンク生成: VC MyLinkと同一形式（sid=3791743、pid=892769613、vc_url=一休URL）で14軒分を生成し insert-ikyu-links.py の LINKS に追加して組み込み。変換前に cta-slot 内の入れ子 div と btn gold のリンク先ドメインを確認（特殊2軒は手動対応）。変換後に「準備中」「リンクなし」残存なしを機械検索で確認。a8mat 4BGK7W+GFT3SY+4X1W+BW8O2 は Agoda掲載ページで不変。Agoda先頭固定（BIACLYNは公式サイト先頭＋一休、結唯は一休単独）。
+- 検証: validate_site.py → 不一致0件／内部リンク切れ0件／単調さ警告0件。
+- push: head 49ed02536063e56783a41b399cf56e33d97cd5e8 を確認のうえ push、commit 7ac55031324df6b88be56da9d283e528cccb5822（15ファイル＝対象14ページ＋insert-ikyu-links.py）。
+- 公開ページ確認: push直後の初回確認（17:18–17:19）では旧表示→約3分後の再確認（17:22）で、BIACLYN函館（公式＋一休、vc_url=00003368、Agoda誤表示なし）・奥湯河原結唯（一休単独、vc_url=00001700、「準備中」0件）・箱根風雅（Agoda先頭＋一休、vc_url=00031181）とも一休リンク表示をライブ実確認。
+- **進捗数値: 処理済み（一休リンク設置）84軒／一休掲載なし確定31軒／残軒150軒（全265軒）**。
+- 後継: 第8波 runonce ジョブ sauna-ikyu-embed-wave8-20261208 を起票（残150軒を継続）。
+- 有料申込・支払い: なし。
+
+## 振り返り（第7波）
+
+- うまくいった点: ホテル・旅館系18軒で掲載あり14軒と効率が良かった。第6波の教訓（btn gold のドメイン確認）が BIACLYN函館で実際に効き、公式サイトリンクの Agoda 誤表示を未然に防げた。第4波の教訓（入れ子div＋旧文言検索）も結唯で適用し、「準備中」残存なしで公開確認まで通った。
+- 詰まった点: push直後の公開確認は今回も初回が旧表示で、約3分の再確認で反映を確認した（5波連続の同パターン）。
+- 次回変えること: 特殊ページ（公式リンク／準備中ページ）は手動 reserve-list を先に組み、通常変換スクリプトの skip 判定（VC文字列の有無）で二重処理を防ぐ手順が今回有効だったため、第8波以降もこの順序を標準とする。

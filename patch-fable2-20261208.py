@@ -150,7 +150,7 @@ if 'fac-thumb' not in g:
 # ---------- F-P2-1: categorize top reading section ----------
 t = rp('index.html')
 if 'read-cat' not in t:
-    start = t.find('<h2 id="read">'); end = t.find('<h2', start + 10)
+    start = t.find('<h2 id="read">'); end = t.find('<section class="closing', start + 10)
     seg = t[start:end]
     # split cards by balancing divs
     cards, i = [], seg.find('<div class="card')
