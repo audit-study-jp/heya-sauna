@@ -127,6 +127,7 @@ def hotel_pages(price_map, tm, facs):
                 # F-P1-4 (Fable 2026-12-07): スペック（広さ・種別）を連結しない。
                 # 客室名として読める範囲（最初の文まで）だけをラベルにする。
                 room_short = re.split(r"[。]", room)[0].strip()
+                room_short = shorten_label(room_short)
                 label = f'予約するのはこの部屋：{esc(room_short)}'
                 block = (f'<div class="room-confirm" data-room-confirm><p>{label}</p>'
                          f'<p>予約画面で、この客室名を選んでください。</p></div>\n')
@@ -155,7 +156,7 @@ def hotel_pages(price_map, tm, facs):
         # unit 15: title differentiation for non-room types
         tl = type_label(slug, tm)
         if tl and "room" not in tm.get(slug, "").split():
-            for area_name in ["北海道","東北","関東","中部","関西","中国地方","四国","九州","沖縄"]:
+            for area_name in ["北海道地方","東北地方","関東地方","中部地方","関西地方","中国地方","四国地方","九州地方","沖縄"]:
                 old = f"｜{area_name}のサウナ付き客室｜サウなお宿"
                 if old in t:
                     new = f"｜{area_name}の{tl}のある宿｜サウなお宿"
@@ -184,6 +185,19 @@ def css():
 """
         p.write_text(t, encoding="utf-8")
         print("css appended")
+
+def shorten_label(s):
+    s = s.strip()
+    if len(s) <= 60: return s
+    m = re.match(r'^([^（]{2,30})（([^）]{2,40})）', s)
+    if m:
+        cand = f'{m.group(1)}（{m.group(2)}）'
+        if len(cand) <= 60: return cand
+    cut = s[:57]
+    for sep in ['／', '・', '、', '（']:
+        i = cut.rfind(sep)
+        if i >= 20: cut = cut[:i]; break
+    return cut.rstrip('（／・、 ') + ' ほか'
 
 def main():
     price = unit13_data()
