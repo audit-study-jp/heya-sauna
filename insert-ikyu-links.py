@@ -7,7 +7,7 @@ Idempotent: skips pages already containing the VC referral URL.
 """
 import re, pathlib
 root = pathlib.Path(__file__).parent
-PIXEL = '<img src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3791743&pid=892769613" height="1" width="0" border="0" alt="">'
+PIXEL = '<img src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3791743&pid=892769613" height="1" width="0" alt="">'
 LINKS = {
     "hokkaido-hotel": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00000786%2F",
     "kitakobushi-shiretoko": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00001005%2F",
@@ -50,11 +50,22 @@ LINKS = {
     "aiken-villa-itoshima": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052382%2F",
     "tsumunagi-kitaken": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051354%2F",
     "j-island-awaji": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051893%2F",
+    "erusa-rusutsu": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052648%2F",
+    "crystal-villa-shirahama": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00050738%2F",
+    "coral-resort-atsuhama": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052079%2F",
+    "crystal-villa-shirarahama": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051709%2F",
+    "iluvio-motobu": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052215%2F",
+    "villa-mon-temps-awaji": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00050369%2F",
+    "the-panali-miyako": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051649%2F",
+    "lake-villa-chitose": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052240%2F",
+    "base-layer-kobe": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00082817%2F",
+    "classe-hotel-otaru": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00030415%2F",
+    "club-jozankei": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00001391%2F",
 }
 
 def ikyu_li(href):
     return (f'<li><a href="{href}" target="_blank" rel="sponsored noopener nofollow">'
-            f'<span class="rs-name">一休.com</span><span class="rs-act">空室と総額を見る →</span>{PIXEL}</a></li>')
+            f'<span class="rs-name">一休.com</span><span class="rs-act">空室と総額を見る →</span></a>{PIXEL}</li>')
 
 for slug, href in LINKS.items():
     p = root / "hotel" / f"{slug}.html"
