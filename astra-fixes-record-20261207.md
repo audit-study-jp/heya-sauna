@@ -71,3 +71,44 @@
 - うまくいった点: 件数の正を「個別ページ数」に一本化し、生成→検査を1本のパイプラインにしたことで、入口ごとの揺れ（64/65/66、77/82、266/265）が全て実数に収束した。価格は「推定しない・確定できないものは対象外に落として理由を書く」で統一でき、捏造なしで P1-2 を満たせた。
 - 詰まった点: sauna_pair_ok の該当が4軒だけだった（249軒の根拠の大部分は定員・椅子・2槽で、サウナ室定員の明記はほぼ無い）。これはサイトの確認観点そのものの不足で、今後の施設確認では「サウナ室の定員・同時利用人数」を確認項目に追加すべき。
 - 次回変えること: 施設ページの couple-confirm ブロックにも sauna_pair_ok バッジを出す（現行は検索・特集・県ページまで）。P2-4 残件（東京・海の記事再構成）と P2-5 の項目別確認日データ移行を次便の単位にする。
+
+---
+
+# 後継便 (sauna-astra-fixes-followup-20261208, 2026-12-08)
+
+## P2-4 残件 — 完了
+- 東京記事 (build-article-tokyo.py): 全12軒を3段に再構成。第1段「施設を選べば付く」(みなと3軒+hisoca全32室) / 第2段「ウイングを選べば付く」(オークラ ヘリテージウイング+雅叙園リニューアル群) / 第3段「客室タイプまで選ぶ」(ヴィラフォンテーヌ/リッチモンド/浅草/神保町/sauna9貸切・一棟)。リードに3段の定義を追加し、選び方も3段基準に是正。公開ページで実確認済み。
+- 海特集 (build-article-seaview.py): 見出しを「どこから海が見えるか①: サウナ室・客室から」(6軒) / 「②: 外気浴・テラスから」(12軒) に統一。テラス眺望の北こぶし知床と MERIVAS MOTOBU を①から②へ移動 (計19軒は不変)。公開ページで実確認済み。
+- validate_site.py の ItemList 照合を ID 集合一致まで拡張: 全 ItemList の要素 URL の実ファイル存在 + 一覧ページ (area/** と予算ハブ) では可視の施設リンク集合と ItemList の施設 ID 集合の完全一致を検査。拡張で検出したエリアトップ9ページの LD drift (可視にあって LD に無い施設が中部10・関西11軒など) は、新設 patch-itemlist-area.py (可視リンクが正・冪等) で再生成して解消。
+
+## P2-5 残件 — 完了 (構造移行+自動除外)
+- price-data.json (83軒): 全施設に price_evidence (rate/room/conditions の項目別。根拠は price_basis 原文を共通根拠とし、根拠URLは既存の公式確認記録に残っていないため source_url=null と明記 — 捏造なし) と price_checked=2026-12-07 を付与。再確認期限の無い施設には price_recheck_by=2027-06-07 (確認日+約6か月) を既定設定。evidence_policy を正本として冒頭に明記。
+- generate_site_data.py: price_valid_until に加え price_recheck_by を過ぎた価格も生成時に price_budget_eligible=False へ自動で落とす。price_evidence/price_checked/price_recheck_by は facilities.json へ運ぶ。validate_site.py #9 も「期限切れなのに予算判定可能なまま」だけをエラーにする形に整合。
+
+## P3-1 実測監査 — 実施 (最終適用CSSの実測値監査+公開ページ確認)
+- 最終適用色: style.css の v8 上書き層が正で、背景 --bg=#f7f1e5 / 面 --surface=#fffdf8 の両面が実在し body・card・table に適用されていることを確認 (旧層の #f5f0e1/#fffdf6 は上書きで無効)。
+- タップ領域: .btn 48px / ナビ 44px / 予約リスト 44px / select・range 44px は基準内。フィルターチップ .chip が 40px で 44px 基準未満だったため、style.css 末尾で 44px へ是正 (本便の実測で見つけた唯一の未達)。
+- キーボード/フォーカス: :focus-visible のアウトラインが全体・ナビ・select・range・空状態ボタンに定義済み。操作部品は全てネイティブ要素 (a/button/select/input/summary) でキーボード到達可能。
+- JSなし到達性: .rv の初期非表示は html.js の下でのみ有効 (motion.js が js クラスを付与)。検索の全265件は静的 HTML に data-fac-item として存在し、JSなしでも全件到達可能 (validate が件数を機械照合)。
+- 残: 端末ピクセル単位のスクリーンショット実測は本便では未実施 (色・寸法は最終適用CSSの実測値で監査した)。
+
+## P3-2 — 判断: 隣接表記が必要 → 実装
+- DESIGN.md v9 の方針「イメージ写真は特定の実在施設の写真と誤認させない配置に限る」と合わせ、トップ体験セクション (rhythm-v8) の実写3点は施設名のない場面写真だが、直後に施設固有の記述が続くため誤認余地ありと判断。rhythm-note の冒頭に「このセクションの写真は共通イメージです (特定の施設の写真ではありません)」を追加し、冬バンドにも .img-note「写真は共通イメージです」を隣接配置 (style.css に .img-note を追加)。index.html は手管理のため直接編集。
+
+## P3-3 — 実装 (クライアント側の範囲)
+- motion.js に計測レイヤーを追加 (全ページ共通・defer): ①施設リンクのクリックで facility_click (施設ID・掲載順位・予算帯) ②予約枠 (.reserve-list/[data-room-confirm]) の表示を IntersectionObserver で reserve_frame_view (upper/lower・index、一度だけ) ③外部リンクのクリックを external_click として a8mat/予約サイト=affiliate と それ以外=official に分離。遷移は止めない (preventDefault なし・passive)。送信は dataLayer push + CustomEvent + endpoint 設定時 (window.__saunaEventsEndpoint) の sendBeacon の3経路で、収集先エンドポイントの確定後に beacon が有効になる。個人情報なし。
+- 残: 収集先 (自前エンドポイント or GA4) の確定と成約接続は別判断 (提携レポート接続の範囲は前便の設計どおり)。
+
+## 追加 — 完了
+- 施設ページの couple-confirm ブロックに sauna_pair_ok バッジ「サウナ2名同時利用可」を表示: build-p1-fixes.py の生成ブロックと既存ブロックへの注入の両方を実装し、対象4軒 (ISHINOYA熱海/androoms札幌/MANGA ART ROOM/ZUMI TERRACE宮古島) 全てに反映 (couple_pair_badges=4)。
+- 新規施設の確認で「サウナ室の定員・同時利用人数」を必須確認項目とする恒常ルールを generate_site_data.py の SAUNA_PAIR_PATTERNS 直前に明記。
+
+## push と公開確認
+- push: 3faf28eb (62ファイル) / 76f2ce23 (62ファイル)、計124ファイル。head 確認済み・force なし。初回は ./ 接頭辞で 422 (malformed path) → パスを直して再push で解消。
+- validate_site.py: 不一致 0 件 / 内部リンク切れ 0 件 / 単調さ警告 0 件 (HTML 454件)。
+- 公開確認: 東京記事 (3段見出し) と海特集 (①②見出し+施設移動) は公開ページで実確認済み。トップの共通イメージ表記と ISHINOYA のバッジは push 成功+ローカル実体で確認済みだが、確認時点のクロールキャッシュ (2026-12-08 04:35 UTC) が第2便反映前だったため、公開側の表示確認は次回クロールでの再確認が望ましい (デプロイ遅延の範囲)。
+
+## 振り返り
+- うまくいった点: ItemList 照合を集合一致まで広げたことで、エリアトップ9ページの LD drift (可視と LD の施設集合のずれ) を実害になる前に検出・是正できた。検証を強くすると直すものが見つかる、の実例。
+- 詰まった点: 海特集の施設移動で生成器から2軒の行を一時消失させた (正規表現での削除+再挿入の失敗)。生成器の原文 (初回読み) から復元し、軒数19の不変を再確認した。今後は移動は行単位の決定的操作で行う。
+- 次回変えること: price_evidence の source_url は今後の料金確認便で公式URLを記録できた施設から順に null を実URLへ置き換える (単位6の確認手順に URL 記録を追加するのが前提)。
