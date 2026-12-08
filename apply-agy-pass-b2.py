@@ -478,7 +478,7 @@ def enrich_facilities_json() -> dict:
 # ==============================================================================
 FILTER_JS_CONTENT = """/* ============================================================
    サウなお宿 filter.js — その場で絞り込み・並べ替え（ページ遷移なし）
-   /* agy-pass-b2-filter-v1 */
+   * agy-pass-b2-filter-v1
    既存機能（人数 / 予算デュアルスライダー / 地域・都道府県連動 / サウナ種別 / URL同期）を
    100%維持したまま、都道府県ページ・検索ページの6軸絞り込み＆並べ替え＆カード/表切替に拡張:
    - 価格帯チップ: [data-filter-pband="all"|"u30"|"mid"|"o50"|"confirmed"]
@@ -491,7 +491,7 @@ FILTER_JS_CONTENT = """/* ======================================================
    - 表示切替: [data-view-toggle="cards"|"table"] + [data-compare-tbody] 行連動
    ============================================================ */
 (function () {
-  var AREA_LABEL = { hokkaido: '北海道地方', tohoku: '東北地方', kanto: '関東地方', chubu: '中部地方', kansai: '関西地方', chugoku: '中国地方', shikoku: '四国地方', kyushu: '九州地方', okinawa: '沖縄' };
+  var AREA_LABEL = { hokkaido: '北海道', tohoku: '東北地方', kanto: '関東地方', chubu: '中部地方', kansai: '関西地方', chugoku: '中国地方', shikoku: '四国地方', kyushu: '九州地方', okinawa: '沖縄' };
   var PEOPLE_LABEL = { 1: '1人で', 2: '2人で', 3: '3人で', 4: '4人以上' };
   var TYPE_LABEL = { room: '客室内サウナ', villa: '棟・敷地内専用', private: '貸切・プライベート' };
   var PBAND_LABEL = { u30: '1泊3万円未満', mid: '1泊3〜5万円', o50: '1泊5万円以上', confirmed: '料金確認済み' };
@@ -1233,7 +1233,7 @@ def update_prefecture_pages(data: dict) -> int:
 
         if "<!-- agy-b2-pref-compare:start -->" in t:
             t = re.sub(
-                r"<!-- agy-b2-pref-compare:start -->.*?<!-- agy-b2-pref-compare:end -->",
+                r"<!-- agy-b2-pref-compare:start -->.*?<!-- agy-b2-pref-compare:end -->(?:\s*</div>)?",
                 lambda _: block,
                 t,
                 count=1,
@@ -1307,32 +1307,50 @@ SVG_ICONS = {
 
 
 def build_hotel_spec6_panel(f: dict) -> str:
-    """ファーストビュー（H1直下）の6軸サウナスペック視覚パネルを生成する。"""
+    """ファーストビュー（H1直下）のサウナスペック早見パネルを生成する（確認済み軸のみ表示、2軸未満は非表示）。"""
+    def _ok(val: str, st: str | None = None) -> bool:
+        v = (val or "").strip()
+        if not v or (st is not None and st == "unknown"):
+            return False
+        return ("確認中" not in v) and ("未確認" not in v)
+
+    pair_parts: list[str] = []
+    if f.get("sauna_pair_ok"):
+        pair_parts.append("サウナ2名同時利用可")
+    swim = (f.get("swimwear_note") or "").strip()
+    if swim and "確認中" not in swim and "未確認" not in swim:
+        pair_parts.append(swim)
+    pair_val = "・".join(pair_parts)
+
     axes = [
-        ("place", "設置形態", f["sauna_place_label"], f["sauna_place_label"] == "確認中"),
-        ("loyly", "ロウリュ", f["loyly_axis_label"], f["loyly_status"] == "unknown"),
-        ("water", "水風呂", f["water_axis_label"], f["water_status"] == "unknown"),
-        ("outdoor", "外気浴", f["outdoor_axis_label"], f["outdoor_status"] == "unknown"),
-        ("pair", "2人利用・衣類", f["pair_swim_axis_label"], "：確認中" in f["pair_swim_axis_label"]),
-        ("room", "対象客室条件", f["target_room_axis_label"], f["target_room_axis_label"] == "確認中"),
+        ("place", "設置形態", f.get("sauna_place_label", ""), _ok(f.get("sauna_place_label", ""))),
+        ("loyly", "ロウリュ", f.get("loyly_axis_label", ""), _ok(f.get("loyly_axis_label", ""), f.get("loyly_status"))),
+        ("water", "水風呂", f.get("water_axis_label", ""), _ok(f.get("water_axis_label", ""), f.get("water_status"))),
+        ("outdoor", "外気浴", f.get("outdoor_axis_label", ""), _ok(f.get("outdoor_axis_label", ""), f.get("outdoor_status"))),
+        ("pair", "2人利用・衣類", pair_val, _ok(pair_val)),
+        ("room", "対象客室条件", f.get("target_room_axis_label", ""), _ok(f.get("target_room_axis_label", ""))),
     ]
     badges = []
-    for icon_key, label, val, is_unk in axes:
-        cls = "hs6-badge is-unconfirmed" if is_unk else "hs6-badge"
+    for icon_key, label, val, is_ok in axes:
+        if not is_ok:
+            continue
         badges.append(
-            f'<div class="{cls}">'
+            f'<div class="hs6-badge">'
             f'<span class="hs6-badge__head">{SVG_ICONS[icon_key]}<span class="hs6-badge__k">{esc(label)}</span></span>'
             f'<strong class="hs6-badge__v">{esc(val)}</strong>'
             f'</div>'
         )
+    if len(badges) < 2:
+        return "<!-- agy-b2-spec6:start --><!-- agy-b2-spec6:end -->"
     return (
-        '<!-- agy-b2-spec6:start -->'
-        '<section class="hotel-spec6-panel" data-spec-visual data-spec6-panel aria-label="6軸サウナスペック早見パネル">'
+        "<!-- agy-b2-spec6:start -->"
+        f'<section class="hotel-spec6-panel hotel-spec6-panel--c{len(badges)}" data-spec-visual data-spec6-panel aria-label="サウナスペック早見パネル">'
         '<div class="hotel-spec6-grid">'
         + "".join(badges)
-        + '</div></section>'
-        '<!-- agy-b2-spec6:end -->'
+        + "</div></section>"
+        "<!-- agy-b2-spec6:end -->"
     )
+
 
 
 def score_scene_stage(txt: str) -> int:
@@ -1489,19 +1507,38 @@ def deduplicate_and_order_scene(lead_inner_html: str, feature_h2: str, ol_inner_
 
 
 def linkify_related_links(rel_block: str) -> str:
-    """関連リンク内のベタ書き公式URL（公式サイト: https://... 等）をクリック可能なリンクにする（冪等）。"""
+    """関連リンク内の公式URLをASCII URI許容文字のみでリンク化し、全角括弧等のhref混入を修復・防止する（冪等）。"""
+    def _repair_existing(am: re.Match) -> str:
+        pre, href_val, post, inner = am.group(1), am.group(2), am.group(3), am.group(4)
+        if not any(ord(ch) > 127 for ch in href_val):
+            return am.group(0)
+        mm = re.match(r"^(https?://[A-Za-z0-9._~:/?#\[\]@!$&'()*+,;=%-]+)(.*)$", href_val, re.S)
+        if mm:
+            clean_url, leaked = mm.group(1), mm.group(2)
+            new_inner = inner.replace(leaked, "", 1) if leaked in inner else inner
+            new_inner = re.sub(r"\s+↗", " ↗", new_inner)
+            return f'<a{pre}href="{clean_url}"{post}>{new_inner}</a>{leaked}'
+        return re.sub(r"\s*↗\s*$", "", re.sub(r"<[^>]+>", "", inner)).strip()
+
+    rel_block = re.sub(
+        r'<a(\b[^>]*?\s)href="([^"]*)"([^>]*)>(.*?)</a>',
+        _repair_existing,
+        rel_block,
+        flags=re.S,
+    )
+
     def _repl(m: re.Match) -> str:
         prefix = m.group(1).strip()
         url = m.group(2).strip()
-        tail = m.group(3).strip()
-        tail_s = f" {tail}" if tail else ""
-        return f'<li>{prefix}: <a href="{url}" target="_blank" rel="noopener">{url} ↗</a>{tail_s}</li>'
+        tail = m.group(3) or ""
+        return f'<li>{prefix}: <a href="{url}" target="_blank" rel="noopener">{url} ↗</a>{tail}</li>'
 
     return re.sub(
-        r"<li>(公式サイト|公式予約ページ|公式ページ|公式):\s*(https?://[^\s<]+)([^<]*)</li>",
+        r"<li>(公式サイト|公式予約ページ|公式発表ページ|公式ページ|公式):\s*(https?://[A-Za-z0-9._~:/?#\[\]@!$&'()*+,;=%-]+)([^<]*)</li>",
         _repl,
         rel_block,
     )
+
 
 
 FEATURE_H2_SET = {
@@ -1573,7 +1610,20 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
     # 6. 予約導線（room-confirm + cta-slot + cta-price-note）を1セットに集約し後半へ配置
     #    下部の cta-slot を優先採用（上下ともアフィリURL集合は完全一致を確認済み）
     room_confirms = re.findall(r'<div class="room-confirm"[^>]*>.*?</div>', body, re.S)
-    cta_slots = re.findall(r'<div class="cta-slot"[^>]*>.*?</div>', body, re.S)
+    def _extract_balanced_divs(src: str, cls_name: str) -> list[str]:
+        res_divs: list[str] = []
+        for m_d in re.finditer(rf'<div class="{re.escape(cls_name)}"[^>]*>', src):
+            pos, depth = m_d.end(), 1
+            for tok_m in re.finditer(r"(</div\s*>|<div\b[^>]*>)", src[pos:], re.I):
+                if tok_m.group(1).lower().startswith("</div"):
+                    depth -= 1
+                    if depth == 0:
+                        res_divs.append(src[m_d.start() : pos + tok_m.end()])
+                        break
+                else:
+                    depth += 1
+        return res_divs
+    cta_slots = [c for c in _extract_balanced_divs(body, "cta-slot") if "準備中" not in c]
     price_notes = re.findall(r'<p class="cta-price-note"[^>]*>.*?</p>', body, re.S)
 
     room_confirm_block = room_confirms[-1] if room_confirms else ""
@@ -1620,7 +1670,7 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
         parts.append(caution_block)
 
     cta_group = [x for x in (room_confirm_block, cta_slot_block, price_note_block) if x]
-    if cta_group:
+    if cta_slot_block and cta_group:
         parts.append('<section class="hotel-cta-b2" id="reserve" aria-label="予約と対象客室の確認">\n' + "\n".join(cta_group) + "\n</section>")
 
     if area_agoda_m:
