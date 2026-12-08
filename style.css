@@ -796,3 +796,699 @@ header.site nav .lang:hover{border-color:var(--accent);background:var(--accent-s
 .spec-visual span{border:1px solid var(--line);background:var(--accent-soft);padding:6px 12px;font-size:13.5px;border-radius:3px}
 .spec-visual b{font-family:var(--serif);margin-right:6px;color:var(--accent-deep)}
 .taxonomy-note{border:1px solid var(--line);background:#fffdf8;padding:14px 18px;margin:24px 0;font-size:14.5px}
+
+/* agy-pass-b1:start */
+/* ============================================================
+   agy Pass B1 (2026-12-08): スマホ最小文字サイズ・WCAG AAコントラスト・44pxタップ領域
+   - ライトテーマ (#f7f1e5) の世界観を維持したままアクセント色・ミュート色の濃度を調整:
+     --accent #9e4709 (対 #f7f1e5 5.56:1 / 対 #fffdf8 6.15:1 / 対 #ffffff 白文字ボタン 6.25:1)
+     --accent-deep #7a3906 (対 #f7f1e5 7.73:1 / 対 #ffffff 8.69:1)
+     --muted #68584b (対 #f7f1e5 6.05:1 / 対 #efe5cf 5.44:1 / 対 #fffdf8 6.69:1)
+   - 11〜12.5px および極小相対指定を 13px 以上へ是正
+   - 都道府県リンク等の主要リンクに 44px 以上のタップ領域を確保
+   ============================================================ */
+:root{
+  --accent:#9e4709;
+  --accent-deep:#7a3906;
+  --muted:#68584b;
+}
+header.site .wordmark em,
+.editor-memo .em-label,
+.area-agoda-name,
+.card-label,
+.editor-note .en-num,
+.stat-num,
+.rhythm-step .step-kanji.heat,
+.hero h1 .accent{
+  color:var(--accent);
+}
+.card-label{border-color:var(--accent)}
+.rhythm-step .step-kanji.rest{color:#7d5f16}
+.area-agoda-loc,
+.area-agoda-note,
+.pr-label,
+.badge-price-unknown,
+.price-unknown-note,
+.stats-note,
+.en-note{
+  color:var(--muted);
+}
+.pr-label,
+.badge-price-unknown{
+  border-color:var(--muted);
+}
+.fac-thumb.ft-other{background:var(--muted)}
+.btn,
+.btn.gold,
+.chip.is-active,
+.lang-switch a[aria-current="true"]{
+  background:var(--accent);
+  color:#fff;
+}
+.btn:hover,
+.btn.gold:hover,
+.chip.is-active:hover{
+  background:var(--accent-deep);
+  color:#fff;
+}
+.btn.ghost{
+  background:transparent;
+  color:var(--accent-deep);
+  border-color:var(--accent);
+}
+.btn.ghost:hover{
+  background:var(--accent-soft);
+  color:var(--accent-deep);
+}
+/* 暗色写真オーバーレイのヒーロー内ゴーストボタンは白文字で高コントラストを確保 */
+.hero-v8 .btn.ghost{
+  background:rgba(255,253,248,.14);
+  color:#fffdf8;
+  border-color:rgba(255,253,248,.8);
+}
+.hero-v8 .btn.ghost:hover{
+  background:rgba(255,253,248,.26);
+  color:#fff;
+  border-color:#fff;
+}
+
+/* 最小文字サイズの引き上げ（11〜12.5px -> 13px以上） */
+header.site .tagline,
+.hero .kicker,
+.filter-note,
+.filter-note-inline,
+.spec-chip,
+.badge,
+.price-badge,
+.price-na,
+figure.article-hero figcaption,
+footer.site .foot-bottom,
+.rhythm-step .step-name,
+.rhythm-note,
+.stat-label,
+.pr-note,
+.fac-item .fac-badge,
+.couple-confirm .fac-badge,
+.pr-label,
+.badge-price-unknown,
+.card-label,
+.reserve-list .rs-rec,
+.chip--sub,
+.price-min-tag,
+.cta-price-note,
+.dual-range__lab,
+.img-note{
+  font-size:13px;
+}
+header.site .tagline{letter-spacing:.08em}
+.lang-switch a{font-size:13px!important}
+.chip-n{font-size:.9em;opacity:.82}
+.area-agoda-loc,
+.area-agoda-note,
+.price-unknown-note,
+.stats-note{
+  font-size:13.5px;
+}
+@media (max-width:640px){
+  body{font-size:16px}
+}
+
+/* 都道府県リンク・主要リンクのタップ領域確保（目安44px以上） */
+.region-prefs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  line-height:1.4;
+}
+.region-prefs a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 14px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:4px;
+  color:var(--ink);
+  font-size:14px;
+  font-weight:500;
+  text-decoration:none;
+}
+.region-prefs a:hover{
+  background:var(--accent-soft);
+  border-color:var(--accent);
+  color:var(--accent-deep);
+}
+.pref-jump a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 14px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:4px;
+  font-size:14px;
+  font-weight:500;
+}
+.pref-jump a:hover{
+  background:var(--accent-soft);
+  border-color:var(--accent);
+  color:var(--accent-deep);
+}
+.nav-areas-panel a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 12px;
+}
+.area-fac a,
+.area-next a,
+.fac-item .fac-name,
+.card .card-more{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+}
+.hub-links{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:6px 10px;
+}
+.hub-links a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:6px 4px;
+}
+.card p a[rel*="sponsored"]{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:6px 12px;
+  border:1px solid var(--accent);
+  border-radius:4px;
+  font-weight:700;
+  text-decoration:none;
+}
+.card p a[rel*="sponsored"]:hover{
+  background:var(--accent-soft);
+}
+footer.site ul li{margin:0}
+footer.site ul a,
+footer.site .foot-bottom a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:4px 2px;
+}
+/* agy-pass-b1:end */
+
+/* agy-pass-b2:start */
+/* ============================================================
+   agy Pass B2 (2026-12-08):
+   - 都道府県ページ 6軸スペック比較カード／テーブル＆フィルタUI (.pref-*-b2)
+   - 施設個別ページ 6軸サウナスペック視覚パネル＆場面描写→スペック→CTA構成 (.hotel-*-b2 / .hs6-*)
+   - 新規クラス名のみを使用し、既存クラスの上書きを回避
+   ============================================================ */
+
+/* --- 検索ページ追加設備フィルタ行 --- */
+.filter-row-specs-b2{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+
+/* --- 都道府県ページ: フィルタ・並べ替えバー --- */
+.pref-compare-root-b2{
+  margin:20px 0 32px;
+}
+.pref-filter-b2{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  padding:16px;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+.pref-filter-b2__row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+.pref-filter-b2__row .filter-label{
+  min-width:5.8em;
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--ink,#2b211a);
+}
+.chip-b2[disabled]{
+  opacity:.46;
+  cursor:not-allowed;
+}
+.pref-filter-b2__toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding-top:10px;
+  margin-top:2px;
+  border-top:1px solid var(--line,#e0d2ba);
+}
+.pref-view-switch-b2{
+  display:inline-flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+.view-btn-b2{
+  font:inherit;
+  font-size:13.5px;
+  font-weight:700;
+  min-height:44px;
+  padding:8px 14px;
+  background:var(--bg,#f7f1e5);
+  color:var(--ink,#2b211a);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+  cursor:pointer;
+}
+.view-btn-b2.is-active{
+  background:var(--accent,#9e4709);
+  border-color:var(--accent,#9e4709);
+  color:#fff;
+}
+.pref-sort-b2{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+.pref-sort-b2 label{
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--ink,#2b211a);
+}
+.pref-sort-b2 select{
+  font:inherit;
+  font-size:14px;
+  min-height:44px;
+  padding:8px 12px;
+  background:var(--surface,#fffdf8);
+  color:var(--ink,#2b211a);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+.pref-reset-b2{
+  font:inherit;
+  font-size:13.5px;
+  font-weight:600;
+  min-height:44px;
+  padding:8px 14px;
+  background:transparent;
+  color:var(--accent-deep,#7a3906);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+  cursor:pointer;
+}
+.pref-reset-b2:hover{
+  background:var(--accent-soft,#f3e5cc);
+}
+
+/* 表示モード切り替え（JS有効時） */
+.pref-compare-root-b2[data-view-mode="cards"] [data-view-pane="table"]{
+  display:none;
+}
+.pref-compare-root-b2[data-view-mode="table"] [data-view-pane="cards"]{
+  display:none;
+}
+
+/* --- 都道府県ページ: 6軸スペック比較カード --- */
+.pref-cards-grid-b2{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));
+  gap:16px;
+  margin-top:14px;
+}
+.pref-card-b2{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-top:3px solid var(--accent,#9e4709);
+  border-radius:4px;
+  padding:18px;
+}
+.pref-card-b2__head h3{
+  font-family:var(--serif);
+  font-size:18px;
+  line-height:1.4;
+  margin:8px 0 6px;
+}
+.pref-card-b2__head h3 a{
+  color:var(--ink,#2b211a);
+  text-decoration:none;
+}
+.pref-card-b2__head h3 a:hover{
+  color:var(--accent,#9e4709);
+  text-decoration:underline;
+}
+.pref-card-b2__place{
+  display:inline-block;
+  font-size:13px;
+  font-weight:700;
+  padding:3px 10px;
+  background:var(--accent-soft,#f3e5cc);
+  color:var(--accent-deep,#7a3906);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:3px;
+}
+.pref-card-b2__loc{
+  font-size:13.5px;
+  color:var(--muted,#68584b);
+  margin:0 0 6px;
+  line-height:1.5;
+}
+.pref-card-b2__room{
+  font-size:13.5px;
+  color:var(--ink,#2b211a);
+  background:var(--bg,#f7f1e5);
+  padding:6px 10px;
+  border-radius:3px;
+  margin:0 0 12px;
+  line-height:1.5;
+}
+.pref-card-b2__room span{
+  font-weight:700;
+  color:var(--accent-deep,#7a3906);
+}
+.pref-spec6-dl{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  margin:0 0 14px;
+}
+.ps6-item{
+  border:1px solid var(--line,#e0d2ba);
+  background:#fffdf8;
+  padding:8px 10px;
+  border-radius:3px;
+}
+.ps6-item dt{
+  font-size:13px;
+  font-weight:700;
+  color:var(--muted,#68584b);
+  margin:0 0 2px;
+}
+.ps6-item dd{
+  margin:0;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--ink,#2b211a);
+  line-height:1.45;
+}
+.ps6-item dd.is-unconfirmed,
+.pref-compare-table-b2 td.is-unconfirmed{
+  color:var(--muted,#68584b);
+  font-weight:400;
+}
+.pref-card-b2__foot{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding-top:10px;
+  border-top:1px solid var(--line,#e0d2ba);
+}
+.pref-card-b2__more{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 14px;
+  background:var(--accent,#9e4709);
+  color:#fff!important;
+  font-size:14px;
+  font-weight:700;
+  border-radius:4px;
+  text-decoration:none!important;
+}
+.pref-card-b2__more:hover{
+  background:var(--accent-deep,#7a3906);
+}
+.pref-card-b2__ota{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:6px 10px;
+  font-size:13px;
+  font-weight:600;
+  color:var(--accent-deep,#7a3906);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+  text-decoration:none;
+}
+.pref-card-b2__ota:hover{
+  background:var(--accent-soft,#f3e5cc);
+}
+
+/* --- 都道府県ページ: 6軸比較テーブル --- */
+.pref-table-wrap-b2{
+  margin-top:14px;
+  overflow-x:auto;
+}
+.pref-compare-table-b2{
+  width:100%;
+  min-width:760px;
+  border-collapse:collapse;
+  background:var(--surface,#fffdf8);
+}
+.pref-compare-table-b2 th,
+.pref-compare-table-b2 td{
+  padding:10px 12px;
+  font-size:13.5px;
+  line-height:1.5;
+  text-align:left;
+  vertical-align:top;
+  border-bottom:1px solid var(--line,#e0d2ba);
+}
+.pref-compare-table-b2 thead th{
+  background:var(--bg,#f7f1e5);
+  color:var(--ink,#2b211a);
+  font-weight:700;
+  white-space:nowrap;
+}
+.pref-compare-table-b2 .pt6-name{
+  min-width:210px;
+}
+.pref-compare-table-b2 .pt6-name a{
+  display:inline-flex;
+  align-items:center;
+  min-height:36px;
+  font-weight:700;
+  color:var(--accent-deep,#7a3906);
+}
+.pref-compare-table-b2 .pt6-room{
+  display:block;
+  font-size:13px;
+  font-weight:400;
+  color:var(--muted,#68584b);
+  margin-top:2px;
+}
+.pref-empty-b2{
+  margin:14px 0;
+  padding:16px;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+
+/* --- 施設個別ページ: 6軸サウナスペック視覚パネル（ファーストビュー） --- */
+.hotel-spec6-panel{
+  margin:14px 0 22px;
+  padding:14px;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-left:4px solid var(--accent,#9e4709);
+  border-radius:4px;
+}
+.hotel-spec6-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+}
+.hs6-badge{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  padding:10px 12px;
+  background:var(--bg,#f7f1e5);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+.hs6-badge.is-unconfirmed{
+  background:#faf6ee;
+  border-style:dashed;
+}
+.hs6-badge__head{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  color:var(--accent-deep,#7a3906);
+}
+.hs6-badge.is-unconfirmed .hs6-badge__head{
+  color:var(--muted,#68584b);
+}
+.hs6-badge__k{
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.02em;
+}
+.hs6-badge__v{
+  font-size:14px;
+  font-weight:700;
+  line-height:1.45;
+  color:var(--ink,#2b211a);
+}
+.hs6-badge.is-unconfirmed .hs6-badge__v{
+  font-weight:500;
+  color:var(--muted,#68584b);
+}
+
+/* --- 施設個別ページ: 場面描写・予約導線セクション --- */
+.hotel-scene-b2{
+  margin:0 0 28px;
+}
+.scene-flow-b2{
+  padding-left:1.35em;
+  line-height:1.8;
+}
+.scene-flow-b2 li{
+  margin-bottom:10px;
+}
+.scene-stay-b2{
+  margin:16px 0 0;
+  padding:12px 16px;
+  background:var(--surface,#fffdf8);
+  border-left:3px solid var(--accent,#9e4709);
+  line-height:1.8;
+}
+.hotel-cta-b2{
+  margin:28px 0 32px;
+}
+
+@media (max-width:768px){
+  .hotel-spec6-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .pref-filter-b2__toolbar{
+    flex-direction:column;
+    align-items:stretch;
+  }
+  .pref-sort-b2 select{
+    flex:1 1 auto;
+  }
+}
+@media (max-width:480px){
+  .pref-spec6-dl{
+    grid-template-columns:1fr;
+  }
+  .hotel-spec6-grid{
+    grid-template-columns:1fr;
+  }
+}
+/* agy-pass-b2:end */
+
+/* agy-urgent-fixes:start */
+/* ============================================================
+   agy Urgent Fixes (2026-12-08: S-3 / A-1)
+   1. トップヒーロー (.hero-v8) 第2CTA (.btn.ghost) の暗背景上コントラスト確保 (18.5:1)
+   2. 一休.com (.reserve-list) の <a> 外へ移動した VC 計測ピクセルが行高を作らない配置
+   3. モバイル幅 (@media max-width: 768px) でのヘッダーナビ横溢れ・横スクロール (379px -> 375px) 解消
+   ============================================================ */
+.hero-v8 .btn.ghost {
+  background: rgba(255, 253, 248, 0.14);
+  color: #fffdf8;
+  border: 1.5px solid rgba(255, 253, 248, 0.85);
+}
+.hero-v8 .btn.ghost:hover,
+.hero-v8 .btn.ghost:focus-visible {
+  background: rgba(255, 253, 248, 0.26);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.reserve-list li {
+  position: relative;
+}
+.reserve-list li > img {
+  position: absolute;
+  width: 0;
+  height: 1px;
+  border: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  header.site .bar {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 8px 12px;
+    max-width: 100%;
+  }
+  header.site .tagline {
+    display: none;
+  }
+  header.site nav {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-left: 0;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 2px 4px;
+  }
+  header.site nav a,
+  header.site nav summary {
+    min-height: 40px;
+    padding: 6px 8px;
+    font-size: 13.5px;
+  }
+  header.site nav .lang {
+    min-height: 36px;
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+  .nav-areas,
+  .nav-budget {
+    position: static;
+  }
+  .nav-areas-panel {
+    left: 0;
+    right: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px 6px;
+    padding: 10px 12px;
+    border-width: 1px 0;
+    border-radius: 0;
+  }
+  .nav-areas-panel a {
+    white-space: normal;
+    font-size: 13.5px;
+    padding: 6px 8px;
+  }
+  .nav-budget .nav-areas-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-v8 {
+    margin: -22px -16px 0;
+  }
+}
+/* agy-urgent-fixes:end */

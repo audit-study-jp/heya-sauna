@@ -29,19 +29,64 @@ if '.fac-thumb' not in css:
 wp('style.css', css)
 
 # ---------- F-P1-4: label shortening ----------
-def shorten_label(s):
-    s = s.strip()
-    if len(s) <= 60: return s
-    # keep head + first parenthetical group if it fits
-    m = re.match(r'^([^（]{2,30})（([^）]{2,40})）', s)
-    if m:
-        cand = f'{m.group(1)}（{m.group(2)}）'
-        if len(cand) <= 60: return cand
-    cut = s[:57]
-    for sep in ['／', '・', '、', '（']:
+def shorten_label(s, max_len=60):
+    bad_kws = ("確認中", "未確認", "運営発表", "公式")
+    def _balance(txt):
+        out, stack = [], []
+        for ch in txt:
+            if ch == "（":
+                stack.append(len(out)); out.append(ch)
+            elif ch == "）":
+                if stack: stack.pop(); out.append(ch)
+            else:
+                out.append(ch)
+        if stack:
+            out = out[:stack[0]]
+        return "".join(out)
+    def _strip_bad(txt):
+        out, i, n = [], 0, len(txt)
+        while i < n:
+            if txt[i] == "（":
+                depth, j = 1, i + 1
+                while j < n and depth > 0:
+                    if txt[j] == "（": depth += 1
+                    elif txt[j] == "）": depth -= 1
+                    j += 1
+                if depth == 0:
+                    grp = txt[i:j]
+                    if any(k in grp for k in bad_kws):
+                        i = j; continue
+                    inner = _strip_bad(txt[i+1:j-1]).strip(" 　・／、")
+                    if inner:
+                        out.append(f"（{inner}）")
+                    i = j
+                else:
+                    break
+            elif txt[i] == "）":
+                i += 1
+            else:
+                out.append(txt[i]); i += 1
+        return "".join(out)
+    s = re.sub(r"（\s*）", "", _strip_bad((s or "").strip()))
+    s = _balance(s).strip(" 　・／、")
+    if len(s) <= max_len:
+        return s
+    if "／" in s:
+        s_nospec = _balance(re.sub(r"（[^（）]*㎡[^（）]*）", "", s)).strip(" 　・／、")
+        if 0 < len(s_nospec) <= max_len:
+            return s_nospec
+    limit = max(10, max_len - 3)
+    cut = s[:limit]
+    if cut.count("（") != cut.count("）"):
+        return _balance(cut).rstrip("（／・、 　")
+    for sep in ["／", "・", "、"]:
         i = cut.rfind(sep)
-        if i >= 20: cut = cut[:i]; break
-    return cut.rstrip('（／・、 ') + ' ほか'
+        if i >= 15 and cut[:i].count("（") == cut[:i].count("）"):
+            return cut[:i].rstrip("（／・、 　") + " ほか"
+    res = _balance(cut).rstrip("（／・、 　")
+    if res and res != s and len(res) + 3 <= max_len:
+        res += " ほか"
+    return res
 
 gen = rp('build-p1-fixes.py')
 if 'def shorten_label' not in gen:

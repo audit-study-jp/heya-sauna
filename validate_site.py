@@ -229,6 +229,30 @@ for ap in sorted((ROOT / "articles").glob("*.html")):
             if has_spec and not has_scene:
                 warnings.append(f"articles/{ap.name} 段落{pi+1}: 施設紹介がスペック列挙のみの疑い (場面の一文なし)")
 
+# agy-urgent-paren-check:start
+# 11. 括弧整合チェック (S-1 / 2026-12-08 追加):
+# 全HTML（.room-confirm を含む全ページ）で全角括弧「（」と「）」の数が一致しない箇所、
+# および .room-confirm への「確認中」「未確認」「運営発表」混入を不一致として報告する。
+for p, t in texts.items():
+    rel = p.relative_to(ROOT)
+    for rc_m in re.finditer(r'<div class="room-confirm"[^>]*>(.*?)</div>', t, re.S):
+        rc_plain = re.sub(r"<[^>]+>", "", rc_m.group(1))
+        if rc_plain.count("（") != rc_plain.count("）"):
+            errors.append(f"{rel}: .room-confirm の括弧数不一致 ({rc_plain.strip()[:80]})")
+        for bad_kw in ("確認中", "未確認", "運営発表"):
+            if bad_kw in rc_plain:
+                errors.append(f"{rel}: .room-confirm に未確認・内部表記「{bad_kw}」混入 ({rc_plain.strip()[:80]})")
+    t_body = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", t, flags=re.S)
+    if t.count("（") != t.count("）"):
+        errors.append(f"{rel}: ファイル全体の全角括弧数不一致 （={t.count('（')} != ）={t.count('）')}")
+    else:
+        for blk_m in re.finditer(r"<(p|li|dd|dt|td|th|h1|h2|h3|title)\b[^>]*>(.*?)</\1>", t_body, re.S):
+            blk_plain = re.sub(r"<[^>]+>", "", blk_m.group(2))
+            if blk_plain.count("（") != blk_plain.count("）"):
+                errors.append(f"{rel}: <{blk_m.group(1)}> 内の括弧数不一致 ({blk_plain.strip()[:80]})")
+                break
+# agy-urgent-paren-check:end
+
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:
     print(f"不一致 {len(errors)} 件:")

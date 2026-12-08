@@ -18,13 +18,13 @@
 
 | クエリ型 | 受け手ページ | 状態 |
 |---|---|---|
-| <都道府県> サウナ 宿 / サウナ付き客室 / サウナ ホテル | /articles/<都道府県>-sauna-rooms.html（全都道府県分あり）＋ /area/<地域>/<都道府県>.html | title は「<地名>で客室サウナ付きの宿を選ぶ｜<固有の見どころ>」型で固有化済み。重複なし |
-| 東京 サウナ付き 宿 | /articles/tokyo-sauna-rooms.html（12軒） | 固有 title 済み |
-| 大阪 サウナ付き 宿 | /articles/osaka-sauna-rooms.html（11軒） | 固有 title 済み |
-| 京都 サウナ付き 宿 | /articles/kyoto-sauna-rooms.html（4軒） | 固有 title 済み |
+| <都道府県> サウナ 宿 / サウナ付き客室 / サウナ ホテル | /area/<地方>/<都道府県>.html（北海道は /area/hokkaido.html、沖縄は /area/okinawa.html） | /area/ 側へ完全一本化済み（旧 /articles/<都道府県>-sauna-rooms.html は解説本文を /area/ 側へマージし、canonical 設定・sitemap 除外・内部リンク付替済み） |
+| 東京 サウナ付き 宿 | /area/kanto/tokyo.html（12軒） | /area/ 側へ一本化・解説本文マージ済み |
+| 大阪 サウナ付き 宿 | /area/kansai/osaka.html（11軒） | /area/ 側へ一本化・解説本文マージ済み |
+| 京都 サウナ付き 宿 | /area/kansai/kyoto.html（4軒） | /area/ 側へ一本化・解説本文マージ済み |
 | 箱根 サウナ付き 宿 | /articles/hakone-yugawara-sauna-rooms.html（7軒） | 固有 title 済み |
 | 熱海 サウナ付き 宿 | /articles/atami-sauna-rooms.html（4軒） | 固有 title 済み |
-| 別府 サウナ付き 宿 | /articles/oita-sauna-rooms.html（別府・由布院・日田 4軒） | 大分ページが受ける。別府単独ページは軒数不足のため作らない |
+| 別府 サウナ付き 宿 | /area/kyushu/oita.html（別府・由布院・日田 4軒） | 大分県ページ（/area/kyushu/oita.html、解説本文マージ済み）が受ける。別府単独ページは軒数不足のため作らない |
 
 ## テーマ系クエリ
 
