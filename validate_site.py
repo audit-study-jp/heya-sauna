@@ -13,6 +13,7 @@
  6. 全 HTML の JSON-LD が構文的に正しく、ItemList の numberOfItems が実要素数と一致
  7. 内部リンク切れ 0 件 (相対リンクの実在チェック)
  8. a8mat 文字列が施設ページで欠落していない (アフィリリンク保全)
+ 12. facilities.json の photos スキーマ検査およびギャラリー描画・イラスト「イメージ」表記検査
 """
 import glob, json, re, sys
 from pathlib import Path
@@ -252,6 +253,100 @@ for p, t in texts.items():
                 errors.append(f"{rel}: <{blk_m.group(1)}> 内の括弧数不一致 ({blk_plain.strip()[:80]})")
                 break
 # agy-urgent-paren-check:end
+
+# photo-gallery-check:start
+# 12. 施設写真 (photos) スキーマ・ギャラリー描画検査 (2026-12-08 追加):
+# - photos エントリがある場合: credit と alt が空でないこと、scene と source_type が定義済みの値であること、
+#   source_type が illustration の場合は alt またはキャプションに「イメージ」を含むこと。
+# - photos が空の施設に空枠ギャラリーが残っていないこと。
+PHOTO_SCENES = ("arrival", "room", "sauna", "coldbath", "openair", "other")
+PHOTO_SCENE_ORDER = {k: i for i, k in enumerate(PHOTO_SCENES)}
+PHOTO_SOURCE_TYPES = ("permission", "rakuten-api", "vc", "a8", "illustration")
+for f in facs:
+    slug = f.get("slug", "")
+    hp = ROOT / f["url"]
+    ht = texts.get(hp, "")
+    photos = f.get("photos")
+    if photos is None:
+        photos_list = []
+    elif not isinstance(photos, list):
+        errors.append(f"facilities.json:{slug}: photos が配列ではありません ({type(photos).__name__})")
+        continue
+    else:
+        photos_list = photos
+
+    fig_matches = list(re.finditer(
+        r'<figure\b[^>]*class="[^"]*\bphoto-gallery__item\b[^"]*"[^>]*>(.*?)</figure>',
+        ht,
+        re.S,
+    ))
+
+    if not photos_list:
+        if fig_matches or 'class="photo-gallery' in ht:
+            errors.append(f"{f['url']}: photos が空なのにギャラリーHTMLが出力されています")
+        continue
+
+    if len(fig_matches) != len(photos_list):
+        errors.append(
+            f"{f['url']}: facilities.json の photos ({len(photos_list)}件) と描画ギャラリー要素数 ({len(fig_matches)}件) が不一致"
+        )
+
+    indexed_photos = []
+    for idx, ph in enumerate(photos_list):
+        pfx = f"facilities.json:{slug}:photos[{idx}]"
+        if not isinstance(ph, dict):
+            errors.append(f"{pfx}: オブジェクトではありません")
+            continue
+        src = ph.get("src")
+        credit = ph.get("credit")
+        alt = ph.get("alt")
+        scene = ph.get("scene")
+        source_type = ph.get("source_type")
+
+        if not isinstance(src, str) or not src.strip():
+            errors.append(f"{pfx}: src が空です")
+        elif not src.strip().startswith(("http://", "https://", "//", "data:")):
+            s_rel = src.strip()
+            if s_rel.startswith("https://saunaoyado.com/"):
+                s_rel = s_rel[len("https://saunaoyado.com/"):]
+            while s_rel.startswith("../"):
+                s_rel = s_rel[3:]
+            if s_rel.startswith("./"):
+                s_rel = s_rel[2:]
+            s_rel = s_rel.lstrip("/").split("?")[0].split("#")[0]
+            if s_rel and not (ROOT / s_rel).exists():
+                errors.append(f"{pfx}: サイト内画像が存在しません ({s_rel})")
+
+        if not isinstance(credit, str) or not credit.strip():
+            errors.append(f"{pfx}: credit が空です")
+        if not isinstance(alt, str) or not alt.strip():
+            errors.append(f"{pfx}: alt が空です")
+        if not isinstance(scene, str) or scene not in PHOTO_SCENES:
+            errors.append(f"{pfx}: scene が定義済みの値ではありません ({scene!r})")
+        if not isinstance(source_type, str) or source_type not in PHOTO_SOURCE_TYPES:
+            errors.append(f"{pfx}: source_type が定義済みの値ではありません ({source_type!r})")
+
+        indexed_photos.append((idx, ph))
+
+    sorted_indexed = sorted(
+        indexed_photos,
+        key=lambda item: PHOTO_SCENE_ORDER.get(str(item[1].get("scene", "")), 99),
+    )
+    for s_pos, (orig_idx, ph) in enumerate(sorted_indexed):
+        pfx = f"facilities.json:{slug}:photos[{orig_idx}]"
+        html_cap_plain = ""
+        if s_pos < len(fig_matches):
+            cap_m = re.search(r"<figcaption\b[^>]*>(.*?)</figcaption>", fig_matches[s_pos].group(1), re.S)
+            if cap_m:
+                html_cap_plain = _plain(cap_m.group(1)).strip()
+                if "写真提供:" not in html_cap_plain:
+                    errors.append(f"{f['url']}: ギャラリー要素[{s_pos}] のキャプションに「写真提供:」がありません")
+        if ph.get("source_type") == "illustration":
+            alt_s = ph.get("alt") if isinstance(ph.get("alt"), str) else ""
+            cap_s = ph.get("caption") if isinstance(ph.get("caption"), str) else ""
+            if ("イメージ" not in alt_s) and ("イメージ" not in cap_s) and ("イメージ" not in html_cap_plain):
+                errors.append(f"{pfx}: source_type=illustration ですが alt またはキャプションに「イメージ」を含みません")
+# photo-gallery-check:end
 
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:

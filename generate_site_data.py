@@ -362,12 +362,23 @@ def main():
             "url": f"hotel/{slug}.html",
         })
     # 料金データ (price-data.json が正本。手作業でキュレーションした公式確認済み料金のみ)
-    # を facilities へマージする。再生成しても消えないよう、ここで毎回合成する。
+    # および写真データ (facilities.json の photos 配列) を facilities へマージする。
+    # 再生成しても消えないよう、ここで毎回合成する。
+    prev_photos = {}
+    fac_json_path = ROOT/"facilities.json"
+    if fac_json_path.exists():
+        try:
+            for pf in json.loads(fac_json_path.read_text(encoding="utf-8")).get("facilities", []):
+                if isinstance(pf.get("photos"), list):
+                    prev_photos[pf["slug"]] = pf["photos"]
+        except Exception:
+            pass
     price_path = ROOT/"price-data.json"
     price_map = {}
     if price_path.exists():
         price_map = json.loads(price_path.read_text(encoding="utf-8")).get("facilities", {})
     for f in facilities:
+        f["photos"] = prev_photos.get(f["slug"], [])
         pd = price_map.get(f["slug"])
         if pd:
             f["price_band"] = pd["price_band"]

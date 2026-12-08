@@ -23,12 +23,10 @@
 <p class="price-line"><span class="price-badge pb-high">高価格帯</span><span class="meta">公式確認価格: ¥00,000（税・サービス料込）</span></p>
 -->
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
+<!-- photo-gallery-slot: facilities.json に photos が1件以上ある施設のみ、apply-photo-gallery.py がここに .photo-gallery セクションを自動描画する（arrival → room → sauna → coldbath → openair → other の順）。photos が空の施設には一切出力しない（空枠・ダミー画像は置かない）。 -->
 <p class="lead">サウナが付くのは<strong>{{対象客室}}</strong>です。{{書き出しの要点を2〜3文で}}</p>
 <h2>スペック</h2>
-<!-- PHOTO SLOT (Phase2, 2026-12-06): 写真が正規ルートで揃った施設だけ、以下の構造を有効化する。写真が無い施設ではこのブロックごと置かない（ダミー画像・空スロットは公開ページに残さない）。
-<figure class="fac-photos"><img class="fac-photo-main" src="../assets/photos/<slug>/main.jpg" alt="<施設名>のサウナ（正規ルートで取得した写真）">
-<figcaption class="fac-gallery"><img src="../assets/photos/<slug>/sauna.jpg" alt="サウナ"><img src="../assets/photos/<slug>/coldbath.jpg" alt="水風呂"><img src="../assets/photos/<slug>/rest.jpg" alt="外気浴・休憩"></figcaption></figure>
-並び順は体験の流れ（サウナ→水風呂→外気浴）に沿わせる。受け口仕様は fable-structure-phase2-record-20261206.md を参照。 -->
+<!-- 写真ギャラリーはファーストビュー側（photo-gallery-slot）へ統合済み。facilities.json の photos を設定し python3 apply-photo-gallery.py で反映する。 -->
 <table class="spec">
 <tr><th>対象客室</th><td>{{対象客室・室数}}</td></tr>
 <tr><th>広さ・定員</th><td>{{広さ・定員}}</td></tr>
