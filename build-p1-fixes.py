@@ -155,7 +155,7 @@ def hotel_pages(price_map, tm, facs):
         # unit 15: title differentiation for non-room types
         tl = type_label(slug, tm)
         if tl and "room" not in tm.get(slug, "").split():
-            for area_name in ["北海道","東北","関東","中部","関西","中国","四国","九州","沖縄"]:
+            for area_name in ["北海道","東北","関東","中部","関西","中国地方","四国","九州","沖縄"]:
                 old = f"｜{area_name}のサウナ付き客室｜サウなお宿"
                 if old in t:
                     new = f"｜{area_name}の{tl}のある宿｜サウなお宿"

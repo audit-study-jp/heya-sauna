@@ -47,7 +47,7 @@ head = f"""<!DOCTYPE html>
 
 AREA_ORDER = ["hokkaido", "tohoku", "kanto", "chubu", "kansai", "chugoku", "shikoku", "kyushu", "okinawa"]
 AREA_NAME = {"hokkaido": "北海道", "tohoku": "東北", "kanto": "関東", "chubu": "中部", "kansai": "関西",
-             "chugoku": "中国", "shikoku": "四国", "kyushu": "九州", "okinawa": "沖縄"}
+             "chugoku": "中国地方", "shikoku": "四国", "kyushu": "九州", "okinawa": "沖縄"}
 FEATURED = ["richmond-sendai", "milione-jozankei"]
 
 # P1 unit14 (2026-12-06): 3-stage classification from existing confirmed data only

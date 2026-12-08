@@ -17,7 +17,7 @@
    - JS が無くても全件表示のまま（プログレッシブ・エンハンスメント）。
    ============================================================ */
 (function () {
-  var AREA_LABEL = { hokkaido: '北海道', tohoku: '東北', kanto: '関東', chubu: '中部', kansai: '関西', chugoku: '中国', shikoku: '四国', kyushu: '九州', okinawa: '沖縄' };
+  var AREA_LABEL = { hokkaido: '北海道', tohoku: '東北', kanto: '関東', chubu: '中部', kansai: '関西', chugoku: '中国地方', shikoku: '四国', kyushu: '九州', okinawa: '沖縄' };
   var PEOPLE_LABEL = { 1: '1人で', 2: '2人で', 3: '3人で', 4: '4人以上' };
 
   function setup(root) {

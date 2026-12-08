@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 AREAS = [("hokkaido","北海道"),("tohoku","東北"),("kanto","関東"),("chubu","中部"),
-         ("kansai","関西"),("chugoku","中国"),("shikoku","四国"),("kyushu","九州"),("okinawa","沖縄")]
+         ("kansai","関西"),("chugoku","中国地方"),("shikoku","四国"),("kyushu","九州"),("okinawa","沖縄")]
 BANDS = [("budget-under-30000.html","1泊30,000円未満"),
          ("budget-30000-50000.html","1泊30,000円以上50,000円未満"),
          ("budget-over-50000.html","1泊50,000円以上")]

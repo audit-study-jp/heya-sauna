@@ -35,7 +35,7 @@ MAIN="""<main>
 <li>サウナが「付いている」のか「足す」のかも先に確認を。Ocean Retreat NARUTO のテントサウナは有料オプションで事前予約制、宿泊だけの予約では入られません。</li>
 <li>価格は施設提供情報だけでは確定できない宿が多いため、この記事では価格帯を断定していません。総額は各予約画面で確認してください。</li>
 </ul>
-<p>13軒のスペックを並べるなら<a href="../area/shikoku.html">四国の客室サウナ付きホテル一覧</a>へ。中国エリアと合わせた見取り図は<a href="chugoku-shikoku-sauna-rooms.html">中国・四国で客室サウナ付きの宿を選ぶ</a>にあります。</p>
+<p>13軒のスペックを並べるなら<a href="../area/shikoku.html">四国の客室サウナ付きホテル一覧</a>へ。中国地方と合わせた見取り図は<a href="chugoku-shikoku-sauna-rooms.html">中国地方・四国で客室サウナ付きの宿を選ぶ</a>にあります。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER
