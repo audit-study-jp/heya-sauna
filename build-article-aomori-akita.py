@@ -6,7 +6,7 @@ src=open(BASE+'articles/cold-water-bath-guide.html',encoding='utf-8').read()
 HEADER=src[src.index('<header'):src.index('<main>')]
 FOOTER=src[src.index('</main>')+len('</main>'):]
 SLUG='aomori-akita-sauna-rooms'
-TITLE='青森・秋田で客室サウナ付きの宿を選ぶ｜深浦の蔵サウナと横手の蔵の宿、北東北の1日1組2軒'
+TITLE='青森・秋田で客室サウナ付きの宿を選ぶ｜深浦の蔵サウナと横手の蔵の宿、北東北地方の1日1組2軒'
 DESC='青森県と秋田県の掲載は各1軒。深浦町の桜楽 Moana（日本海を望む1日1組の貸切宿・蔵サウナ・最大8名）と、横手市十文字町のMUSIRO STAY＆SAUNA（蔵を改修した1日1組の一棟貸切・定員4名）を、公式確認できた事実だけで紹介します。どちらも蔵のサウナで、どちらも1日1組です。'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":"青森・秋田で客室サウナ付きの宿を選ぶ — 深浦の蔵サウナと横手の蔵の宿","url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-07"},ensure_ascii=False)
 ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://saunaoyado.com/#read"},{"@type":"ListItem","position":3,"name":"青森・秋田で客室サウナ付きの宿を選ぶ","item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
@@ -23,7 +23,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main class="wrap">
 <p class="crumb"><a href="../index.html">トップ</a> ＞ 読みもの ＞ 青森・秋田で客室サウナ付きの宿を選ぶ</p>
 <h1>青森・秋田で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。東北全体の全軒は<a href="../area/tohoku.html">東北の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。東北地方全体の全軒は<a href="../area/tohoku.html">東北地方の宿一覧</a>にあります。</p>
 <p class="lead">青森県と秋田県の掲載は<strong>各1軒</strong>です。どちらも1日1組の一棟貸しで、サウナはどちらも蔵の中。片方は日本海に面した深浦の宿、もう片方は雪の町の横手の宿です。県ごとに1軒しかないからこそ、2軒を並べて書きます。</p>
 <h2>深浦で: 桜楽 Moanaは日本海を望む貸切宿の蔵サウナ</h2>
 <p><a href="../hotel/sakura-moana.html">桜楽 Moana</a>は、2025年4月に青森県深浦町にオープンした1日1組限定の貸切宿です。サウナは宿の蔵にあり、浴室は蔵サウナから直接アクセスできる1階にあります。夕日が沈む日本海を眺めてから蔵の扉を開け、熱に入って、すぐ隣の浴室の湯へ。その往復に、ほかの宿泊客はいません。寝室は3室（ベッドタイプの2人部屋／布団タイプの3人部屋／二段ベッドの部屋）で最大8名まで泊まれるため、二人旅でも家族やグループの滞在でも受け止めます。JR五能線「十二湖駅」から車で約3分、十二湖・青池と不老ふ死温泉へはどちらも車で約10分です。ロウリュの可否と水風呂の有無は公式サイトで明記を確認できていないため、この記事でも確認中として扱います。チェックイン15:00／チェックアウト10:00です。</p>
@@ -35,7 +35,7 @@ MAIN="""<main class="wrap">
 <li>蔵という建物そのものに泊まり、料金の目安まで先に押さえたいなら MUSIRO STAY＆SAUNA。定員は4名です。</li>
 <li>どちらもロウリュ・水風呂は公式確認中です。サウナの仕様を重視する場合は、予約前に各宿の公式サイトで確認してください。</li>
 </ul>
-<p>県別の一覧は<a href="../area/tohoku/aomori.html">青森県の宿一覧</a>と<a href="../area/tohoku/akita.html">秋田県の宿一覧</a>、東北全体は<a href="../area/tohoku.html">東北の宿一覧</a>へ。隣県は<a href="iwate-sauna-rooms.html">岩手で客室サウナ付きの宿を選ぶ</a>、東北全体の俯瞰は<a href="hokkaido-tohoku-sauna-rooms.html">北海道・東北で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>県別の一覧は<a href="../area/tohoku/aomori.html">青森県の宿一覧</a>と<a href="../area/tohoku/akita.html">秋田県の宿一覧</a>、東北地方全体は<a href="../area/tohoku.html">東北地方の宿一覧</a>へ。隣県は<a href="iwate-sauna-rooms.html">岩手で客室サウナ付きの宿を選ぶ</a>、東北地方全体の俯瞰は<a href="hokkaido-tohoku-sauna-rooms.html">北海道地方・東北地方で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

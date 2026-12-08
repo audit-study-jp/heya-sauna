@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""施設追加第4便: 関東総ざらい前半15件（東京9＋神奈川6）"""
+"""施設追加第4便: 関東地方総ざらい前半15件（東京9＋神奈川6）"""
 import re, json, io
 BASE='/home/hatch/workspace/sauna-site/'
 DATE='2026年12月6日'
@@ -49,7 +49,7 @@ def page(f):
     with io.open(BASE+'hotel/'+f['slug']+'.html','w',encoding='utf-8') as fh: fh.write(html)
     print('wrote',f['slug'])
 
-def F(**kw): kw.setdefault('area','関東'); kw.setdefault('area_slug','kanto'); return kw
+def F(**kw): kw.setdefault('area','関東地方'); kw.setdefault('area_slug','kanto'); return kw
 UC='公式で明記を確認できなかったため確認中'
 
 FAC=[

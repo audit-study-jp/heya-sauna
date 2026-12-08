@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""施設追加第21便: 新規発掘リサーチ再回し（中部・山梨2軒）
+"""施設追加第21便: 新規発掘リサーチ再回し（中部地方・山梨2軒）
 A-Frame Villa 八ヶ岳（運営受託発表 PR TIMESで確認）/ ohm nirasaki（公式サイト ohm.villas で確認）"""
 import json, io, re
 BASE='/home/hatch/workspace/sauna-site/'
@@ -16,7 +16,7 @@ def load_parts(srcfile):
 KH, KF = load_parts('hotel/fav-lux-nagasaki.html')
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
 FACILITIES=[
- dict(area='chubu', area_name='中部', header=KH, footer=KF,
+ dict(area='chubu', area_name='中部地方', header=KH, footer=KF,
   slug='a-frame-villa-yatsugatake', name='A-Frame Villa 八ヶ岳（山梨・北杜市高根町）',
   title='A-Frame Villa 八ヶ岳｜三角窓のガラス張り一棟貸し、浴室にHARVIAのプライベートサウナと展望バス、最大8名・2026年7月開業',
   desc='山梨県北杜市高根町村山北割のA-Frame Villa 八ヶ岳。運営受託の発表で、A-Frame構造のガラス張り一棟貸し（81㎡・2LDK・最大8名）の浴室にHARVIA製ヒーターのプライベートサウナと展望バスがあり、南アルプスと田園風景を望むことを確認。2026年7月22日開業。',
@@ -28,7 +28,7 @@ FACILITIES=[
   related=[('ohm-nirasaki.html','ohm nirasaki（山梨・韮崎市穂坂町）'),('kanoa-yamanakako.html','KANOA THE VILLAS 富士山中湖（山梨・山中湖）'),('awaumi-kawaguchiko.html','AWAUMI富士河口湖リゾート（山梨・河口湖）')],
   extra='高根町は八ヶ岳の南麓で、清里方面へ上がる手前の田園地帯です。山梨の掲載はこれまで富士五湖側に寄っていましたが、この棟と韮崎のohmで、県の北西側（八ヶ岳・韮崎）にも軸ができました。景色の主役は富士山ではなく南アルプスと八ヶ岳です。',
   official='https://adv.tokyo-np.co.jp/prtimes/article182393/（運営受託の発表）'),
- dict(area='chubu', area_name='中部', header=KH, footer=KF,
+ dict(area='chubu', area_name='中部地方', header=KH, footer=KF,
   slug='ohm-nirasaki', name='ohm nirasaki（山梨・韮崎市穂坂町）',
   title='ohm nirasaki｜築約400年の移築古民家を再生した1日1組、Harvia Cilindro 6と檜ベンチの貸切サウナにタイルの水風呂・外気浴デッキ、2026年11月開業',
   desc='山梨県韮崎市穂坂町宮久保のohm nirasaki。公式サイトで、約400年の歴史を持つ移築古民家を再生した1日1組の一棟貸し（大人6名まで）に、Harvia Cilindro 6と手づくりの檜ベンチの貸切サウナ、タイル張りの水風呂（暖かい季節は約15℃）、外気浴デッキがあることを確認。2026年11月21日開業。',

@@ -14,7 +14,7 @@ def load_parts(srcfile):
     return src[src.index('<header'):src.index('<main>')], src[src.index('</main>')+len('</main>'):]
 KH, KF = load_parts('hotel/fav-lux-nagasaki.html')
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
-f=dict(area='kansai', area_name='関西', header=KH, footer=KF,
+f=dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
  slug='villa-mon-temps-awaji', name='Villa Mon Temps AWAJI（兵庫・淡路市楠本）',
  title='Villa Mon Temps AWAJI｜楠本の海辺の1日1組、サウナはRoom101の中——76㎡のメインベッドルームに本格プライベートサウナと海を見るジェットバス',
  desc='兵庫県淡路市楠本のVilla Mon Temps AWAJI。公式サイトのRoom101ページで、76㎡のメインベッドルーム（ダブルベッドのツイン）に本格的なプライベートサウナがあり、海が見えるジェットバスを備えることを確認。敷地1,336㎡を1日1組で貸し切る一棟貸しで、寝室は全3室。',

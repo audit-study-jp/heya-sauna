@@ -27,7 +27,7 @@ body='''<main>
 <p>2025年10月に新築された一棟で、定員8名・2寝室（クイーン4台＋布団2組）。サウナは2階にあり、海を見ながら入る形です。全室オーシャンビューで、砂浜は徒歩1分。いちばんの違いは犬で、小型・中型犬2頭まで泊まれて、ドッグランまで付いています（ワクチン証明書の事前提出が必要）。サウナのあとはテラスで海風に当たる過ごし方をホストが案内しています。詳細は<a href="../hotel/nagisato-villa-clover.html">NAGISATO VILLA CLOVERの施設ページ</a>へ。</p>
 <h2>選び分けは3点だけ</h2>
 <ul class="check"><li>冷まし方: プールに浸かりたいならSunset SPA Resort AJI、海風とテラスで足りるならCLOVER</li><li>人数と寝室: 6名・3寝室がSunset、8名・2寝室がCLOVER。大人数で寝室を分けたいか、広く使いたいかで見ます</li><li>犬: 連れて行くならCLOVER一択です。Sunsetはペット不可です</li></ul>
-<p>庵治は高松市街から車で通える距離にあり、イサム・ノグチ庭園美術館まで両軒とも車で約6分です。四国全体の形の違いから見たい人は<a href="shikoku-sauna-rooms.html">四国で客室・貸切サウナ付きの宿を選ぶ</a>を、プール付きの宿を全国で比べたい人は<a href="pool-after-sauna.html">サウナのあと、そのままプールへ入れる宿</a>もどうぞ。</p>
+<p>庵治は高松市街から車で通える距離にあり、イサム・ノグチ庭園美術館まで両軒とも車で約6分です。四国地方全体の形の違いから見たい人は<a href="shikoku-sauna-rooms.html">四国地方で客室・貸切サウナ付きの宿を選ぶ</a>を、プール付きの宿を全国で比べたい人は<a href="pool-after-sauna.html">サウナのあと、そのままプールへ入れる宿</a>もどうぞ。</p>
 </main>
 '''
 (ROOT/"articles/aji-sauna-villas.html").write_text(head+header+body+footer+"</body></html>\n",encoding="utf-8")
@@ -38,11 +38,11 @@ if loc not in t:
     t=t.replace("</urlset>", f'<url><loc>{loc}</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>\n</urlset>')
 sm.write_text(t,encoding="utf-8"); print("sitemap")
 
-# 四国記事 13->15 + 2軒追加
+# 四国地方記事 13->15 + 2軒追加
 p=ROOT/"articles/shikoku-sauna-rooms.html"; t=p.read_text(encoding="utf-8")
 t=t.replace("13軒を県別に、海・蔵・土・舟の形で比べる","15軒を県別に、海・蔵・土・舟の形で比べる")
 t=t.replace("掲載13軒を県別に整理","掲載15軒を県別に整理")
-t=t.replace("四国で客室・貸切サウナ付きの宿を選ぶ — 13軒を県別に比べる","四国で客室・貸切サウナ付きの宿を選ぶ — 15軒を県別に比べる")
+t=t.replace("四国地方で客室・貸切サウナ付きの宿を選ぶ — 13軒を県別に比べる","四国地方で客室・貸切サウナ付きの宿を選ぶ — 15軒を県別に比べる")
 # 香川の節へ追加: SAND BEIGEへのリンク行を探して近くに挿入
 anchor='<a href="../hotel/sand-beige-sanuki.html">'
 idx=t.find(anchor)
@@ -53,10 +53,10 @@ if idx!=-1 and "sunset-spa-aji" not in t:
     t=t[:end+5]+add+t[end+5:]
 p.write_text(t,encoding="utf-8"); print("shikoku updated", "sunset-spa-aji" in t)
 
-# 北海道・東北記事 東北16->17, 36->37 + Arkwood追加
+# 北海道地方・東北地方記事 東北地方16->17, 36->37 + Arkwood追加
 p=ROOT/"articles/hokkaido-tohoku-sauna-rooms.html"; t=p.read_text(encoding="utf-8")
-t=t.replace("北海道20軒・東北16軒まで増えた","北海道20軒・東北17軒まで増えた")
-t=t.replace("東北は<strong>16軒</strong>","東北は<strong>17軒</strong>")
+t=t.replace("北海道地方20軒・東北地方16軒まで増えた","北海道地方20軒・東北地方17軒まで増えた")
+t=t.replace("東北地方は<strong>16軒</strong>","東北地方は<strong>17軒</strong>")
 t=t.replace("掲載36軒の公式確認できた事実","掲載37軒の公式確認できた事実")
 anchor='<a href="../hotel/sauna-cottage-akiu.html">'
 idx=t.find(anchor)

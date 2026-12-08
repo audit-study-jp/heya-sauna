@@ -33,7 +33,7 @@ MAIN="""<main>
 <li>部屋で温泉にも入りたいならISHINOYA 熱海かMoon and Sun。熱海風雅の半露天風呂は温泉ではありません。</li>
 <li>熱海海上花火大会の日は、サウナ付きの部屋から先に埋まります。日程が花火に重なる場合は部屋タイプから押さえてください。</li>
 </ul>
-<p>伊豆方面まで広げると<a href="../hotel/il-azzurri.html">Il Azzurri（西伊豆）</a>のようにサウナ付き客室を増やした宿もあります。中部全体の一覧は<a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a>へ。近くの温泉地同士の違いは<a href="hakone-yugawara-sauna-rooms.html">箱根・湯河原の記事</a>も参考にどうぞ。</p>
+<p>伊豆方面まで広げると<a href="../hotel/il-azzurri.html">Il Azzurri（西伊豆）</a>のようにサウナ付き客室を増やした宿もあります。中部地方全体の一覧は<a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a>へ。近くの温泉地同士の違いは<a href="hakone-yugawara-sauna-rooms.html">箱根・湯河原の記事</a>も参考にどうぞ。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

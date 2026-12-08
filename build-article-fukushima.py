@@ -18,7 +18,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">読みもの</span></nav>
 <h1>福島で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月6日確認）。東北全体の全軒は<a href="../area/tohoku.html">東北の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月6日確認）。東北地方全体の全軒は<a href="../area/tohoku.html">東北地方の宿一覧</a>にあります。</p>
 <p class="lead">福島県内で客室サウナを確認できた掲載は<strong>4軒</strong>。郡山の駅近ホテル、相馬の海辺、猪苗代湖の湖畔、須賀川の山あいと、場所も形も重なりません。ホテルの特別室、部屋を選ばない全室型、1日1組のヴィラ、敷地ごと貸し切るグランピング。福島の4軒は「誰と、どう過ごすか」で選ぶ県です。</p>
 <h2>郡山: 天然温泉ホテルの特別室にサウナがある</h2>
 <p><a href="../hotel/ci-koriyama.html">HOTEL C&amp;I KORIYAMA</a>（郡山市）は、郡山市内で唯一の100%天然温泉（源泉かけ流し「あさかの湯」）を持つ全52室のホテルです。サウナが付くのは52.6㎡の「特別室」（2タイプ・各定員2名）だけで、ジェットバス付きの風呂にサウナが併設されています。出張や用事のついでに泊まって、夜は部屋のサウナ、朝は源泉の湯。都市型ホテルの中に完結した一巡があるのがこの部屋です。ロウリュの可否と水風呂は公式に確認できていないため、その点は予約前に公式サイトで確認してください。</p>
@@ -34,7 +34,7 @@ MAIN="""<main>
 <li>家族やグループで湖畔に籠もるならLakehide Konan（猪苗代湖畔）。1日1組・最大12名です。</li>
 <li>大人数で敷地ごと貸し切りたいなら響きの宿（須賀川）。予約は電話受付です。</li>
 </ul>
-<p>福島県内の一覧は<a href="../area/tohoku/fukushima.html">福島県の宿一覧</a>、東北全体は<a href="../area/tohoku.html">東北の客室サウナ付きホテル一覧</a>へ。東北の選び方は<a href="hokkaido-tohoku-sauna-rooms.html">北海道・東北で客室サウナ付きの宿を選ぶ</a>、隣県は<a href="miyagi-sauna-rooms.html">宮城で客室サウナ付きの宿を選ぶ</a>、<a href="tochigi-sauna-rooms.html">栃木で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>福島県内の一覧は<a href="../area/tohoku/fukushima.html">福島県の宿一覧</a>、東北地方全体は<a href="../area/tohoku.html">東北地方の客室サウナ付きホテル一覧</a>へ。東北地方の選び方は<a href="hokkaido-tohoku-sauna-rooms.html">北海道地方・東北地方で客室サウナ付きの宿を選ぶ</a>、隣県は<a href="miyagi-sauna-rooms.html">宮城で客室サウナ付きの宿を選ぶ</a>、<a href="tochigi-sauna-rooms.html">栃木で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

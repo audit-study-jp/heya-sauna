@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""施設追加第7便: 関西総ざらい 24件（大阪7＋京都3＋兵庫5＋奈良1＋滋賀4＋和歌山4）
+"""施設追加第7便: 関西地方総ざらい 24件（大阪7＋京都3＋兵庫5＋奈良1＋滋賀4＋和歌山4）
 注意書きで再確認が必要な3件（セトレハイランドヴィラ姫路／えにし奈良三条／VILLA MAKINO）は見送り"""
 import json, io, sys
 BASE='/home/hatch/workspace/sauna-site/'
@@ -17,13 +17,13 @@ CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確�
 UC='公式で明記を確認できなかったため確認中'
 def page(f):
     ld1=json.dumps({"@context":"https://schema.org","@type":"LodgingBusiness","name":f['name'],"url":f"https://saunaoyado.com/hotel/{f['slug']}.html","description":f['desc'],"address":{"@type":"PostalAddress","addressCountry":"JP","streetAddress":f['addr_short']}},ensure_ascii=False)
-    ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"関西の宿一覧","item":"https://saunaoyado.com/area/kansai.html"},{"@type":"ListItem","position":3,"name":f['name'],"item":f"https://saunaoyado.com/hotel/{f['slug']}.html"}]},ensure_ascii=False)
+    ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"関西地方の宿一覧","item":"https://saunaoyado.com/area/kansai.html"},{"@type":"ListItem","position":3,"name":f['name'],"item":f"https://saunaoyado.com/hotel/{f['slug']}.html"}]},ensure_ascii=False)
     spec=''.join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k,v in f['spec'])
     reasons=''.join(f'<li><strong>{h}</strong>{b}</li>' for h,b in f['reasons'])
     notes=''.join(f'<li>{n}</li>' for n in f['notes'])
     related=''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in f['related'])
     main=f"""<main>
-<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/kansai.html">関西の宿一覧</a><span class="sep">›</span><span class="current">{f['name']}</span></nav>
+<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/kansai.html">関西地方の宿一覧</a><span class="sep">›</span><span class="current">{f['name']}</span></nav>
 <h1>{f['name']}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
 <p class="lead">{f['conclusion']}</p>{CTA}
@@ -41,7 +41,7 @@ def page(f):
 <p>{f['point']}</p>
 <h2>関連リンク</h2>
 <ul>
-<li><a href="../area/kansai.html">関西の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/kansai.html">関西地方の客室サウナ付きホテル一覧</a></li>
 <li>公式サイト: {f['official']}</li>
 </ul>
 </main>

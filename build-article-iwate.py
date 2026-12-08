@@ -18,7 +18,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">読みもの</span></nav>
 <h1>岩手で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。東北全体の全軒は<a href="../area/tohoku.html">東北の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。東北地方全体の全軒は<a href="../area/tohoku.html">東北地方の宿一覧</a>にあります。</p>
 <p class="lead">岩手県内で客室サウナを確認できた掲載は<strong>4軒</strong>。盛岡・花巻・遠野・岩泉に1軒ずつです。県庁所在地の駅前にして水風呂と外気浴テラスまで部屋で完結するホテル、湖畔の古民家の一棟貸し、サウナは小屋の体験として切り分けた古民家、部屋タイプでサウナの形そのものが変わるリゾート。同じ「岩手のサウナ付きの宿」でも、中身はかなり違います。</p>
 <h2>盛岡の街中で: 熱・水・外気浴が客室とテラスで完結する</h2>
 <p><a href="../hotel/hotel-mazarium.html">HOTEL MAZARIUM</a>（盛岡市・盛岡バスセンター直結）の対象は客室「サウナツイン」です。客室25㎡に、四方を壁で囲まれた吹き抜けのプライベート外気浴テラス16㎡が付きます。フィンランド式サウナはセルフロウリュができ、水風呂もあります。部屋で熱を受けて、水で締めて、テラスで風に当たって、また部屋に戻る。この宿では大浴場へ降りる必要がありません。サウナツインはドリンク無料の仕様で、館内の大浴場「KANAN SPA」にもセルフロウリュ式サウナと地下水の水風呂があるので、気分で使い分けることもできます。先に書いておくと、サウナが付くのはサウナツインだけです。他の客室タイプには付きません。</p>
@@ -35,7 +35,7 @@ MAIN="""<main>
 <li>古民家を一棟で借りて、人数のある滞在の拠点にしたいならKumo Lodge。水まわりの仕様は事前確認を。</li>
 <li>民話の里で焚き火と星空のある夜に熱を入れたいならLien遠野。サウナ小屋体験は別料金で、客室内サウナではありません。</li>
 </ul>
-<p>岩手県内の一覧は<a href="../area/tohoku/iwate.html">岩手県の宿一覧</a>、東北全体は<a href="../area/tohoku.html">東北の客室サウナ付きホテル一覧</a>へ。東北をまとめた<a href="hokkaido-tohoku-sauna-rooms.html">北海道・東北で客室サウナ付きの宿を選ぶ</a>、隣県は<a href="miyagi-sauna-rooms.html">宮城で客室サウナ付きの宿を選ぶ</a>と<a href="fukushima-sauna-rooms.html">福島で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>岩手県内の一覧は<a href="../area/tohoku/iwate.html">岩手県の宿一覧</a>、東北地方全体は<a href="../area/tohoku.html">東北地方の客室サウナ付きホテル一覧</a>へ。東北地方をまとめた<a href="hokkaido-tohoku-sauna-rooms.html">北海道地方・東北地方で客室サウナ付きの宿を選ぶ</a>、隣県は<a href="miyagi-sauna-rooms.html">宮城で客室サウナ付きの宿を選ぶ</a>と<a href="fukushima-sauna-rooms.html">福島で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

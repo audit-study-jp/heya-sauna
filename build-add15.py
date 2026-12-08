@@ -41,13 +41,13 @@ FACILITIES=[
 for f in FACILITIES:
     slug=f['slug']; name=f['name']
     ld1=json.dumps({"@context":"https://schema.org","@type":"LodgingBusiness","name":name,"url":f"https://saunaoyado.com/hotel/{slug}.html","description":f['desc'],"address":{"@type":"PostalAddress","addressCountry":"JP","streetAddress":f['addr']}},ensure_ascii=False)
-    ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"関西の宿一覧","item":"https://saunaoyado.com/area/kansai.html"},{"@type":"ListItem","position":3,"name":name,"item":f"https://saunaoyado.com/hotel/{slug}.html"}]},ensure_ascii=False)
+    ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"関西地方の宿一覧","item":"https://saunaoyado.com/area/kansai.html"},{"@type":"ListItem","position":3,"name":name,"item":f"https://saunaoyado.com/hotel/{slug}.html"}]},ensure_ascii=False)
     spec_html=''.join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k,v in f['spec'])
     reasons_html=''.join(f'<li><strong>{h}</strong>{b}</li>' for h,b in f['reasons'])
     notes_html=''.join(f'<li>{n}</li>' for n in f['notes'])
     related_html=''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in f['related'])
     main=f"""<main>
-<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/kansai.html">関西の宿一覧</a><span class="sep">›</span><span class="current">{name}</span></nav>
+<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/kansai.html">関西地方の宿一覧</a><span class="sep">›</span><span class="current">{name}</span></nav>
 <h1>{name}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
 <p class="lead">{f['conclusion']}</p>{CTA}
@@ -65,7 +65,7 @@ for f in FACILITIES:
 <p>{f['extra']}</p>
 <h2>関連リンク</h2>
 <ul>
-<li><a href="../area/kansai.html">関西の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/kansai.html">関西地方の客室サウナ付きホテル一覧</a></li>
 <li><a href="../articles/awaji-sauna-rooms.html">淡路島でサウナ付きの宿を選ぶ</a></li>
 <li>公式サイト: {f['official']}</li>
 </ul>

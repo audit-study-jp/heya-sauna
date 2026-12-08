@@ -38,7 +38,7 @@ MAIN="""<main>
 <li>対象が1室・1棟だけの宿が多い県です。予約時は客室名・棟名まで確認してください（三木屋は22号室、グランマーレはモルトドーム、Mon TempsはRoom101）。</li>
 <li>大人数の貸切なら定員10名の淡凪や、桟橋のあるLentement、船のような使い方まで含めて島側に選択肢が集まっています。</li>
 </ul>
-<p>兵庫県内の一覧は<a href="../area/kansai/hyogo.html">兵庫県の宿一覧</a>、関西全体は<a href="../area/kansai.html">関西の客室サウナ付きホテル一覧</a>へ。</p>
+<p>兵庫県内の一覧は<a href="../area/kansai/hyogo.html">兵庫県の宿一覧</a>、関西地方全体は<a href="../area/kansai.html">関西地方の客室サウナ付きホテル一覧</a>へ。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

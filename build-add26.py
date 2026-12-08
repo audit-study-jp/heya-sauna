@@ -15,7 +15,7 @@ def page(slug,title,desc,name,crumb_area,conclusion,spec,reasons,notes,related,e
     specrows="".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k,v in spec)
     rel="".join(f'<li><a href="{u}">{t}</a></li>' for u,t in related)
     body=f'''<main>
-<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/hokkaido.html">北海道の宿一覧</a><span class="sep">›</span><a href="../area/hokkaido/hokkaido.html">北海道の宿一覧</a><span class="sep">›</span><span class="current">{name}</span></nav>
+<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/hokkaido.html">北海道地方の宿一覧</a><span class="sep">›</span><a href="../area/hokkaido/hokkaido.html">北海道地方の宿一覧</a><span class="sep">›</span><span class="current">{name}</span></nav>
 <h1>{name}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
 <p class="lead">{conclusion}</p><div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の棟・客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>
@@ -33,7 +33,7 @@ def page(slug,title,desc,name,crumb_area,conclusion,spec,reasons,notes,related,e
 <p>{extra}</p>
 <h2>関連リンク</h2>
 <ul>
-<li><a href="../area/hokkaido.html">北海道の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/hokkaido.html">北海道地方の客室サウナ付きホテル一覧</a></li>
 {rel}
 <li>公式サイト: {official}</li>
 </ul>
@@ -60,7 +60,7 @@ page("erusa-rusutsu",
 "<strong>120㎡を6名で使う一棟型。</strong>ホテルの1室ではなく3LDKの家なので、サウナの順番待ちをリビングで過ごせます。",
 "<strong>ルスツリゾートの無料送迎がある。</strong>滑る日とサウナの日を分けずに組めます。"],
 ["水風呂とロウリュの有無は確認できていません。冷水シャワーで済ませる前提で検討してください。","料金は運営の公式物件一覧で1室94,500円〜と表示されていましたが、時期で変わるため予約画面で確認してください（当サイトでは価格帯バッジは付けていません）。"],
-[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道・東北で客室サウナ付きの宿を選ぶ")],
+[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道地方・東北地方で客室サウナ付きの宿を選ぶ")],
 "ニセコ側の掲載がアンヌプリの1軒だったところに、ルスツ側の選択肢が入りました。同じ後志でも、ゲレンデ直結のホテルではなく、車で数分の家を借りる形です。",
 "https://hana-pj.com/（HANA NISEKO RUSUTSU 公式サイト）")
 
@@ -83,8 +83,8 @@ page("sanu-niseko-1st",
 "<strong>雪の季節の使い方がはっきりしている。</strong>冬はスキー拠点、春から秋はワーケーション拠点という位置づけが公式発表にあります。",
 "<strong>淡路島1stと建物の考え方が違う。</strong>こちらはCABIN MOSSで、天窓付きの風呂と床暖房が公式発表の写真説明に出てきます。"],
 ["水風呂・ロウリュは公式発表で確認できていません。","会員制サービスのため、一般のホテル予約と同じ手順では泊まれない場合があります。公式サイトで最新の利用方法を確認してください。"],
-[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道・東北で客室サウナ付きの宿を選ぶ")],
-"北海道のSANUはこのニセコが最初です。淡路島1stを載せたときと同じく、泊まり方そのものが通常のホテルと違う点を先に書いておきます。",
+[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道地方・東北地方で客室サウナ付きの宿を選ぶ")],
+"北海道地方のSANUはこのニセコが最初です。淡路島1stを載せたときと同じく、泊まり方そのものが通常のホテルと違う点を先に書いておきます。",
 "https://2h.sa-nu.com/（SANU 2nd Home ブランドサイト）")
 
 page("rusutsu-resort-wellness",
@@ -105,6 +105,6 @@ page("rusutsu-resort-wellness",
 "<strong>ロウリュにアロマオイルが使える。</strong>プラン情報に明記があります。香りを持ち込むのではなく、部屋の設備として用意されている側です。",
 "<strong>リゾートの食事・温泉と組み合わせられる。</strong>一棟貸しと違い、館内のレストランとルスツ温泉「ことぶきの湯」が同じ滞在に入ります。"],
 ["対象はウェルネスルームの客室タイプだけです。通常客室には客室サウナはありません。","16歳以上を対象に設計された部屋です。小さい子ども連れの場合は施設へ確認してください。"],
-[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道・東北で客室サウナ付きの宿を選ぶ"),("erusa-rusutsu.html","Erusa Rusutsu（北海道・留寿都村）")],
+[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道地方・東北地方で客室サウナ付きの宿を選ぶ"),("erusa-rusutsu.html","Erusa Rusutsu（北海道・留寿都村）")],
 "留寿都村に2軒目の掲載です。家を借りるErusaと、ホテルの最上階で済ませるこちら。同じ村で比べられるようになりました。",
 "https://rusutsu.com/rusutsu-wellness/（公式・ルスツウェルネス）")

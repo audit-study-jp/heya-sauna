@@ -63,7 +63,7 @@ page("coco-villa-okinawa-nakijin",
 "<strong>サウナの監修者に名前がある。</strong>SAUNAグリンピアのオーナーがフル監修と公式が明記していて、HARVIA＋セルフロウリュ＋チラーの組み立てにもその意図が出ています。",
 "<strong>薪とタオルが宿泊に含まれる。</strong>焚き火用の薪は1泊目2バケツ、タオルは1泊につき1人1セットが無料分。追加は有料で、注文はチェックイン日の3日前までです。"],
 ["水風呂は1名用です。グループで回す場合はプールと併用する前提で計画してください。","水風呂の水はチェックアウトまでに抜く決まりです。最終日の朝サウナは時間に余裕を持ってください。","21:00〜翌8:00は騒音禁止時間で、屋外設備（BBQ・焚き火・サウナ）の利用もこの時間帯は控えるルールです。夜の外気浴は静かに。","ナイトウェアの用意はありません。持参が必要です。"],
-[("../articles/kyushu-okinawa-sauna-rooms.html","九州・沖縄で客室サウナ付きの宿を選ぶ"),("../articles/pool-after-sauna.html","サウナのあと、そのままプールへ入れる宿"),("merivas-motobu.html","MERIVAS MOTOBU（沖縄・本部町）")],
+[("../articles/kyushu-okinawa-sauna-rooms.html","九州地方・沖縄で客室サウナ付きの宿を選ぶ"),("../articles/pool-after-sauna.html","サウナのあと、そのままプールへ入れる宿"),("merivas-motobu.html","MERIVAS MOTOBU（沖縄・本部町）")],
 "今帰仁村の掲載は古宇利島のOne Suite THE GRANDに続く形ですが、こちらはホテルではなく無人の一棟貸しです。本部町のMERIVAS MOTOBUと並べると、北部は「チラー付き水風呂のある貸切」が2軒並ぶエリアになりました。違いは水の先で、MERIVASは水深110cmの露天風呂、こちらはプールです。",
 "https://coco-villa.jp/villa/okinawa-nakijin/（公式サイト）")
 
@@ -95,14 +95,14 @@ t=t.replace("<li>6名以上の宿泊はメールでの問い合わせが必要�
 "<li>定員の上限は予約経路で表示が違います（公式サイト予約は最大10名、一休.comは1〜9名）。大人数の日は予約前に経路側の上限を確認してください。価格はプランで変動するため表示していません。</li>")
 p.write_text(t,encoding="utf-8"); print("sand-beige updated")
 
-# 四国記事: 最大9名 -> 公式の最大10名
+# 四国地方記事: 最大9名 -> 公式の最大10名
 p=ROOT/"articles/shikoku-sauna-rooms.html"; t=p.read_text(encoding="utf-8")
 t=t.replace("舟形サウナから海まで3秒の一棟ヴィラ（最大9名）","舟形サウナから海まで3秒の一棟ヴィラ（公式サイト予約で最大10名。サウナは漁船をリノベーションしたものと公式が説明）")
 p.write_text(t,encoding="utf-8"); print("shikoku article updated")
 
-# 九州・沖縄記事: 沖縄16->17 + COCO追加
+# 九州地方・沖縄記事: 沖縄16->17 + COCO追加
 p=ROOT/"articles/kyushu-okinawa-sauna-rooms.html"; t=p.read_text(encoding="utf-8")
-t=t.replace("九州27軒・沖縄16軒まで増えた","九州27軒・沖縄17軒まで増えた")
+t=t.replace("九州地方27軒・沖縄16軒まで増えた","九州地方27軒・沖縄17軒まで増えた")
 t=t.replace("沖縄は<strong>16軒</strong>になりました","沖縄は<strong>17軒</strong>になりました")
 anchor='<li><a href="../hotel/merivas-motobu.html">MERIVAS MOTOBU（本部町）</a>'
 add='<li><a href="../hotel/coco-villa-okinawa-nakijin.html">COCO VILLA 沖縄今帰仁（今帰仁村）</a> — 2026年6月開業。HARVIAの室内サウナ（セルフロウリュ可）にチラー付き水風呂（1名用）と、その先にプール。今帰仁の高台で夕日側に開けた1棟です。</li>\n'

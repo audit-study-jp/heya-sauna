@@ -17,7 +17,7 @@ def load_parts(srcfile):
 KH, KF = load_parts('hotel/fav-lux-nagasaki.html')
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
 FACILITIES=[
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='coral-resort-atsuhama', name='CORAL RESORT atsuhama（兵庫・洲本市厚浜）',
   title='CORAL RESORT atsuhama｜厚浜の24時間滞在型リゾート、ヴィラ全4ルームに専用サウナとプール・ジャグジー、共用BAR&POOLは翌11時まで',
   desc='兵庫県洲本市中川原町厚浜のCORAL RESORT atsuhama。公式サイトで、ヴィラスタイル2棟4ルームの全てに専用サウナ・プライベートプール・ジャグジー付きバスルームがあり、共用施設CORAL BAR & POOLが当日11時から翌日11時まで使える24時間滞在型であることを確認。',
@@ -29,10 +29,10 @@ FACILITIES=[
   related=[('lentement-awaji.html','Lentement suite-villa AWAJI（兵庫・洲本市由良）'),('hous-agal-awaji.html','HOUS_AGAL Beach Club & Villa 淡路（兵庫・洲本市由良）'),('scene88-awaji.html','淡路プライベートヴィラ SCENE88 -シーン88-（兵庫・淡路市佐野）')],
   extra='厚浜は洲本の市街から海沿いに少し入った集落で、島の東海岸のヴィラ群（由良・釜口）とは客層の組み立てが違います。こちらは「施設全体を24時間使う」リゾート型で、棟を借り切る一棟貸し型ではありません。大人数のグループで、共用施設の賑わいも含めて楽しむ日に向きます。',
   official='https://coral-resort.jp/atsuhama/（公式サイト）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='villa-virgin-valley-awaji', name='美食とオリーブの宿 ヴィラバージンバレー淡路（兵庫・淡路市楠本）',
   title='ヴィラバージンバレー淡路｜3,500本のオリーブ園の中の4棟、全棟にプライベートプールとロウリュ専用サウナ、うち2棟は愛犬可・2026年7月開業',
-  desc='兵庫県淡路市楠本の美食とオリーブの宿 ヴィラバージンバレー淡路。運営会社の公式ページで、関西最大級の自社オリーブ園（3,500本）の中の全4棟にプライベートプールとロウリュを楽しめる専用サウナがあり、ロウリュアロマにオリーブを使うことを確認。2026年7月開業。',
+  desc='兵庫県淡路市楠本の美食とオリーブの宿 ヴィラバージンバレー淡路。運営会社の公式ページで、関西地方最大級の自社オリーブ園（3,500本）の中の全4棟にプライベートプールとロウリュを楽しめる専用サウナがあり、ロウリュアロマにオリーブを使うことを確認。2026年7月開業。',
   addr='兵庫県淡路市楠本2905番15',
   spec=[('対象','独立したヴィラ全4棟が対象。各棟に専用サウナとプライベートプール、プライベートガーデン'),('サウナ種別','各棟の専用サウナ。形式（バレル等）の明記は運営ページで確認できず確認中'),('セルフロウリュ','可。ロウリュ用のアロマはオリーブ（各棟の体験として「ロウリュアロマオリーブ」を用意、運営会社の公式ページ）'),('水風呂','専用水風呂の明記は運営ページで確認できず確認中。冷却はプライベートプールが案内されている'),('客室','全4棟のうち2棟は愛犬と泊まれるドッグフレンドリーヴィラ（庭と室内はリードフリー、愛犬用アメニティあり）。食事はミシュラン12年連続星獲得シェフ監修のコース（運営ページ）'),('開業','2026年7月開業（運営会社の発表）'),('所在地・アクセス','兵庫県淡路市楠本2905番15。チェックインは園内のレストラン「ビストロカラト Virgin Valley 淡路島」で受付。大磯港／淡路ICのバス停への送迎は13時〜14時の迎えのみ（運営ページ）'),('公式確認日',DATE+'（運営会社ブッキングリゾートの公式施設ページ villa.awaji-domeglamping.com で確認）')],
   conclusion='ヴィラバージンバレー淡路は、淡路市楠本の<strong>オリーブ園の中に立つ4棟のヴィラ</strong>です。全棟にプライベートプールと専用サウナがあり、ロウリュのアロマは園のオリーブ。サウナの香りまで土地の産物で閉じる宿は、淡路島の掲載でもここだけです。',
@@ -41,7 +41,7 @@ FACILITIES=[
   related=[('scene88-awaji.html','淡路プライベートヴィラ SCENE88 -シーン88-（兵庫・淡路市佐野）'),('kamome-pool-house.html','KAMOME SLOW HOTEL POOL HOUSE（兵庫・淡路市郡家）'),('sanu-awajishima-1st.html','SANU 2nd Home 淡路島1st（兵庫・淡路市生穂）')],
   extra='楠本は淡路市の内陸寄りで、海沿いの棟が並ぶ淡路島のヴィラ群の中では珍しく「畑と園」が景色の中心です。同じ楠本にはVilla Mon Temps AWAJI（未掲載・客室内サウナは一部ルーム）もあり、北部の内陸エリアに高価格帯の一棟貸しが集まり始めています。海ではなく緑で選ぶ日の候補です。',
   official='https://villa.awaji-domeglamping.com/（運営会社の公式施設ページ）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='lentement-awaji', name='Lentement suite-villa AWAJI（兵庫・洲本市由良）',
   title='Lentement suite-villa AWAJI｜由良の1日1組、独立型サウナルームに最新HARVIAと岩盤浴、船で着けるプライベート桟橋付き',
   desc='兵庫県洲本市由良町由良のLentement suite-villa AWAJI。TOMARIBIと一休.comの施設情報で、1日1組限定の一棟貸し（最大6名）に、最新HARVIAサウナを備えた独立型サウナルームと岩盤浴、室内ジャグジーがあり、船が横付けできるプライベート桟橋を持つことを確認。2023年12月開業。',
@@ -53,7 +53,7 @@ FACILITIES=[
   related=[('coral-resort-atsuhama.html','CORAL RESORT atsuhama（兵庫・洲本市厚浜）'),('hous-agal-awaji.html','HOUS_AGAL Beach Club & Villa 淡路（兵庫・洲本市由良）'),('yudo-awaji.html','みけつくに淡路島 湯導-yudo-（兵庫・南あわじ）')],
   extra='由良は洲本の南の港町で、同じ由良のHOUS_AGALが「海まで数歩の2棟型」なのに対して、こちらは1組だけを受け入れる大きな1棟です。敷地989㎡という数字は淡路島の一棟貸しでも最大級の部類で、人数よりも「空間の余り」で選ぶ宿です。',
   official='https://www.ikyu.com/00051756/（一休.comの施設ページ）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='scene88-awaji', name='淡路プライベートヴィラ SCENE88 -シーン88-（兵庫・淡路市佐野）',
   title='SCENE88 -シーン88-｜淡路市佐野の1日1組、プールサイドのバレルサウナは24時間セルフロウリュ可、プールが水風呂代わり・2026年GW開業',
   desc='兵庫県淡路市佐野の淡路プライベートヴィラ SCENE88 -シーン88-。公式サイトと運営会社の発表で、1日1組限定の一棟貸し（最大6名）に、24時間使える専用バレルサウナ（セルフロウリュ可）と中庭のプライベートプール、屋外温水ジャグジーがあることを確認。2026年ゴールデンウィーク開業。',
@@ -65,7 +65,7 @@ FACILITIES=[
   related=[('villa-virgin-valley-awaji.html','美食とオリーブの宿 ヴィラバージンバレー淡路（兵庫・淡路市楠本）'),('ocean-bridge-awaji.html','Ocean Bridge Awaji（兵庫・淡路市岩屋）'),('marine-base-awaji.html','MARINE BASE AWAJI（兵庫・淡路市殿内）')],
   extra='佐野は淡路市の北部、東浦側の海沿いです。岩屋の2棟（Ocean Bridge／ジェイアイランド）が橋の眺めで押すのに対して、こちらは建物に囲まれた中庭の内向きの作り。島の北側で「外の景色より中の設備」で選ぶなら、この棟が先に来ます。',
   official='https://www.villa-awaji-resort.com/（公式サイト）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='villa-luar-awaji', name='Villa LUAR -ルアール-（兵庫・南あわじ市福良）',
   title='Villa LUAR｜福良湾を見下ろす高台の1日1組、プライベートプールとサウナにカラオケまで、民宿瀬登の食事が付く一棟貸し・2024年開業',
   desc='兵庫県南あわじ市福良のVilla LUAR -ルアール-。TOMARIBIと楽天トラベルの施設提供情報で、福良湾を見下ろす高台の1日1組限定の一棟貸し（最大6名）に、プライベートプールとサウナ、カラオケ、BBQ設備があることを確認。2024年開業、民宿瀬登を併設。',
@@ -163,7 +163,7 @@ for f in FACILITIES:
     idx=idx[:cs]+INDEX_CARDS[slug]+'\n'+idx[cs:]
     krow_end=idx.index('</tr>', idx.index('hotel/kamome-pool-house.html">KAMOME SLOW HOTEL POOL HOUSE</a></td>'))+len('</tr>')
     idx=idx[:krow_end]+'\n'+INDEX_ROWS[slug]+idx[krow_end:]
-for old,new in [('全国234軒（個別ページ233軒＋補欠掲載1軒）','全国239軒（個別ページ238軒＋補欠掲載1軒）'),('全233軒（＋補欠掲載1軒）','全238軒（＋補欠掲載1軒）'),('233軒中43軒','238軒中43軒'),('関西47軒を','関西52軒を')]:
+for old,new in [('全国234軒（個別ページ233軒＋補欠掲載1軒）','全国239軒（個別ページ238軒＋補欠掲載1軒）'),('全233軒（＋補欠掲載1軒）','全238軒（＋補欠掲載1軒）'),('233軒中43軒','238軒中43軒'),('関西地方47軒を','関西地方52軒を')]:
     assert old in idx, old
     idx=idx.replace(old,new,1)
 open(BASE+'index.html','w',encoding='utf-8').write(idx)

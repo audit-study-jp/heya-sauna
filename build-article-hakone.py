@@ -47,7 +47,7 @@ MAIN=f"""<main>
 <li>施設ページのスペック表で、対象客室と水風呂の有無をタイプ単位で確認する</li>
 <li>公式サイトで対象タイプの空室を見て、agodaリンク設置済みの宿はそのまま総額確認へ進む</li>
 </ol>
-<p>エリア全体の一覧は<a href="../area/kanto.html">関東の客室サウナ付きホテル一覧</a>にあります。水風呂の考え方を先に固めたい人は<a href="cold-water-bath-guide.html">客室サウナの水風呂ガイド</a>、蒸気の立て方は<a href="loyly-guide.html">ロウリュガイド</a>もどうぞ。</p>
+<p>エリア全体の一覧は<a href="../area/kanto.html">関東地方の客室サウナ付きホテル一覧</a>にあります。水風呂の考え方を先に固めたい人は<a href="cold-water-bath-guide.html">客室サウナの水風呂ガイド</a>、蒸気の立て方は<a href="loyly-guide.html">ロウリュガイド</a>もどうぞ。</p>
 </main>
 """
 with io.open(BASE+f'articles/{SLUG}.html','w',encoding='utf-8') as fh: fh.write(HEAD+HEADER+MAIN+FOOTER)

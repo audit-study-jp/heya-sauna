@@ -15,7 +15,7 @@ def load_parts(srcfile):
 KH, KF = load_parts('hotel/fav-lux-nagasaki.html')
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
 FACILITIES=[
- dict(area='kanto', area_name='関東', header=KH, footer=KF,
+ dict(area='kanto', area_name='関東地方', header=KH, footer=KF,
   slug='gajoen-tokyo-lxr', name='雅叙園東京 LXRホテルズ＆リゾーツ（東京・目黒）',
   title='雅叙園東京 LXR｜リニューアル11室は全室プライベートサウナ付き、70〜120㎡・2026年12月3日グランドオープン',
   desc='東京都目黒区下目黒の雅叙園東京 LXRホテルズ＆リゾーツ。ヒルトン公式サイトとホテルの発表で、2026年12月3日にグランドオープンしたリニューアル客室11室（70〜120㎡）の全室にプライベートサウナがあることを確認。全60室、約2,500点の日本美術、チェックイン15時・チェックアウト12時。',
@@ -27,7 +27,7 @@ FACILITIES=[
   related=[('okura-tokyo-heritage.html','オークラ東京 ヘリテージウイング（東京・虎ノ門）'),('hotel-minato-azabujuban.html','ホテルミナト麻布十番（東京・麻布十番）'),('saunaland-asakusa.html','サウナランド浅草（東京・浅草）')],
   extra='東京の掲載は、浅草や北参道のサウナ特化型と、麻布・虎ノ門のホテル型が中心でした。目黒に「老舗の美術館ホテル型」が1軒入ります。サウナの温度や水風呂の冷たさを比べる相手ではなく、館内の美術と部屋の広さに、熱が付いてくる宿です。',
   official='https://www.hilton.com/ja/hotels/tyoolol-gajoen-tokyo/（ヒルトン公式サイト）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='yudo-awaji', name='みけつくに淡路島 湯導-yudo-（兵庫・南あわじ）',
   title='湯導-yudo- 淡路島｜全3棟に24時間バレルサウナと専用水風呂、人工ラドン露天風呂まで付く1日3組のキャビン',
   desc='兵庫県南あわじ市松帆西路のみけつくに淡路島 湯導-yudo-。公式サイトで、2026年10月23日開業の全3棟（1日3組限定）すべてに、24時間使えるプライベートバレルサウナと専用水風呂、人工ラドン温泉の露天風呂があることを確認。各棟キッチンとBBQガーデン付き。公式サイトで確認。',
@@ -39,7 +39,7 @@ FACILITIES=[
   related=[('awana-awaji.html','淡凪 -Awana-（兵庫・南あわじ）'),('hotel-anaga-totonou.html','HOTEL ANAGA「TOTONOUスイート ～澄～」（兵庫・南あわじ）'),('boxy-awaji.html','THE BOXY AWAJI（兵庫・淡路島）')],
   extra='南あわじの掲載は、ホテルアナガの1室限定スイートと淡凪の一棟型がありました。湯導はその中間にあたる「キャビン型」で、全棟サウナ付き・24時間という条件は島の南側では初めてです。慶野松原まで近いので、海水浴の季節は海とサウナの往復もできます。',
   official='https://www.saunaglamping-awaji.com/（公式サイト）'),
- dict(area='chubu', area_name='中部', header=KH, footer=KF,
+ dict(area='chubu', area_name='中部地方', header=KH, footer=KF,
   slug='yutoriba-atami', name='YUTORIBASTAY ATAMI（静岡・熱海）',
   title='YUTORIBASTAY ATAMI｜サウナメーカーが作った一棟貸し、HUUMストーブ85〜90℃・セルフロウリュ可、熱海駅徒歩10分',
   desc='静岡県熱海市海光町のYUTORIBASTAY ATAMI。運営会社Vanwavesの発表で、2026年11月に開業した最大8名の一棟貸しに、サーモウッドヒノキのサウナ室（HUUM製ストーブ・室温85〜90℃・セルフロウリュ可）と陶器の水風呂、熱海温泉の露天風呂があることを確認。1棟1泊40,000円から。',
@@ -149,7 +149,7 @@ for f in FACILITIES:
     # compare row: append before end of compare table — insert after kamome row
     krow_end=idx.index('</tr>', idx.index('hotel/kamome-pool-house.html">KAMOME SLOW HOTEL POOL HOUSE</a></td>'))+len('</tr>')
     idx=idx[:krow_end]+'\n'+INDEX_ROWS[slug]+idx[krow_end:]
-for old,new in [('全国227軒（個別ページ226軒＋補欠掲載1軒）','全国230軒（個別ページ229軒＋補欠掲載1軒）'),('全226軒（＋補欠掲載1軒）','全229軒（＋補欠掲載1軒）'),('226軒中43軒','229軒中43軒'),('関西42軒を','関西43軒を')]:
+for old,new in [('全国227軒（個別ページ226軒＋補欠掲載1軒）','全国230軒（個別ページ229軒＋補欠掲載1軒）'),('全226軒（＋補欠掲載1軒）','全229軒（＋補欠掲載1軒）'),('226軒中43軒','229軒中43軒'),('関西地方42軒を','関西地方43軒を')]:
     assert old in idx, old
     idx=idx.replace(old,new,1)
 open(BASE+'index.html','w',encoding='utf-8').write(idx)

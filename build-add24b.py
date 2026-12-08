@@ -50,8 +50,8 @@ MAIN=f"""<main>
 <p>グループなら<a href="../hotel/earthboat-kurohime.html">黒姫</a>一択に近いです。計10台の村型で、2棟セットプラン（最大6名）があります。食を外したくないなら<a href="../hotel/earthboat-nojiriko.html">野尻湖</a>。LAMP野尻湖のレストランが敷地内にあり、チェックアウトも11:00と遅めです。犬連れの条件から選びたい人は<a href="pet-friendly-sauna-rooms.html">犬と泊まれる客室サウナ付きの宿</a>もどうぞ。</p>
 <h2>関連リンク</h2>
 <ul>
-<li><a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a></li>
-<li><a href="../area/kanto.html">関東の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/kanto.html">関東地方の客室サウナ付きホテル一覧</a></li>
 <li>公式サイト: https://earthboat.jp/（Earthboat）</li>
 </ul>
 </main>

@@ -15,7 +15,7 @@ def load_parts(srcfile):
 KH, KF = load_parts('hotel/fav-lux-nagasaki.html')
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
 FACILITIES=[
- dict(area='chubu', area_name='中部', slug='fuji-villa-go', name='Fuji Private Villa 郷-GO-（山梨・富士河口湖町大石）',
+ dict(area='chubu', area_name='中部地方', slug='fuji-villa-go', name='Fuji Private Villa 郷-GO-（山梨・富士河口湖町大石）',
   title='Fuji Private Villa 郷-GO-｜河口湖・大石の1日1組、パノラマガラスのバレルサウナから富士山を見る',
   desc='山梨県富士河口湖町大石のFuji Private Villa 郷-GO-。2026年10月24日開業の1日1組・最大7名の一棟貸し。屋外に本場エストニア産のプライベートバレルサウナ（パノラマガラス越しに富士山）と水風呂、ジェットバスを備えることを公式サイトと運営発表で確認。',
   addr='山梨県南都留郡富士河口湖町大石880',
@@ -30,7 +30,7 @@ FACILITIES=[
   card='<div class="card"><span class="badge">山梨・河口湖町大石</span><h3><a href="hotel/fuji-villa-go.html">Fuji Private Villa 郷-GO-</a></h3><p>2026年10月開業の1日1組。エストニア産バレルサウナのパノラマガラス越しに富士山、水風呂も屋外。</p><div class="spec-chips"><span class="spec-chip">1日1組</span><span class="spec-chip">バレルサウナ</span><span class="spec-chip">最大7名</span></div></div>',
   card_anchor='hotel/awaumi-kawaguchiko.html',
   row_anchor='hotel/awaumi-kawaguchiko.html">AWAUMI 富士河口湖</a></td>'),
- dict(area='kanto', area_name='関東', slug='earthboat-saitama-kawajima', name='Earthboat Saitama Kawajima（埼玉・川島町）',
+ dict(area='kanto', area_name='関東地方', slug='earthboat-saitama-kawajima', name='Earthboat Saitama Kawajima（埼玉・川島町）',
   title='Earthboat Saitama Kawajima｜鳥羽井沼のほとり、電気ストーブサウナと水風呂、ペットは頭数制限なし',
   desc='埼玉県比企郡川島町・鳥羽井沼自然公園内のEarthboat Saitama Kawajima。公式サイトで、全室プライベートサウナ付き・電気式サウナと水風呂（温水利用可）、定員4名、ペット同伴可（種類・大きさ・頭数の制限なし）を確認。都心から約1時間、圏央道・川島ICから約5分。',
   addr='埼玉県比企郡川島町鳥羽井新田258-1 鳥羽井沼自然公園内',
@@ -45,7 +45,7 @@ FACILITIES=[
   card='<div class="card"><span class="badge">埼玉・川島町</span><h3><a href="hotel/earthboat-saitama-kawajima.html">Earthboat Saitama Kawajima</a></h3><p>鳥羽井沼のほとり、全室プライベートサウナ付き。電気式サウナと温水にもなる水風呂、ペットは頭数制限なし。</p><div class="spec-chips"><span class="spec-chip">全室サウナ</span><span class="spec-chip">ペット制限なし</span></div></div>',
   card_anchor='hotel/earthboat-nasu.html',
   row_anchor='hotel/earthboat-nasu.html">Earthboat Nasu</a></td>'),
- dict(area='chubu', area_name='中部', slug='earthboat-ueda-onsen', name='Earthboat Ueda Onsen（長野・上田）',
+ dict(area='chubu', area_name='中部地方', slug='earthboat-ueda-onsen', name='Earthboat Ueda Onsen（長野・上田）',
   title='Earthboat Ueda Onsen｜標高約1,000mの森、薪サウナと十福の湯と同じ源泉の露天風呂',
   desc='長野県上田市のEarthboat Ueda Onsen。公式サイトで、標高約1,000mのからまつ林に立つ独立客室に、セルフロウリュを楽しむプライベート薪サウナと、名湯「十福の湯」と同じ源泉の露天風呂（水風呂利用可）を備えることを確認。定員3名、ペット同伴可。',
   addr='長野県上田市',

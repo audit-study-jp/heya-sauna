@@ -18,7 +18,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">読みもの</span></nav>
 <h1>岐阜で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月6日確認）。中部全体の全軒は<a href="../area/chubu.html">中部の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月6日確認）。中部地方全体の全軒は<a href="../area/chubu.html">中部地方の宿一覧</a>にあります。</p>
 <p class="lead">岐阜県内で客室サウナを確認できた掲載は<strong>4軒</strong>で、下呂温泉、高山、郡上、養老に1軒ずつ散らばっています。共通点は「水の出どころ」がはっきりしていることです。川の水、地下水、温泉。熱のあとに何で冷やすかで選ぶと、4軒の違いが見えてきます。</p>
 <h2>郡上と養老: 水が土地のものになっている2軒</h2>
 <p><a href="../hotel/higenos-gujo.html">一棟貸し sauna &amp; villa Higenos</a>（郡上市）は1日1組限定・定員4名の一棟貸し。棟専用のプライベートサウナはHARVIA CILINDRO 6でロウリュができ、水風呂は川の水を引いた天然の水風呂です。温まった体を、すぐそばを流れる川の水で冷やす。ポンチョやハット、インフィニティチェアまで無料で揃い、料金は50,000円〜／2名（公式予約表示）です。</p>
@@ -33,7 +33,7 @@ MAIN="""<main>
 <li>名湯の大浴場も外せないならロゼオ（下呂）。対象はロゼオ1室だけなので客室名を間違えないこと。</li>
 <li>駅近・大人数・グループ利用ならFAV LUX 飛騨高山のサウナスイート（最大8名）。</li>
 </ul>
-<p>岐阜県内の一覧は<a href="../area/chubu/gifu.html">岐阜県の宿一覧</a>、中部全体は<a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a>へ。隣の長野は<a href="nagano-sauna-rooms.html">長野で客室サウナ付きの宿を選ぶ</a>、山梨は<a href="yamanashi-sauna-rooms.html">山梨で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>岐阜県内の一覧は<a href="../area/chubu/gifu.html">岐阜県の宿一覧</a>、中部地方全体は<a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a>へ。隣の長野は<a href="nagano-sauna-rooms.html">長野で客室サウナ付きの宿を選ぶ</a>、山梨は<a href="yamanashi-sauna-rooms.html">山梨で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

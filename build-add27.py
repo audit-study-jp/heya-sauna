@@ -46,7 +46,7 @@ def page(slug,title,desc,name,area,area_name,pref,pref_slug,conclusion,spec,reas
 page("cymbals-iwaizumi",
 "CYMBALS（シンバルス）｜岩泉町、室内サウナのandtimeとバレルサウナのグランピング棟｜サウなお宿",
 "岩手県下閉伊郡岩泉町の体験型リゾートCYMBALS（シンバルス）。公式のお部屋ページで、客室andtimeの室内サウナと人工温泉露天風呂、グランピング モア／ミニマルのバレルサウナを確認。2025年4月にふれあいランド岩泉からリニューアルオープン。",
-"CYMBALS（シンバルス）（岩手・岩泉町）","tohoku","東北","岩手県","iwate",
+"CYMBALS（シンバルス）（岩手・岩泉町）","tohoku","東北地方","岩手県","iwate",
 "ここは<strong>2016年の台風で被災した「ふれあいランド岩泉」が、2025年4月に生まれ変わった体験型リゾート</strong>です。サウナは全室共通ではなく、客室「andtime」の室内サウナと、グランピング2タイプのバレルサウナに付きます。部屋タイプを間違えるとサウナのない滞在になるので、まずタイプ名から選ぶ宿です。",
 [("対象","客室 andtime（室内サウナ）／グランピング モア・グランピング ミニマル（バレルサウナ）。THE MOMENT・THE UREIRA・リノベコには公式のお部屋ページにサウナの記載なし"),
 ("サウナ種別","室内サウナ（andtime）／バレルサウナ（グランピング2タイプ）。どちらも各棟・各室のプライベート設備として公式ページに明記"),
@@ -61,14 +61,14 @@ page("cymbals-iwaizumi",
 "<strong>サウナポンチョとサウナマットがアメニティに入っている。</strong>公式のお部屋ページの備品欄に明記があり、サウナ利用を前提にした宿だと分かります。",
 "<strong>龍泉洞の町に泊まれる。</strong>岩泉は日本三大鍾乳洞・龍泉洞の町で、スキンケア備品にも「龍泉洞の水」シリーズが使われています。"],
 ["サウナがあるのは andtime とグランピング2タイプだけです。THE MOMENT・THE UREIRA・リノベコには公式ページにサウナの記載がありません。","ロウリュと水風呂は公式ページで確認できていません。水風呂前提の人は予約前に施設へ確認してください。"],
-[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道・東北で客室サウナ付きの宿を選ぶ"),("kumo-lodge-hanamaki.html","Kumo Lodge（岩手・花巻）")],
-"東北の掲載は一棟貸しと蔵・古民家が中心でしたが、岩泉は「町の交流施設のリニューアル」という別の成り立ちです。バギーや釣りなどの体験とセットで、サウナは滞在の一部として入っています。",
+[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道地方・東北地方で客室サウナ付きの宿を選ぶ"),("kumo-lodge-hanamaki.html","Kumo Lodge（岩手・花巻）")],
+"東北地方の掲載は一棟貸しと蔵・古民家が中心でしたが、岩泉は「町の交流施設のリニューアル」という別の成り立ちです。バギーや釣りなどの体験とセットで、サウナは滞在の一部として入っています。",
 "https://www.cymbals-irp.com/room.html（公式・お部屋）")
 
 page("hibiki-no-yado",
 "響きの宿｜須賀川市、1日1組貸切のバレルサウナと水風呂、最大25名のグランピング｜サウなお宿",
 "福島県須賀川市梅田岩瀬85の響きの宿。公式サイトで1日1組限定の完全貸切・コテージ2棟とキャンプ場2つ・チェックイン15:00／アウト10:00を確認。施設掲載情報で直径10mドームと8名用バレルサウナ、水風呂を確認。",
-"響きの宿（福島・須賀川市）","tohoku","東北","福島県","fukushima",
+"響きの宿（福島・須賀川市）","tohoku","東北地方","福島県","fukushima",
 "ここは<strong>須賀川の山あいに、1日1組だけを受け入れる貸切型のリゾート</strong>です。コテージ2棟とキャンプ場2つを丸ごと使う形で、サウナは直径10mのドームと組み合わさる8名用のバレルサウナ。水風呂まで貸切側にあるので、25名までのグループでも順番待ちの調整が要りません。",
 [("対象","施設全体が1日1組限定の完全貸切（公式サイト）。サウナはグランピング側の設備"),
 ("サウナ種別","8名用バレルサウナ（施設掲載情報 TOMARIBI の施設紹介で確認）"),
@@ -83,7 +83,7 @@ page("hibiki-no-yado",
 "<strong>バレルサウナが8名用と大きい。</strong>大人数の貸切で一番詰まるのがサウナの順番待ちで、ここは定員側が先に広く取られています。",
 "<strong>犬を連れて行ける貸切型。</strong>ドッグランが設備に入っていて、ペット可の客室サウナ宿を探す人の選択肢になります。"],
 ["サウナ設備の詳細（ロウリュ可否・水風呂の温度）は公式サイト本体では確認できていません。このページのサウナ項目は施設掲載情報ベースで、温度の数字は書きません。","予約は公式サイトで電話受付と案内されています。空室はWebで即時確認できない形です。"],
-[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道・東北で客室サウナ付きの宿を選ぶ"),("../articles/pet-friendly-sauna-rooms.html","犬と泊まれる客室サウナ付きの宿"),("lakehide-konan.html","Lakehide Konan（福島・猪苗代湖畔）")],
+[("../articles/hokkaido-tohoku-sauna-rooms.html","北海道地方・東北地方で客室サウナ付きの宿を選ぶ"),("../articles/pet-friendly-sauna-rooms.html","犬と泊まれる客室サウナ付きの宿"),("lakehide-konan.html","Lakehide Konan（福島・猪苗代湖畔）")],
 "福島の掲載は猪苗代湖畔のLakehide Konanに続いて2軒目です。湖の家と山の貸切リゾートで、同じ県でも使い方が分かれました。",
 "https://hibikinoyado.com/（公式サイト）")
 
@@ -105,7 +105,7 @@ page("merivas-motobu",
 "<strong>ベンチがコの字型で6名全員が同時に入れる。</strong>定員とサウナの収容が一致していて、貸切の全員が同じ熱を共有できます。",
 "<strong>建物に沖縄の素材が使われている。</strong>センダンの大木のテーブルや、沖縄の土の漆喰「レキオライム」が寝室の天井に使われていると運営が書いています。"],
 ["詳細住所は公開されていません。予約確定後に案内される形なので、レンタカーの行程は本部町起点で組んでください。","一般予約の開始時期や販売経路は発表時点の情報です。最新の販売状況は予約サイト側で確認してください。"],
-[("../articles/kyushu-okinawa-sauna-rooms.html","九州・沖縄で客室サウナ付きの宿を選ぶ"),("privatepool-villa-motobu.html","プライベートプールヴィラもとぶ（沖縄・本部町）")],
+[("../articles/kyushu-okinawa-sauna-rooms.html","九州地方・沖縄で客室サウナ付きの宿を選ぶ"),("privatepool-villa-motobu.html","プライベートプールヴィラもとぶ（沖縄・本部町）")],
 "本部町は既掲載だけでもThe Pool & Sauna Villa MOTOBUとプライベートプールヴィラもとぶがあり、ここで3軒目です。プール中心の2軒に対して、こちらはサウナと水風呂の設計が先に来ています。",
 "https://www.makuake.com/project/merivas_motobu/（運営のMakuakeプロジェクトページ）")
 
@@ -117,17 +117,17 @@ for slug in ["cymbals-iwaizumi","hibiki-no-yado","merivas-motobu"]:
         t=t.replace("</urlset>", f'<url><loc>{loc}</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>\n</urlset>')
 sm.write_text(t,encoding="utf-8"); print("sitemap updated")
 
-# 記事更新: 北海道・東北 (東北14→16, 合計34→36)
+# 記事更新: 北海道地方・東北地方 (東北地方14→16, 合計34→36)
 p=ROOT/"articles/hokkaido-tohoku-sauna-rooms.html"; t=p.read_text(encoding="utf-8")
-t=t.replace("北海道20軒・東北14軒","北海道20軒・東北16軒").replace("東北は<strong>14軒</strong>","東北は<strong>16軒</strong>").replace("掲載34軒","掲載36軒")
+t=t.replace("北海道地方20軒・東北地方14軒","北海道地方20軒・東北地方16軒").replace("東北地方は<strong>14軒</strong>","東北地方は<strong>16軒</strong>").replace("掲載34軒","掲載36軒")
 anchor='<li><a href="../hotel/lakehide-konan.html">Lakehide Konan（猪苗代湖畔）</a>'
 add='<li><a href="../hotel/cymbals-iwaizumi.html">CYMBALS（岩泉）</a> — ふれあいランド岩泉の再生組。客室andtimeの室内サウナと、グランピング棟のバレルサウナ。サウナ付きはタイプ限定です。</li>\n<li><a href="../hotel/hibiki-no-yado.html">響きの宿（須賀川）</a> — 敷地全体が1日1組。8名用バレルサウナと水風呂まで貸切側にあります。</li>\n'
 assert anchor in t; t=t.replace(anchor, add+anchor)
 p.write_text(t,encoding="utf-8"); print("article hokkaido-tohoku updated")
 
-# 記事更新: 九州・沖縄 (沖縄15→16)
+# 記事更新: 九州地方・沖縄 (沖縄15→16)
 p=ROOT/"articles/kyushu-okinawa-sauna-rooms.html"; t=p.read_text(encoding="utf-8")
-t=t.replace("九州27軒・沖縄15軒","九州27軒・沖縄16軒").replace("沖縄は<strong>15軒</strong>","沖縄は<strong>16軒</strong>")
+t=t.replace("九州地方27軒・沖縄15軒","九州地方27軒・沖縄16軒").replace("沖縄は<strong>15軒</strong>","沖縄は<strong>16軒</strong>")
 anchor='<li><a href="../hotel/privatepool-villa-motobu.html">プライベートプールヴィラもとぶ</a>'
 add='<li><a href="../hotel/merivas-motobu.html">MERIVAS MOTOBU（本部町）</a> — 2026年組の新顔。HARVIA LEGEND125にチラー付き水風呂と、沖縄では珍しく「冷やし方」まで設計されています。住所は予約確定後の案内です。</li>\n'
 assert anchor in t; t=t.replace(anchor, add+anchor)

@@ -39,7 +39,7 @@ MAIN="""<main>
 <li>部屋タイプ選びで迷いたくない人は、全室・全棟が対象のAWAUMI、Rakuten STAY VILLA、紬、KANOA。限定タイプの取り違えが起きません。</li>
 <li>価格は棟と人数で大きく動くエリアです。この記事では価格帯を断定せず、各施設ページと予約画面で確認する形にしています。</li>
 </ul>
-<p>山梨・静岡側の一覧は<a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a>へ。富士山麓の南側・熱海方面は<a href="atami-sauna-rooms.html">熱海の記事</a>、箱根側は<a href="hakone-yugawara-sauna-rooms.html">箱根・湯河原の記事</a>で掘っています。</p>
+<p>山梨・静岡側の一覧は<a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a>へ。富士山麓の南側・熱海方面は<a href="atami-sauna-rooms.html">熱海の記事</a>、箱根側は<a href="hakone-yugawara-sauna-rooms.html">箱根・湯河原の記事</a>で掘っています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

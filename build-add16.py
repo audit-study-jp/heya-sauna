@@ -12,12 +12,12 @@ HEAD="""<!DOCTYPE html>
 def load_parts(srcfile):
     src=open(BASE+srcfile,encoding='utf-8').read()
     return src[src.index('<header'):src.index('<main>')], src[src.index('</main>')+len('</main>'):]
-KH, KF = load_parts('hotel/fav-lux-nagasaki.html')   # 関西パンくず源
-CH, CF = load_parts('hotel/ishinoya-atami.html')     # 中部パンくず源
+KH, KF = load_parts('hotel/fav-lux-nagasaki.html')   # 関西地方パンくず源
+CH, CF = load_parts('hotel/ishinoya-atami.html')     # 中部地方パンくず源
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の棟・客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
 
 FACILITIES=[
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='mikiya-kinosaki', name='城崎温泉 三木屋（兵庫・豊岡）',
   title='城崎温泉 三木屋｜特別室22号室だけのスチームサウナ、106㎡・ヒバ風呂付き、志賀直哉ゆかりの登録有形文化財の宿',
   desc='兵庫県豊岡市城崎町湯島の城崎温泉 三木屋。公式サイト（現行ドメイン）の客室ページで、特別室22号室（106㎡・定員5名・庭園向き）に青森ヒバの浴槽とスチームサウナルームがあることを確認。客室の浴槽は温泉ではなく沸かし湯である点も公式系情報で明記。水風呂は確認中と明記。公式サイトで確認。',
@@ -29,7 +29,7 @@ FACILITIES=[
   related=[('setre-himeji.html','セトレハイランドヴィラ姫路「TOTONOI」（兵庫・姫路）'),('maikovilla-kobe.html','舞子ビラ神戸（兵庫・神戸）'),('arima-nebi.html','有馬温泉 nebi（兵庫・神戸）')],
   extra='城崎は「外湯巡りの町」で、客室サウナの文脈ではこれまで空白でした。三木屋の22号室は、その外湯巡りの対極ではなく延長にあります。7つの外湯を歩いたあと、宿に戻って蒸気の中で脚を伸ばす。サウナの温度やロウリュの派手さで選ぶ宿ではなく、300年の宿の改装室という一点で選ぶ宿です。',
   official='https://kinosaki-mikiya.jp/room/room02/（公式サイト・特別室22号室）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='glammare-awaji', name='グランマーレ淡路（GLAMP MARE）（兵庫・淡路市）',
   title='グランマーレ淡路｜モルトドーム限定の薪サウナ「Aurora」、ストーン210kg・時間制限なし、淡路市釜口の海辺5棟',
   desc='兵庫県淡路市釜口のグランマーレ淡路。公式サイトで、全5棟のうちモルトドーム（76㎡・大人4〜10名）限定でプライベート薪サウナ「Aurora」（カナディアンサウナ、L字型2段ベンチ、利用時間の制限なし）が2026年夏に導入されたことを確認。全棟に客室温泉風呂付き。水風呂は公式で確認できず確認中と明記。公式サイトで確認。',
@@ -42,7 +42,7 @@ FACILITIES=[
   related2=[('sanu-awajishima-1st.html','SANU 2nd Home 淡路島1st（兵庫・淡路市）'),('hous-agal-awaji.html','HOUS_AGAL Beach Club & Villa 淡路（兵庫・洲本）'),('awana-awaji.html','淡凪 -Awana-（兵庫・南あわじ）')],
   extra='淡路島の掲載は、北東の高台（SANU）・洲本の東海岸（HOUS_AGAL）に、東海岸の釜口が加わりました。グランマーレは約2,700㎡に5棟だけという配置で、サウナはそのうち最も大きい1棟の専用デッキに建っています。ピザ窯と燻製器も同じ棟の限定設備で、「温める・焼く・燻す」が1棟に寄っているのがこの棟の性格です。',
   official='https://www.glamping-awaji.com/（公式サイト）'),
- dict(area='chubu', area_name='中部', header=CH, footer=CF,
+ dict(area='chubu', area_name='中部地方', header=CH, footer=CF,
   slug='atami-fuga', name='熱海風雅（静岡・熱海）',
   title='熱海風雅｜サウナ・半露天風呂付ツインは2室限定、バレルサウナとロウリュ、ジャグジーはクールダウンにも使える36.5㎡',
   desc='静岡県熱海市梅園町の熱海風雅。公式サイトの客室ページで、2026年8月オープンの「サウナ・半露天風呂付ツイン」（36.5㎡・定員3名・2室限定・本館）にバレルサウナ（ロウリュ可）とジャグジー付き半露天風呂があり、ジャグジーは温浴・クールダウンの両用と確認。半露天風呂は温泉ではない点も公式明記。公式サイトで確認。',

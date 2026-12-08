@@ -16,7 +16,7 @@ def load_parts(srcfile):
 KH, KF = load_parts('hotel/fav-lux-nagasaki.html')
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
 FACILITIES=[
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='taniike-so', name='Private Pool & Sauna Villa TANIIKE SO -谷池荘-（兵庫・南あわじ）',
   title='谷池荘 TANIIKE SO｜南あわじ・津井の一棟貸し、21㎡級の大型プールと本格サウナ、キッズルーム付き最大8名・2026年4月開業',
   desc='兵庫県南あわじ市津井のPrivate Pool & Sauna Villa TANIIKE SO -谷池荘-。公式サイトで、2026年4月に開業した一棟貸しヴィラ（最大8名・4ベッドルーム）に、大型プライベートプールと敷地内の本格サウナ、キッズルームがあることを確認。海水浴場まで車で約7分。公式サイトで確認。',
@@ -28,7 +28,7 @@ FACILITIES=[
   related=[('yudo-awaji.html','みけつくに淡路島 湯導-yudo-（兵庫・南あわじ）'),('awana-awaji.html','淡凪 -Awana-（兵庫・南あわじ）'),('hotel-anaga-totonou.html','HOTEL ANAGA「TOTONOUスイート ～澄～」（兵庫・南あわじ）')],
   extra='南あわじの掲載は、湯導-yudo-の「サウナ主役・24時間型」と、ホテルアナガの「1室限定の客室型」が中心でした。谷池荘はプール主役でサウナも本格、という順番が逆の棟です。子ども連れのグループで、昼はプール、夕方にサウナ、という組み立てがしやすい立地（海水浴場まで車7分）まで含めて、南側の選択肢が1つ増えました。',
   official='https://www.awaji-pool-villa.com/（公式サイト）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='ocean-bridge-awaji', name='Ocean Bridge Awaji（兵庫・淡路市岩屋）',
   title='Ocean Bridge Awaji｜明石海峡大橋の前の1棟貸し、ヒノキのバレルサウナと水風呂、岩屋温泉の配湯・1日2組',
   desc='兵庫県淡路市岩屋のOcean Bridge Awaji。楽天トラベルの施設ページ（施設提供情報）で、1棟貸しヴィラ2棟（1日2組・最大8名）に、ジャグジー付きプールとバレルサウナ、水風呂、岩屋温泉の配湯があることを確認。明石海峡大橋を目の前に望む岩屋の高台。',
@@ -40,7 +40,7 @@ FACILITIES=[
   related=[('j-island-awaji.html','プライベートヴィラAWAJI ジェイアイランド（兵庫・淡路市岩屋）'),('marine-base-awaji.html','MARINE BASE AWAJI（兵庫・淡路市）'),('sanu-awajishima-1st.html','SANU 2nd Home 淡路島1st（兵庫・淡路市）')],
   extra='岩屋は淡路島の玄関口で、橋を渡って最初のエリアです。同じ岩屋のジェイアイランドとは連絡先の電話番号が同じで、運営が近い関係にあるとみられます（楽天トラベルの施設ページ表記）。2棟とも「プール＋バレルサウナ」型ですが、こちらは水風呂と温泉の配湯まで揃う点が違います。',
   official='https://travel.rakuten.com/phl/en-us/hotel_info_item/cnt_japan/sub_hyogo_prefecture/cty_awaji_city/10123457305989/（楽天トラベルの施設ページ）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='marine-base-awaji', name='MARINE BASE AWAJI（兵庫・淡路市）',
   title='MARINE BASE AWAJI｜瀬戸内海の前の1棟貸し、中庭のバレルサウナとBBQ、2〜6名・チェックアウト10時30分',
   desc='兵庫県淡路市殿内のMARINE BASE AWAJI。一休.comの施設ページで、海岸の目の前の一棟貸し（2〜6名・全1棟）の中庭にバレルサウナがあり、BBQ設備とキッチンを備えることを確認。チェックイン15時〜18時、チェックアウト10時30分。',
@@ -52,7 +52,7 @@ FACILITIES=[
   related=[('ocean-bridge-awaji.html','Ocean Bridge Awaji（兵庫・淡路市岩屋）'),('j-island-awaji.html','プライベートヴィラAWAJI ジェイアイランド（兵庫・淡路市岩屋）'),('kamome-pool-house.html','KAMOME SLOW HOTEL POOL HOUSE（兵庫・淡路市）')],
   extra='淡路市の掲載は、岩屋の橋ビュー型（Ocean Bridge／ジェイアイランド）と、生穂の拠点型（SANU）、郡家のプールハウス型が並んでいました。殿内はその中間で、海岸の目の前という立地そのものが売りの棟です。北淡エリアで「海の近さ」を最優先にするなら、この棟が先に来ます。',
   official='https://www.ikyu.com/en-us/00051711/（一休.comの施設ページ）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='j-island-awaji', name='プライベートヴィラAWAJI ジェイアイランド（兵庫・淡路市岩屋）',
   title='プライベートヴィラAWAJI ジェイアイランド｜岩屋の300㎡級1棟貸し、国産ヒノキのバレルサウナと深さ1.1mの大型プール',
   desc='兵庫県淡路市岩屋のプライベートヴィラAWAJI ジェイアイランド。楽天トラベルの施設ページ（施設提供情報）で、1棟貸しヴィラに屋外大型プール（深さ1.1m）と国産ヒノキのバレルサウナ、ジャグジー、冷暖房付きグラスガーデンのBBQスペースがあることを確認。寝室2室・クイーンベッド2台。',
@@ -146,7 +146,7 @@ for f in FACILITIES:
     idx=idx[:kamome]+INDEX_CARDS[slug]+'\n'+idx[kamome:]
     krow_end=idx.index('</tr>', idx.index('hotel/kamome-pool-house.html">KAMOME SLOW HOTEL POOL HOUSE</a></td>'))+len('</tr>')
     idx=idx[:krow_end]+'\n'+INDEX_ROWS[slug]+idx[krow_end:]
-for old,new in [('全国230軒（個別ページ229軒＋補欠掲載1軒）','全国234軒（個別ページ233軒＋補欠掲載1軒）'),('全229軒（＋補欠掲載1軒）','全233軒（＋補欠掲載1軒）'),('229軒中43軒','233軒中43軒'),('関西43軒を','関西47軒を')]:
+for old,new in [('全国230軒（個別ページ229軒＋補欠掲載1軒）','全国234軒（個別ページ233軒＋補欠掲載1軒）'),('全229軒（＋補欠掲載1軒）','全233軒（＋補欠掲載1軒）'),('229軒中43軒','233軒中43軒'),('関西地方43軒を','関西地方47軒を')]:
     assert old in idx, old
     idx=idx.replace(old,new,1)
 open(BASE+'index.html','w',encoding='utf-8').write(idx)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""施設追加第3便: 中部総ざらい残り15件 + ロウリュ記事1本"""
+"""施設追加第3便: 中部地方総ざらい残り15件 + ロウリュ記事1本"""
 import re, json, io
 BASE='/home/hatch/workspace/sauna-site/'
 DATE='2026年12月6日'
@@ -49,7 +49,7 @@ def page(f):
     with io.open(BASE+'hotel/'+f['slug']+'.html','w',encoding='utf-8') as fh: fh.write(html)
     print('wrote',f['slug'])
 
-CH='中部'; CS='chubu'
+CH='中部地方'; CS='chubu'
 def F(**kw): kw.setdefault('area',CH); kw.setdefault('area_slug',CS); return kw
 
 FAC=[
@@ -77,7 +77,7 @@ idx=open(BASE+'index.html',encoding='utf-8').read()
 assert '全国78軒（個別ページ77軒＋補欠掲載1軒）' in idx
 idx=idx.replace('全国78軒（個別ページ77軒＋補欠掲載1軒）','全国93軒（個別ページ92軒＋補欠掲載1軒）')
 idx=idx.replace('全77軒（＋補欠掲載1軒）','全92軒（＋補欠掲載1軒）')
-idx=idx.replace('<span class="badge">24軒</span><h3><a href="area/chubu.html">中部</a>','<span class="badge">39軒</span><h3><a href="area/chubu.html">中部</a>')
+idx=idx.replace('<span class="badge">24軒</span><h3><a href="area/chubu.html">中部地方</a>','<span class="badge">39軒</span><h3><a href="area/chubu.html">中部地方</a>')
 cards=[
  ('静岡・沼津','fuji-seiran','富士青藍（沼津・戸田）','全5室スイートに露天風呂とサウナ。西伊豆・戸田の小さな宿。',['全5室スイート','露天風呂付き','客室サウナ']),
  ('静岡・伊東','sky-hill-izukogen','SKY-HILL HOTEL伊豆高原','半露天付き7室のうち2室がサウナ付き。大室山を望む外気浴。',['サウナ付き2室','大室山ビュー','半露天付き']),
@@ -127,7 +127,7 @@ print('index updated')
 # ---------- area/chubu.html ----------
 p=BASE+'area/chubu.html'
 t=open(p,encoding='utf-8').read()
-t=t.replace('中部エリアの一覧です。愛知・静岡・石川・山梨・長野・新潟・富山・福井・岐阜・三重の24軒で、掲載エリアの中で最多です。','中部エリアの一覧です。愛知・静岡・石川・山梨・長野・新潟・富山・福井・岐阜・三重の39軒で、掲載エリアの中で最多です。')
+t=t.replace('中部地方の一覧です。愛知・静岡・石川・山梨・長野・新潟・富山・福井・岐阜・三重の24軒で、掲載エリアの中で最多です。','中部地方の一覧です。愛知・静岡・石川・山梨・長野・新潟・富山・福井・岐阜・三重の39軒で、掲載エリアの中で最多です。')
 arows=[(c[1],c[2],c[0],r[2],r[3],r[4],r[5]) for c,r in zip(cards,rows)]
 rows_html=''.join('<tr><td><a href="../hotel/%s.html">%s</a>（%s）</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td><span class="price-na">確認中</span></td></tr>\n' % r for r in arows)
 ti=t.index('</table>')

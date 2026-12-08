@@ -18,7 +18,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">読みもの</span></nav>
 <h1>福岡で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイトで確認できた施設だけです（2026年12月6日確認）。九州全体のまとめは<a href="kyushu-okinawa-sauna-rooms.html">九州・沖縄で客室サウナ付きの宿を選ぶ</a>にもあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイトで確認できた施設だけです（2026年12月6日確認）。九州地方全体のまとめは<a href="kyushu-okinawa-sauna-rooms.html">九州地方・沖縄で客室サウナ付きの宿を選ぶ</a>にもあります。</p>
 <p class="lead">福岡県内で客室サウナを確認できた掲載は<strong>8軒</strong>です。内訳は二つに分かれます。福岡市内は、天神の9HOTEL TENJIN、博多のHOTEL GREAT MORNING、中央区のHotel Mei、中洲のhotel Giraffe Nakasu 白の4軒で、街に泊まって部屋の中で完結する都市型。もう一方は糸島の貸切ヴィラ4軒で、海側へ出て一棟を丸ごと使う形です。まず「市内で済ませるか、糸島まで出るか」で分けるのが順番です。</p>
 <h2>天神・博多・中央区: 街のホテルで部屋の中に熱がある3軒</h2>
 <p><a href="../hotel/9hotel-tenjin.html">9HOTEL TENJIN</a>は全10室・5タイプの小さなホテルで、サウナが付くのはデラックスツイン／デラックスクイーン（各24㎡）。公式に「好きな時間に好きなだけ、温度調整可能」とあり、夜に天神で食事をして戻ってから、もうひと汗かけるのがこの部屋の使い方です。別途1階に予約制のプライベートサウナ（宿泊者1時間3,000円）もあります。ロウリュと水風呂は公式記載がなく未確認です。</p>
@@ -36,7 +36,7 @@ MAIN="""<main>
 <li>糸島では水の作り方が分かれます。チラー付きはCOCO VILLA、アイスバスは愛犬と貸切サウナヴィラ、CODE ROOMSはテラスの水風呂。Star-Sevenは水風呂が確認中です。</li>
 <li>岩盤サウナ（GREAT MORNING）と高温ドライは熱の種類が違います。温度で選ぶ人はここを取り違えないように。</li>
 </ul>
-<p>福岡県内の一覧は<a href="../area/kyushu/fukuoka.html">福岡県の宿一覧</a>、九州全体は<a href="../area/kyushu.html">九州の客室サウナ付きホテル一覧</a>へ。犬と泊まれる掲載だけを集めた<a href="pet-friendly-sauna-rooms.html">犬と泊まれる客室サウナ付きの宿</a>もあります。</p>
+<p>福岡県内の一覧は<a href="../area/kyushu/fukuoka.html">福岡県の宿一覧</a>、九州地方全体は<a href="../area/kyushu.html">九州地方の客室サウナ付きホテル一覧</a>へ。犬と泊まれる掲載だけを集めた<a href="pet-friendly-sauna-rooms.html">犬と泊まれる客室サウナ付きの宿</a>もあります。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

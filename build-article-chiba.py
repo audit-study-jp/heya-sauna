@@ -37,7 +37,7 @@ MAIN="""<main>
 <li>全棟・全室が対象なのはRakuten STAY VILLA 鴨川（全16棟）とオールドルーキー（全10室）。シーサイドテラスはヴィラ棟2棟だけが対象です。</li>
 <li>1日1組の貸切は勝浦のSSSと九十九里のCOCO VILLA。鴨川の藍水も全6棟の一棟貸しです。</li>
 </ul>
-<p>千葉県内の一覧は<a href="../area/kanto/chiba.html">千葉県の宿一覧</a>、関東全体は<a href="../area/kanto.html">関東の客室サウナ付きホテル一覧</a>へ。全国のまとめは<a href="sauna-rooms-nationwide.html">サウナ付き客室のある宿 全国まとめ</a>もどうぞ。</p>
+<p>千葉県内の一覧は<a href="../area/kanto/chiba.html">千葉県の宿一覧</a>、関東地方全体は<a href="../area/kanto.html">関東地方の客室サウナ付きホテル一覧</a>へ。全国のまとめは<a href="sauna-rooms-nationwide.html">サウナ付き客室のある宿 全国まとめ</a>もどうぞ。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

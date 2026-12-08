@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""施設追加第14便: 関西リード再確認2軒 SAKURA GARDEN HOTEL / ume, yamazoe"""
+"""施設追加第14便: 関西地方リード再確認2軒 SAKURA GARDEN HOTEL / ume, yamazoe"""
 import json, io
 BASE='/home/hatch/workspace/sauna-site/'
 DATE='2026年12月6日'
@@ -22,7 +22,7 @@ FACILITIES=[
   spec=[('対象','館内プライベートサウナ（宿泊者限定。客室にサウナがある宿ではありません）'),('サウナ種別','プライベートサウナ（館内別室。公式サイトの滞在体験ページで案内）'),('セルフロウリュ','公式サイトで明記を確認できなかったため確認中'),('水風呂','公式サイトで明記を確認できなかったため確認中'),('外気浴・休憩','公式サイトで明記を確認できなかったため確認中'),('料金・利用方法','公式サイトのトップでは料金・予約方法の明記を確認できなかったため確認中。利用希望は宿へ事前確認を'),('客室・館内','全50室／チェックイン15:00・チェックアウト11:00（公式サイトの基本情報）'),('所在地・アクセス','大阪府大阪市都島区中野町4-1-23（JR桜ノ宮駅東口南より徒歩6分。JR大阪駅から桜ノ宮駅まで2駅5分）'),('公式確認日',DATE+'（公式サイトのトップ・基本情報で確認）')],
   conclusion='ここは<strong>客室ではなく、館内に宿泊者限定のプライベートサウナがあるホテル</strong>です。桜ノ宮駅から徒歩6分、大阪駅まで電車で5分という立地で、仕事や観光の拠点にサウナを1枠足せます。水風呂や料金は公式サイトのトップでは確認できなかったため、このページでは確認中と正直に書きます。',
   reasons=[('桜ノ宮駅から徒歩6分、大阪駅まで2駅5分。','梅田で用事を済ませてから戻ってきて、夜に1枠入る、という使い方がしやすい立地です。観光地の真ん中ではない分、周辺は住宅街で落ち着いています。'),('宿泊者限定と、公式がはっきり書いている。','誰でも入れる施設ではなく泊まった人だけ、という線引きが公式サイトに出ています。混み方を読みにくい共用サウナとは選び方が変わります。'),('全50室の、大きくないホテル。','客室紹介では広めのバスルームを前面に出している宿です。サウナの詳細が公式トップに出ていない分、予約前に料金と水風呂の有無を宿へ聞くのがこの宿の正しい選び方です。')],
-  notes=['客室にサウナがある宿ではありません。館内のプライベートサウナを宿泊者が使う形です。客室サウナそのものを探している場合は、関西一覧の客室型と比べてください。','水風呂・ロウリュ・利用料金・予約方法は、公式サイトのトップと基本情報では確認できませんでした。確認中としています。','ファスティングプランなど滞在体験の案内があるホテルです。サウナ利用と組み合わせる場合は、プラン側の条件を公式サイトで確認してください。'],
+  notes=['客室にサウナがある宿ではありません。館内のプライベートサウナを宿泊者が使う形です。客室サウナそのものを探している場合は、関西地方一覧の客室型と比べてください。','水風呂・ロウリュ・利用料金・予約方法は、公式サイトのトップと基本情報では確認できませんでした。確認中としています。','ファスティングプランなど滞在体験の案内があるホテルです。サウナ利用と組み合わせる場合は、プラン側の条件を公式サイトで確認してください。'],
   related=[('hotel-sails-osaka.html','HOTEL SAILS（大阪・港区）'),('cinqs-hotel.html','CINQS HOTEL（大阪・なんば）'),('doutonnbori-crystal2-bekkan.html','道頓堀クリスタルホテルⅡ 別館（大阪・道頓堀）')],
   extra='大阪市内の掲載は、客室型、屋上の貸切型、そしてこの館内別室型と、形が3つに分かれました。同じ「プライベートサウナ」でも、部屋を出るかどうか、時間枠を取るかどうかで夜の過ごし方が変わります。この宿は「拠点のホテルに、サウナが付いてくる」側です。',
   official='https://sakuragarden-hotel.com/（公式サイト）'),
@@ -41,13 +41,13 @@ FACILITIES=[
 for f in FACILITIES:
     slug=f['slug']; name=f['name']
     ld1=json.dumps({"@context":"https://schema.org","@type":"LodgingBusiness","name":name,"url":f"https://saunaoyado.com/hotel/{slug}.html","description":f['desc'],"address":{"@type":"PostalAddress","addressCountry":"JP","streetAddress":f['addr']}},ensure_ascii=False)
-    ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"関西の宿一覧","item":"https://saunaoyado.com/area/kansai.html"},{"@type":"ListItem","position":3,"name":name,"item":f"https://saunaoyado.com/hotel/{slug}.html"}]},ensure_ascii=False)
+    ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":"関西地方の宿一覧","item":"https://saunaoyado.com/area/kansai.html"},{"@type":"ListItem","position":3,"name":name,"item":f"https://saunaoyado.com/hotel/{slug}.html"}]},ensure_ascii=False)
     spec_html=''.join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k,v in f['spec'])
     reasons_html=''.join(f'<li><strong>{h}</strong>{b}</li>' for h,b in f['reasons'])
     notes_html=''.join(f'<li>{n}</li>' for n in f['notes'])
     related_html=''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in f['related'])
     main=f"""<main>
-<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/kansai.html">関西の宿一覧</a><span class="sep">›</span><span class="current">{name}</span></nav>
+<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><a href="../area/kansai.html">関西地方の宿一覧</a><span class="sep">›</span><span class="current">{name}</span></nav>
 <h1>{name}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
 <p class="lead">{f['conclusion']}</p>{CTA}
@@ -65,7 +65,7 @@ for f in FACILITIES:
 <p>{f['extra']}</p>
 <h2>関連リンク</h2>
 <ul>
-<li><a href="../area/kansai.html">関西の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/kansai.html">関西地方の客室サウナ付きホテル一覧</a></li>
 <li><a href="../articles/private-sauna-types.html">貸切サウナ付きの宿と客室サウナ付きの宿、どう選ぶか</a></li>
 <li>公式サイト: {f['official']}</li>
 </ul>

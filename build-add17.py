@@ -15,7 +15,7 @@ def load_parts(srcfile):
 KH, KF = load_parts('hotel/fav-lux-nagasaki.html')
 CTA='<div class="cta-slot"><div class="cta-title">agodaで空室と総額を確認する</div><p>※この記事はアフィリエイト広告（PR）を含みます。この宿の agoda リンクは現在つないでいる最中です。日程が決まっている場合は、先に公式サイトで対象の客室（上のスペック表）の空室を見ておくと、リンク設置後にそのまま総額確認へ進めます。</p><span class="cta-pending">agodaリンク準備中</span></div>'
 FACILITIES=[
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='base-layer-kobe', name='BASE LAYER HOTEL KOBE SANNOMIYA（兵庫・神戸）',
   title='BASE LAYER HOTEL 神戸三宮｜SAUNA QUEEN ROOMは37㎡・ボタン式ロウリュと水風呂付き、2026年11月開業の全82室ホテルで1タイプだけ',
   desc='兵庫県神戸市中央区中山手通のBASE LAYER HOTEL KOBE SANNOMIYA。公式サイトの客室ページで、SAUNA QUEEN ROOM（37㎡・クイーンW1600・定員2名）にボタン式ロウリュのプライベートサウナと水風呂・シャワーがあることを確認。2026年11月10日開業、全82室・11タイプ。公式サイトで確認。',
@@ -27,7 +27,7 @@ FACILITIES=[
   related=[('maikovilla-kobe.html','シーサイドホテル舞子ビラ神戸（兵庫・神戸）'),('arima-nebi.html','有馬温泉 nebi（兵庫・神戸）'),('good-nature-kyoto.html','GOOD NATURE HOTEL KYOTO（京都）')],
   extra='神戸市内の掲載は、舞子ビラ神戸（垂水区・海側）と有馬温泉 nebi（北区・温泉地）に、三宮の街なか型が加わりました。3軒とも神戸市内ですが、駅前の拠点型・海辺のリゾート型・温泉地型と性格が分かれます。三宮で夜まで予定がある日は、この部屋が一番予定に組み込みやすい形です。',
   official='https://baselayerhotel.com/kobesannomiya/rooms/（公式サイト・客室ページ）'),
- dict(area='kansai', area_name='関西', header=KH, footer=KF,
+ dict(area='kansai', area_name='関西地方', header=KH, footer=KF,
   slug='kamome-pool-house', name='KAMOME SLOW HOTEL POOL HOUSE（兵庫・淡路市）',
   title='KAMOME SLOW HOTEL POOL HOUSE｜淡路島西海岸の1日1組ヴィラ、ヒノキのサウナ室にHARVIA・ロウリュ可、563坪の敷地とプール',
   desc='兵庫県淡路市郡家のKAMOME SLOW HOTEL別棟POOL HOUSE。公式サイトで、2026年4月10日オープンの1日1組限定・1棟貸しヴィラ（最大6名・3ベッドルーム）に、ヒノキ製サウナ室（HARVIAヒーター・ロウリュ可）とプールがあることを確認。敷地563坪、全プラン朝食付き。公式サイトで確認。',
