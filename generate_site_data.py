@@ -14,8 +14,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 PREFS = ["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"]
-AREAS = {"hokkaido":"北海道","tohoku":"東北","kanto":"関東","chubu":"中部","kansai":"関西","chugoku":"中国地方","shikoku":"四国","kyushu":"九州","okinawa":"沖縄"}
-SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西カード表記が正本)
+AREAS = {"hokkaido":"北海道地方","tohoku":"東北地方","kanto":"関東地方","chubu":"中部地方","kansai":"関西地方","chugoku":"中国地方","shikoku":"四国地方","kyushu":"九州地方","okinawa":"沖縄"}
+SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西地方カード表記が正本)
 
 # カップル・夫婦向け判定 (2026-12-06 追加)。正本は「公式確認した採用リスト」。
 # 基準: 公式確認済み記載から、次のいずれかを確認できること。
@@ -343,7 +343,7 @@ def main():
         pref = min(cand)[1] if cand else ""
         if not pref:
             # 都道府県名が省略され政令市名で始まる所在地のフォールバック（市→都道府県は一意）
-            CITY_PREF = {"札幌市":"北海道","仙台市":"宮城県","さいたま市":"埼玉県","千葉市":"千葉県","横浜市":"神奈川県","川崎市":"神奈川県","相模原市":"神奈川県","新潟市":"新潟県","静岡市":"静岡県","浜松市":"静岡県","名古屋市":"愛知県","京都市":"京都府","大阪市":"大阪府","堺市":"大阪府","神戸市":"兵庫県","岡山市":"岡山県","広島市":"広島県","北九州市":"福岡県","福岡市":"福岡県","熊本市":"熊本県"}
+            CITY_PREF = {"札幌市":"北海道","仙台市":"宮城県","さいたま市":"埼玉県","千葉市":"千葉県","横浜市":"神奈川県","川崎市":"神奈川県","相模原市":"神奈川県","新潟市":"新潟県","静岡市":"静岡県","浜松市":"静岡県","名古屋市":"愛知県","京都市":"京都府","大阪市":"大阪府","堺市":"大阪府","神戸市":"兵庫県","岡山市":"岡山県","広島市":"広島県","北九州地方市":"福岡県","福岡市":"福岡県","熊本市":"熊本県"}
             for city, cp in CITY_PREF.items():
                 if loc.startswith(city): pref = cp; break
             if not pref and (loc.startswith("福岡・") or loc.startswith("福岡（")): pref = "福岡県"
@@ -528,7 +528,7 @@ def gen_pref_pages(data):
                 {"@type": "ListItem", "position": 3, "name": f"{pref}の宿一覧", "item": page_url}]}, ensure_ascii=False)
             ld_il = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": f"{pref}のサウナ付き客室とプライベートサウナのある宿", "numberOfItems": len(lst), "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(lst)]}, ensure_ascii=False)
-            _AREAS_P2G = [('hokkaido','北海道'),('tohoku','東北'),('kanto','関東'),('chubu','中部'),('kansai','関西'),('chugoku','中国地方'),('shikoku','四国'),('kyushu','九州'),('okinawa','沖縄')]
+            _AREAS_P2G = [('hokkaido','北海道地方'),('tohoku','東北地方'),('kanto','関東地方'),('chubu','中部地方'),('kansai','関西地方'),('chugoku','中国地方'),('shikoku','四国地方'),('kyushu','九州地方'),('okinawa','沖縄')]
             _areas_p2g = ''.join(f'<a href="../../area/{s}.html"{" aria-current=\"true\"" if s==area_slug else ""}>{n}</a>' for s,n in _AREAS_P2G)
             _elig2 = [f for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
             _u30 = sum(1 for f in _elig2 if f["price_band"] in ("under15000","15000-30000","under30000")); _mid = sum(1 for f in _elig2 if f["price_band"]=="30000-50000"); _o50 = sum(1 for f in _elig2 if f["price_band"]=="over50000")

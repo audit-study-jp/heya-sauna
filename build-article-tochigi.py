@@ -18,7 +18,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main>
 <nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">読みもの</span></nav>
 <h1>栃木で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月6日確認）。関東全体の全軒は<a href="../area/kanto.html">関東の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月6日確認）。関東地方全体の全軒は<a href="../area/kanto.html">関東地方の宿一覧</a>にあります。</p>
 <p class="lead">栃木県内で客室サウナを確認できた掲載は<strong>5軒</strong>で、那須町に3軒、日光市に2軒。那須の3軒は「薪で熱を作る」「地下水で冷やす」「棟で貸し切る」と狙いが分かれ、日光の2軒はどちらも天然温泉が部屋側に付きます。県内で選ぶというより、那須で過ごすか日光で過ごすかを先に決める構成です。</p>
 <h2>那須: 薪の19棟か、地下水の一棟か</h2>
 <p><a href="../hotel/earthboat-nasu.html">Earthboat Nasu</a>（那須町湯本）は全19棟がトレーラーハウス型で、全棟にフィンランド式サウナ（薪ストーブ）と水風呂が付きます。電気式と違い、火を育てる時間から始まるのがこの宿の過ごし方です。定員は3名。ロウリュと外気浴は公式の明記を確認できていないため、当サイトでは確認中としています。</p>
@@ -34,7 +34,7 @@ MAIN="""<main>
 <li>大人数の貸切ならRakuten STAY VILLA 日光（定員6〜10名）。水風呂が必要ならA・B棟側を選んでください。</li>
 <li>鬼怒川は予約前に客室タイプの熱設備を必ず確認。通常サウナか石サウナかで滞在の質が変わります。</li>
 </ul>
-<p>栃木県内の一覧は<a href="../area/kanto/tochigi.html">栃木県の宿一覧</a>、関東全体は<a href="../area/kanto.html">関東の客室サウナ付きホテル一覧</a>へ。隣の群馬は<a href="gunma-sauna-rooms.html">群馬で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>栃木県内の一覧は<a href="../area/kanto/tochigi.html">栃木県の宿一覧</a>、関東地方全体は<a href="../area/kanto.html">関東地方の客室サウナ付きホテル一覧</a>へ。隣の群馬は<a href="gunma-sauna-rooms.html">群馬で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

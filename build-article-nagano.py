@@ -37,7 +37,7 @@ MAIN="""<main>
 <li>全室・全棟が対象なのはESSENCE KARUIZAWA（全12室）とSUI HAKUBA（全3棟）。SAUNA VILLA 然はスイート系のみです。</li>
 <li>グループ利用は黒姫の2棟セット（最大6名）が唯一の形。野尻湖は食事付きにできる拠点です。</li>
 </ul>
-<p>長野県内の一覧は<a href="../area/chubu/nagano.html">長野県の宿一覧</a>、中部全体は<a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a>へ。カップル・夫婦向けの絞り込みは<a href="couples-sauna-rooms.html">カップル・夫婦で入れる客室サウナ</a>もどうぞ。</p>
+<p>長野県内の一覧は<a href="../area/chubu/nagano.html">長野県の宿一覧</a>、中部地方全体は<a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a>へ。カップル・夫婦向けの絞り込みは<a href="couples-sauna-rooms.html">カップル・夫婦で入れる客室サウナ</a>もどうぞ。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

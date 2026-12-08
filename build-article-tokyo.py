@@ -39,7 +39,7 @@ MAIN="""<main>
 <li>水風呂の公式明記がない宿（麻布十番・マンガアート・雅叙園・オークラ・ヴィラフォンテーヌ）は、水風呂必須なら予約前に施設へ確認を。</li>
 <li>グループで熱を囲みたいなら浅草のグループROOM（最大6名）か奥多摩の一棟貸切（最大6名）。</li>
 </ul>
-<p>東京都内の一覧は<a href="../area/kanto/tokyo.html">東京都の宿一覧</a>、関東全体は<a href="../area/kanto.html">関東の客室サウナ付きホテル一覧</a>へ。都心のホテル選びの考え方は<a href="private-sauna-hotels.html">プライベートサウナのある宿 全国まとめ</a>にもあります。</p>
+<p>東京都内の一覧は<a href="../area/kanto/tokyo.html">東京都の宿一覧</a>、関東地方全体は<a href="../area/kanto.html">関東地方の客室サウナ付きホテル一覧</a>へ。都心のホテル選びの考え方は<a href="private-sauna-hotels.html">プライベートサウナのある宿 全国まとめ</a>にもあります。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

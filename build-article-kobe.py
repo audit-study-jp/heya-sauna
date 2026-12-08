@@ -33,7 +33,7 @@ MAIN="""<main>
 <li>温泉も部屋で入りたい日は有馬温泉 nebi。神戸市内とはいえ山側の温泉地で、旅程の組み方が変わります。</li>
 <li>3軒とも価格は公式の客室ページだけでは確定できないため、この記事では価格帯を断定していません。総額は予約画面で確認してください。</li>
 </ul>
-<p>兵庫県全体では城崎温泉・三木屋のスチームサウナや淡路島の一棟貸しまで広がります。一覧は<a href="../area/kansai.html">関西の客室サウナ付きホテル一覧</a>、関西全体の見取り図は<a href="kansai-sauna-rooms.html">関西で客室サウナ付きの宿を選ぶ</a>へ。淡路島だけを掘るなら<a href="awaji-sauna-rooms.html">淡路島の記事</a>もどうぞ。</p>
+<p>兵庫県全体では城崎温泉・三木屋のスチームサウナや淡路島の一棟貸しまで広がります。一覧は<a href="../area/kansai.html">関西地方の客室サウナ付きホテル一覧</a>、関西地方全体の見取り図は<a href="kansai-sauna-rooms.html">関西地方で客室サウナ付きの宿を選ぶ</a>へ。淡路島だけを掘るなら<a href="awaji-sauna-rooms.html">淡路島の記事</a>もどうぞ。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

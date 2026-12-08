@@ -36,7 +36,7 @@ MAIN="""<main>
 <li>薪の熱がいいなら忍野のグランドーム。ただしサウナは客室内ではなく敷地内の専用小屋です。</li>
 <li>古民家と水の冷たさで選ぶなら韮崎のohm。準備に90分かかることを織り込んで予定を組んでください。</li>
 </ul>
-<p>山梨県内の一覧は<a href="../area/chubu/yamanashi.html">山梨県の宿一覧</a>、中部全体は<a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a>へ。富士五湖に絞るなら<a href="fujigoko-sauna-rooms.html">富士五湖で客室サウナ付きの宿を選ぶ</a>もどうぞ。</p>
+<p>山梨県内の一覧は<a href="../area/chubu/yamanashi.html">山梨県の宿一覧</a>、中部地方全体は<a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a>へ。富士五湖に絞るなら<a href="fujigoko-sauna-rooms.html">富士五湖で客室サウナ付きの宿を選ぶ</a>もどうぞ。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

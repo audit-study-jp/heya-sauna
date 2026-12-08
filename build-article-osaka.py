@@ -40,7 +40,7 @@ MAIN="""<main>
 <li>温泉と組み合わせたいなら伏尾温泉の不死王閣別邸悠然（温泉露天風呂が棟内）。</li>
 <li>HOTEL SAILS（屋上）とSAKURA GARDEN（館内）は客室サウナではありません。その前提で選んでください。</li>
 </ul>
-<p>大阪府内の一覧は<a href="../area/kansai/osaka.html">大阪府の宿一覧</a>、関西全体は<a href="../area/kansai.html">関西の客室サウナ付きホテル一覧</a>へ。関西の横断比較は<a href="kansai-sauna-rooms.html">関西で客室サウナ付きの宿を選ぶ</a>、客室にサウナがある宿の全国像は<a href="private-sauna-hotels.html">プライベートサウナのある宿 全国まとめ</a>にもあります。</p>
+<p>大阪府内の一覧は<a href="../area/kansai/osaka.html">大阪府の宿一覧</a>、関西地方全体は<a href="../area/kansai.html">関西地方の客室サウナ付きホテル一覧</a>へ。関西地方の横断比較は<a href="kansai-sauna-rooms.html">関西地方で客室サウナ付きの宿を選ぶ</a>、客室にサウナがある宿の全国像は<a href="private-sauna-hotels.html">プライベートサウナのある宿 全国まとめ</a>にもあります。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

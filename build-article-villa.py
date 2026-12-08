@@ -39,7 +39,7 @@ MAIN="""<main>
 <li>人数を決め、その人数の棟・客室タイプにサウナがあるか確認する</li>
 <li>水風呂が専用か、プール兼用か、確認中かをスペック表で見る</li>
 <li>ロウリュの可否を確認する（「可」の明記がない施設は確認中として扱う）</li>
-<li>エリア全体の比較は<a href="kyushu-okinawa-sauna-rooms.html">九州・沖縄で客室サウナ付きの宿を選ぶ</a>、基本の選び方は<a href="how-to-choose-sauna-room.html">サウナ付き客室の選び方</a>で見る</li>
+<li>エリア全体の比較は<a href="kyushu-okinawa-sauna-rooms.html">九州地方・沖縄で客室サウナ付きの宿を選ぶ</a>、基本の選び方は<a href="how-to-choose-sauna-room.html">サウナ付き客室の選び方</a>で見る</li>
 </ol>
 <p class="meta">掲載情報は各施設ページ記載の公式確認日時点のものです。最新の仕様と利用ルールは各施設の公式サイトと現地案内でご確認ください。</p>
 </main>

@@ -23,7 +23,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main class="wrap">
 <p class="crumb"><a href="../index.html">トップ</a> ＞ 読みもの ＞ 山形で客室サウナ付きの宿を選ぶ</p>
 <h1>山形で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。東北全体の全軒は<a href="../area/tohoku.html">東北の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。東北地方全体の全軒は<a href="../area/tohoku.html">東北地方の宿一覧</a>にあります。</p>
 <p class="lead">山形県内の掲載は<strong>3軒</strong>で、置賜・村山・最上に1軒ずつ散らばっています。滑川温泉の山あいに建つ一棟貸し、かみのやま温泉の老舗旅館の最上位スイート、最上川沿いの小さな宿。共通するのは「温泉地の宿にサウナが付いた」ことだけで、借り方も水の条件も違います。3軒とも、確認できていない項目はそのまま書きます。</p>
 <h2>滑川温泉で: HARVIAのサウナと水風呂がある一棟貸し</h2>
 <p><a href="../hotel/echo-yonezawa.html">ECHō</a>（米沢市・滑川温泉）は、滑川温泉の福島屋が開業した一棟貸しで、N棟（110㎡）とS棟（79.5㎡）の両棟にHARVIA製のサウナ（ロウリュ可能）と水風呂が付きます。山あいの温泉地で、棟の扉を閉めれば、ロウリュで蒸気を立てて水風呂に浸かるまでを誰にも合わせずに繰り返せます。料金は公式予約のプラン一覧で確認できていて、N棟が10,000円から（1名・税込・素泊まり）、S棟が14,000円から（1名）です。外気浴スペースの明記は公式で確認できていないので、外で休みたい人は予約時に聞いてください。</p>
@@ -37,7 +37,7 @@ MAIN="""<main class="wrap">
 <li>温泉旅館の食事と最上位客室の作りが目的なら古窯のプレミアムスイート。対象は限定客室です。</li>
 <li>最上川沿いの小さな宿で、金額を先に読みたいならR;MOGAMI。タイプ別のサウナ有無は予約時の確認が前提です。</li>
 </ul>
-<p>山形県内の一覧は<a href="../area/tohoku/yamagata.html">山形県の宿一覧</a>、東北全体は<a href="../area/tohoku.html">東北の宿一覧</a>へ。近県は<a href="miyagi-sauna-rooms.html">宮城で客室サウナ付きの宿を選ぶ</a>、<a href="fukushima-sauna-rooms.html">福島で客室サウナ付きの宿を選ぶ</a>、<a href="iwate-sauna-rooms.html">岩手で客室サウナ付きの宿を選ぶ</a>、<a href="hokkaido-tohoku-sauna-rooms.html">北海道・東北で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>山形県内の一覧は<a href="../area/tohoku/yamagata.html">山形県の宿一覧</a>、東北地方全体は<a href="../area/tohoku.html">東北地方の宿一覧</a>へ。近県は<a href="miyagi-sauna-rooms.html">宮城で客室サウナ付きの宿を選ぶ</a>、<a href="fukushima-sauna-rooms.html">福島で客室サウナ付きの宿を選ぶ</a>、<a href="iwate-sauna-rooms.html">岩手で客室サウナ付きの宿を選ぶ</a>、<a href="hokkaido-tohoku-sauna-rooms.html">北海道地方・東北地方で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

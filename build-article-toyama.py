@@ -23,7 +23,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main class="wrap">
 <p class="crumb"><a href="../index.html">トップ</a> ＞ 読みもの ＞ 富山で客室サウナ付きの宿を選ぶ</p>
 <h1>富山で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。中部全体の全軒は<a href="../area/chubu.html">中部の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。中部地方全体の全軒は<a href="../area/chubu.html">中部地方の宿一覧</a>にあります。</p>
 <p class="lead">富山県内の掲載は<strong>3軒</strong>で、海・市内・山に1軒ずつあります。富山湾に面した滑川のグランヴィラ、富山市の1棟貸しヴィラ、立山の山あいに埋まるように建つサウナホテル。3軒とも「部屋で入れる」点は同じでも、サウナの置かれ方も、水の確認状況も違います。確認できていない項目は、そのまま書きます。</p>
 <h2>滑川で: 全室にバレルサウナと水風呂、24時間使えるグランヴィラ</h2>
 <p><a href="../hotel/grappa-namerikawa.html">Namerikawa Granvilla Grappa</a>（滑川市）は、公式サイトが「全室客室サウナ付き」と案内するグランヴィラです。バレルサウナと水風呂の組み合わせで、利用は24時間可能（別途料金）。チェックインの時刻に縛られず、夕食のあとにひと汗、朝の光の中でまたひと汗——海辺の滞在のリズムに、熱を何度でも差し込めます。料金は運営発表で素泊まり24,800円から（1名）と出ています。セルフロウリュの可否と外気浴スペースの明記は公式で確認できていないので、その2点は予約時に聞いてください。</p>
@@ -37,7 +37,7 @@ MAIN="""<main class="wrap">
 <li>富山市内で棟ごと借りて、自分たちの順番で入りたいならOLL。水まわりの仕様は公式で未確認です。</li>
 <li>立山の山あいで1組1棟、サウナ目的の滞在ならThe Hive。予約は電話のみ、定員は未確認です。</li>
 </ul>
-<p>富山県内の一覧は<a href="../area/chubu/toyama.html">富山県の宿一覧</a>、中部全体は<a href="../area/chubu.html">中部の宿一覧</a>へ。近県は<a href="niigata-sauna-rooms.html">新潟で客室サウナ付きの宿を選ぶ</a>、<a href="nagano-sauna-rooms.html">長野で客室サウナ付きの宿を選ぶ</a>、<a href="gifu-sauna-rooms.html">岐阜で客室サウナ付きの宿を選ぶ</a>にまとめています。石川・福井の宿は<a href="../area/chubu.html">中部の宿一覧</a>から県別ページで見られます。</p>
+<p>富山県内の一覧は<a href="../area/chubu/toyama.html">富山県の宿一覧</a>、中部地方全体は<a href="../area/chubu.html">中部地方の宿一覧</a>へ。近県は<a href="niigata-sauna-rooms.html">新潟で客室サウナ付きの宿を選ぶ</a>、<a href="nagano-sauna-rooms.html">長野で客室サウナ付きの宿を選ぶ</a>、<a href="gifu-sauna-rooms.html">岐阜で客室サウナ付きの宿を選ぶ</a>にまとめています。石川・福井の宿は<a href="../area/chubu.html">中部地方の宿一覧</a>から県別ページで見られます。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

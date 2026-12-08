@@ -37,7 +37,7 @@ MAIN="""<main>
 <li>ロウリュ可が公式に明記されているのはIl Azzurriのバレルサウナ付き2室。蒸気で熱を調整したい人はここが基準です。</li>
 <li>全室・全棟が対象なのは富士青藍（全5室）と和楽 別邸（全5棟）。SKY-HILLは2室、edit x sevenは一部客室のみです。</li>
 </ul>
-<p>静岡県内の一覧は<a href="../area/chubu/shizuoka.html">静岡県の宿一覧</a>、中部全体は<a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a>へ。予算の目安から逆に探す場合は<a href="budget-30000-50000.html">30,000〜50,000円の予算ハブ</a>もどうぞ。</p>
+<p>静岡県内の一覧は<a href="../area/chubu/shizuoka.html">静岡県の宿一覧</a>、中部地方全体は<a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a>へ。予算の目安から逆に探す場合は<a href="budget-30000-50000.html">30,000〜50,000円の予算ハブ</a>もどうぞ。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

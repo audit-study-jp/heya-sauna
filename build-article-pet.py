@@ -33,8 +33,8 @@ main="""<main>
 <ul>
 <li><a href="../articles/private-villa-sauna-guide.html">一棟貸しヴィラのサウナの選び方</a></li>
 <li><a href="../articles/booking-checklist-sauna-room.html">客室サウナ付きの宿、予約前に確認したい7つのこと</a></li>
-<li><a href="../area/kanto.html">関東の客室サウナ付きホテル一覧</a></li>
-<li><a href="../area/chubu.html">中部の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/kanto.html">関東地方の客室サウナ付きホテル一覧</a></li>
+<li><a href="../area/chubu.html">中部地方の客室サウナ付きホテル一覧</a></li>
 </ul>
 </main>
 """

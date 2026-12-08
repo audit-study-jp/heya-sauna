@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""記事追加: 九州・沖縄エリア深掘り（施設追加第9便と連動）"""
+"""記事追加: 九州地方・沖縄エリア深掘り（施設追加第9便と連動）"""
 import json, io
 BASE='/home/hatch/workspace/sauna-site/'
 src=open(BASE+'articles/loyly-guide.html',encoding='utf-8').read()
 HEADER=src[src.index('<header'):src.index('<main>')]
 FOOTER=src[src.index('</main>')+len('</main>'):]
-TITLE='九州・沖縄で客室サウナ付きの宿を選ぶ — 糸島の貸切群、温泉地の数字、島の薪と湧き水'
-DESC='九州25軒・沖縄13軒まで増えた客室サウナ付きの宿を、公式確認できた事実だけで整理します。糸島の貸切ヴィラ5軒、16.5℃や茶アロマなど数字と素材で読める大分・佐賀、宮古島の薪サウナと湧き水の水風呂、棟番号で決まる沖縄の水風呂事情まで。'
+TITLE='九州地方・沖縄で客室サウナ付きの宿を選ぶ — 糸島の貸切群、温泉地の数字、島の薪と湧き水'
+DESC='九州地方25軒・沖縄13軒まで増えた客室サウナ付きの宿を、公式確認できた事実だけで整理します。糸島の貸切ヴィラ5軒、16.5℃や茶アロマなど数字と素材で読める大分・佐賀、宮古島の薪サウナと湧き水の水風呂、棟番号で決まる沖縄の水風呂事情まで。'
 SLUG='kyushu-okinawa-sauna-rooms'
 ld1=json.dumps({"@context":"https://schema.org","@type":"Article","headline":TITLE,"url":f"https://saunaoyado.com/articles/{SLUG}.html","author":{"@type":"Organization","name":"サウなお宿 編集部"},"datePublished":"2026-12-06"},ensure_ascii=False)
 ld2=json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://saunaoyado.com/"},{"@type":"ListItem","position":2,"name":TITLE,"item":f"https://saunaoyado.com/articles/{SLUG}.html"}]},ensure_ascii=False)
@@ -17,10 +17,10 @@ HEAD=f"""<!DOCTYPE html>
 <link rel="stylesheet" href="../style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel=\"icon\" href=\"../favicon.ico\" sizes=\"any\"><link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#f7f1e5"><meta property="og:type" content="article"><meta property="og:site_name" content="サウなお宿"><meta property="og:title" content="{TITLE}｜サウなお宿"><meta property="og:description" content="{DESC}"><meta property="og:image" content="https://saunaoyado.com/assets/ogp.jpg"><link rel="canonical" href="https://saunaoyado.com/articles/{SLUG}.html"><meta property="og:url" content="https://saunaoyado.com/articles/{SLUG}.html"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld1}</script><script type="application/ld+json">{ld2}</script></head><body>
 """
 MAIN=f"""<main>
-<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">九州・沖縄で客室サウナ付きの宿を選ぶ</span></nav>
+<nav class="crumb"><a href="../index.html">トップ</a><span class="sep">›</span><span class="current">九州地方・沖縄で客室サウナ付きの宿を選ぶ</span></nav>
 <h1>{TITLE}</h1>
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
-<p class="lead">九州は<strong>25軒</strong>、沖縄は<strong>13軒</strong>になりました。九州の見どころは「数字と素材で選べる」ことです。水温16.5℃、100℃超のサウナ、茶とかぼすのアロマ。沖縄は逆に「棟と住所で見分ける」エリアで、水風呂がある棟が限られる宿、同名に近い別施設が同じ町にある宿を、区別の仕方ごと書きました。</p>
+<p class="lead">九州地方は<strong>25軒</strong>、沖縄は<strong>13軒</strong>になりました。九州地方の見どころは「数字と素材で選べる」ことです。水温16.5℃、100℃超のサウナ、茶とかぼすのアロマ。沖縄は逆に「棟と住所で見分ける」エリアで、水風呂がある棟が限られる宿、同名に近い別施設が同じ町にある宿を、区別の仕方ごと書きました。</p>
 <h2>糸島に貸切ヴィラが5軒並んだ</h2>
 <ul>
 <li><a href="../hotel/star-seven-itoshima.html">Star-Seven糸島</a> — 1日1組、2階ルーフトップのバレルサウナ。水風呂の公式明記はないため、当サイトでは確認中としています。</li>
@@ -52,13 +52,13 @@ MAIN=f"""<main>
 <li><a href="../hotel/celevi-yomitan.html">CELEVI YOMITAN（読谷）</a>と<a href="../hotel/celevi-nanjo.html">CELEVI NANJO（南城）</a> — 同じブランドの別施設。読谷は屋上にcold plunge（冷水浴）があります。</li>
 <li><a href="../hotel/mizutokaze-kumejima.html">水と風（久米島）</a> — 公式予約ページに「Sauna」の明記があることだけを確認済み。仕様詳細は確認中と正直に書いて載せています。</li>
 </ul>
-<h2>九州・沖縄での予約の順番</h2>
+<h2>九州地方・沖縄での予約の順番</h2>
 <ol>
 <li>対象を特定する。客室タイプ（Hotel Mei）・棟（こしかの温泉のグランピング棟、MIRATIOの4号棟）まで見る</li>
 <li>「不可」と「のみ」を先に読む。ロウリュ不可、水風呂は一部棟のみ、といった条件は施設ページに太字で書きました</li>
 <li>同名・同ブランドの取り違えを避ける。本部町の2施設とCELEVIの2施設は、住所と地域で見分けてください</li>
 </ol>
-<p>一覧は<a href="../area/kyushu.html">九州の客室サウナ付きホテル一覧</a>と<a href="../area/okinawa.html">沖縄の客室サウナ付きホテル一覧</a>にあります。ロウリュの読み方は<a href="loyly-guide.html">ロウリュガイド</a>もどうぞ。なお、長崎のBASE LAYER HOTEL NAGASAKIは2027年2月開業予定のため、開業後に確認してから掲載します。</p>
+<p>一覧は<a href="../area/kyushu.html">九州地方の客室サウナ付きホテル一覧</a>と<a href="../area/okinawa.html">沖縄の客室サウナ付きホテル一覧</a>にあります。ロウリュの読み方は<a href="loyly-guide.html">ロウリュガイド</a>もどうぞ。なお、長崎のBASE LAYER HOTEL NAGASAKIは2027年2月開業予定のため、開業後に確認してから掲載します。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

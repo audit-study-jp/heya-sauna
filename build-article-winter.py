@@ -45,7 +45,7 @@ MAIN="""<main>
 <ol>
 <li>雪を見たいか、寒さを避けたいかで外気浴の形を決める</li>
 <li>水風呂の方式（チラー／天然水／兼用）を施設ページで確認する</li>
-<li>雪国の全体像は<a href="hokkaido-tohoku-sauna-rooms.html">北海道・東北で客室サウナ付きの宿を選ぶ</a>で見る</li>
+<li>雪国の全体像は<a href="hokkaido-tohoku-sauna-rooms.html">北海道地方・東北地方で客室サウナ付きの宿を選ぶ</a>で見る</li>
 <li>選び方の基本は<a href="how-to-choose-sauna-room.html">サウナ付き客室の選び方</a>にまとめています</li>
 </ol>
 <p class="meta">掲載情報は各施設ページ記載の公式確認日時点のものです。最新の仕様と利用ルールは各施設の公式サイトと現地案内でご確認ください。</p>

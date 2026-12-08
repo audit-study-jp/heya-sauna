@@ -36,7 +36,7 @@ MAIN="""<main>
 <li>熱さが苦手で、長くゆっくり入りたいならRakuten STAY 出雲。最高65℃・ロウリュ不可が公式の明記です。</li>
 <li>城下町歩きと貸切棟の静けさを組み合わせたいなら若槻「壱乃庵」。専有庭付き、定員3名です。</li>
 </ul>
-<p>島根県内の一覧は<a href="../area/chugoku/shimane.html">島根県の宿一覧</a>、中国地方全体は<a href="../area/chugoku.html">中国地方の客室サウナ付きホテル一覧</a>へ。近県は<a href="hiroshima-sauna-rooms.html">広島で客室サウナ付きの宿を選ぶ</a>、中国地方・四国をまとめた<a href="chugoku-shikoku-sauna-rooms.html">中国地方・四国で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>島根県内の一覧は<a href="../area/chugoku/shimane.html">島根県の宿一覧</a>、中国地方全体は<a href="../area/chugoku.html">中国地方の客室サウナ付きホテル一覧</a>へ。近県は<a href="hiroshima-sauna-rooms.html">広島で客室サウナ付きの宿を選ぶ</a>、中国地方・四国地方をまとめた<a href="chugoku-shikoku-sauna-rooms.html">中国地方・四国地方で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

@@ -23,8 +23,8 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main class="wrap">
 <p class="crumb"><a href="../index.html">トップ</a> ＞ 読みもの ＞ 埼玉で客室サウナ付きの宿を選ぶ</p>
 <h1>埼玉で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。関東全体の全軒は<a href="../area/kanto.html">関東の宿一覧</a>にあります。</p>
-<p class="lead">埼玉県内の掲載は<strong>3軒</strong>です。さいたま新都心のホテルの一室、川島町の沼のほとり、秩父の入口・横瀬町の一棟貸し。都心から1時間圏でここまで形が違う3軒がそろっている県は、関東でも埼玉くらいです。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。関東地方全体の全軒は<a href="../area/kanto.html">関東地方の宿一覧</a>にあります。</p>
+<p class="lead">埼玉県内の掲載は<strong>3軒</strong>です。さいたま新都心のホテルの一室、川島町の沼のほとり、秩父の入口・横瀬町の一棟貸し。都心から1時間圏でここまで形が違う3軒がそろっている県は、関東地方でも埼玉くらいです。</p>
 <h2>さいたま新都心で: THE MARK GRAND HOTEL「PRIVATE SAUNA」は最高110℃＋アイスバス</h2>
 <p><a href="../hotel/mark-grand-hotel.html">THE MARK GRAND HOTEL</a>でサウナが付くのは、客室タイプ「PRIVATE SAUNA」だけです。57㎡・定員4名の部屋に、最高110℃まで設定できるサウナと、氷で温度を調整できるアイスバスが備わっています。チェックインして部屋の扉を閉めたら、温度は自分の好みに上げて、熱くなったら氷の入ったバスで冷ます。仕事帰りの夜に、自分の温度で熱と氷を往復できるのが、この部屋のポイントだ。セルフロウリュも可能です。外気浴スペースの公式表記はないので、休憩は部屋の中で取る形になります。駅近の都市型ホテルでこの温度設定まで許している客室は珍しく、仕事帰りに新都心で降りて、そのまま泊まってととのう使い方ができます。対象はこの1タイプだけなので、予約画面では客室名「PRIVATE SAUNA」を選んでください。</p>
 <h2>川島町で: Earthboat Saitama Kawajimaは沼辺のプライベートエリア、ペットは制限なし</h2>
@@ -38,7 +38,7 @@ MAIN="""<main class="wrap">
 <li>グループで一棟を押さえて、深い水風呂まで含めて貸し切りたいなら DANDAN。1日1組なので日程は早めに。</li>
 <li>料金は3軒とも日程を入れて予約画面で総額を確認してください。DANDANの公式Price Rangeは単位未確認のため目安表示に使っていません。</li>
 </ul>
-<p>埼玉県内の一覧は<a href="../area/kanto/saitama.html">埼玉県の宿一覧</a>、関東全体は<a href="../area/kanto.html">関東の宿一覧</a>へ。都内の選択肢は<a href="tokyo-sauna-rooms.html">東京で客室サウナ付きの宿を選ぶ</a>、犬連れの全国版は<a href="pet-friendly-sauna-rooms.html">犬と泊まれる客室サウナ付きの宿</a>にまとめています。</p>
+<p>埼玉県内の一覧は<a href="../area/kanto/saitama.html">埼玉県の宿一覧</a>、関東地方全体は<a href="../area/kanto.html">関東地方の宿一覧</a>へ。都内の選択肢は<a href="tokyo-sauna-rooms.html">東京で客室サウナ付きの宿を選ぶ</a>、犬連れの全国版は<a href="pet-friendly-sauna-rooms.html">犬と泊まれる客室サウナ付きの宿</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER

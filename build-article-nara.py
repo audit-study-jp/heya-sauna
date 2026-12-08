@@ -23,7 +23,7 @@ HEAD=f"""<!DOCTYPE html>
 MAIN="""<main class="wrap">
 <p class="crumb"><a href="../index.html">トップ</a> ＞ 読みもの ＞ 奈良で客室サウナ付きの宿を選ぶ</p>
 <h1>奈良で客室サウナ付きの宿を選ぶ</h1>
-<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。関西全体の全軒は<a href="../area/kansai.html">関西の宿一覧</a>にあります。</p>
+<p class="meta">※この記事はアフィリエイト広告を含みます。掲載は公式サイト等で確認できた施設だけです（2026年12月7日確認）。関西地方全体の全軒は<a href="../area/kansai.html">関西地方の宿一覧</a>にあります。</p>
 <p class="lead">奈良県内の掲載は<strong>4軒</strong>で、奈良市に3軒、山添村に1軒。奈良市の3軒はどれもJR奈良駅から歩ける範囲にありますが、形はばらばらです。ホテルの最上位スイートに付くロウリュサウナ、1階にサウナと壺型水風呂を置いた一棟貸し、ならまちの町家一棟に付く完全貸切の個室サウナ。山添村の1軒は客室付きではなく、屋外の薪サウナを時間枠で貸し切る形です。先に形の違いから書きます。</p>
 <h2>駅近のホテルで: ロウリュできるスイート</h2>
 <p><a href="../hotel/hotel-mai-sakura-miyabi.html">HOTEL MAI SAKURA MIYABI.</a>（奈良市三条本町）は、JR奈良駅から徒歩5分、2026年8月に開業したホテルです。サウナが付くのはロイヤルキングスイートなどのサウナスイートで、145㎡超のロイヤルキングスイートには露天風呂・ロウリュサウナ・水風呂・岩盤浴まで入ります。夜、ロウリュで蒸気を立てて水風呂に沈み、岩盤浴で横になるまでが一部屋の中で完結します。全42室に人工ラドン温泉があるので、サウナのない部屋に泊まる同行者とも組み合わせやすい形です。対象はスイート限定なので、予約画面では客室名を必ず確認してください。</p>
@@ -40,7 +40,7 @@ MAIN="""<main class="wrap">
 <li>町家の庭と一棟の静けさが目的なら今昔荘 ならまち -蒸風呂邸-。ロウリュの明記は未確認です。</li>
 <li>薪サウナそのものと朝の枠が目的ならume, yamazoe。客室付きではなく時間枠の貸切です。</li>
 </ul>
-<p>奈良県内の一覧は<a href="../area/kansai/nara.html">奈良県の宿一覧</a>、関西全体は<a href="../area/kansai.html">関西の客室サウナ付きホテル一覧</a>へ。近県は<a href="kyoto-sauna-rooms.html">京都で客室サウナ付きの宿を選ぶ</a>、<a href="osaka-sauna-rooms.html">大阪で客室サウナ付きの宿を選ぶ</a>、<a href="shiga-sauna-rooms.html">滋賀で客室サウナ付きの宿を選ぶ</a>、<a href="hyogo-sauna-rooms.html">兵庫で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
+<p>奈良県内の一覧は<a href="../area/kansai/nara.html">奈良県の宿一覧</a>、関西地方全体は<a href="../area/kansai.html">関西地方の客室サウナ付きホテル一覧</a>へ。近県は<a href="kyoto-sauna-rooms.html">京都で客室サウナ付きの宿を選ぶ</a>、<a href="osaka-sauna-rooms.html">大阪で客室サウナ付きの宿を選ぶ</a>、<a href="shiga-sauna-rooms.html">滋賀で客室サウナ付きの宿を選ぶ</a>、<a href="hyogo-sauna-rooms.html">兵庫で客室サウナ付きの宿を選ぶ</a>にまとめています。</p>
 </main>
 """
 html=HEAD+HEADER+MAIN+FOOTER
