@@ -418,6 +418,90 @@ if "<loc>https://saunaoyado.com/articles/</loc>" not in _sm_txt:
     errors.append("sitemap.xml に https://saunaoyado.com/articles/ が含まれていません")
 # agy-round5-checks:end
 
+# agy-round6-checks:start
+# 15. Round 6 回帰防止検査 (2026-12-08 追加):
+# - (1c) articles/index.html が自己 canonical を持つ全記事を過不足なく網羅していること
+# - (2)  全ページのアフィリエイトリンク有無 ⇔「アフィリエイト広告を含みます」表記の双方向一致
+# - (3)  hotel/*.html の .same-pref-hotels と「同じエリアのサウナ付き客室」に重複宿リンクが無く、空の .same-pref-hotels も無いこと
+_R6_AFF_MARKERS = ("a8mat", "px.a8.net", "valuecommerce.com", "afl.rakuten.co.jp", "moshimo.com", "linksynergy.com")
+
+# (1c) articles/index.html の自己 canonical 記事網羅検査
+_self_canon_articles = set()
+for _ap in sorted((ROOT / "articles").glob("*.html")):
+    if _ap.name == "index.html":
+        continue
+    _at = texts.get(_ap, "")
+    _self_u = f"https://saunaoyado.com/articles/{_ap.name}"
+    _cm = re.search(r'<link\b[^>]*rel=["\']canonical["\'][^>]*href=["\']([^"\']+)["\']', _at, re.I)
+    if not _cm:
+        _cm = re.search(r'<link\b[^>]*href=["\']([^"\']+)["\'][^>]*rel=["\']canonical["\']', _at, re.I)
+    if _cm and _cm.group(1).strip() == _self_u:
+        _self_canon_articles.add(_ap.name)
+
+_art_idx_t = texts.get(ROOT / "articles" / "index.html", "")
+_art_idx_cards = set(re.findall(r'<div class="card"><h3><a href="([^"#?]+\.html)">', _art_idx_t))
+_missing_in_art_idx = sorted(_self_canon_articles - _art_idx_cards)
+_extra_in_art_idx = sorted(_art_idx_cards - _self_canon_articles)
+if _missing_in_art_idx:
+    errors.append(f"articles/index.html: 自己canonical記事の掲載漏れ {len(_missing_in_art_idx)}件 ({_missing_in_art_idx[:10]})")
+if _extra_in_art_idx:
+    errors.append(f"articles/index.html: 非自己canonical記事の混入 {len(_extra_in_art_idx)}件 ({_extra_in_art_idx[:10]})")
+
+# (1a) 共通ナビ「読みもの」に #read 向きが残っていないこと（トップ index.html 自身の #read は維持されていること）
+for _p, _t in texts.items():
+    _rel = _p.relative_to(ROOT)
+    if _rel == Path("index.html"):
+        if not re.search(r'<a\b[^>]*href="#read"[^>]*>\s*読みもの\s*</a>', _t):
+            errors.append("index.html: トップページ自身の共通ナビ「読みもの」ページ内リンク (#read) が失われています")
+        continue
+    if re.search(r'<a\b[^>]*href="[^"]*#read"[^>]*>\s*読みもの\s*</a>', _t):
+        errors.append(f"{_rel}: 共通ナビ「読みもの」が #read のまま残っています (/articles/ 向きが必要)")
+
+# (1c-extra) articles/index.html の各カテゴリ見出し件数（N本）と実カード数の一致
+for _sec_m in re.finditer(r'<section\b[^>]*>\s*<h2 class="read-cat">([^<（]+)（(\d+)本）</h2>(.*?)</section>', _art_idx_t, re.S):
+    _cat_n = int(_sec_m.group(2))
+    _real_n = len(re.findall(r'<div class="card">', _sec_m.group(3)))
+    if _cat_n != _real_n:
+        errors.append(f"articles/index.html: カテゴリ「{_sec_m.group(1)}」見出し件数 ({_cat_n}本) != 実カード数 ({_real_n}本)")
+
+# (2) アフィリエイトリンク有無 ⇔「アフィリエイト広告を含みます」表記の双方向検査
+for _p, _t in texts.items():
+    if _p.name in ("TEMPLATE-hotel.html", "disclosure.html"):
+        continue
+    _rel = _p.relative_to(ROOT)
+    _tc = re.sub(r"<!--.*?-->", "", _t, flags=re.S)
+    _tc = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", _tc, flags=re.S | re.I)
+    _has_aff = False
+    for _am in re.finditer(r"<a\b([^>]*)>", _tc, re.I):
+        _attrs = _am.group(1)
+        if any(_mk in _attrs for _mk in _R6_AFF_MARKERS) or re.search(r'\brel\s*=\s*["\'][^"\']*\bsponsored\b', _attrs, re.I):
+            _has_aff = True
+            break
+    _has_pr_exact = "アフィリエイト広告を含みます" in _tc
+    _has_pr_any = bool(re.search(r"アフィリエイト広告(?:（PR）)?を含(?:みます|む場合があります)", _tc))
+    if _has_aff and not _has_pr_exact:
+        errors.append(f"{_rel}: アフィリエイトリンクがあるのに「アフィリエイト広告を含みます」の表記がありません")
+    elif (not _has_aff) and _has_pr_any:
+        errors.append(f"{_rel}: アフィリエイトリンクが無いのに「アフィリエイト広告を含みます」等の表記が残っています")
+
+# (3) 施設ページ .same-pref-hotels と「同じエリアのサウナ付き客室」の重複・空セクション検査
+for _p, _t in texts.items():
+    _rel = _p.relative_to(ROOT)
+    if not str(_rel).startswith("hotel/"):
+        continue
+    _spm = re.search(r'<section\b[^>]*class="[^"]*\bsame-pref-hotels\b[^"]*"[^>]*>(.*?)</section>', _t, re.S | re.I)
+    if not _spm:
+        continue
+    _sp_fns = [Path(_h.split("#")[0].split("?")[0]).name for _h in re.findall(r'href=["\']([^"\']+)["\']', _spm.group(1), re.I)]
+    if not _sp_fns:
+        errors.append(f"{_rel}: 空の .same-pref-hotels セクションが残っています")
+    _sam = re.search(r"<h2>同じエリアのサウナ付き客室</h2>\s*<ul[^>]*>(.*?)</ul>", _t, re.S | re.I)
+    _sa_fns = {Path(_h.split("#")[0].split("?")[0]).name for _h in re.findall(r'href=["\']([^"\']+)["\']', _sam.group(1), re.I)} if _sam else set()
+    _dups = sorted(set(_sp_fns) & _sa_fns)
+    if _dups:
+        errors.append(f"{_rel}: .same-pref-hotels と「同じエリアのサウナ付き客室」に重複宿があります ({_dups})")
+# agy-round6-checks:end
+
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:
     print(f"不一致 {len(errors)} 件:")
