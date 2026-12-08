@@ -1,0 +1,41 @@
+# サウなお宿 SEO 狙うクエリ × 受け手ページ対応表
+
+正本: 本ファイル（2026-12-08 SEOパスで新設）。順位計測は Google Search Console（登録済み・2026-12-05、対象プロパティ https://saunaoyado.com/）の検索パフォーマンスで月次確認し、本表の「順位」欄を更新する。ブラッシュアップループ台帳（brushup-ledger.md）の継続項目「SEO順位チェック」から参照される。
+
+## 本命クエリ（まお指定）
+
+| クエリ | 受け手ページ | 受け手の状態（2026-12-08） |
+|---|---|---|
+| サウナ付き客室 | / （トップ）＋ /articles/sauna-rooms-nationwide.html | トップ title を「サウナ付き客室のあるホテル・旅館265軒｜部屋の中で二人でサウナに入れる宿の図鑑」へ最適化済み |
+| 客室 サウナ / サウナ 客室 | /articles/sauna-rooms-nationwide.html | title・冒頭文とも検索意図に一致（全国265軒・エリア別） |
+| サウナ ホテル / サウナ 旅館 | / （トップ） | 大手旅行サイトが強い競合ワード。差別化は「ホテル・旅館の中で客室サウナに絞った比較」— トップ title にホテル・旅館＋265軒を明示済み |
+| サウナ旅行 | /articles/weekend-sauna-trip-guide.html | title/h1/description を「サウナ旅行の計画ガイド」へ最適化済み（2026-12-08）。特集・都道府県ページへの導線で受ける |
+| サウナ付き 部屋 / サウナ付き 宿 | /articles/sauna-rooms-nationwide.html | 冒頭で「泊まる客室そのものにサウナ室が付いている」と定義済み |
+| 個室サウナ 宿 / プライベートサウナ 宿 | /articles/private-sauna-hotels.html | title に「プライベートサウナ・個室サウナのあるホテルと宿100軒」を明示済み（2026-12-08） |
+| カップル サウナ 宿 | /articles/couples-sauna-rooms.html | title/description を「部屋の中で二人で一緒にサウナに入れる」訴求へ最適化済み（2026-12-08）。キーフレーズ「日々の喧騒を忘れて、大切な人と最高のととのいを。」は不変 |
+
+## 地名系クエリ
+
+| クエリ型 | 受け手ページ | 状態 |
+|---|---|---|
+| <都道府県> サウナ 宿 / サウナ付き客室 / サウナ ホテル | /articles/<都道府県>-sauna-rooms.html（全都道府県分あり）＋ /area/<地域>/<都道府県>.html | title は「<地名>で客室サウナ付きの宿を選ぶ｜<固有の見どころ>」型で固有化済み。重複なし |
+| 東京 サウナ付き 宿 | /articles/tokyo-sauna-rooms.html（12軒） | 固有 title 済み |
+| 大阪 サウナ付き 宿 | /articles/osaka-sauna-rooms.html（11軒） | 固有 title 済み |
+| 京都 サウナ付き 宿 | /articles/kyoto-sauna-rooms.html（4軒） | 固有 title 済み |
+| 箱根 サウナ付き 宿 | /articles/hakone-yugawara-sauna-rooms.html（7軒） | 固有 title 済み |
+| 熱海 サウナ付き 宿 | /articles/atami-sauna-rooms.html（4軒） | 固有 title 済み |
+| 別府 サウナ付き 宿 | /articles/oita-sauna-rooms.html（別府・由布院・日田 4軒） | 大分ページが受ける。別府単独ページは軒数不足のため作らない |
+
+## テーマ系クエリ
+
+| クエリ | 受け手ページ |
+|---|---|
+| インフィニティチェア サウナ 宿 | /articles/infinity-chair-sauna-rooms.html |
+| 半露天風呂 サウナ 宿 | /articles/hanroten-sauna-rooms.html |
+| （特集テーマ語全般） | /articles/ 配下の特集ページ群（123本・Article JSON-LD 付き） |
+
+## 順位記録（GSCで月次更新）
+
+| 計測日 | クエリ | 順位 | 備考 |
+|---|---|---|---|
+| （未計測） | — | — | 初回計測は次回ブラッシュアップ便で GSC 検索パフォーマンスから取得する |
