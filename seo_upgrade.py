@@ -19,13 +19,19 @@ def rel_url(p):
     return f"{BASE}/" if r == "index.html" else f"{BASE}/{r}"
 
 def esc(s):
-    return html.escape(s, quote=True)
+    return html.escape(html.unescape(str(s)), quote=True)
 
 # ---- 施設データ収集（パンくず→エリア、h1→施設名、スペック表→所在地） ----
+_fac_json_list = json.loads((ROOT / 'facilities.json').read_text(encoding='utf-8')).get('facilities', []) if (ROOT / 'facilities.json').exists() else []
+_fac_official_map = {f['slug'] + '.html': f['official_url'] for f in _fac_json_list if f.get('official_url')}
+_fac_by_pref = collections.defaultdict(list)
+for _f in _fac_json_list:
+    if _f.get('prefecture'): _fac_by_pref[_f['prefecture']].append(_f)
+_fac_pref_map = {f['slug'] + '.html': f.get('prefecture', '') for f in _fac_json_list}
 hotels = {}  # filename -> dict
 for h in sorted((ROOT / "hotel").glob("*.html")):
     t = h.read_text(encoding="utf-8")
-    name = re.sub(r"<[^>]+>", "", re.search(r"<h1>(.*?)</h1>", t).group(1)).strip()
+    name = html.unescape(re.sub(r"<[^>]+>", "", re.search(r"<h1>(.*?)</h1>", t).group(1)).strip())
     m = re.search(r'href="\.\./area/(\w+)\.html">([^<]+)の宿一覧', t)
     area_slug, area_name = m.group(1), m.group(2)
     addr = ""
@@ -124,6 +130,8 @@ for p in pages:
             d = hotels[p.name]
             biz = {"@context": "https://schema.org", "@type": "LodgingBusiness",
                    "name": d["name"], "url": url, "description": d["desc"]}
+            if _fac_official_map.get(p.name):
+                biz["sameAs"] = [_fac_official_map[p.name]]
             if d["address"]:
                 biz["address"] = {"@type": "PostalAddress",
                                   "addressCountry": "JP", "streetAddress": d["address"]}
@@ -181,6 +189,15 @@ for p in pages:
             # 書き出し直後に既存CTAと同一部品を複製（リンク文字列は複製のみ・改変なし）
             t = re.sub(r'(<p class="lead">.*?</p>)',
                        r"\1" + d["cta_html"], t, count=1, flags=re.S)
+        _pref_cur = _fac_pref_map.get(p.name, "")
+        _peers_p = sorted(_fac_by_pref.get(_pref_cur, []), key=lambda x: x["slug"]) if _pref_cur else []
+        if len(_peers_p) > 1 and "同じ都道府県の他のサウナ付きの宿" not in t:
+            _ci = next((i for i, x in enumerate(_peers_p) if x["slug"] + ".html" == p.name), 0)
+            _rot = [_peers_p[(_ci + off) % len(_peers_p)] for off in range(1, len(_peers_p))][:6]
+            _plis = "".join(f'<li><a href="{esc(x["slug"])}.html">{esc(x["name"])}</a></li>' for x in _rot)
+            _pblk = f'<!-- agy-r5-same-pref:start --><section class="same-pref-hotels" data-same-pref><h2>同じ都道府県の他のサウナ付きの宿</h2><ul>{_plis}</ul></section><!-- agy-r5-same-pref:end -->\n'
+            _anc = "<h2>同じエリアのサウナ付き客室</h2>" if "<h2>同じエリアのサウナ付き客室</h2>" in t else "<h2>関連リンク</h2>"
+            if _anc in t: t = t.replace(_anc, _pblk + _anc, 1)
         others = [fn for fn in by_area[d["area"]] if fn != p.name]
         if others and "同じエリアのサウナ付き客室" not in t:
             lis = "".join(

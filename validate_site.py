@@ -370,6 +370,54 @@ for p, t in texts.items():
         errors.append(f"{rel}: 内部文言「agodaリンクは準備中」が残存しています")
 # agy-round4-checks:end
 
+# agy-round5-checks:start
+# 14. Round 5 回帰防止検査 (2026-12-08 追加):
+# - HTML本文の二重エスケープ (&amp;amp; 等) および facilities.json / JSON-LD 文字列内の &amp; 残存が 0 件であること
+# - アフィリエイトリンクが0本のページに「※この記事はアフィリエイト広告を含みます。」が残っていないこと
+# - トップページ #read の .read-cat 見出し件数（N本）が直下の実カード数と一致すること
+# - articles/index.html が実在し、sitemap.xml に https://saunaoyado.com/articles/ が含まれること
+_DOUBLE_ENT_RE = re.compile(r"&amp;(?:amp|lt|gt|quot|#\d+|#x[0-9a-fA-F]+);")
+_AFF_MARKERS = ("a8mat", "px.a8.net", "valuecommerce.com", "afl.rakuten.co.jp", "moshimo.com", "linksynergy.com")
+for _f_item in facs:
+    for _fk, _fv in _f_item.items():
+        if isinstance(_fv, str) and "&amp;" in _fv:
+            errors.append(f"facilities.json:{_f_item['slug']}.{_fk}: HTMLエスケープ文字列 &amp; が混入しています")
+for p, t in texts.items():
+    rel = p.relative_to(ROOT)
+    t_noscript = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", t, flags=re.S | re.I)
+    if _DOUBLE_ENT_RE.search(t_noscript):
+        errors.append(f"{rel}: HTML本文に二重エスケープ (&amp;amp; 等) が残存しています")
+    for _ldm in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
+        if "&amp;" in _ldm.group(1):
+            errors.append(f"{rel}: JSON-LD 内に &amp; が残存しています")
+    if p.name not in ("TEMPLATE-hotel.html", "disclosure.html") and "※この記事はアフィリエイト広告を含みます。" in t:
+        _has_aff = False
+        for _am in re.finditer(r"<a\b([^>]*)>", t, re.I):
+            _at = _am.group(1)
+            if any(_mk in _at for _mk in _AFF_MARKERS) or re.search(r'\brel\s*=\s*["\'][^"\']*\bsponsored\b', _at, re.I):
+                _has_aff = True
+                break
+        if not _has_aff:
+            errors.append(f"{rel}: アフィリエイトリンクが0本なのにPR表記が残存しています")
+_idx_t = texts.get(ROOT / "index.html", "")
+_rs = _idx_t.find('<h2 id="read">')
+_re = _idx_t.find('<section class="closing', _rs + 10) if _rs != -1 else -1
+if _rs != -1 and _re != -1:
+    _rchunks = re.split(r'(<h3 class="read-cat">[^<]*</h3>)', _idx_t[_rs:_re])
+    for _rci in range(1, len(_rchunks), 2):
+        _rh = _rchunks[_rci]
+        _rb = _rchunks[_rci + 1] if _rci + 1 < len(_rchunks) else ""
+        _rm = re.search(r"（(\d+)本）", _rh)
+        _rcards = len(re.findall(r'<div class="card\b', _rb))
+        if _rm and int(_rm.group(1)) != _rcards:
+            errors.append(f"index.html: {_rh} の件数 ({_rm.group(1)}) != 実カード数 ({_rcards})")
+if not (ROOT / "articles" / "index.html").exists():
+    errors.append("articles/index.html が存在しません (/articles/ が404になります)")
+_sm_txt = (ROOT / "sitemap.xml").read_text(encoding="utf-8") if (ROOT / "sitemap.xml").exists() else ""
+if "<loc>https://saunaoyado.com/articles/</loc>" not in _sm_txt:
+    errors.append("sitemap.xml に https://saunaoyado.com/articles/ が含まれていません")
+# agy-round5-checks:end
+
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:
     print(f"不一致 {len(errors)} 件:")

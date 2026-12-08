@@ -636,7 +636,7 @@ button.chip{font:inherit;cursor:pointer}
 .area-fac-list{list-style:none;padding:0;margin:0 0 24px}
 .area-fac{border-bottom:1px solid var(--line2,#eadfc9);padding:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
 .area-fac-loc{color:var(--muted,#7a6a5c);font-size:.9em}
-.search-bar{position:sticky;top:0;z-index:5;background:var(--bg,#f7f1e5);padding:10px 0}
+.search-bar{position:static;background:var(--bg,#f7f1e5);padding:10px 0}
 .filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
 .fac-photos{margin:20px 0}
 .fac-photos .fac-photo-main{width:100%;height:auto;display:block}
@@ -726,9 +726,9 @@ header.site nav .lang:hover{border-color:var(--accent);background:var(--accent-s
 .filter-price output{font-size:16px;font-weight:700;color:var(--accent-deep);font-variant-numeric:tabular-nums;min-width:7em}
 .price-min-tag{font:inherit;font-size:12.5px;font-weight:600;color:var(--accent-deep);background:var(--gold-soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer}
 .price-min-tag[hidden]{display:none}
-.check{display:inline-flex;gap:6px;align-items:center;font-size:13.5px;cursor:pointer}
-.check input{accent-color:var(--accent);width:16px;height:16px}
-.check:has(:disabled){opacity:.55;cursor:default}
+label.check{display:inline-flex;gap:6px;align-items:center;font-size:13.5px;cursor:pointer;max-width:100%;box-sizing:border-box}
+label.check input{accent-color:var(--accent);width:16px;height:16px;flex:none}
+label.check:has(:disabled){opacity:.55;cursor:default}
 
 /* P1 fixes 2026-12-06 (units 10/12/13/15) */
 .fac-item .fac-badge.agoda{background:#e7f0e4;color:#1d5c40}
@@ -771,7 +771,7 @@ header.site nav .lang:hover{border-color:var(--accent);background:var(--accent-s
 .qf-zero{font-size:14px;color:var(--accent-deep);background:var(--gold-soft);border:1px solid var(--line);padding:10px 14px;margin:8px 0}
 .qf-zero[hidden]{display:none}
 .qf-go{margin-top:10px}
-.qf .check{min-height:44px}
+.qf label.check{min-height:44px}
 [data-filter-empty] button{font:inherit;font-size:13.5px;font-weight:600;min-height:44px;color:var(--accent-deep);background:var(--accent-soft);border:1px solid var(--line);border-radius:4px;padding:8px 14px;cursor:pointer}
 [data-filter-empty] button:hover{background:#efdcbc}
 @media (max-width:640px){
@@ -1653,13 +1653,11 @@ footer.site .foot-bottom a{
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-@media (max-width: 768px) {
-  .filter-bar.search-bar,
-  .search-bar {
-    position: static;
-    top: auto;
-    z-index: auto;
-  }
+.filter-bar.search-bar,
+.search-bar {
+  position: static;
+  top: auto;
+  z-index: auto;
 }
 
 @media (max-width: 480px) {
@@ -1669,3 +1667,72 @@ footer.site .foot-bottom a{
   }
 }
 /* agy-round4-fixes:end */
+
+/* agy-round5-fixes:start */
+/* ============================================================
+   agy Round 5 Fixes (2026-12-08)
+   1. /search/ フィルタバー (.search-bar): 全ビューポートで position: static とし
+      769px以上のタブレット・ノートPC・PCでの画面65〜95%遮蔽を解消
+   2. #f-sort / .filter-row / select / チップ類の max-width: 100% & box-sizing: border-box 徹底
+      （375px幅での横スクロール回帰 right: 387px を解消）
+   3. .check クラス衝突解消: チェックボックス用 inline-flex を label.check に限定し、
+      記事・施設ページの <ul class="check"> 縦型リスト表示を復旧
+   ============================================================ */
+.filter-bar.search-bar,
+.search-bar {
+  position: static;
+  top: auto;
+  z-index: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.search-bar .filter-row,
+.filter-bar .filter-row {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.search-bar select,
+#f-sort,
+.ux-row select,
+.qf select,
+.pref-sort-b2 select {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.chip,
+.filter-bar a,
+.filter-bar button,
+.filter-price input[type=range],
+.dual-range {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.nav-areas:not([open]) > .nav-areas-panel,
+.nav-budget:not([open]) > .nav-areas-panel {
+  display: none;
+}
+
+ul.check {
+  display: block;
+  cursor: auto;
+}
+
+main li a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .search-bar select,
+  #f-sort {
+    width: 100%;
+  }
+}
+/* agy-round5-fixes:end */
