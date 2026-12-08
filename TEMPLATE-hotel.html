@@ -22,6 +22,7 @@
 <!-- 価格帯バッジ: 公式価格が確認できた場合のみ、以下の行を有効化する
 <p class="price-line"><span class="price-badge pb-high">高価格帯</span><span class="meta">公式確認価格: ¥00,000（税・サービス料込）</span></p>
 -->
+<!-- PR表記: ページ内にアフィリエイトリンクが1本以上ある施設のみ出力する（0本の施設では出力しない） -->
 <p class="meta">※この記事はアフィリエイト広告を含みます。</p>
 <!-- photo-gallery-slot: facilities.json に photos が1件以上ある施設のみ、apply-photo-gallery.py がここに .photo-gallery セクションを自動描画する（arrival → room → sauna → coldbath → openair → other の順）。photos が空の施設には一切出力しない（空枠・ダミー画像は置かない）。 -->
 <p class="lead">サウナが付くのは<strong>{{対象客室}}</strong>です。{{書き出しの要点を2〜3文で}}</p>
@@ -49,6 +50,14 @@
 <h2>注意点</h2>
 <ul class="check"><li>{{取り違え・条件などの注意点}}</li></ul>
 <div class="cta-slot"><a class="btn gold" href="{{official_url}}" target="_blank" rel="noopener">公式サイトで空室・料金を確認</a><p>空室・料金は公式サイトでご確認ください。</p></div>
+<!-- agy-r5-same-pref:start -->
+<section class="same-pref-hotels" data-same-pref>
+<h2>同じ都道府県の他のサウナ付きの宿</h2>
+<ul>
+<li><a href="{{same_pref_slug}}.html">{{同県他施設名}}</a></li>
+</ul>
+</section>
+<!-- agy-r5-same-pref:end -->
 <h2>関連リンク</h2>
 <ul>
 <li><a href="../area/{{area_slug}}.html">{{エリア}}の客室サウナ付きホテル一覧</a></li>

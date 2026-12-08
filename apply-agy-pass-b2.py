@@ -96,7 +96,7 @@ CONFIRMED_SWIMWEAR = {
 
 
 def esc(x: object) -> str:
-    return html_lib.escape(str(x), quote=True)
+    return html_lib.escape(html_lib.unescape(str(x)), quote=True)
 
 
 def strip_tags(s: str) -> str:
@@ -1632,6 +1632,7 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
 
     # 7. 下部回遊セクション（area-agoda / 同じエリア / 関連リンク）
     area_agoda_m = re.search(r'<section class="card area-agoda"[^>]*>.*?</section>', body, re.S)
+    same_pref_m = re.search(r"(<!-- agy-r5-same-pref:start -->.*?<!-- agy-r5-same-pref:end -->)", body, re.S)
     same_area_m = re.search(r"(<h2>同じエリアのサウナ付き客室</h2>\s*<ul>.*?</ul>)", body, re.S)
     rel_links_m = re.search(r"(<h2>関連リンク</h2>\s*<ul>.*?</ul>)", body, re.S)
 
@@ -1657,7 +1658,7 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
     ]
     if price_line_m:
         parts.append(price_line_m.group(0))
-    if meta_pr_m:
+    if meta_pr_m and extract_affiliate_url_set(t):
         parts.append(meta_pr_m.group(0))
     parts.append(spec6_panel)
     parts.append(scene_section)
@@ -1670,11 +1671,13 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
         parts.append(caution_block)
 
     cta_group = [x for x in (room_confirm_block, cta_slot_block, price_note_block) if x]
-    if cta_slot_block and cta_group:
+    if cta_group:
         parts.append('<section class="hotel-cta-b2" id="reserve" aria-label="予約と対象客室の確認">\n' + "\n".join(cta_group) + "\n</section>")
 
     if area_agoda_m:
         parts.append(area_agoda_m.group(0))
+    if same_pref_m:
+        parts.append(same_pref_m.group(1).strip())
     if same_area_m:
         parts.append(same_area_m.group(1).strip())
     parts.append(rel_links_block)
