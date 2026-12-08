@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 PREFS = ["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"]
-AREAS = {"hokkaido":"北海道地方","tohoku":"東北地方","kanto":"関東地方","chubu":"中部地方","kansai":"関西地方","chugoku":"中国地方","shikoku":"四国地方","kyushu":"九州地方","okinawa":"沖縄"}
+AREAS = {"hokkaido":"北海道","tohoku":"東北地方","kanto":"関東地方","chubu":"中部地方","kansai":"関西地方","chugoku":"中国地方","shikoku":"四国地方","kyushu":"九州地方","okinawa":"沖縄"}
 SUPPLEMENTARY = 1  # 補欠掲載1軒 (個別ページなし。index/関西地方カード表記が正本)
 
 # カップル・夫婦向け判定 (2026-12-06 追加)。正本は「公式確認した採用リスト」。
@@ -528,7 +528,7 @@ def gen_pref_pages(data):
                 {"@type": "ListItem", "position": 3, "name": f"{pref}の宿一覧", "item": page_url}]}, ensure_ascii=False)
             ld_il = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": f"{pref}のサウナ付き客室とプライベートサウナのある宿", "numberOfItems": len(lst), "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f"https://saunaoyado.com/hotel/{f['slug']}.html"} for i, f in enumerate(lst)]}, ensure_ascii=False)
-            _AREAS_P2G = [('hokkaido','北海道地方'),('tohoku','東北地方'),('kanto','関東地方'),('chubu','中部地方'),('kansai','関西地方'),('chugoku','中国地方'),('shikoku','四国地方'),('kyushu','九州地方'),('okinawa','沖縄')]
+            _AREAS_P2G = [('hokkaido','北海道'),('tohoku','東北地方'),('kanto','関東地方'),('chubu','中部地方'),('kansai','関西地方'),('chugoku','中国地方'),('shikoku','四国地方'),('kyushu','九州地方'),('okinawa','沖縄')]
             _areas_p2g = ''.join(f'<a href="../../area/{s}.html"{" aria-current=\"true\"" if s==area_slug else ""}>{n}</a>' for s,n in _AREAS_P2G)
             _elig2 = [f for f in facs if f.get("price_min") is not None and f.get("price_budget_eligible", True)]
             _u30 = sum(1 for f in _elig2 if f["price_band"] in ("under15000","15000-30000","under30000")); _mid = sum(1 for f in _elig2 if f["price_band"]=="30000-50000"); _o50 = sum(1 for f in _elig2 if f["price_band"]=="over50000")

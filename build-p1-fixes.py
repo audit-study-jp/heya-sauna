@@ -142,7 +142,7 @@ def hotel_pages(price_map, tm, facs):
                 stats["notes_fixed"] += 1
                 # P1-4 (Astra 2026-12-07): 対象が複数タイプある宿で先頭だけに
                 # 短縮しない。全タイプを「／」区切りのまま列挙する。
-                short = re.split(r"[。]", room)[0][:160]
+                short = shorten_label(re.split(r"[。]", room)[0], max_len=150)
                 return f'※リンク先は宿全体のページです。ご予約の際は、サウナ付きの対象客室「{esc(short)}」のいずれかを選んでください。'
             return note
         t = re.sub(r"※リンク先は宿全体のページです[^<]*", fix_note, t)
@@ -156,7 +156,7 @@ def hotel_pages(price_map, tm, facs):
         # unit 15: title differentiation for non-room types
         tl = type_label(slug, tm)
         if tl and "room" not in tm.get(slug, "").split():
-            for area_name in ["北海道地方","東北地方","関東地方","中部地方","関西地方","中国地方","四国地方","九州地方","沖縄"]:
+            for area_name in ["北海道","東北地方","関東地方","中部地方","関西地方","中国地方","四国地方","九州地方","沖縄"]:
                 old = f"｜{area_name}のサウナ付き客室｜サウなお宿"
                 if old in t:
                     new = f"｜{area_name}の{tl}のある宿｜サウなお宿"
@@ -186,18 +186,64 @@ def css():
         p.write_text(t, encoding="utf-8")
         print("css appended")
 
-def shorten_label(s):
-    s = s.strip()
-    if len(s) <= 60: return s
-    m = re.match(r'^([^（]{2,30})（([^）]{2,40})）', s)
-    if m:
-        cand = f'{m.group(1)}（{m.group(2)}）'
-        if len(cand) <= 60: return cand
-    cut = s[:57]
-    for sep in ['／', '・', '、', '（']:
+def shorten_label(s, max_len=60):
+    bad_kws = ("確認中", "未確認", "運営発表", "公式")
+    def _balance(txt):
+        out, stack = [], []
+        for ch in txt:
+            if ch == "（":
+                stack.append(len(out)); out.append(ch)
+            elif ch == "）":
+                if stack: stack.pop(); out.append(ch)
+            else:
+                out.append(ch)
+        if stack:
+            out = out[:stack[0]]
+        return "".join(out)
+    def _strip_bad(txt):
+        out, i, n = [], 0, len(txt)
+        while i < n:
+            if txt[i] == "（":
+                depth, j = 1, i + 1
+                while j < n and depth > 0:
+                    if txt[j] == "（": depth += 1
+                    elif txt[j] == "）": depth -= 1
+                    j += 1
+                if depth == 0:
+                    grp = txt[i:j]
+                    if any(k in grp for k in bad_kws):
+                        i = j; continue
+                    inner = _strip_bad(txt[i+1:j-1]).strip(" 　・／、")
+                    if inner:
+                        out.append(f"（{inner}）")
+                    i = j
+                else:
+                    break
+            elif txt[i] == "）":
+                i += 1
+            else:
+                out.append(txt[i]); i += 1
+        return "".join(out)
+    s = re.sub(r"（\s*）", "", _strip_bad((s or "").strip()))
+    s = _balance(s).strip(" 　・／、")
+    if len(s) <= max_len:
+        return s
+    if "／" in s:
+        s_nospec = _balance(re.sub(r"（[^（）]*㎡[^（）]*）", "", s)).strip(" 　・／、")
+        if 0 < len(s_nospec) <= max_len:
+            return s_nospec
+    limit = max(10, max_len - 3)
+    cut = s[:limit]
+    if cut.count("（") != cut.count("）"):
+        return _balance(cut).rstrip("（／・、 　")
+    for sep in ["／", "・", "、"]:
         i = cut.rfind(sep)
-        if i >= 20: cut = cut[:i]; break
-    return cut.rstrip('（／・、 ') + ' ほか'
+        if i >= 15 and cut[:i].count("（") == cut[:i].count("）"):
+            return cut[:i].rstrip("（／・、 　") + " ほか"
+    res = _balance(cut).rstrip("（／・、 　")
+    if res and res != s and len(res) + 3 <= max_len:
+        res += " ほか"
+    return res
 
 def main():
     price = unit13_data()
