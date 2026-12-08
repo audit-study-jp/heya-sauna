@@ -450,7 +450,7 @@ def main():
             t = re.sub(rf'(<[^>]*data-gen="{key}"[^>]*>)[^<]*', rf'\g<1>{val}', t)
         for slug, cnt in by_area.items():
             t = re.sub(rf'(<[^>]*data-gen-area="{slug}"[^>]*>)[^<]*', rf'\g<1>{cnt}', t)
-        # agy-round5: read-cat 見出し件数を実カード数に自動同期
+        # agy-round5/round6b: read-cat 見出し件数（代表最大6枚・area/重複除外後）を実カード数に自動同期
         if rel == "index.html" and 'class="read-cat"' in t:
             _rs = t.find('<h2 id="read">')
             _re = t.find('<section class="closing', _rs + 10) if _rs != -1 else -1
@@ -569,7 +569,7 @@ def gen_pref_pages(data):
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{page_title}</title><meta name="description" content="{page_desc}">
 <link rel="stylesheet" href="../../style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel=\"icon\" href=\"../../favicon.ico\" sizes=\"any\"><link rel="apple-touch-icon" href="../../assets/icon-180.png"><meta name="theme-color" content="#f7f1e5"><meta property="og:type" content="website"><meta property="og:site_name" content="サウなお宿"><meta property="og:title" content="{page_title}"><meta property="og:description" content="{page_desc}"><meta property="og:image" content="https://saunaoyado.com/assets/ogp.jpg"><link rel="canonical" href="{page_url}"><meta property="og:url" content="{page_url}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld_bc}</script><script type="application/ld+json">{ld_il}</script></head><body>
-<header class="site"><div class="bar"><a class="logo" href="../../index.html"><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a>{nav_html}</div></header>
+<header class="site"><div class="bar"><a class="logo" href="../../index.html"><svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f3524"/><g fill="none" stroke="#f3e9d2" stroke-width="3.4" stroke-linecap="round"><path d="M32 39c-3.5-5.5 3.5-8.5 1-14-1.8-4-5-5.5-4.5-10"/><path d="M20.5 39.5c-2.8-4.5 2.8-7 1-11.5"/><path d="M43.5 39.5c-2.8-4.5 2.8-7 1-11.5"/></g><g fill="#f3e9d2"><rect x="15" y="45" width="34" height="3.6" rx="1.8"/><rect x="15" y="50.5" width="34" height="3.6" rx="1.8"/></g></svg><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a>{nav_html}</div></header>
 <main>
 <nav class="crumb" aria-label="パンくず"><a href="../../index.html">トップ</a><span class="sep">›</span><a href="../{area_slug}.html">{area_name}の宿一覧</a><span class="sep">›</span><span class="current">{pref}の宿一覧</span></nav>
 <h1>{pref}のサウナ付き客室とプライベートサウナのある宿</h1>
@@ -580,7 +580,7 @@ def gen_pref_pages(data):
 {rows}</div>
 {filter_close}<nav class="area-next"><a href="../{area_slug}.html">← {area_name}の都道府県一覧へ戻る</a></nav>
 </main>
-<footer class="site"><div class="foot-inner"><div class="foot-bottom"><span>サウなお宿 編集部</span><span><a href="../../about.html">運営者情報</a>｜<a href="../../privacy.html">プライバシーポリシー</a>｜<a href="../../disclosure.html">広告・PR表記について</a>｜<a href="../../contact.html">お問い合わせ</a></span></div></div></footer>
+<footer class="site"><div class="foot-inner"><div class="foot-grid"><div><a class="foot-logo" href="../../index.html"><img src="../../assets/mark.svg" alt="" width="34" height="34" loading="lazy">サウな<em>お宿</em></a><p class="foot-desc">サウナ付き客室の図鑑として、泊まる客室そのものにサウナが付いている宿と、館内で貸切利用できるプライベートサウナのある宿だけを、公式情報の確認ベースで紹介します。</p></div><div><h2>エリアから探す</h2><ul><li><a href="../../area/hokkaido.html">北海道</a></li><li><a href="../../area/tohoku.html">東北地方</a></li><li><a href="../../area/kanto.html">関東地方</a></li><li><a href="../../area/chubu.html">中部地方</a></li><li><a href="../../area/kansai.html">関西地方</a></li><li><a href="../../area/chugoku.html">中国地方</a></li><li><a href="../../area/shikoku.html">四国地方</a></li><li><a href="../../area/kyushu.html">九州地方</a></li><li><a href="../../area/okinawa.html">沖縄</a></li></ul></div><div><h2>このサイトについて</h2><ul><li><a href="../../about.html">運営者情報</a></li><li><a href="../../privacy.html">プライバシーポリシー</a></li><li><a href="../../disclosure.html">広告・PR表記について</a></li><li><a href="../../contact.html">お問い合わせ</a></li></ul></div></div><div class="foot-bottom"><span>サウなお宿 編集部</span><span>掲載情報は各ページ記載の公式確認日時点のものです</span></div></div></footer>
 <script src="../../motion.js" defer></script><script src="../../filter.js" defer></script></body></html>
 """
             out = ROOT/"area"/area_slug/f"{PREF_SLUG[pref]}.html"
