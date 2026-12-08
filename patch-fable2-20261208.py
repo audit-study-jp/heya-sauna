@@ -147,7 +147,7 @@ if 'fac-thumb' not in g:
     g += "\n# fable2 (2026-12-08): search thumbs are added by patch-fable2-20261208.py (data-sauna-type -> kanji thumb). Re-run it after regenerating search/index.html.\n"
     wp('build-filter-upgrade.py', g)
 
-# ---------- F-P2-1: categorize top reading section ----------
+# ---------- F-P2-1: categorize top reading section (round6b: area/除外・代表6枚・/articles/導線) ----------
 t = rp('index.html')
 if '<h2 id="read">' in t:
     start = t.find('<h2 id="read">'); end = t.find('<section class="closing', start + 10)
@@ -156,34 +156,61 @@ if '<h2 id="read">' in t:
     cards, i = [], seg.find('<div class="card')
     _fc = seg.find('<h3 class="read-cat">')
     head = seg[:min(i, _fc) if _fc != -1 else i].rstrip()
-    while i != -1:
-        depth, j = 0, i
-        while j < len(seg):
-            if seg.startswith('<div', j): depth += 1
-            elif seg.startswith('</div>', j):
-                depth -= 1
-                if depth == 0: j += 6; break
-            j += 1
-        cards.append(seg[i:j]); i = seg.find('<div class="card', j)
-    def cat(card):
-        title = re.search(r'<h3><a[^>]*>([^<]+)', card)
-        title = title.group(1) if title else ''
-        if any(k in title for k in ['ガイド', '選び方', '入り方・ととのい方', '確認したい']):
-            return '選び方・入り方ガイド'
-        p = re.search(r'<p>([^<]{0,12})', card)
-        lead = p.group(1) if p else ''
-        if 'エリア深掘り' in lead: return 'エリア深掘り'
-        return '特集'
-    order = ['特集', 'エリア深掘り', '選び方・入り方ガイド']
-    groups = {c: [x for x in cards if cat(x) == c] for c in order}
+    if '<h3 class="read-cat">' in seg:
+        _chunks = re.split(r'(<h3 class="read-cat">[^<]*</h3>)', seg[_fc:])
+        order = ['特集', 'エリア深掘り', '選び方・入り方ガイド']
+        groups = {c: [] for c in order}
+        for _ci in range(1, len(_chunks), 2):
+            _cm = re.search(r'<h3 class="read-cat">\s*([^<（]+)', _chunks[_ci])
+            _cname = _cm.group(1).strip() if _cm else '特集'
+            _b = _chunks[_ci + 1] if _ci + 1 < len(_chunks) else ''
+            _bi = _b.find('<div class="card')
+            while _bi != -1:
+                _d, _bj = 0, _bi
+                while _bj < len(_b):
+                    if _b.startswith('<div', _bj): _d += 1
+                    elif _b.startswith('</div>', _bj):
+                        _d -= 1
+                        if _d == 0: _bj += 6; break
+                    _bj += 1
+                groups.setdefault(_cname, []).append(_b[_bi:_bj]); _bi = _b.find('<div class="card', _bj)
+    else:
+        while i != -1:
+            depth, j = 0, i
+            while j < len(seg):
+                if seg.startswith('<div', j): depth += 1
+                elif seg.startswith('</div>', j):
+                    depth -= 1
+                    if depth == 0: j += 6; break
+                j += 1
+            cards.append(seg[i:j]); i = seg.find('<div class="card', j)
+        def cat(card):
+            title = re.search(r'<h3><a[^>]*>([^<]+)', card)
+            title = title.group(1) if title else ''
+            if any(k in title for k in ['ガイド', '選び方', '入り方・ととのい方', '確認したい']):
+                return '選び方・入り方ガイド'
+            p = re.search(r'<p>([^<]{0,12})', card)
+            lead = p.group(1) if p else ''
+            if 'エリア深掘り' in lead: return 'エリア深掘り'
+            return '特集'
+        order = ['特集', 'エリア深掘り', '選び方・入り方ガイド']
+        groups = {c: [x for x in cards if cat(x) == c] for c in order}
+    def _is_area(card_html):
+        _m = re.search(r'href=["\']([^"\']+)["\']', card_html)
+        _h = (_m.group(1).lstrip('./').lstrip('/') if _m else '')
+        return _h.startswith('area/')
     out = [head]
+    kept_counts = {}
     for c in order:
-        if groups[c]:
-            out.append(f'<h3 class="read-cat">{c}（{len(groups[c])}本）</h3>')
-            out.extend(groups[c])
+        kept = [x for x in groups.get(c, []) if not _is_area(x)][:6]
+        kept_counts[c] = len(kept)
+        if kept:
+            out.append(f'<h3 class="read-cat">{c}（{len(kept)}本）</h3>')
+            out.extend(kept)
+            out.append('<p class="read-cat-more"><a href="articles/">すべての記事を見る →</a></p>')
     t = t[:start] + '\n'.join(out) + '\n' + t[end:]
     wp('index.html', t)
-    print('read cards categorized:', {c: len(v) for c, v in groups.items()})
+    print('read cards categorized (max 6, no area/):', kept_counts)
 
 # ---------- F-P3-2: howto taxonomy ----------
 NOTE = ('<aside class="taxonomy-note" data-taxonomy-note><h3>この記事でのサウナの分類</h3>'
