@@ -502,6 +502,27 @@ for _p, _t in texts.items():
         errors.append(f"{_rel}: .same-pref-hotels と「同じエリアのサウナ付き客室」に重複宿があります ({_dups})")
 # agy-round6-checks:end
 
+# 13. sitemap / 記事一覧の収録漏れ (2026-12-09 追加: 県別記事47本の欠落回帰の再発防止)
+_sm_path = ROOT / "sitemap.xml"
+_sm = _sm_path.read_text(encoding="utf-8") if _sm_path.exists() else ""
+_ai_path = ROOT / "articles" / "index.html"
+_ai = _ai_path.read_text(encoding="utf-8") if _ai_path.exists() else ""
+for _ap in sorted((ROOT / "articles").glob("*.html")):
+    if _ap.name == "index.html":
+        continue
+    _loc = f"https://saunaoyado.com/articles/{_ap.name}"
+    # canonical 統合済み記事 (県別記事など、正本へ canonical を向けた47本) は
+    # sitemap / 記事一覧へ載せないのが正 (round6 検査 1c と同基準)
+    _at = texts.get(_ap, "")
+    _cm = re.search(r'<link\b[^>]*rel=["\']canonical["\'][^>]*href=["\']([^"\']+)["\']', _at, re.I) or \
+        re.search(r'<link\b[^>]*href=["\']([^"\']+)["\'][^>]*rel=["\']canonical["\']', _at, re.I)
+    if not _cm or _cm.group(1).strip() != _loc:
+        continue
+    if _loc not in _sm:
+        errors.append(f"sitemap.xml: 自己canonical記事 {_ap.name} が未収録")
+    if f'href="{_ap.name}"' not in _ai:
+        errors.append(f"articles/index.html: 自己canonical記事 {_ap.name} が未掲載")
+
 print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
 if errors:
     print(f"不一致 {len(errors)} 件:")
