@@ -25,7 +25,7 @@ def ja_nav(R, current=None, is_top=False):
         f'<a href="{R}articles/{f}"{" aria-current=\"page\"" if cur("budget",f) else ""}>{label}</a>'
         for f,label in BANDS)
     areas_href = "#areas" if is_top else f"{R}index.html#areas"
-    read_href = "#read" if is_top else f"{R}index.html#read"
+    read_href = "#read" if is_top else f"{R}articles/"
     return (
       '<nav aria-label="メインメニュー">'
       f'<a href="{R}search/"{" aria-current=\"page\"" if cur("search") else ""}>探す</a>'

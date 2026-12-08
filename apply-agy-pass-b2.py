@@ -103,6 +103,18 @@ def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
 
 
+def has_affiliate_link_in_page(text: str) -> bool:
+    t_c = re.sub(r'<!--.*?-->', '', text, flags=re.S)
+    t_c = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', t_c, flags=re.S | re.I)
+    for _m in re.finditer(r'<a\b([^>]*)>', t_c, re.I):
+        _at = _m.group(1)
+        if any(_mk in _at for _mk in ('a8mat', 'px.a8.net', 'valuecommerce.com', 'afl.rakuten.co.jp', 'moshimo.com', 'linksynergy.com')):
+            return True
+        if re.search(r'\brel\s*=\s*["\x27][^"\x27]*\bsponsored\b', _at, re.I):
+            return True
+    return False
+
+
 def extract_affiliate_url_set(text: str) -> set[str]:
     urls = set()
     for href in re.findall(r'href="([^"]+)"', text):
@@ -1553,6 +1565,43 @@ FEATURE_H2_SET = {
 }
 
 
+def dedupe_same_pref_against_same_area(same_pref_raw: str, same_area_raw: str, self_filename: str = "") -> str:
+    """既存の『同じエリアのサウナ付き客室』リストと重複する宿を .same-pref-hotels から除去（空ならセクションごと除去）。"""
+    if not same_pref_raw:
+        return ""
+    area_fns: set[str] = set()
+    if self_filename:
+        area_fns.add(self_filename)
+    for _href in re.findall(r'href=["\']([^"\']+)["\']', same_area_raw or "", re.I):
+        _fn = Path(_href.split("#")[0].split("?")[0]).name
+        if _fn:
+            area_fns.add(_fn)
+    _ul_m = re.search(r"<ul[^>]*>(.*?)</ul>", same_pref_raw, re.S | re.I)
+    if not _ul_m:
+        return ""
+    _kept: list[str] = []
+    _seen: set[str] = set()
+    for _li_m in re.finditer(r"<li\b[^>]*>.*?</li>", _ul_m.group(1), re.S | re.I):
+        _li = _li_m.group(0)
+        _hm = re.search(r'href=["\']([^"\']+)["\']', _li, re.I)
+        _fn = Path(_hm.group(1).split("#")[0].split("?")[0]).name if _hm else ""
+        if _fn and (_fn in area_fns or _fn in _seen):
+            continue
+        if _fn:
+            _seen.add(_fn)
+        _kept.append(_li)
+    if not _kept:
+        return ""
+    return (
+        "<!-- agy-r5-same-pref:start -->"
+        '<section class="same-pref-hotels" data-same-pref>'
+        "<h2>同じ都道府県の他のサウナ付きの宿</h2>"
+        f'<ul>{"".join(_kept)}</ul>'
+        "</section>"
+        "<!-- agy-r5-same-pref:end -->"
+    )
+
+
 def restructure_hotel_page(hp: Path, fac: dict) -> bool:
     t = hp.read_text(encoding="utf-8")
     orig = t
@@ -1632,7 +1681,7 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
 
     # 7. 下部回遊セクション（area-agoda / 同じエリア / 関連リンク）
     area_agoda_m = re.search(r'<section class="card area-agoda"[^>]*>.*?</section>', body, re.S)
-    same_pref_m = re.search(r"(<!-- agy-r5-same-pref:start -->.*?<!-- agy-r5-same-pref:end -->)", body, re.S)
+    same_pref_m = re.search(r"((?:<!-- agy-r5-same-pref:start -->\s*)?<section\b[^>]*class=\"[^\"]*\bsame-pref-hotels\b[^\"]*\"[^>]*>.*?</section>(?:\s*<!-- agy-r5-same-pref:end -->)?)", body, re.S)
     same_area_m = re.search(r"(<h2>同じエリアのサウナ付き客室</h2>\s*<ul>.*?</ul>)", body, re.S)
     rel_links_m = re.search(r"(<h2>関連リンク</h2>\s*<ul>.*?</ul>)", body, re.S)
 
@@ -1658,8 +1707,8 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
     ]
     if price_line_m:
         parts.append(price_line_m.group(0))
-    if meta_pr_m and extract_affiliate_url_set(t):
-        parts.append(meta_pr_m.group(0))
+    if has_affiliate_link_in_page(t):
+        parts.append(meta_pr_m.group(0) if meta_pr_m else '<p class="meta">※この記事はアフィリエイト広告を含みます。</p>')
     parts.append(spec6_panel)
     parts.append(scene_section)
     if room_diff_block:
@@ -1677,7 +1726,13 @@ def restructure_hotel_page(hp: Path, fac: dict) -> bool:
     if area_agoda_m:
         parts.append(area_agoda_m.group(0))
     if same_pref_m:
-        parts.append(same_pref_m.group(1).strip())
+        _deduped_sp = dedupe_same_pref_against_same_area(
+            same_pref_m.group(1).strip(),
+            same_area_m.group(1) if same_area_m else '',
+            hp.name,
+        )
+        if _deduped_sp:
+            parts.append(_deduped_sp)
     if same_area_m:
         parts.append(same_area_m.group(1).strip())
     parts.append(rel_links_block)
