@@ -780,3 +780,9 @@ header.site nav .lang:hover{border-color:var(--green);background:var(--green-sof
   .ux-row select{width:100%}
   .ux-price output{white-space:normal}
 }
+
+/* P3-2 (Astra followup 2026-12-08): 共通イメージの隣接表記 */
+.img-note{font-size:12px;opacity:.85;margin-top:10px}
+
+/* P3-1実測監査 (2026-12-08): フィルターチップのタップ領域を 40px -> 44px へ是正 */
+.chip,.filter-bar a{min-height:44px}

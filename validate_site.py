@@ -108,6 +108,42 @@ for p, t in texts.items():
             n_el = len(ld.get("itemListElement") or [])
             if int(ld["numberOfItems"]) != n_el:
                 errors.append(f"{rel}: ItemList numberOfItems {ld['numberOfItems']} != 要素数 {n_el}")
+            # P2-4 (Astra followup 2026-12-08): ID 集合一致まで照合を拡張。
+            # - 全 ItemList: 要素 URL が指す実ファイルが存在すること。
+            # - 一覧ページ (area/** と予算ハブ) は、可視の施設リンク集合と ItemList の
+            #   施設 ID 集合が完全一致すること (LD だけ古い/可視だけ多い drift を検出)。
+            def _site_path(u, base_dir):
+                if not u: return None
+                if u.startswith("https://saunaoyado.com/"):
+                    return u[len("https://saunaoyado.com/"):]
+                if u.startswith(("http://", "https://", "//")): return None
+                import posixpath
+                return posixpath.normpath(posixpath.join(base_dir, u.split("#")[0].split("?")[0]))
+            base_dir = str(rel.parent) if str(rel.parent) != "." else ""
+            item_paths = []
+            for e in (ld.get("itemListElement") or []):
+                if isinstance(e, dict):
+                    it = e.get("item") or {}
+                    u = (it.get("@id") or it.get("url")) if isinstance(it, dict) else (it if isinstance(it, str) else None)
+                    if not u: u = e.get("url")
+                    sp = _site_path(u, base_dir)
+                    if sp: item_paths.append(sp)
+            for sp in item_paths:
+                tgt = ROOT / sp
+                if sp.endswith("/"): tgt = tgt / "index.html"
+                if not tgt.exists():
+                    errors.append(f"{rel}: ItemList 要素の実ファイルなし {sp}")
+            is_list_page = (str(rel).startswith("area/") or
+                            (len(rel.parts) == 2 and rel.parts[0] == "articles" and rel.name.startswith("budget-")))
+            if is_list_page:
+                vis_hotels = set()
+                for href in re.findall(r'href="([^"#]+)"', t):
+                    sp = _site_path(href, base_dir)
+                    if sp and sp.startswith("hotel/"): vis_hotels.add(sp)
+                ld_hotels = {sp for sp in item_paths if sp.startswith("hotel/")}
+                if vis_hotels != ld_hotels:
+                    errors.append(f"{rel}: ItemList 施設ID集合 != 可視リンク集合 "
+                                  f"(LDのみ {sorted(ld_hotels - vis_hotels)} / 可視のみ {sorted(vis_hotels - ld_hotels)})")
 
 # 7. 内部リンク
 for p, t in texts.items():
@@ -153,8 +189,8 @@ for slug, v in _price.items():
     rb = v.get("price_recheck_by")
     if vu and vu < _TODAY and v.get("price_budget_eligible"):
         errors.append(f"price-data:{slug}: 期限切れ価格 (〜{vu}) が予算判定可能なまま (F-P1-2)")
-    if rb and rb < _TODAY:
-        errors.append(f"price-data:{slug}: 再確認期限 ({rb}) を過ぎている (F-P1-2)")
+    if rb and rb < _TODAY and v.get("price_budget_eligible"):
+        errors.append(f"price-data:{slug}: 再確認期限 ({rb}) を過ぎた価格が予算判定可能なまま (P2-5: 生成時に自動除外されるはず)")
     if any(k in basis for k in TIMEBOUND_KW):
         managed = bool(vu or rb) or (not v.get("price_budget_eligible") and "発表時点" in note)
         if not managed:

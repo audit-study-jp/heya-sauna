@@ -282,6 +282,9 @@ COUPLE_VERIFIED = {
 # 同時利用人数が公式記載で確認できた場合だけ立てる。「2名で泊まれる」
 # (couple_fit) とは別フィールドとして保持し、混ぜない。椅子2台・風呂2槽は
 # 人数の根拠にしない。
+# 新規施設の公式確認では「サウナ室の定員・同時利用人数」を必須確認項目とする
+# (Astra followup 2026-12-08 で恒常ルール化。取れた場合だけ couple_basis に定員が
+# 読める形で記録し、下の SAUNA_PAIR_PATTERNS で sauna_pair_ok が立つ)。
 SAUNA_PAIR_PATTERNS = [
     r"サウナ定員\s*2名", r"サウナ室.{0,12}定員\s*2名", r"バレルサウナは定員\s*2名",
     r"2人用.{0,6}サウナ", r"個室サウナも定員\s*2名", r"貸切個室サウナも定員\s*2名",
@@ -379,6 +382,16 @@ def main():
                 import datetime as _dt
                 f["price_valid_until"] = _vu
                 if _vu < _dt.date.today().isoformat():
+                    f["price_budget_eligible"] = False
+            # P2-5 (Astra followup 2026-12-08): 再確認期限を過ぎた価格も自動で予算対象外へ。
+            # 根拠 (項目別) と確認日は facilities.json へそのまま運ぶ。
+            if pd.get("price_evidence"): f["price_evidence"] = pd["price_evidence"]
+            if pd.get("price_checked"): f["price_checked"] = pd["price_checked"]
+            _rb = pd.get("price_recheck_by")
+            if _rb:
+                import datetime as _dt
+                f["price_recheck_by"] = _rb
+                if _rb < _dt.date.today().isoformat():
                     f["price_budget_eligible"] = False
         else:
             f["price_band"] = "unknown"

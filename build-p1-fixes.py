@@ -100,7 +100,8 @@ def hotel_pages(price_map, tm, facs):
         fac = fac_by_slug.get(slug)
         if fac and fac.get("couple_fit") and fac.get("couple_basis") and "data-couple-confirm" not in t:
             basis = "／".join(fac["couple_basis"])
-            block = (f'<p class="couple-confirm" data-couple-confirm><span class="fac-badge couple">2名宿泊可</span> '
+            pair_badge = '<span class="fac-badge couple">サウナ2名同時利用可</span> ' if fac.get("sauna_pair_ok") else ''
+            block = (f'<p class="couple-confirm" data-couple-confirm><span class="fac-badge couple">2名宿泊可</span> ' + pair_badge +
                      f'カップル・夫婦での利用について、公式情報で確認できたこと：{esc(basis)}。'
                      f'<a href="../articles/couples-sauna-rooms.html">カップル・夫婦で楽しむサウナ付き客室の特集へ戻る</a></p>\n')
             m = re.search(r"</table>", t)
@@ -110,6 +111,12 @@ def hotel_pages(price_map, tm, facs):
             # related links: add couples link if a 関連リンク list exists and not present as list item
             if "../articles/couples-sauna-rooms.html" in t and "カップル・夫婦で楽しむサウナ付き客室の特集へ戻る" in t:
                 pass
+        # Astra followup 2026-12-08: 既存 couple-confirm にも sauna_pair_ok バッジを出す
+        fac2 = fac_by_slug.get(slug)
+        if fac2 and fac2.get("sauna_pair_ok") and "data-couple-confirm" in t and "サウナ2名同時利用可" not in t:
+            t = t.replace('<span class="fac-badge couple">2名宿泊可</span> ',
+                          '<span class="fac-badge couple">2名宿泊可</span> <span class="fac-badge couple">サウナ2名同時利用可</span> ', 1)
+            stats["couple_pair_badges"] = stats.get("couple_pair_badges", 0) + 1
         # --- unit 15 + 13(cta note): room-confirm block before each cta-slot ---
         rows = spec_rows(t)
         room = next((rows[k] for k in SPEC_ROOM_KEYS if rows.get(k)), "")

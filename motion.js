@@ -65,3 +65,69 @@
     window.addEventListener('scroll', onScrollHero, { passive: true });
   }
 })();
+
+/* ============================================================
+   P3-3 計測イベント (Astra 2026-12-07 設計 / followup 2026-12-08 実装)
+   - 予算一覧→詳細: 帯・施設ID・掲載順位つきクリック
+   - 詳細→予約枠: 予約枠の表示 (位置つき・一度だけ)
+   - 予約枠→外部: 予約先クリックを、公式サイトクリックと分けて送る
+   送信は遷移を止めない: クリックは捕捉のみ (preventDefault しない)、
+   送信は navigator.sendBeacon (endpoint 設定時) + dataLayer push +
+   CustomEvent の3経路。endpoint 未設定でも dataLayer には積む。
+   個人情報は送らない (施設ID・順位・帯・予約先種別のみ)。
+   ============================================================ */
+(function () {
+  var EP = window.__saunaEventsEndpoint || null;
+  function send(name, props) {
+    var payload = { event: name, page: location.pathname, ts: Date.now() };
+    for (var k in props) payload[k] = props[k];
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(payload);
+      document.dispatchEvent(new CustomEvent('sauna:event', { detail: payload }));
+      if (EP && navigator.sendBeacon) {
+        navigator.sendBeacon(EP, new Blob([JSON.stringify(payload)], { type: 'application/json' }));
+      }
+    } catch (e) { /* 計測失敗で本体を止めない */ }
+  }
+  function facilityId(href) {
+    var m = /hotel\/([a-z0-9-]+)\.html/.exec(href || '');
+    return m ? m[1] : null;
+  }
+  function band() {
+    var m = /budget-(under-30000|30000-50000|over-50000)/.exec(location.pathname);
+    return m ? m[1] : null;
+  }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var fid = facilityId(href);
+    if (fid) {
+      var links = Array.prototype.slice.call(document.querySelectorAll('a[href*="hotel/"]'));
+      var rank = links.filter(function (x) { return facilityId(x.getAttribute('href')); })
+                       .findIndex(function (x) { return facilityId(x.getAttribute('href')) === fid; }) + 1;
+      send('facility_click', { facility: fid, rank: rank || null, band: band() });
+      return;
+    }
+    if (/^https?:\/\//.test(href)) {
+      var kind = /a8mat|agoda|rakuten|booking\.com|jalan|ikyu/.test(href) ? 'affiliate' : 'official';
+      var frame = a.closest('.reserve-list,[data-room-confirm],.cta-slot') ? 'in_reserve_frame' : 'other';
+      send('external_click', { kind: kind, frame: frame, host: href.split('/')[2] || '' });
+    }
+  }, { passive: true });
+  var frames = document.querySelectorAll('.reserve-list,[data-room-confirm]');
+  if (frames.length && 'IntersectionObserver' in window) {
+    var seen = new WeakSet();
+    var io2 = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && !seen.has(e.target)) {
+          seen.add(e.target);
+          var idx = Array.prototype.indexOf.call(frames, e.target);
+          send('reserve_frame_view', { position: idx === 0 ? 'upper' : 'lower', index: idx });
+        }
+      });
+    }, { threshold: 0.2 });
+    frames.forEach(function (el) { io2.observe(el); });
+  }
+})();
