@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Insert Ikyu.com (ValueCommerce MyLink) into reserve lists.
+- Pages with .reserve-list: append Ikyu <li> at end of each list.
+- Pages with only .cta-slot (Agoda-only): convert slots to reserve-list
+  (Agoda href taken from page, a8mat unchanged) + Ikyu as 2nd link.
+Idempotent: skips pages already containing the VC referral URL.
+"""
+import re, pathlib
+root = pathlib.Path(__file__).parent
+PIXEL = '<img src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3791743&pid=892769613" height="1" width="0" border="0" alt="">'
+LINKS = {
+    "hokkaido-hotel": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00000786%2F",
+    "kitakobushi-shiretoko": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00001005%2F",
+    "otanisanso": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00000731%2F",
+    "hotel-hisoca-ikebukuro": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003465%2F",
+    "hotel-great-morning": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00050713%2F",
+    "good-nature-kyoto": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00002671%2F",
+    "hotel-ao-kanazawa": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003294%2F",
+    "ishinoya-atami": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00002844%2F",
+    "mifuneyama-rakuen": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00031090%2F",
+    "nasu-bettei-kai": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00001830%2F",
+}
+
+def ikyu_li(href):
+    return (f'<li><a href="{href}" target="_blank" rel="sponsored noopener nofollow">'
+            f'<span class="rs-name">一休.com</span><span class="rs-act">空室と総額を見る →</span>{PIXEL}</a></li>')
+
+for slug, href in LINKS.items():
+    p = root / "hotel" / f"{slug}.html"
+    t = p.read_text(encoding="utf-8")
+    if "ck.jp.ap.valuecommerce.com" in t:
+        print(f"skip already {slug}"); continue
+    li = ikyu_li(href)
+    if "reserve-list" in t:
+        t2, n = re.subn(r'(<ul class="reserve-list">.*?)</ul>', lambda m: m.group(1) + li + '</ul>', t, flags=re.S)
+        p.write_text(t2, encoding="utf-8")
+        print(f"appended {slug}: {n} lists")
+    else:
+        def repl(m):
+            block = m.group(0)
+            a = re.search(r'<a class="btn gold" href="([^"]+)"[^>]*>(.*?)</a>', block, re.S)
+            if not a: return block
+            agoda_href = a.group(1)
+            notes = re.findall(r'<p>(※.*?)</p>', block, re.S)
+            pr = [x for x in notes if "PR" in x]
+            room = [x for x in notes if "PR" not in x]
+            rows = [f'<li><a href="{agoda_href}" target="_blank" rel="sponsored noopener"><span class="rs-name">Agoda</span><span class="rs-act">空室と総額を見る →</span></a></li>', li]
+            out = '<div class="cta-slot"><p class="cta-title">予約先を比べる</p><ul class="reserve-list">' + "".join(rows) + '</ul>'
+            out += '<p>価格は各予約サイトの表示が正本です。日程・人数を指定して、リンク先で総額を確認してください。</p>'
+            for x in pr + room:
+                out += f'<p>{x}</p>'
+            out += '</div>'
+            return out
+        t2, n = re.subn(r'<div class="cta-slot">.*?</div>', repl, t, flags=re.S)
+        if t2 != t:
+            p.write_text(t2, encoding="utf-8")
+            print(f"converted {slug}: {n} slots")
+        else:
+            print(f"NO CHANGE {slug}")
