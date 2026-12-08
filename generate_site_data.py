@@ -546,7 +546,7 @@ def gen_pref_pages(data):
             else:
                 filter_open = ""; filter_close = ""
             page_url = f"https://saunaoyado.com/area/{area_slug}/{PREF_SLUG[pref]}.html"
-            page_title = f"{pref}のサウナ付き客室とプライベートサウナのあるホテル・宿｜サウなお宿"
+            page_title = f"{pref}のサウナ付き客室・プライベートサウナ宿{len(lst)}軒｜ホテル・旅館を比較｜サウなお宿"
             page_desc = f"{pref}でサウナ付き客室のあるホテル・旅館と、館内で貸切利用できるプライベートサウナのある宿{len(lst)}軒を、公式情報の確認ベースで紹介します。対象客室・ロウリュ可否・水風呂の形まで確認できます。"
             ld_bc = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://saunaoyado.com/"},
@@ -563,7 +563,7 @@ def gen_pref_pages(data):
                 '<details class="nav-areas is-current"><summary>エリア</summary><div class="nav-areas-panel">' + _areas_p2g + '<a class="all" href="../../index.html#areas">すべてのエリア</a></div></details>'
                 '<a href="../../articles/couples-sauna-rooms.html">ふたりで</a>'
                 '<details class="nav-budget"><summary>予算で</summary><div class="nav-areas-panel">' + _bands_p2g + '</div></details>'
-                '<a href="../../index.html#read">読みもの</a><a href="../../about.html">運営者情報</a>'
+                '<a href="../../articles/">読みもの</a><a href="../../about.html">運営者情報</a>'
                 '<a class="lang" href="../../en/" lang="en" hreflang="en">English</a></nav>')
             html = f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
