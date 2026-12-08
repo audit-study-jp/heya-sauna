@@ -106,6 +106,17 @@ LINKS = {
     "soratomori": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00030532%2F",
     "tennojaku-amakusa": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003088%2F",
     "unzen-kyushu-hanare": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00001108%2F",
+    "rakuten-stay-villa-aso-kurokawa": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051825%2F",
+    "rakuten-stay-villa-kawaguchiko-mori": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051824%2F",
+    "rakuten-villa-hakone-togendai": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052234%2F",
+    "rakuten-villa-kamogawa": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051676%2F",
+    "rakuten-villa-kinugawa": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051949%2F",
+    "rakuten-villa-kusatsu": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052632%2F",
+    "yorozuya-hita": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00003076%2F",
+    "ohtaya-toba": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00031194%2F",
+    "hotel-sails-osaka": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00082568%2F",
+    "root2-hotel-kyoto": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00051971%2F",
+    "sou-rifu": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791743&pid=892769613&vc_url=https%3A%2F%2Fwww.ikyu.com%2F00052409%2F",
 }
 
 def ikyu_li(href):
