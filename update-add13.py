@@ -7,8 +7,8 @@ R=('hotel-sails-osaka','HOTEL SAILS','大阪・港区','屋上施設（宿泊者
 # --- area/kansai.html ---
 p=BASE+'area/kansai.html'; s=io.open(p,encoding='utf-8').read()
 if 'hotel-sails-osaka' not in s:
-    old='関西エリアの一覧です。大阪・京都・兵庫・奈良・滋賀・和歌山の33軒と、補欠掲載1軒を収録しています。奈良市の一棟貸しと、琵琶湖湖西の客室サウナ付きヴィラが加わりました。'
-    new='関西エリアの一覧です。大阪・京都・兵庫・奈良・滋賀・和歌山の34軒と、補欠掲載1軒を収録しています。大阪港駅前の屋上貸切テントサウナが加わりました。'
+    old='関西地方の一覧です。大阪・京都・兵庫・奈良・滋賀・和歌山の33軒と、補欠掲載1軒を収録しています。奈良市の一棟貸しと、琵琶湖湖西の客室サウナ付きヴィラが加わりました。'
+    new='関西地方の一覧です。大阪・京都・兵庫・奈良・滋賀・和歌山の34軒と、補欠掲載1軒を収録しています。大阪港駅前の屋上貸切テントサウナが加わりました。'
     assert old in s; s=s.replace(old,new)
     row=f'<tr><td><a href="../hotel/{R[0]}.html">{R[1]}</a>（{R[2]}）</td><td>{R[3]}</td><td>{R[4]}</td><td>{R[5]}</td><td>{R[6]}</td><td><span class="price-na">確認中</span></td><td><a href="../hotel/{R[0]}.html">詳細と予約状況</a></td></tr>\n'
     assert '</table></div>' in s; s=s.replace('</table></div>', row+'</table></div>',1)
@@ -36,17 +36,17 @@ total=len(glob.glob(BASE+'hotel/*.html'))
 real=sum(1 for f in glob.glob(BASE+'hotel/*.html') if 'a8mat=4BGK7W' in io.open(f,encoding='utf-8').read() and 'agoda.com' in io.open(f,encoding='utf-8').read())
 s2=re.sub(r'agodaリンクは\d+軒中\d+軒に設置済み', f'agodaリンクは{total}軒中{real}軒に設置済み', s); assert s2!=s; s=s2
 s2=s.replace('全141軒（＋補欠掲載1軒）', f'全{total}軒（＋補欠掲載1軒）'); assert s2!=s; s=s2
-s=s.replace('関西30軒を、','関西34軒を、')
-s=s.replace('九州25軒・沖縄13軒','九州27軒・沖縄15軒')
+s=s.replace('関西地方30軒を、','関西地方34軒を、')
+s=s.replace('九州地方25軒・沖縄13軒','九州地方27軒・沖縄15軒')
 io.open(p,'w',encoding='utf-8').write(s); print('index updated total',total,'real',real)
 # --- article count fixes ---
 p=BASE+'articles/kansai-sauna-rooms.html'; s=io.open(p,encoding='utf-8').read()
-s=s.replace('関西の客室サウナ付きの宿は30軒まで増えました','関西の客室サウナ付きの宿は34軒まで増えました')
-s=s.replace('関西は<strong>30軒</strong>まで増え','関西は<strong>34軒</strong>まで増え')
+s=s.replace('関西地方の客室サウナ付きの宿は30軒まで増えました','関西地方の客室サウナ付きの宿は34軒まで増えました')
+s=s.replace('関西地方は<strong>30軒</strong>まで増え','関西地方は<strong>34軒</strong>まで増え')
 io.open(p,'w',encoding='utf-8').write(s); print('kansai article fixed')
 p=BASE+'articles/kyushu-okinawa-sauna-rooms.html'; s=io.open(p,encoding='utf-8').read()
-s=s.replace('九州25軒・沖縄13軒','九州27軒・沖縄15軒')
-s=s.replace('九州は<strong>25軒','九州は<strong>27軒').replace('沖縄は<strong>13軒','沖縄は<strong>15軒')
+s=s.replace('九州地方25軒・沖縄13軒','九州地方27軒・沖縄15軒')
+s=s.replace('九州地方は<strong>25軒','九州地方は<strong>27軒').replace('沖縄は<strong>13軒','沖縄は<strong>15軒')
 io.open(p,'w',encoding='utf-8').write(s); print('kyushu article fixed')
 # --- sitemap ---
 p=BASE+'sitemap.xml'; s=io.open(p,encoding='utf-8').read()

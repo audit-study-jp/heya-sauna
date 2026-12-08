@@ -7,8 +7,8 @@ ROOT = pathlib.Path(__file__).parent
 BASE = "https://saunaoyado.com"
 LASTMOD = "2026-12-05"
 AREAS = {  # slug -> 表示名
-    "hokkaido": "北海道", "tohoku": "東北", "kanto": "関東", "chubu": "中部",
-    "kansai": "関西", "chugoku": "中国地方", "shikoku": "四国", "kyushu": "九州",
+    "hokkaido": "北海道地方", "tohoku": "東北地方", "kanto": "関東地方", "chubu": "中部地方",
+    "kansai": "関西地方", "chugoku": "中国地方", "shikoku": "四国地方", "kyushu": "九州地方",
     "okinawa": "沖縄",
 }
 pages = sorted(p for p in ROOT.rglob("*.html")

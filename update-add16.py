@@ -46,11 +46,11 @@ for fn in glob.glob(BASE+'hotel/*.html'):
     if 'a8mat=4BGK7W' in t and 'agoda.com' in t: real+=1
 s=re.sub(r'agodaリンクは\d+軒中\d+軒に設置済み', f'agodaリンクは{total}軒中{real}軒に設置済み', s)
 s=re.sub(r'全\d+軒（＋補欠掲載1軒）', f'全{total}軒（＋補欠掲載1軒）', s)
-s=s.replace('関西38軒を、','関西40軒を、').replace('関西38軒','関西40軒')
+s=s.replace('関西地方38軒を、','関西地方40軒を、').replace('関西地方38軒','関西地方40軒')
 io.open(p,'w',encoding='utf-8').write(s); print('index total',total,'real agoda',real)
 # kansai article counts
 p=BASE+'articles/kansai-sauna-rooms.html'; s=io.open(p,encoding='utf-8').read()
-s=s.replace('38軒まで増えました','40軒まで増えました').replace('<strong>38軒</strong>','<strong>40軒</strong>').replace('関西38軒','関西40軒')
+s=s.replace('38軒まで増えました','40軒まで増えました').replace('<strong>38軒</strong>','<strong>40軒</strong>').replace('関西地方38軒','関西地方40軒')
 io.open(p,'w',encoding='utf-8').write(s); print('kansai article updated')
 # awaji article: add glammare
 p=BASE+'articles/awaji-sauna-rooms.html'; s=io.open(p,encoding='utf-8').read()

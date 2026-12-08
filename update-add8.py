@@ -49,7 +49,7 @@ def main():
         area_update('chugoku.html',rows,'中国地方の一覧です。鳥取・島根・岡山・広島・山口の5軒。貸切型から老舗旅館のスイートまで収録しています。','中国地方の一覧です。鳥取・島根・岡山・広島・山口の20軒。鳥取が加わり、島根4軒・岡山3軒・広島5軒と各県に複数軒が揃いました。')
     else:
         rows=SHI; total_old,total_new=181,186
-        area_update('shikoku.html',rows,'四国エリアの一覧です。徳島・香川・愛媛・高知の5軒。全室・全棟にサウナが付く宿が揃っています。','四国エリアの一覧です。徳島・香川・愛媛・高知の10軒。阿南の海辺ヴィラと三豊の個性派貸切が加わりました。')
+        area_update('shikoku.html',rows,'四国地方の一覧です。徳島・香川・愛媛・高知の5軒。全室・全棟にサウナが付く宿が揃っています。','四国地方の一覧です。徳島・香川・愛媛・高知の10軒。阿南の海辺ヴィラと三豊の個性派貸切が加わりました。')
     p=BASE+'index.html'; s=io.open(p,encoding='utf-8').read()
     assert f'全国{total_old}軒（個別ページ{total_old-1}軒＋補欠掲載1軒）' in s
     s=s.replace(f'全国{total_old}軒（個別ページ{total_old-1}軒＋補欠掲載1軒）', f'全国{total_new}軒（個別ページ{total_new-1}軒＋補欠掲載1軒）')

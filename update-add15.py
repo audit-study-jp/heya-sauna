@@ -34,10 +34,10 @@ for fn in glob.glob(BASE+'hotel/*.html'):
     if 'a8mat=4BGK7W' in t and 'agoda.com' in t: real+=1
 s=re.sub(r'agodaリンクは\d+軒中\d+軒に設置済み', f'agodaリンクは{total}軒中{real}軒に設置済み', s)
 s=re.sub(r'全\d+軒（＋補欠掲載1軒）', f'全{total}軒（＋補欠掲載1軒）', s)
-s=s.replace('関西36軒を、','関西38軒を、')
+s=s.replace('関西地方36軒を、','関西地方38軒を、')
 io.open(p,'w',encoding='utf-8').write(s); print('index total',total,'real agoda',real)
 p=BASE+'articles/kansai-sauna-rooms.html'; s=io.open(p,encoding='utf-8').read()
-s=s.replace('関西の客室サウナ付きの宿は36軒まで増えました','関西の客室サウナ付きの宿は38軒まで増えました').replace('関西は<strong>36軒</strong>まで増え','関西は<strong>38軒</strong>まで増え').replace('関西36軒','関西38軒')
+s=s.replace('関西地方の客室サウナ付きの宿は36軒まで増えました','関西地方の客室サウナ付きの宿は38軒まで増えました').replace('関西地方は<strong>36軒</strong>まで増え','関西地方は<strong>38軒</strong>まで増え').replace('関西地方36軒','関西地方38軒')
 io.open(p,'w',encoding='utf-8').write(s); print('kansai article updated')
 p=BASE+'sitemap.xml'; s=io.open(p,encoding='utf-8').read()
 for R in ROWS:
