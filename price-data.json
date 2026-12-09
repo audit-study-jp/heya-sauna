@@ -274,6 +274,36 @@
     }
    }
   },
+  "coral-resort-atsuhama": {
+   "price_band": "over50000",
+   "price_basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+   "price_budget_eligible": true,
+   "price_min": 105875,
+   "price_note": "1名あたり表示のため、5名利用時の合計 105,875円〜を1棟・1室の目安として掲載（換算）。ポータル表示は施設の最安で、対象のヴィラルーム名までは特定できない。予約時はサウナ付きのヴィラルーム（SANGO／HOSHI／NAMI／SORA）を選ぶこと",
+   "price_unit": "1名あたり",
+   "price_checked": "2026-12-07",
+   "price_recheck_by": "2027-06-07",
+   "price_evidence": {
+    "rate": {
+     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+     "source_url": null,
+     "checked": "2026-12-07",
+     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+    },
+    "room": {
+     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+     "source_url": null,
+     "checked": "2026-12-07",
+     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+    },
+    "conditions": {
+     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+     "source_url": null,
+     "checked": "2026-12-07",
+     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+    }
+   }
+  },
   "crystal-villa-shirahama": {
    "price_band": "over50000",
    "price_basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
@@ -1930,6 +1960,36 @@
     }
    }
   },
+  "sauna-core-niyodogawa": {
+   "price_band": "15000-30000",
+   "price_basis": "20,000円〜／名（税込・素泊まり／公式宿泊プランページ）",
+   "price_budget_eligible": false,
+   "price_min": 20000,
+   "price_note": "1名あたり表示（1泊2食付きプランは26,000円〜29,000円〜／名・税込、土日祝10％加算）。1棟あたりの宿泊最小人数条件が公式未明記のため参考表示とし予算帯検索の対象外",
+   "price_unit": "1名あたり",
+   "price_checked": "2026-12-09",
+   "price_recheck_by": "2027-06-09",
+   "price_evidence": {
+    "rate": {
+     "basis": "素泊まりプラン 20,000円〜（お一人様／素泊まり・税込）",
+     "source_url": "https://saunacore0501.com/shukuhakupuran/",
+     "checked": "2026-12-09",
+     "note": "公式宿泊プラン紹介ページおよびFAQページで同一金額を確認"
+    },
+    "room": {
+     "basis": "一棟貸切プライベートヴィラ YURAGI（揺）・SHIZUKU（雫）全2棟対象",
+     "source_url": "https://saunacore0501.com/situmon/",
+     "checked": "2026-12-09",
+     "note": "両棟とも専用プライベートサウナ・チラー付き水風呂・露天風呂完備"
+    },
+    "conditions": {
+     "basis": "1名あたり税込・素泊まり（食事付きは土日祝10％加算）。宿泊最小人数条件の明記なし",
+     "source_url": "https://saunacore0501.com/shukuhakupuran/",
+     "checked": "2026-12-09",
+     "note": "人数条件換算を行わず price_budget_eligible=false（参考表示）として収録"
+    }
+   }
+  },
   "sauna-in-myoko": {
    "price_band": "over50000",
    "price_basis": "1室 50,000円〜（運営発表例）",
@@ -2425,36 +2485,6 @@
     },
     "conditions": {
      "basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "coral-resort-atsuhama": {
-   "price_band": "over50000",
-   "price_basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
-   "price_budget_eligible": true,
-   "price_min": 105875,
-   "price_note": "1名あたり表示のため、5名利用時の合計 105,875円〜を1棟・1室の目安として掲載（換算）。ポータル表示は施設の最安で、対象のヴィラルーム名までは特定できない。予約時はサウナ付きのヴィラルーム（SANGO／HOSHI／NAMI／SORA）を選ぶこと",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
      "source_url": null,
      "checked": "2026-12-07",
      "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"

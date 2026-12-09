@@ -13,10 +13,10 @@ articles/ 配下の自己 canonical 記事を走査し、
 """
 import glob, io, json, os, re
 
-BASE = '/home/hatch/workspace/sauna-site/'
+BASE = os.path.dirname(os.path.abspath(__file__)) + '/'
 
 GUIDE = {'hisoca-ikebukuro.html'}
-FEATURE = {'pool-after-sauna.html', 'under-30000-sauna-rooms.html', 'winter-sauna-rooms.html', 'loyly-yes-water-unconfirmed-sauna-rooms.html', 'outdoor-yes-water-unconfirmed-sauna-rooms.html'}
+FEATURE = {'pool-after-sauna.html', 'under-30000-sauna-rooms.html', 'winter-sauna-rooms.html', 'loyly-yes-water-unconfirmed-sauna-rooms.html', 'outdoor-yes-water-unconfirmed-sauna-rooms.html', 'fav-lux-sauna-rooms-guide.html'}
 
 def title_desc(path):
     t = io.open(path, encoding='utf-8').read()
