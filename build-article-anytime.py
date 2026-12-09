@@ -52,11 +52,16 @@ with io.open(BASE+'articles/'+SLUG+'.html','w',encoding='utf-8') as fh: fh.write
 print('wrote article',SLUG)
 p=BASE+'index.html'; s=io.open(p,encoding='utf-8').read()
 if SLUG not in s:
+    # 2026-12-09 修正: 特定記事カードへのアンカー依存は、その記事が一覧から
+    # 外れると挿入が失敗し、トップにカードが出ないままになる（実際に欠落した）。
+    # 特集セクションの先頭カードへ挿入する方式へ変更し、件数も同期する。
+    import re as _re
     card=f'<div class="card rv"><h3><a href="articles/{SLUG}.html">時間を気にせず入れる宿 — 24時間使える客室サウナ10軒</a></h3><p>特集。利用時間が公式に24時間と確認できた10軒だけを集めました。深夜の一汗も、チェックアウト前の朝の熱も、自分のタイミングで入れる宿です。</p></div>\n'
-    anchor='<div class="card rv"><h3><a href="articles/aomori-akita-sauna-rooms.html">'
-    i=s.find(anchor)
-    assert i>=0, 'anchor not found'
+    sec=s.find('特集（'); i=s.find('<div class="card rv">', sec)
+    assert i>=0, 'feature section card not found'
     s=s[:i]+card+s[i:]
+    m=_re.search(r'特集（(\d+)本）', s); assert m
+    s=s[:m.start(1)]+str(int(m.group(1))+1)+s[m.end(1):]
     io.open(p,'w',encoding='utf-8').write(s); print('index card added')
 p=BASE+'sitemap.xml'; s=io.open(p,encoding='utf-8').read()
 if SLUG not in s:
