@@ -77,11 +77,11 @@ def main():
         titles[fname] = title_desc(BASE + 'articles/' + fname)[0]
     m = re.search(r'"numberOfItems": (\d+)', s)
     n_old = int(m.group(1))
-    existing = set(re.findall(r'"url": "https://saunaoyado\.com/articles/([a-z0-9-]+\.html)"', s))
+    existing = set(re.findall(r'"(?:url|item)": "https://saunaoyado\.com/articles/([a-z0-9-]+\.html)"', s))
     add = [a for a in arts if a not in existing]
     if add:
         items = ', '.join(json.dumps({"@type": "ListItem", "position": n_old + i + 1, "name": titles[a],
-                                      "url": f"https://saunaoyado.com/articles/{a}"}, ensure_ascii=False)
+                                      "item": f"https://saunaoyado.com/articles/{a}"}, ensure_ascii=False)
                           for i, a in enumerate(add))
         base = s.find('"numberOfItems"')
         tail = s.find(']}</script>', base)
