@@ -16,7 +16,7 @@ import glob, io, json, os, re
 BASE = '/home/hatch/workspace/sauna-site/'
 
 GUIDE = {'hisoca-ikebukuro.html'}
-FEATURE = {'pool-after-sauna.html', 'under-30000-sauna-rooms.html', 'winter-sauna-rooms.html'}
+FEATURE = {'pool-after-sauna.html', 'under-30000-sauna-rooms.html', 'winter-sauna-rooms.html', 'loyly-yes-water-unconfirmed-sauna-rooms.html', 'outdoor-yes-water-unconfirmed-sauna-rooms.html'}
 
 def title_desc(path):
     t = io.open(path, encoding='utf-8').read()
@@ -54,10 +54,10 @@ def main():
         card = f'<div class="card"><h3><a href="{fname}">{title}</a></h3><p>{desc}</p></div>'
         cat = category(fname)
         # section の末尾 (</section> の直前) へ追加
-        sec = re.search(r'(<section aria-label="' + re.escape(cat if cat != '特集' else '特集') + r'">.*?)(\n</section>)', s, re.S)
+        sec = re.search(r'(<section aria-label="' + re.escape(cat if cat != '特集' else '特集') + r'">.*?)(\n?</section>)', s, re.S)
         if not sec:
             # aria-label がカテゴリ名と一致しない場合は見出しで探す
-            sec = re.search(r'(<section[^>]*>\s*<h2 class="read-cat">' + re.escape(cat) + r'（\d+本）</h2>.*?)(\n</section>)', s, re.S)
+            sec = re.search(r'(<section[^>]*>\s*<h2 class="read-cat">' + re.escape(cat) + r'（\d+本）</h2>.*?)(\n?</section>)', s, re.S)
         assert sec, f'section not found: {cat}'
         s = s[:sec.start(2)] + '\n' + card + s[sec.start(2):]
         print('card added:', cat, fname)
