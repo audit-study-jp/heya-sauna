@@ -1,2499 +1,2410 @@
 {
- "bands": {
-  "15000-30000": "15,000円以上30,000円未満",
-  "30000-50000": "30,000円以上50,000円未満",
-  "over50000": "50,000円以上",
-  "under15000": "15,000円未満",
-  "unknown": "料金は公式サイトで確認（未確認）"
- },
- "definition": "客室サウナ付き対象客室の1泊最安目安。公式サイト・運営発表・公式予約表示で明示された金額のみを収録する。1名あたり表示で最少利用人数が併記されている場合は、その人数で合計した1室あたりの目安を price_min とし、換算であることを price_note に明記する。貸切サウナ等の利用料のみで宿泊料が公式未確認の施設、内訳が特定できない曖昧な金額、現行性が確認できない古い発表は収録しない。",
- "facilities": {
-  "acoa-takashima": {
-   "price_band": "15000-30000",
-   "price_basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
-   "price_budget_eligible": true,
-   "price_min": 28600,
-   "price_note": "1名あたり表示のため、2名利用時の合計 28,600円〜を1棟の目安として掲載",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "aiken-villa-itoshima": {
-   "price_band": "over50000",
-   "price_basis": "66,000円〜／棟（素泊まり・公式）",
-   "price_budget_eligible": true,
-   "price_min": 66000,
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "66,000円〜／棟（素泊まり・公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "66,000円〜／棟（素泊まり・公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "66,000円〜／棟（素泊まり・公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "arkwood-terrace-zao": {
-   "price_band": "over50000",
-   "price_basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
-   "price_budget_eligible": true,
-   "price_min": 53740,
-   "price_note": "公式予約エンジンのプラン一覧（日付指定なし）で確認。宿泊税は含まれる旨が公式に明記。消費税の表記はプラン一覧で確認できなかった",
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "awana-awaji": {
-   "price_band": "over50000",
-   "price_basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 160000,
-   "price_unit": "1棟あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "awaumi-kawaguchiko": {
-   "price_band": "30000-50000",
-   "price_basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
-   "price_budget_eligible": true,
-   "price_min": 42000,
-   "price_note": "1名あたり表示のため、2名利用時の合計 42,000円〜を1棟の目安として掲載。全16棟サウナ付きで、プライベートキャビンは専用テントサウナ＋水風呂付き",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "bayfront-villa-tamate": {
-   "price_band": "30000-50000",
-   "price_basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
-   "price_budget_eligible": true,
-   "price_min": 44000,
-   "price_note": "1名あたり表示のため、4名利用時の合計 44,000円〜を1棟の目安として掲載。同ポータルの一覧ページでは16,000円〜／名と表示が食い違うため、施設詳細ページの料金表の金額で掲載しています",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "boxy-awaji": {
-   "price_band": "over50000",
-   "price_basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 90000,
-   "price_unit": "1棟あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "canalis-baycourt": {
-   "price_band": "under15000",
-   "price_basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
-   "price_budget_eligible": true,
-   "price_min": 13950,
-   "price_unit": "1室あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "coral-resort-aoshima": {
-   "price_band": "30000-50000",
-   "price_basis": "18,000円〜／名（2〜4名時・公式）",
-   "price_budget_eligible": true,
-   "price_min": 36000,
-   "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載。通常シーズンは5〜6名利用時16,000円〜／名が1名あたりの最安（公式料金ページ）",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "18,000円〜／名（2〜4名時・公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "18,000円〜／名（2〜4名時・公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "18,000円〜／名（2〜4名時・公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "coral-resort-atsuhama": {
-   "price_band": "over50000",
-   "price_basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
-   "price_budget_eligible": true,
-   "price_min": 105875,
-   "price_note": "1名あたり表示のため、5名利用時の合計 105,875円〜を1棟・1室の目安として掲載（換算）。ポータル表示は施設の最安で、対象のヴィラルーム名までは特定できない。予約時はサウナ付きのヴィラルーム（SANGO／HOSHI／NAMI／SORA）を選ぶこと",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "crystal-villa-shirahama": {
-   "price_band": "over50000",
-   "price_basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
-   "price_budget_eligible": true,
-   "price_min": 100100,
-   "price_note": "サウナ付き7棟（a・b・c・h・i・k・m）の中での最安。サウナなし棟は対象外",
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "crystal-villa-shirahama-parkside": {
-   "price_band": "over50000",
-   "price_basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-   "price_budget_eligible": true,
-   "price_min": 200000,
-   "price_note": "開業時（2025年2月）の公式発表の通常料金。公式サイトに料金改定の記載はなかった。約・幅表示のため目安として掲載し、予算ハブの対象には含めない",
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "crystal-villa-shirarahama": {
-   "price_band": "over50000",
-   "price_basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
-   "price_budget_eligible": true,
-   "price_min": 124998,
-   "price_note": "全5棟（A〜E棟）ともサウナ付き対象。別邸・F棟は当サイトの対象外のため含めない",
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "cymbals-iwaizumi": {
-   "price_band": "under15000",
-   "price_basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
-   "price_budget_eligible": true,
-   "price_min": 11000,
-   "price_note": "1名あたり5,500円〜の表示のため、2名利用時の合計 11,000円〜を目安として掲載（換算）。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "dandan-yokoze": {
-   "price_band": "30000-50000",
-   "price_basis": "32,000円〜110,000円（公式Price Range）",
-   "price_budget_eligible": false,
-   "price_min": 32000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "32,000円〜110,000円（公式Price Range）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "32,000円〜110,000円（公式Price Range）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "32,000円〜110,000円（公式Price Range）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "earthboat-minakami-hodaigi": {
-   "price_band": "30000-50000",
-   "price_basis": "44,000円〜（2名利用時・運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 44000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "44,000円〜（2名利用時・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "44,000円〜（2名利用時・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "44,000円〜（2名利用時・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "echo-yonezawa": {
-   "price_band": "15000-30000",
-   "price_basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
-   "price_budget_eligible": true,
-   "price_min": 20000,
-   "price_note": "1名あたり表示のため、プラン表示の前提である大人2名利用時の合計 20,000円〜を1棟の目安として掲載。公式予約エンジン（公式サイトから直結）の日付未定表示で確認",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "eni-suite-tennoji": {
-   "price_band": "30000-50000",
-   "price_basis": "40,000円／泊〜（公式）",
-   "price_budget_eligible": true,
-   "price_min": 40000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "40,000円／泊〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "40,000円／泊〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "40,000円／泊〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "enishi-nara-sanjo": {
-   "price_band": "30000-50000",
-   "price_basis": "40,000円から（運営会社の公式発表）",
-   "price_budget_eligible": false,
-   "price_min": 40000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "40,000円から（運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "40,000円から（運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "40,000円から（運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "erusa-rusutsu": {
-   "price_band": "over50000",
-   "price_basis": "1室 94,500円〜（運営の公式物件一覧表示）",
-   "price_budget_eligible": true,
-   "price_min": 94500,
-   "price_unit": "1室あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1室 94,500円〜（運営の公式物件一覧表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1室 94,500円〜（運営の公式物件一覧表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1室 94,500円〜（運営の公式物件一覧表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "fav-lux-miyazaki": {
-   "price_band": "15000-30000",
-   "price_basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
-   "price_budget_eligible": false,
-   "price_min": 29000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "fuji-seiran": {
-   "price_band": "over50000",
-   "price_basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
-   "price_budget_eligible": true,
-   "price_min": 360000,
-   "price_note": "料金を明示した最新の公式発表（2025年5月）の金額。2025年11月のグランドオープン発表に料金改定の記載はなかった この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
-   "price_unit": "1室あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "glamday-yamanofumoto": {
-   "price_band": "over50000",
-   "price_basis": "190,000円〜（運営発表）",
-   "price_budget_eligible": false,
-   "price_min": 190000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "190,000円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "190,000円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "190,000円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "glammare-awaji": {
-   "price_band": "over50000",
-   "price_basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
-   "price_budget_eligible": true,
-   "price_min": 99000,
-   "price_unit": "1棟あたり",
-   "price_note": "モルトドーム限定プランの金額です（他の棟は対象外）。2027年6月までに公式で現行性を確認し直します",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "grandome-oshino": {
-   "price_band": "over50000",
-   "price_basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
-   "price_budget_eligible": true,
-   "price_min": 107250,
-   "price_note": "1名あたり表示のため、5名利用時の合計 107,250円〜を1棟の目安として掲載。シーズンにより変動",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "grandome-shimonoseki": {
-   "price_band": "over50000",
-   "price_basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
-   "price_budget_eligible": true,
-   "price_min": 67200,
-   "price_note": "サウナ付き最安のオーシャンスイート【サウナ付き】。1名あたり表示のため、4名利用時の合計 67,200円〜を1棟の目安として掲載",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "grappa-namerikawa": {
-   "price_band": "30000-50000",
-   "price_basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
-   "price_budget_eligible": true,
-   "price_min": 49600,
-   "price_note": "2名利用時の合計 49,600円〜は宿泊料のみで、サウナ利用は別料金（金額は公式確認できていません）。サウナ込みの合計が確定できないため、予算帯の判定対象外としています",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "hakone-fuga": {
-   "price_band": "over50000",
-   "price_basis": "記念プラン 35,640円〜／1名（運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 71280,
-   "price_unit": "1名あたり",
-   "price_note": "記念プランの1名料金 35,640円〜のため、2名合計 71,280円〜を目安として掲載（換算）。対象はバレルサウナ＋露天風呂付客室 この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "記念プラン 35,640円〜／1名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "記念プラン 35,640円〜／1名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "記念プラン 35,640円〜／1名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "hakuunsou-yugawara": {
-   "price_band": "over50000",
-   "price_basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
-   "price_budget_eligible": true,
-   "price_min": 61600,
-   "price_note": "1名あたり表示のため、2名利用時の合計 61,600円〜を1室の目安として掲載",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "higenos-gujo": {
-   "price_band": "over50000",
-   "price_basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
-   "price_budget_eligible": true,
-   "price_min": 50000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "hokkaido-hotel": {
-   "price_band": "over50000",
-   "price_basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
-   "price_budget_eligible": true,
-   "price_min": 57000,
-   "price_unit": "1泊あたり（税込・公式表記）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "hotel-ao-kanazawa": {
-   "price_band": "over50000",
-   "price_basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
-   "price_budget_eligible": true,
-   "price_min": 67800,
-   "price_unit": "1室あたり",
-   "price_valid_until": "2027-02-28",
-   "price_note": "開業2周年記念プランの金額です。宿泊対象期間は2026年9月1日〜2027年2月28日で、期間を過ぎたら予算の比べる対象から外します",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "hotel-hoqa": {
-   "price_band": "15000-30000",
-   "price_basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
-   "price_budget_eligible": true,
-   "price_min": 15980,
-   "price_unit": "1室あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "hotel-nansui": {
-   "price_band": "over50000",
-   "price_basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
-   "price_budget_eligible": true,
-   "price_min": 75000,
-   "price_unit": "1室あたり",
-   "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "hotel-nuqu": {
-   "price_band": "15000-30000",
-   "price_basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
-   "price_budget_eligible": true,
-   "price_min": 15990,
-   "price_unit": "1泊あたり（税込・公式表記）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "housen-ruri": {
-   "price_band": "over50000",
-   "price_basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 83600,
-   "price_note": "2名合計 83,600円を1室の目安として掲載",
-   "price_unit": "1名あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "iluvio-motobu": {
-   "price_band": "over50000",
-   "price_basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
-   "price_budget_eligible": true,
-   "price_min": 140001,
-   "price_note": "1名あたり表示のため、3名利用時の合計 140,001円〜を1棟の目安として掲載。対象プランの宿泊可能期間は2026/11/07〜2027/03/31",
-   "price_unit": "1名あたり",
-   "price_valid_until": "2027-03-31",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "ishinoya-atami": {
-   "price_band": "15000-30000",
-   "price_basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
-   "price_budget_eligible": false,
-   "price_min": 26400,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "j-island-awaji": {
-   "price_band": "over50000",
-   "price_basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
-   "price_budget_eligible": true,
-   "price_min": 79200,
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "kanoa-yamanakako": {
-   "price_band": "over50000",
-   "price_basis": "50,000〜200,000円（公式Price Range）",
-   "price_budget_eligible": false,
-   "price_min": 50000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "50,000〜200,000円（公式Price Range）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "50,000〜200,000円（公式Price Range）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "50,000〜200,000円（公式Price Range）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "kasan-kirishima": {
-   "price_band": "over50000",
-   "price_basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
-   "price_budget_eligible": true,
-   "price_min": 74800,
-   "price_unit": "1室あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "kasumi-hanazumi": {
-   "price_band": "30000-50000",
-   "price_basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
-   "price_budget_eligible": true,
-   "price_min": 40000,
-   "price_note": "全施設1組貸切の1泊料金（土曜・特日は60,000円〜・税抜）。サウナは事前予約制で薪代1回1,000円",
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "kitanokaze-saryo": {
-   "price_band": "over50000",
-   "price_basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
-   "price_budget_eligible": true,
-   "price_min": 125000,
-   "price_unit": "1室あたり",
-   "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "koshikano-onsen-glamping": {
-   "price_band": "30000-50000",
-   "price_basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
-   "price_budget_eligible": true,
-   "price_min": 44000,
-   "price_unit": "1室あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "kumo-lodge-hanamaki": {
-   "price_band": "30000-50000",
-   "price_basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
-   "price_budget_eligible": true,
-   "price_min": 34000,
-   "price_note": "公式サイトに「※料金は変動します」との注記あり。開始価格の静的明示として収録",
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "lake-villa-chitose": {
-   "price_band": "over50000",
-   "price_basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
-   "price_budget_eligible": true,
-   "price_min": 220000,
-   "price_note": "1人あたり22,000円〜／10名利用時の併記あり。食事はプランにより別途（近江牛の夕食・朝食付きプラン等）",
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "lemon-farm-glamping": {
-   "price_band": "over50000",
-   "price_basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
-   "price_budget_eligible": true,
-   "price_min": 77000,
-   "price_note": "1名あたり表示のため、5名利用時の合計 77,000円〜を1棟の目安として掲載。運営ポータル一覧では「1人あたり 15,400円〜／4名利用時」と条件表記が異なるため、施設詳細の料金表（5名利用時）の金額で掲載しています",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "lien-tono": {
-   "price_band": "15000-30000",
-   "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-   "price_budget_eligible": true,
-   "price_min": 26000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_note": "宿泊料26,000円（1泊2名まで）にサウナ小屋体験料が含まれず、サウナ込みの合計が公式確認できないため、予算帯の判定対象外としています",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "marinetopia-suite": {
-   "price_band": "over50000",
-   "price_basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
-   "price_budget_eligible": true,
-   "price_min": 158000,
-   "price_unit": "1室あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "mifuneyama-rakuen": {
-   "price_band": "over50000",
-   "price_basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
-   "price_budget_eligible": true,
-   "price_min": 79860,
-   "price_note": "1名あたり39,930円〜（1泊2食の参考料金）の表示のため、対象客室（本館サウナ付新客室205・206・定員2名）の2名合計 79,860円〜を目安として掲載（換算）",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "minamikan-matsue": {
-   "price_band": "over50000",
-   "price_basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
-   "price_budget_eligible": true,
-   "price_min": 56320,
-   "price_note": "1名あたり表示のため、2名利用時の合計 56,320円〜を1室の目安として掲載。1泊2食付の最安は31,900円〜／名",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "mitoyotsuru-toji": {
-   "price_band": "15000-30000",
-   "price_basis": "基本プラン 29,700円／2名〜（公式）",
-   "price_budget_eligible": true,
-   "price_min": 29700,
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "基本プラン 29,700円／2名〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "基本プラン 29,700円／2名〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "基本プラン 29,700円／2名〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "moon-and-sun-atami": {
-   "price_band": "over50000",
-   "price_basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
-   "price_budget_eligible": true,
-   "price_min": 90500,
-   "price_note": "1名あたり表示のため、5名利用時の合計 90,500円〜を1棟の目安として掲載（サウナ付き最安棟 DREAM VILLA・定員5名）",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "musiro-yokote": {
-   "price_band": "30000-50000",
-   "price_basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
-   "price_budget_eligible": true,
-   "price_min": 35000,
-   "price_note": "公式予約プランに明記された2名利用時の合計 35,000円〜を目安として掲載（1名利用時は24,000円〜／名）。日程により変動する旨が公式に併記されている",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "nasu-bettei-kai": {
-   "price_band": "over50000",
-   "price_basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
-   "price_budget_eligible": true,
-   "price_min": 255000,
-   "price_note": "2名1室利用時の1名料金 127,500円〜（1泊2食）のため、2名合計 255,000円〜を目安として掲載（換算）。対象は戸建て客室「其の十」",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "nest-biwako": {
-   "price_band": "over50000",
-   "price_basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
-   "price_budget_eligible": true,
-   "price_min": 68000,
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "oarai-park-hotel": {
-   "price_band": "30000-50000",
-   "price_basis": "記念プラン 24,750円〜／1名（運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 49500,
-   "price_unit": "1名あたり",
-   "price_note": "記念プランの1名料金 24,750円〜のため、2名合計 49,500円〜を目安として掲載（換算）。対象はサウナ付きヴィラ この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "記念プラン 24,750円〜／1名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "記念プラン 24,750円〜／1名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "記念プラン 24,750円〜／1名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "ohtaya-toba": {
-   "price_band": "15000-30000",
-   "price_basis": "1泊2食 24,500円／人〜（公式）",
-   "price_budget_eligible": true,
-   "price_min": 24500,
-   "price_unit": "1名あたり",
-   "price_note": "1名あたり表示で、対象客室の2名利用条件が公式確認できていないため、予算帯の判定対象外としています",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1泊2食 24,500円／人〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1泊2食 24,500円／人〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1泊2食 24,500円／人〜（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "onesuite-the-grand": {
-   "price_band": "over50000",
-   "price_basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 149300,
-   "price_unit": "1室あたり",
-   "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "otanisanso": {
-   "price_band": "over50000",
-   "price_basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
-   "price_budget_eligible": true,
-   "price_min": 180400,
-   "price_note": "1名あたり表示のため、2名利用時の合計 180,400円〜を1室の目安として掲載。サウナ付きを明示した1泊2食付プランは101,200円〜／名",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "platanus-shinyokohama": {
-   "price_band": "under15000",
-   "price_basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
-   "price_budget_eligible": false,
-   "price_min": 11200,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "rakuten-stay-izumo": {
-   "price_band": "30000-50000",
-   "price_basis": "30,000円〜／室（運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 30000,
-   "price_unit": "1室あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "30,000円〜／室（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "30,000円〜／室（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "30,000円〜／室（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "rakuten-terrace-hakone-kowakudani": {
-   "price_band": "30000-50000",
-   "price_basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
-   "price_budget_eligible": true,
-   "price_min": 46000,
-   "price_unit": "1室あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "rakuten-villa-kamogawa": {
-   "price_band": "30000-50000",
-   "price_basis": "スタンダード 35,000円〜（運営発表）",
-   "price_budget_eligible": false,
-   "price_min": 35000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "スタンダード 35,000円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "スタンダード 35,000円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "スタンダード 35,000円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "rakuten-villa-kusatsu": {
-   "price_band": "over50000",
-   "price_basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
-   "price_budget_eligible": false,
-   "price_min": 50000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "satoyama-jujo-sen": {
-   "price_band": "over50000",
-   "price_basis": "4名利用時 1名 17,069円〜（運営発表）",
-   "price_budget_eligible": false,
-   "price_min": 68276,
-   "price_note": "4名合計 68,276円〜を1棟の目安として掲載",
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "4名利用時 1名 17,069円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "4名利用時 1名 17,069円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "4名利用時 1名 17,069円〜（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "sauna-core-niyodogawa": {
-   "price_band": "15000-30000",
-   "price_basis": "20,000円〜／名（税込・素泊まり／公式宿泊プランページ）",
-   "price_budget_eligible": false,
-   "price_min": 20000,
-   "price_note": "1名あたり表示（1泊2食付きプランは26,000円〜29,000円〜／名・税込、土日祝10％加算）。1棟あたりの宿泊最小人数条件が公式未明記のため参考表示とし予算帯検索の対象外",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-09",
-   "price_recheck_by": "2027-06-09",
-   "price_evidence": {
-    "rate": {
-     "basis": "素泊まりプラン 20,000円〜（お一人様／素泊まり・税込）",
-     "source_url": "https://saunacore0501.com/shukuhakupuran/",
-     "checked": "2026-12-09",
-     "note": "公式宿泊プラン紹介ページおよびFAQページで同一金額を確認"
-    },
-    "room": {
-     "basis": "一棟貸切プライベートヴィラ YURAGI（揺）・SHIZUKU（雫）全2棟対象",
-     "source_url": "https://saunacore0501.com/situmon/",
-     "checked": "2026-12-09",
-     "note": "両棟とも専用プライベートサウナ・チラー付き水風呂・露天風呂完備"
-    },
-    "conditions": {
-     "basis": "1名あたり税込・素泊まり（食事付きは土日祝10％加算）。宿泊最小人数条件の明記なし",
-     "source_url": "https://saunacore0501.com/shukuhakupuran/",
-     "checked": "2026-12-09",
-     "note": "人数条件換算を行わず price_budget_eligible=false（参考表示）として収録"
-    }
-   }
-  },
-  "sauna-in-myoko": {
-   "price_band": "over50000",
-   "price_basis": "1室 50,000円〜（運営発表例）",
-   "price_budget_eligible": true,
-   "price_min": 50000,
-   "price_unit": "1室あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1室 50,000円〜（運営発表例）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1室 50,000円〜（運営発表例）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1室 50,000円〜（運営発表例）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "sauna-villa-tamayura": {
-   "price_band": "over50000",
-   "price_basis": "平日総額 88,000円（公式サイト）",
-   "price_budget_eligible": true,
-   "price_min": 88000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "平日総額 88,000円（公式サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "平日総額 88,000円（公式サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "平日総額 88,000円（公式サイト）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "sengokuhara-cocon": {
-   "price_band": "over50000",
-   "price_basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
-   "price_budget_eligible": false,
-   "price_min": 72000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "sepia-hiruzen": {
-   "price_band": "30000-50000",
-   "price_basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
-   "price_budget_eligible": true,
-   "price_min": 39400,
-   "price_note": "公式料金表の最安プランを1棟の目安として掲載（公式料金表で確認）",
-   "price_unit": "1棟あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "shuntou-an-beppu": {
-   "price_band": "under15000",
-   "price_basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
-   "price_budget_eligible": true,
-   "price_min": 10000,
-   "price_note": "1名あたり表示で最少利用人数が公式プラン一覧に明記されておらず、2名利用時の合計を確定できないため、予算帯の判定対象外としています",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "soratomori": {
-   "price_band": "30000-50000",
-   "price_basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
-   "price_budget_eligible": true,
-   "price_min": 39400,
-   "price_note": "1名あたり表示のため、2名利用時の合計 39,400円〜を1室の目安として掲載",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "sss-katsuura": {
-   "price_band": "over50000",
-   "price_basis": "4名まで 100,000円〜〔+TAX〕（公式）",
-   "price_budget_eligible": false,
-   "price_min": 100000,
-   "price_unit": "単位未確認（公式表記に単位の明記なし）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "4名まで 100,000円〜〔+TAX〕（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "4名まで 100,000円〜〔+TAX〕（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "4名まで 100,000円〜〔+TAX〕（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "suigan-honkan": {
-   "price_band": "over50000",
-   "price_basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
-   "price_budget_eligible": true,
-   "price_min": 90200,
-   "price_note": "1名あたり表示のため、2名利用時の合計 90,200円〜を1室の目安として掲載。宿泊税は別途（公式予約表示）",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "the-panali-miyako": {
-   "price_band": "over50000",
-   "price_basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 158400,
-   "price_unit": "1棟あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "tsumunagi-kitaken": {
-   "price_band": "over50000",
-   "price_basis": "75,000円（税込）〜／2名（公式）",
-   "price_budget_eligible": true,
-   "price_min": 75000,
-   "price_unit": "1泊あたり（公式表記の条件どおり）",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "75,000円（税込）〜／2名（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "75,000円（税込）〜／2名（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "75,000円（税込）〜／2名（公式）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "ureshino88": {
-   "price_band": "over50000",
-   "price_basis": "離れ棟 81,900円〜／名（運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 163800,
-   "price_unit": "1名あたり",
-   "price_note": "1名あたり81,900円〜の表示のため、2名合計 163,800円〜を目安として掲載（換算）。対象はラグジュアリースイート",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "離れ棟 81,900円〜／名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "離れ棟 81,900円〜／名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "離れ棟 81,900円〜／名（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "villa-makino": {
-   "price_band": "over50000",
-   "price_basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
-   "price_budget_eligible": true,
-   "price_min": 162000,
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "villa-matilda": {
-   "price_band": "15000-30000",
-   "price_basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
-   "price_budget_eligible": true,
-   "price_min": 29800,
-   "price_note": "サウナ付き棟の最安。本邸は39,800円〜、別邸・薪は34,800円〜",
-   "price_unit": "1棟あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "villa-mon-temps-awaji": {
-   "price_band": "over50000",
-   "price_basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-   "price_budget_eligible": true,
-   "price_min": 150000,
-   "price_note": "運営会社グッディの公式発表（2026年11月）に基づく現行プランの金額。対象日・人数に条件があるため、通常日の目安として内訳を併記",
-   "price_unit": "1棟あたり",
-   "price_recheck_by": "2027-05-31",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "villa-virgin-valley-awaji": {
-   "price_band": "over50000",
-   "price_basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
-   "price_budget_eligible": true,
-   "price_min": 90000,
-   "price_note": "1名あたり表示のため、4名利用時の合計 90,000円〜を1棟の目安として掲載",
-   "price_unit": "1名あたり",
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "wakatsuki-tsuwano": {
-   "price_band": "30000-50000",
-   "price_basis": "43,000円〜／室（運営発表）",
-   "price_budget_eligible": true,
-   "price_min": 43000,
-   "price_unit": "1室あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "43,000円〜／室（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "43,000円〜／室（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "43,000円〜／室（運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  },
-  "yutoriba-atami": {
-   "price_band": "30000-50000",
-   "price_basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
-   "price_budget_eligible": true,
-   "price_min": 40000,
-   "price_unit": "1棟あたり",
-   "price_recheck_by": "2027-06-30",
-   "price_checked": "2026-12-07",
-   "price_evidence": {
-    "rate": {
-     "basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   }
-  }
- },
- "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
- "updated": "2026-12-07",
- "version": 1,
- "evidence_policy": "項目別根拠: price_evidence の rate(料金)/room(対象客室)/conditions(利用条件) は price_basis 原文を共通根拠とする。根拠URLは既存の公式確認記録にURLが残っている施設だけ source_url に入れ、記録が無い施設は null のままにする (捏造禁止)。price_checked は価格キュレーションの確認日、price_recheck_by を過ぎた価格は generate_site_data.py が生成時に予算判定から自動で外す。"
+  "bands": {
+    "15000-30000": "15,000円以上30,000円未満",
+    "30000-50000": "30,000円以上50,000円未満",
+    "over50000": "50,000円以上",
+    "under15000": "15,000円未満",
+    "unknown": "料金は公式サイトで確認（未確認）"
+  },
+  "definition": "客室サウナ付き対象客室の1泊最安目安。公式サイト・運営発表・公式予約表示で明示された金額のみを収録する。1名あたり表示で最少利用人数が併記されている場合は、その人数で合計した1室あたりの目安を price_min とし、換算であることを price_note に明記する。貸切サウナ等の利用料のみで宿泊料が公式未確認の施設、内訳が特定できない曖昧な金額、現行性が確認できない古い発表は収録しない。",
+  "facilities": {
+    "acoa-takashima": {
+      "price_band": "15000-30000",
+      "price_basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
+      "price_budget_eligible": true,
+      "price_min": 28600,
+      "price_note": "1名あたり表示のため、2名利用時の合計 28,600円〜を1棟の目安として掲載",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "14,300円〜／名（税込・素泊まり／公式料金ページ。対象は本館ACOA・宿泊は2名〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "aiken-villa-itoshima": {
+      "price_band": "over50000",
+      "price_basis": "66,000円〜／棟（素泊まり・公式）",
+      "price_budget_eligible": true,
+      "price_min": 66000,
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "66,000円〜／棟（素泊まり・公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "66,000円〜／棟（素泊まり・公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "66,000円〜／棟（素泊まり・公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "arkwood-terrace-zao": {
+      "price_band": "over50000",
+      "price_basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
+      "price_budget_eligible": true,
+      "price_min": 53740,
+      "price_note": "公式予約エンジンのプラン一覧（日付指定なし）で確認。宿泊税は含まれる旨が公式に明記。消費税の表記はプラン一覧で確認できなかった",
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "53,740円〜／棟（2名利用時・サウナ付きプラン・公式予約）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "awana-awaji": {
+      "price_band": "over50000",
+      "price_basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 160000,
+      "price_unit": "1棟あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1泊 160,000円〜（1棟・2名利用／税込・運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "awaumi-kawaguchiko": {
+      "price_band": "30000-50000",
+      "price_basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
+      "price_budget_eligible": true,
+      "price_min": 42000,
+      "price_note": "1名あたり表示のため、2名利用時の合計 42,000円〜を1棟の目安として掲載。全16棟サウナ付きで、プライベートキャビンは専用テントサウナ＋水風呂付き",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "21,000円〜／名（税込・2名様1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の料金表。サウナ付き最安のプライベートキャビン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "bayfront-villa-tamate": {
+      "price_band": "30000-50000",
+      "price_basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
+      "price_budget_eligible": true,
+      "price_min": 44000,
+      "price_note": "1名あたり表示のため、4名利用時の合計 44,000円〜を1棟の目安として掲載。同ポータルの一覧ページでは16,000円〜／名と表示が食い違うため、施設詳細ページの料金表の金額で掲載しています",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "11,000円〜／名（税込・素泊まり・4名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細ページの料金表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "canalis-baycourt": {
+      "price_band": "under15000",
+      "price_basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
+      "price_budget_eligible": true,
+      "price_min": 13950,
+      "price_unit": "1室あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "13,950円〜／室（基本室料・税込、人数加算・宿泊税別。公式客室一覧で確認、2026年12月7日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "coral-resort-aoshima": {
+      "price_band": "30000-50000",
+      "price_basis": "18,000円〜／名（2〜4名時・公式）",
+      "price_budget_eligible": true,
+      "price_min": 36000,
+      "price_note": "2名利用時の合計 36,000円〜を1室の目安として掲載。通常シーズンは5〜6名利用時16,000円〜／名が1名あたりの最安（公式料金ページ）",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "18,000円〜／名（2〜4名時・公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "18,000円〜／名（2〜4名時・公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "18,000円〜／名（2〜4名時・公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "crystal-villa-shirahama": {
+      "price_band": "over50000",
+      "price_basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
+      "price_budget_eligible": true,
+      "price_min": 100100,
+      "price_note": "サウナ付き7棟（a・b・c・h・i・k・m）の中での最安。サウナなし棟は対象外",
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "100,100円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。サウナ付き最安はh・i棟）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "crystal-villa-shirahama-parkside": {
+      "price_band": "over50000",
+      "price_basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+      "price_budget_eligible": true,
+      "price_min": 200000,
+      "price_note": "開業時（2025年2月）の公式発表の通常料金。公式サイトに料金改定の記載はなかった。約・幅表示のため目安として掲載し、予算ハブの対象には含めない",
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "crystal-villa-shirarahama": {
+      "price_band": "over50000",
+      "price_basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
+      "price_budget_eligible": true,
+      "price_min": 124998,
+      "price_note": "全5棟（A〜E棟）ともサウナ付き対象。別邸・F棟は当サイトの対象外のため含めない",
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "124,998円〜／棟（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の棟別料金表。最安はE棟）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "cymbals-iwaizumi": {
+      "price_band": "under15000",
+      "price_basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
+      "price_budget_eligible": true,
+      "price_min": 11000,
+      "price_note": "1名あたり5,500円〜の表示のため、2名利用時の合計 11,000円〜を目安として掲載（換算）。税の扱いは公式予約エンジンに明記なし。居住地限定割引プランは除いた一般プランの最安",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "5,500円〜／名（素泊まり・公式予約エンジンの基準価格、対象客室共通の一般プラン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "dandan-yokoze": {
+      "price_band": "30000-50000",
+      "price_basis": "32,000円〜110,000円（公式Price Range）",
+      "price_budget_eligible": false,
+      "price_min": 32000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "32,000円〜110,000円（公式Price Range）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "32,000円〜110,000円（公式Price Range）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "32,000円〜110,000円（公式Price Range）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "earthboat-minakami-hodaigi": {
+      "price_band": "30000-50000",
+      "price_basis": "44,000円〜（2名利用時・運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 44000,
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "44,000円〜（2名利用時・運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "44,000円〜（2名利用時・運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "44,000円〜（2名利用時・運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "echo-yonezawa": {
+      "price_band": "15000-30000",
+      "price_basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
+      "price_budget_eligible": true,
+      "price_min": 20000,
+      "price_note": "1名あたり表示のため、プラン表示の前提である大人2名利用時の合計 20,000円〜を1棟の目安として掲載。公式予約エンジン（公式サイトから直結）の日付未定表示で確認",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "10,000円〜／名（税込・素泊まりプラン／N棟、公式予約エンジンのプラン一覧。S棟は14,000円〜／名）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "eni-suite-tennoji": {
+      "price_band": "30000-50000",
+      "price_basis": "40,000円／泊〜（公式）",
+      "price_budget_eligible": true,
+      "price_min": 40000,
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "40,000円／泊〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "40,000円／泊〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "40,000円／泊〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "enishi-nara-sanjo": {
+      "price_band": "30000-50000",
+      "price_basis": "40,000円から（運営会社の公式発表）",
+      "price_budget_eligible": false,
+      "price_min": 40000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "40,000円から（運営会社の公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "40,000円から（運営会社の公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "40,000円から（運営会社の公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "erusa-rusutsu": {
+      "price_band": "over50000",
+      "price_basis": "1室 94,500円〜（運営の公式物件一覧表示）",
+      "price_budget_eligible": true,
+      "price_min": 94500,
+      "price_unit": "1室あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1室 94,500円〜（運営の公式物件一覧表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1室 94,500円〜（運営の公式物件一覧表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1室 94,500円〜（運営の公式物件一覧表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "fav-lux-miyazaki": {
+      "price_band": "15000-30000",
+      "price_basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
+      "price_budget_eligible": false,
+      "price_min": 29000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "¥29,000〜（運営発表の客室価格、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "fuji-seiran": {
+      "price_band": "over50000",
+      "price_basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
+      "price_budget_eligible": true,
+      "price_min": 360000,
+      "price_note": "料金を明示した最新の公式発表（2025年5月）の金額。2025年11月のグランドオープン発表に料金改定の記載はなかった この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
+      "price_unit": "1室あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "360,000円〜／室（税込・夕朝食付／運営会社ウエストクリエイティブの公式発表＝2025年5月完成発表の宿泊料金。お一人あたり180,000円〜・2名様〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "glamday-yamanofumoto": {
+      "price_band": "over50000",
+      "price_basis": "190,000円〜（運営発表）",
+      "price_budget_eligible": false,
+      "price_min": 190000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "190,000円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "190,000円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "190,000円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "glammare-awaji": {
+      "price_band": "over50000",
+      "price_basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
+      "price_budget_eligible": true,
+      "price_min": 99000,
+      "price_unit": "1棟あたり",
+      "price_note": "モルトドーム限定プランの金額です（他の棟は対象外）。2027年6月までに公式で現行性を確認し直します",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "モルトドーム限定プラン 1棟 99,000円（税込）から・4名まで同一料金（運営会社の発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "grandome-oshino": {
+      "price_band": "over50000",
+      "price_basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
+      "price_budget_eligible": true,
+      "price_min": 107250,
+      "price_note": "1名あたり表示のため、5名利用時の合計 107,250円〜を1棟の目安として掲載。シーズンにより変動",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "21,450円〜／名（素泊まり・税込・5名様1室利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "grandome-shimonoseki": {
+      "price_band": "over50000",
+      "price_basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
+      "price_budget_eligible": true,
+      "price_min": 67200,
+      "price_note": "サウナ付き最安のオーシャンスイート【サウナ付き】。1名あたり表示のため、4名利用時の合計 67,200円〜を1棟の目安として掲載",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "16,800円〜／名（素泊まり・税込・4名様1棟利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "grappa-namerikawa": {
+      "price_band": "30000-50000",
+      "price_basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
+      "price_budget_eligible": true,
+      "price_min": 49600,
+      "price_note": "2名利用時の合計 49,600円〜は宿泊料のみで、サウナ利用は別料金（金額は公式確認できていません）。サウナ込みの合計が確定できないため、予算帯の判定対象外としています",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "24,800円〜／名（素泊まり・2名利用時／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "hakone-fuga": {
+      "price_band": "over50000",
+      "price_basis": "記念プラン 35,640円〜／1名（運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 71280,
+      "price_unit": "1名あたり",
+      "price_note": "記念プランの1名料金 35,640円〜のため、2名合計 71,280円〜を目安として掲載（換算）。対象はバレルサウナ＋露天風呂付客室 この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "記念プラン 35,640円〜／1名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "記念プラン 35,640円〜／1名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "記念プラン 35,640円〜／1名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "hakuunsou-yugawara": {
+      "price_band": "over50000",
+      "price_basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
+      "price_budget_eligible": true,
+      "price_min": 61600,
+      "price_note": "1名あたり表示のため、2名利用時の合計 61,600円〜を1室の目安として掲載",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "30,800円〜／名（2名様1室利用時・素泊まり・平日限定／公式予約エンジン489banの客室別プラン一覧。対象はFタイプ藤村＝新館離れ・サウナ露天風呂付き。税区分は一覧に明記なし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "higenos-gujo": {
+      "price_band": "over50000",
+      "price_basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
+      "price_budget_eligible": true,
+      "price_min": 50000,
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "¥50,000〜／2名（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "hokkaido-hotel": {
+      "price_band": "over50000",
+      "price_basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
+      "price_budget_eligible": true,
+      "price_min": 57000,
+      "price_unit": "1泊あたり（税込・公式表記）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "サウナツイン「ととのえ」正規料金 ¥57,000（税・サービス料込。公式客室ページ表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "hotel-ao-kanazawa": {
+      "price_band": "over50000",
+      "price_basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
+      "price_budget_eligible": true,
+      "price_min": 67800,
+      "price_unit": "1室あたり",
+      "price_valid_until": "2027-02-28",
+      "price_note": "開業2周年記念プランの金額です。宿泊対象期間は2026年9月1日〜2027年2月28日で、期間を過ぎたら予算の比べる対象から外します",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "67,800円〜／室（1室2名様利用時・朝食付き／運営会社の公式発表。開業2周年記念プラン、宿泊対象期間2026年9月1日〜2027年2月28日。当該発表に税込の明記なし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "hotel-hoqa": {
+      "price_band": "15000-30000",
+      "price_basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
+      "price_budget_eligible": true,
+      "price_min": 15980,
+      "price_unit": "1室あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "15,980円〜／室（税込・公式料金表の宿泊料金、月〜木）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "hotel-nansui": {
+      "price_band": "over50000",
+      "price_basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
+      "price_budget_eligible": true,
+      "price_min": 75000,
+      "price_unit": "1室あたり",
+      "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "¥75,000〜／泊（1室2名・開業時発表、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "hotel-nuqu": {
+      "price_band": "15000-30000",
+      "price_basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
+      "price_budget_eligible": true,
+      "price_min": 15990,
+      "price_unit": "1泊あたり（税込・公式表記）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "サウナスイート 平日（月〜木）15,990円〜（公式料金表・税込、入湯税150円別）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "housen-ruri": {
+      "price_band": "over50000",
+      "price_basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 83600,
+      "price_note": "2名合計 83,600円を1室の目安として掲載",
+      "price_unit": "1名あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "41,800円／名（1泊2食・2名利用時、運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "iluvio-motobu": {
+      "price_band": "over50000",
+      "price_basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
+      "price_budget_eligible": true,
+      "price_min": 140001,
+      "price_note": "1名あたり表示のため、3名利用時の合計 140,001円〜を1棟の目安として掲載。対象プランの宿泊可能期間は2026/11/07〜2027/03/31",
+      "price_unit": "1名あたり",
+      "price_valid_until": "2027-03-31",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "46,667円〜／名（税込・食事なし／公式予約ポータルの11月～3月限定プラン・3名様1室利用時）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "ishinoya-atami": {
+      "price_band": "15000-30000",
+      "price_basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
+      "price_budget_eligible": false,
+      "price_min": 26400,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "素泊まり ¥26,400〜（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "j-island-awaji": {
+      "price_band": "over50000",
+      "price_basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
+      "price_budget_eligible": true,
+      "price_min": 79200,
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1棟1泊 79,200円〜（税込・1棟利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細・部屋タイプ表。定員2〜8名）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "kanoa-yamanakako": {
+      "price_band": "over50000",
+      "price_basis": "50,000〜200,000円（公式Price Range）",
+      "price_budget_eligible": false,
+      "price_min": 50000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "50,000〜200,000円（公式Price Range）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "50,000〜200,000円（公式Price Range）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "50,000〜200,000円（公式Price Range）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "kasan-kirishima": {
+      "price_band": "over50000",
+      "price_basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
+      "price_budget_eligible": true,
+      "price_min": 74800,
+      "price_unit": "1室あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "74,800円〜／室（公式客室ページの合計表示、サウナ・水風呂付き客室）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "kasumi-hanazumi": {
+      "price_band": "30000-50000",
+      "price_basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
+      "price_budget_eligible": true,
+      "price_min": 40000,
+      "price_note": "全施設1組貸切の1泊料金（土曜・特日は60,000円〜・税抜）。サウナは事前予約制で薪代1回1,000円",
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "40,000円〜／泊（税抜・通常日、公式料金ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "kitanokaze-saryo": {
+      "price_band": "over50000",
+      "price_basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
+      "price_budget_eligible": true,
+      "price_min": 125000,
+      "price_unit": "1室あたり",
+      "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "新設記念プラン 2名1室 125,000円から（公式発表・2食付・税サ込）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "koshikano-onsen-glamping": {
+      "price_band": "30000-50000",
+      "price_basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
+      "price_budget_eligible": true,
+      "price_min": 44000,
+      "price_unit": "1室あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "44,000円〜（1室2名・夕朝食付・税込／公式客室ページ。サウナ付きは温泉旅館グランピングとスイートグランピングの2タイプのみ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "kumo-lodge-hanamaki": {
+      "price_band": "30000-50000",
+      "price_basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
+      "price_budget_eligible": true,
+      "price_min": 34000,
+      "price_note": "公式サイトに「※料金は変動します」との注記あり。開始価格の静的明示として収録",
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "34,000円〜／棟（1泊・2名〜6名利用時／公式サイトの「貸切サウナつき宿泊プラン」表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "lake-villa-chitose": {
+      "price_band": "over50000",
+      "price_basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
+      "price_budget_eligible": true,
+      "price_min": 220000,
+      "price_note": "1人あたり22,000円〜／10名利用時の併記あり。食事はプランにより別途（近江牛の夕食・朝食付きプラン等）",
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "220,000円〜／棟（税込・ルームチャージ／運営予約ポータル「リゾートグランピングドットコム」一覧表示。1棟貸切・全棟プライベートサウナ付き）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "lemon-farm-glamping": {
+      "price_band": "over50000",
+      "price_basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
+      "price_budget_eligible": true,
+      "price_min": 77000,
+      "price_note": "1名あたり表示のため、5名利用時の合計 77,000円〜を1棟の目安として掲載。運営ポータル一覧では「1人あたり 15,400円〜／4名利用時」と条件表記が異なるため、施設詳細の料金表（5名利用時）の金額で掲載しています",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "15,400円〜／名（素泊まり・税込・5名様1室利用時／運営予約ポータル「リゾートグランピングドットコム」の施設詳細表。サウナ付き最安のサウナパノラマドーム）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "lien-tono": {
+      "price_band": "15000-30000",
+      "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
+      "price_budget_eligible": true,
+      "price_min": 26000,
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_note": "宿泊料26,000円（1泊2名まで）にサウナ小屋体験料が含まれず、サウナ込みの合計が公式確認できないため、予算帯の判定対象外としています",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "marinetopia-suite": {
+      "price_band": "over50000",
+      "price_basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
+      "price_budget_eligible": true,
+      "price_min": 158000,
+      "price_unit": "1室あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "デラックススイート 158,000円〜（税別・素泊まり・ルームチャージ制／運営公式予約サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "mifuneyama-rakuen": {
+      "price_band": "over50000",
+      "price_basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
+      "price_budget_eligible": true,
+      "price_min": 79860,
+      "price_note": "1名あたり39,930円〜（1泊2食の参考料金）の表示のため、対象客室（本館サウナ付新客室205・206・定員2名）の2名合計 79,860円〜を目安として掲載（換算）",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "39,930円〜／名（1泊2食の参考料金・公式客室ページ、本館サウナ付新客室205・206）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "minamikan-matsue": {
+      "price_band": "over50000",
+      "price_basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
+      "price_budget_eligible": true,
+      "price_min": 56320,
+      "price_note": "1名あたり表示のため、2名利用時の合計 56,320円〜を1室の目安として掲載。1泊2食付の最安は31,900円〜／名",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "28,160円〜／名（2名様1室利用時・1泊朝食付／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象はスパ・スイート「滔々」。プラン一覧に税込・税別の明記はなし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "mitoyotsuru-toji": {
+      "price_band": "15000-30000",
+      "price_basis": "基本プラン 29,700円／2名〜（公式）",
+      "price_budget_eligible": true,
+      "price_min": 29700,
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "基本プラン 29,700円／2名〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "基本プラン 29,700円／2名〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "基本プラン 29,700円／2名〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "moon-and-sun-atami": {
+      "price_band": "over50000",
+      "price_basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
+      "price_budget_eligible": true,
+      "price_min": 90500,
+      "price_note": "1名あたり表示のため、5名利用時の合計 90,500円〜を1棟の目安として掲載（サウナ付き最安棟 DREAM VILLA・定員5名）",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "18,100円〜／名（5名様1室利用時・素泊まり／公式棟別ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "musiro-yokote": {
+      "price_band": "30000-50000",
+      "price_basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
+      "price_budget_eligible": true,
+      "price_min": 35000,
+      "price_note": "公式予約プランに明記された2名利用時の合計 35,000円〜を目安として掲載（1名利用時は24,000円〜／名）。日程により変動する旨が公式に併記されている",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "24,000円〜／名（税込・公式予約プラン、2名では35,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "nasu-bettei-kai": {
+      "price_band": "over50000",
+      "price_basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
+      "price_budget_eligible": true,
+      "price_min": 255000,
+      "price_note": "2名1室利用時の1名料金 127,500円〜（1泊2食）のため、2名合計 255,000円〜を目安として掲載（換算）。対象は戸建て客室「其の十」",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "127,500円〜（1泊2食・1名料金／2名1室利用時・公式予約エンジン）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "nest-biwako": {
+      "price_band": "over50000",
+      "price_basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
+      "price_budget_eligible": true,
+      "price_min": 68000,
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1棟1泊 68,000円〜（素泊まり・税込／運営予約ポータル「リゾートグランピングドットコム」の料金表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "oarai-park-hotel": {
+      "price_band": "30000-50000",
+      "price_basis": "記念プラン 24,750円〜／1名（運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 49500,
+      "price_unit": "1名あたり",
+      "price_note": "記念プランの1名料金 24,750円〜のため、2名合計 49,500円〜を目安として掲載（換算）。対象はサウナ付きヴィラ この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "記念プラン 24,750円〜／1名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "記念プラン 24,750円〜／1名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "記念プラン 24,750円〜／1名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "ohtaya-toba": {
+      "price_band": "15000-30000",
+      "price_basis": "1泊2食 24,500円／人〜（公式）",
+      "price_budget_eligible": true,
+      "price_min": 24500,
+      "price_unit": "1名あたり",
+      "price_note": "1名あたり表示で、対象客室の2名利用条件が公式確認できていないため、予算帯の判定対象外としています",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1泊2食 24,500円／人〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1泊2食 24,500円／人〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1泊2食 24,500円／人〜（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "onesuite-the-grand": {
+      "price_band": "over50000",
+      "price_basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 149300,
+      "price_unit": "1室あたり",
+      "price_note": "この金額は発表時点のものです。現行の料金は公式サイト・予約先で確認してください（予算帯の判定には使っていません）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "開業記念プラン 1室1泊 149,300円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "otanisanso": {
+      "price_band": "over50000",
+      "price_basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
+      "price_budget_eligible": true,
+      "price_min": 180400,
+      "price_note": "1名あたり表示のため、2名利用時の合計 180,400円〜を1室の目安として掲載。サウナ付きを明示した1泊2食付プランは101,200円〜／名",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "90,200円〜／名（2名様1室利用時・1泊朝食付ショートステイ／公式予約エンジン489banの客室別プラン一覧で単位を確認。対象は大谷山荘スイート。プラン一覧に税込・税別の明記はなし）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "platanus-shinyokohama": {
+      "price_band": "under15000",
+      "price_basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
+      "price_budget_eligible": false,
+      "price_min": 11200,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "サウナ付きシングル ¥11,200〜（公式予約表示、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "rakuten-stay-izumo": {
+      "price_band": "30000-50000",
+      "price_basis": "30,000円〜／室（運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 30000,
+      "price_unit": "1室あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "30,000円〜／室（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "30,000円〜／室（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "30,000円〜／室（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "rakuten-terrace-hakone-kowakudani": {
+      "price_band": "30000-50000",
+      "price_basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
+      "price_budget_eligible": true,
+      "price_min": 46000,
+      "price_unit": "1室あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "4名タイプ 46,000円〜（1室1泊・消費税・手配手数料込／運営会社公式発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "rakuten-villa-kamogawa": {
+      "price_band": "30000-50000",
+      "price_basis": "スタンダード 35,000円〜（運営発表）",
+      "price_budget_eligible": false,
+      "price_min": 35000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "スタンダード 35,000円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "スタンダード 35,000円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "スタンダード 35,000円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "rakuten-villa-kusatsu": {
+      "price_band": "over50000",
+      "price_basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
+      "price_budget_eligible": false,
+      "price_min": 50000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "C・Dタイプ 50,000円〜（運営発表。B 75,000円〜／A 125,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "satoyama-jujo-sen": {
+      "price_band": "over50000",
+      "price_basis": "4名利用時 1名 17,069円〜（運営発表）",
+      "price_budget_eligible": false,
+      "price_min": 68276,
+      "price_note": "4名合計 68,276円〜を1棟の目安として掲載",
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "4名利用時 1名 17,069円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "4名利用時 1名 17,069円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "4名利用時 1名 17,069円〜（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "sauna-in-myoko": {
+      "price_band": "over50000",
+      "price_basis": "1室 50,000円〜（運営発表例）",
+      "price_budget_eligible": true,
+      "price_min": 50000,
+      "price_unit": "1室あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1室 50,000円〜（運営発表例）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1室 50,000円〜（運営発表例）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1室 50,000円〜（運営発表例）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "sauna-villa-tamayura": {
+      "price_band": "over50000",
+      "price_basis": "平日総額 88,000円（公式サイト）",
+      "price_budget_eligible": true,
+      "price_min": 88000,
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "平日総額 88,000円（公式サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "平日総額 88,000円（公式サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "平日総額 88,000円（公式サイト）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "sengokuhara-cocon": {
+      "price_band": "over50000",
+      "price_basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
+      "price_budget_eligible": false,
+      "price_min": 72000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "フォレストビュースイート ¥72,000〜（公式の客室料金表記、2026年12月5日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "sepia-hiruzen": {
+      "price_band": "30000-50000",
+      "price_basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
+      "price_budget_eligible": true,
+      "price_min": 39400,
+      "price_note": "公式料金表の最安プランを1棟の目安として掲載（公式料金表で確認）",
+      "price_unit": "1棟あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "2名様特別プラン 39,400円〜／棟（公式料金表・OFFシーズン平日のみ・税込・食事なし。通常の最安はOFF 54,000円〜）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "shuntou-an-beppu": {
+      "price_band": "under15000",
+      "price_basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
+      "price_budget_eligible": true,
+      "price_min": 10000,
+      "price_note": "1名あたり表示で最少利用人数が公式プラン一覧に明記されておらず、2名利用時の合計を確定できないため、予算帯の判定対象外としています",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "10,000円〜／名（税込・素泊まり【お得なお部屋おまかせプラン】、公式予約プラン一覧）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "soratomori": {
+      "price_band": "30000-50000",
+      "price_basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
+      "price_budget_eligible": true,
+      "price_min": 39400,
+      "price_note": "1名あたり表示のため、2名利用時の合計 39,400円〜を1室の目安として掲載",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "19,700円〜／名（2名1室利用時・素泊まり／公式予約エンジン489banの客室別プラン一覧、スーペリアサウナ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "sss-katsuura": {
+      "price_band": "over50000",
+      "price_basis": "4名まで 100,000円〜〔+TAX〕（公式）",
+      "price_budget_eligible": false,
+      "price_min": 100000,
+      "price_unit": "単位未確認（公式表記に単位の明記なし）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "4名まで 100,000円〜〔+TAX〕（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "4名まで 100,000円〜〔+TAX〕（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "4名まで 100,000円〜〔+TAX〕（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "suigan-honkan": {
+      "price_band": "over50000",
+      "price_basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
+      "price_budget_eligible": true,
+      "price_min": 90200,
+      "price_note": "1名あたり表示のため、2名利用時の合計 90,200円〜を1室の目安として掲載。宿泊税は別途（公式予約表示）",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "45,100円〜／名（2名様1室利用時・税込・朝食のみ／公式予約表示。対象は露天風呂＆サウナ付客室101号室）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "the-panali-miyako": {
+      "price_band": "over50000",
+      "price_basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 158400,
+      "price_unit": "1棟あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1泊2名 158,400円〜（税込・1棟貸切／運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "tsumunagi-kitaken": {
+      "price_band": "over50000",
+      "price_basis": "75,000円（税込）〜／2名（公式）",
+      "price_budget_eligible": true,
+      "price_min": 75000,
+      "price_unit": "1泊あたり（公式表記の条件どおり）",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "75,000円（税込）〜／2名（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "75,000円（税込）〜／2名（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "75,000円（税込）〜／2名（公式）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "ureshino88": {
+      "price_band": "over50000",
+      "price_basis": "離れ棟 81,900円〜／名（運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 163800,
+      "price_unit": "1名あたり",
+      "price_note": "1名あたり81,900円〜の表示のため、2名合計 163,800円〜を目安として掲載（換算）。対象はラグジュアリースイート",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "離れ棟 81,900円〜／名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "離れ棟 81,900円〜／名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "離れ棟 81,900円〜／名（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "villa-makino": {
+      "price_band": "over50000",
+      "price_basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
+      "price_budget_eligible": true,
+      "price_min": 162000,
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "ルームチャージ 162,000円から／棟（運営の予約サイト表示）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "villa-matilda": {
+      "price_band": "15000-30000",
+      "price_basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
+      "price_budget_eligible": true,
+      "price_min": 29800,
+      "price_note": "サウナ付き棟の最安。本邸は39,800円〜、別邸・薪は34,800円〜",
+      "price_unit": "1棟あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1棟貸切 1泊 29,800円〜（サウナ付き最安棟・別邸「秘湯」「五感」／公式棟別ページ）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "villa-virgin-valley-awaji": {
+      "price_band": "over50000",
+      "price_basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
+      "price_budget_eligible": true,
+      "price_min": 90000,
+      "price_note": "1名あたり表示のため、4名利用時の合計 90,000円〜を1棟の目安として掲載",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "22,500円〜／名（税込・4名利用時／運営予約ポータル「リゾートグランピングドットコム」の施設一覧表示。全4棟とも専用サウナ付き）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "wakatsuki-tsuwano": {
+      "price_band": "30000-50000",
+      "price_basis": "43,000円〜／室（運営発表）",
+      "price_budget_eligible": true,
+      "price_min": 43000,
+      "price_unit": "1室あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "43,000円〜／室（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "43,000円〜／室（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "43,000円〜／室（運営発表）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "yutoriba-atami": {
+      "price_band": "30000-50000",
+      "price_basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
+      "price_budget_eligible": true,
+      "price_min": 40000,
+      "price_unit": "1棟あたり",
+      "price_recheck_by": "2027-06-30",
+      "price_checked": "2026-12-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "1棟1泊 40,000円から（運営会社の開業発表、2026年12月6日確認）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    },
+    "coral-resort-atsuhama": {
+      "price_band": "over50000",
+      "price_basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+      "price_budget_eligible": true,
+      "price_min": 105875,
+      "price_note": "1名あたり表示のため、5名利用時の合計 105,875円〜を1棟・1室の目安として掲載（換算）。ポータル表示は施設の最安で、対象のヴィラルーム名までは特定できない。予約時はサウナ付きのヴィラルーム（SANGO／HOSHI／NAMI／SORA）を選ぶこと",
+      "price_unit": "1名あたり",
+      "price_checked": "2026-12-07",
+      "price_recheck_by": "2027-06-07",
+      "price_evidence": {
+        "rate": {
+          "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "room": {
+          "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        },
+        "conditions": {
+          "basis": "21,175円〜／名（5名利用時・税込／運営予約ポータル「リゾートグランピングドットコム」の施設表示。全室に専用サウナ完備と同ページに明記）",
+          "source_url": null,
+          "checked": "2026-12-07",
+          "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+        }
+      }
+    }
+  },
+  "price_unit_note": "price_unit は price_basis（公式表記）の単位表記から機械的に切り出したもの。単位の明記がない施設は price_budget_eligible=false とし、予算フィルタ・予算ハブの対象外にする（単位13, 2026-12-06）。",
+  "updated": "2026-12-11",
+  "version": 1,
+  "evidence_policy": "項目別根拠: price_evidence の rate(料金)/room(対象客室)/conditions(利用条件) は price_basis 原文を共通根拠とする。根拠URLは既存の公式確認記録にURLが残っている施設だけ source_url に入れ、記録が無い施設は null のままにする (捏造禁止)。price_checked は価格キュレーションの確認日、price_recheck_by を過ぎた価格は generate_site_data.py が生成時に予算判定から自動で外す。"
 }

@@ -1,8 +1,8 @@
 {
  "generated_from": "hotel/*.html + area/*.html (mechanical extraction)",
- "individual_pages": 265,
+ "individual_pages": 263,
  "supplementary": 1,
- "total": 266,
+ "total": 264,
  "areas": 9,
  "prefectures": 47,
  "prefecture_list": [
@@ -54,24 +54,24 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 204,
+ "agoda_linked": 202,
  "by_area": {
   "hokkaido": 20,
   "tohoku": 17,
   "kanto": 46,
   "chubu": 50,
-  "kansai": 53,
+  "kansai": 51,
   "chugoku": 20,
   "shikoku": 15,
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 83,
+ "price_confirmed": 81,
  "by_price_band": {
   "under15000": 4,
   "15000-30000": 10,
   "30000-50000": 20,
-  "over50000": 49,
+  "over50000": 47,
   "unknown": 182
  },
  "facilities": [
@@ -1034,73 +1034,6 @@
    "spec_confirmed_score": 1,
    "photos": [],
    "official_url": "https://www.biaclyn.com/wellness/"
-  },
-  {
-   "slug": "boxy-awaji",
-   "name": "THE BOXY AWAJI",
-   "area": "kansai",
-   "area_name": "関西地方",
-   "prefecture": "兵庫県",
-   "location": "兵庫県淡路市釜口",
-   "has_agoda_a8": true,
-   "couple_fit": true,
-   "couple_basis": [
-    "一棟貸し定員8名・バレルサウナ"
-   ],
-   "sauna_pair_ok": false,
-   "url": "hotel/boxy-awaji.html",
-   "price_band": "over50000",
-   "price_min": 90000,
-   "price_basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-   "price_unit": "1棟あたり",
-   "price_budget_eligible": true,
-   "price_evidence": {
-    "rate": {
-     "basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1棟1泊 90,000円〜（2〜4名／税込・運営発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   },
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-30",
-   "sauna_type": "villa",
-   "sauna_place_label": "一棟・敷地内専用",
-   "sauna_spec": "バレルサウナ（テラス）",
-   "sauna_axis_label": "一棟・敷地内専用｜バレルサウナ（テラス）",
-   "water_bath": "公式で明記を確認できなかったため確認中（プールあり）",
-   "water_status": "unknown",
-   "water_axis_label": "確認中",
-   "loyly": "公式で明記を確認できなかったため確認中",
-   "loyly_status": "unknown",
-   "loyly_axis_label": "確認中",
-   "outdoor_air": "公式で明記を確認できなかったため確認中",
-   "outdoor_status": "unknown",
-   "outdoor_axis_label": "確認中",
-   "target_room": "ヴィラ全体（1日1組・最大8名）",
-   "target_room_axis_label": "ヴィラ全体（1日1組・最大8名）",
-   "capacity_max": 8,
-   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員8名",
-   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
-   "swimwear_note": "",
-   "price_status": "confirmed",
-   "price_axis_label": "90,000円〜（5万円〜／1棟目安）",
-   "spec_confirmed_score": 1,
-   "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fthe-boxy-awaji%2Fhotel%2Fkobe-jp.html",
-   "photos": [],
-   "official_url": "https://theboxy-awaji.jp/"
   },
   {
    "slug": "canalis-baycourt",
@@ -12782,74 +12715,6 @@
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fvilla-matilda-h85395597%2Fhotel%2Fhiroshima-jp.html",
    "photos": [],
    "official_url": "https://www.villa-matilda.com/blog/family-trip-private-villa"
-  },
-  {
-   "slug": "villa-mon-temps-awaji",
-   "name": "Villa Mon Temps AWAJI（兵庫・淡路市楠本）",
-   "area": "kansai",
-   "area_name": "関西地方",
-   "prefecture": "兵庫県",
-   "location": "兵庫県淡路市楠本374-1。淡路ICから国道28号線で約6分（運営会社の発表）。チェックイン15:00／チェックアウト11:00",
-   "has_agoda_a8": true,
-   "couple_fit": true,
-   "couple_basis": [
-    "1日1組一棟貸し定員2〜8名・プライベートサウナ"
-   ],
-   "sauna_pair_ok": false,
-   "url": "hotel/villa-mon-temps-awaji.html",
-   "price_band": "over50000",
-   "price_min": 150000,
-   "price_basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-   "price_note": "運営会社グッディの公式発表（2026年11月）に基づく現行プランの金額。対象日・人数に条件があるため、通常日の目安として内訳を併記",
-   "price_unit": "1棟あたり",
-   "price_budget_eligible": true,
-   "price_evidence": {
-    "rate": {
-     "basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "150,000円〜／棟（税込・1棟1泊あたり、大人2名様限定・食事なし。サウナ付きRoom101のみを使う一棟貸切アニバーサリープラン、土曜日・日曜日の宿泊を除く。運営会社の公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   },
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-05-31",
-   "sauna_type": "private",
-   "sauna_place_label": "専用・貸切",
-   "sauna_spec": "Room101の本格的なプライベートサウナ（公式サイト）。形式・熱源の明記は公式サイトで確認できず確認中",
-   "sauna_axis_label": "専用・貸切",
-   "water_bath": "専用水風呂の明記は公式サイトで確認できず確認中。Room101に海が見えるジェットバス、屋外に水深1.1mのプライベートプールとジェットバス付きオープンエアバス（公式サイトの施設ページ）",
-   "water_status": "unknown",
-   "water_axis_label": "確認中",
-   "loyly": "公式サイトにロウリュ可否の明記なし（確認中）",
-   "loyly_status": "unknown",
-   "loyly_axis_label": "確認中",
-   "outdoor_air": "確認中",
-   "outdoor_status": "unknown",
-   "outdoor_axis_label": "確認中",
-   "target_room": "Room101: 76㎡、メインリビングにつながるメインベッドルーム。ダブルベッドのツインルームでオーシャンビュー（公式サイトの客室ページ）",
-   "target_room_axis_label": "Room101: 76㎡、メインリビングにつながるメインベッ…",
-   "capacity_max": 8,
-   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員2〜8名",
-   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
-   "swimwear_note": "",
-   "price_status": "confirmed",
-   "price_axis_label": "150,000円〜（5万円〜／1棟目安）",
-   "spec_confirmed_score": 0,
-   "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fvilla-mon-temps-awaji-h49066957%2Fhotel%2Fkobe-jp.html",
-   "photos": [],
-   "official_url": "https://villa-mon-temps.jp/"
   },
   {
    "slug": "villa-motobu",
