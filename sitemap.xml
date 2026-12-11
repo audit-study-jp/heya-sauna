@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://saunaoyado.com/about.html</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
 <url><loc>https://saunaoyado.com/standards.html</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
 <url><loc>https://saunaoyado.com/area/chubu.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
@@ -20,7 +20,7 @@
 <url><loc>https://saunaoyado.com/hotel/arima-nebi.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/asunowa-fukui.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/awaumi-kawaguchiko.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/hotel/base-layer-nagoya.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/base-layer-nagoya.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/base-layer-nagoya/01-sauna.webp</image:loc><image:title>BASE LAYER HOTEL NAGOYA NISHIKIの客室専用プライベートサウナと内気浴スペース</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/base-layer-nagoya/02-coldbath.webp</image:loc><image:title>BASE LAYER HOTEL NAGOYA NISHIKIの客室サウナに隣接する専用水風呂・バススペース</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/biaclyn-hakodate.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/canalis-baycourt.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/ci-koriyama.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
@@ -68,15 +68,15 @@
 <url><loc>https://saunaoyado.com/articles/how-to-choose-sauna-room.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
 <url><loc>https://saunaoyado.com/articles/weekend-sauna-trip-guide.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
 <url><loc>https://saunaoyado.com/articles/choose-by-purpose-and-budget.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-<url><loc>https://saunaoyado.com/hotel/fav-lux-nagasaki.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-nagasaki.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-nagasaki/01-sauna.webp</image:loc><image:title>FAV LUX 長崎の石壁と木製ベンチで設えた客室専用プライベートサウナ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-nagasaki/02-coldbath.webp</image:loc><image:title>FAV LUX 長崎の客室サウナからそのまま移動できる専用水風呂・バススペース</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/ond-hotel.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/hotel/fav-lux-miyazaki.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/hotel/fav-lux-kagoshima.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-miyazaki.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-miyazaki/01-sauna.webp</image:loc><image:title>FAV LUX 宮崎の客室内に備わる間接照明の専用プライベートサウナ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-miyazaki/02-coldbath.webp</image:loc><image:title>FAV LUX 宮崎の客室サウナに隣接する専用バス・水風呂スペース</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-miyazaki/03-openair.webp</image:loc><image:title>大淀川と宮崎市街を一望するFAV LUX 宮崎のバルコニー外気浴チェア</image:title></image:image></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-kagoshima.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-kagoshima/01-sauna.webp</image:loc><image:title>FAV LUX 鹿児島天文館の客室専用プライベートサウナとロウリュ用ストーブ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-kagoshima/02-coldbath.webp</image:loc><image:title>FAV LUX 鹿児島天文館の客室サウナ横に並ぶ円形バスと階段付き専用水風呂</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-kagoshima/03-openair.webp</image:loc><image:title>鹿児島市街を望む窓辺にととのいチェアを備えたFAV LUX 鹿児島天文館の休憩スペース</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/hotel-nansui.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/tou-shodoshima.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/lequ-okinawa-chatan.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/zumi-terrace-miyako.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/hotel/fav-lux-hida-takayama.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-hida-takayama.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-hida-takayama/01-room.webp</image:loc><image:title>FAV LUX 飛騨高山の客室サウナエリアへ続く2ボウル洗面とパウダースペース</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-hida-takayama/02-coldbath.webp</image:loc><image:title>FAV LUX 飛騨高山の客室サウナに隣接する専用水風呂・バスと休憩ベンチ</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/sakura-moana.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/hotel-mai-sakura-miyabi.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/cova-kakuda.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
@@ -84,7 +84,7 @@
 <url><loc>https://saunaoyado.com/hotel/onesuite-the-grand.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/villa-motobu.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/class-the-first.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-<url><loc>https://saunaoyado.com/hotel/fav-lux-sapporo-susukino.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://saunaoyado.com/hotel/fav-lux-sapporo-susukino.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-sapporo-susukino/01-room.webp</image:loc><image:title>FAV LUX 札幌すすきのの客室専用プライベートサウナと隣接バスエリア</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-sapporo-susukino/02-coldbath.webp</image:loc><image:title>FAV LUX 札幌すすきのの頭上から冷水が注ぐ客室専用水風呂・クールダウン空間</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/fav-lux-sapporo-susukino/03-openair.webp</image:loc><image:title>すすきのの夜景を望むFAV LUX 札幌すすきののバルコニー外気浴スペース</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/tovilla-niigata-honcho.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/hotel-nuqu.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/il-azzurri.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
@@ -99,7 +99,7 @@
 <url><loc>https://saunaoyado.com/hotel/fuji-seiran.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/sky-hill-izukogen.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/waraku-bettei.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-<url><loc>https://saunaoyado.com/hotel/moon-and-sun-atami.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://saunaoyado.com/hotel/moon-and-sun-atami.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/angel-forest/moon-and-sun-atami/01-exterior.webp</image:loc><image:title>熱海の貸別荘 月と太陽 BASE ATAMIの外観</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/angel-forest/moon-and-sun-atami/02-living.webp</image:loc><image:title>BASE ATAMIの吹き抜けリビング</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/angel-forest/moon-and-sun-atami/03-sauna.webp</image:loc><image:title>BASE ATAMIのフィンランド式ロウリュサウナ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/angel-forest/moon-and-sun-atami/04-terrace.webp</image:loc><image:title>BASE ATAMIのテラス</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/armeria-rozeo.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/ohtaya-toba.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/others-iseshima.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
@@ -107,7 +107,7 @@
 <url><loc>https://saunaoyado.com/hotel/grappa-namerikawa.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/oll-toyama.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/tsuruko-kanazawa.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-<url><loc>https://saunaoyado.com/hotel/housen-ruri.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://saunaoyado.com/hotel/housen-ruri.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/grandia-housen/housen-ruri/01-entrance.webp</image:loc><image:title>グランディア芳泉 瑠璃の最上階1102・1103号室エントランス</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/grandia-housen/housen-ruri/02-room.webp</image:loc><image:title>グランディア芳泉 瑠璃のツインベッドと畳リビングが続く2間続き和洋室</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/grandia-housen/housen-ruri/03-sauna.webp</image:loc><image:title>グランディア芳泉 瑠璃の客室内に備わる木製2段ベンチの専用ロウリュサウナ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/grandia-housen/housen-ruri/04-coldbath.webp</image:loc><image:title>グランディア芳泉 瑠璃の専用水風呂・ととのいチェア・田園風景を望む半露天風呂</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/kanoa-yamanakako.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/glamday-yamanofumoto.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/glamday-kawanone.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
@@ -199,7 +199,7 @@
 <url><loc>https://saunaoyado.com/hotel/villa-matilda.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/lemon-farm-glamping.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/infinity-setouchi.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://saunaoyado.com/hotel/grandome-shimonoseki.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://saunaoyado.com/hotel/grandome-shimonoseki.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/grandome-shimonoseki/grandome-shimonoseki/01-deck.webp</image:loc><image:title>関門橋を望むウッドデッキに設えたグランドーム下関の専用バレルサウナと外気浴チェア</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/grandome-shimonoseki/grandome-shimonoseki/02-sauna.webp</image:loc><image:title>関門海峡と関門橋を一望するグランドーム下関の専用バレルサウナ室内とサウナストーブ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/grandome-shimonoseki/grandome-shimonoseki/03-loyly.webp</image:loc><image:title>グランドーム下関の専用バレルサウナで関門海峡を眺めながら行うセルフロウリュ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/grandome-shimonoseki/grandome-shimonoseki/04-coldbath.webp</image:loc><image:title>グランドーム下関の専用バレルサウナ横に並んだ海景色を望む専用水風呂</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/grandome-shimonoseki/grandome-shimonoseki/05-openair.webp</image:loc><image:title>関門海峡を行き交う船を眺めながらプライベートプールサイドで過ごすグランドーム下関の外気浴スペース</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/hagiumi.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/bayfront-villa-tamate.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/tsumunagi-kitaken.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -252,7 +252,7 @@
 <url><loc>https://saunaoyado.com/hotel/glammare-awaji.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/atami-fuga.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/kobe-sauna-rooms.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://saunaoyado.com/hotel/base-layer-kobe.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://saunaoyado.com/hotel/base-layer-kobe.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/base-layer-kobe/01-sauna.webp</image:loc><image:title>BASE LAYER HOTEL KOBE SANNOMIYAの客室に備わる木製ベンチの専用プライベートサウナ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/fav-hospitality/base-layer-kobe/02-coldbath.webp</image:loc><image:title>BASE LAYER HOTEL KOBE SANNOMIYAの客室サウナ横に設えた専用水風呂と休憩ベンチ</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/kamome-pool-house.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/gajoen-tokyo-lxr.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/yudo-awaji.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -346,7 +346,7 @@
 <url><loc>https://saunaoyado.com/articles/aji-sauna-villas.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/articles/couples-sauna-rooms.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
 <url><loc>https://saunaoyado.com/articles/budget-under-30000.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url><url><loc>https://saunaoyado.com/articles/budget-30000-50000.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url><url><loc>https://saunaoyado.com/articles/budget-over-50000.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url><url><loc>https://saunaoyado.com/articles/izu-sauna-rooms.html</loc><lastmod>2026-12-06</lastmod></url>
-<url><loc>https://saunaoyado.com/search/</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://saunaoyado.com/search/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/articles/aomori-akita-sauna-rooms.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/solo-sauna-rooms.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -508,4 +508,10 @@
 <url><loc>https://saunaoyado.com/articles/official-booking-only-sauna-rooms.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/loyly-yes-water-unconfirmed-sauna-rooms.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/outdoor-yes-water-unconfirmed-sauna-rooms.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://saunaoyado.com/hotel/tawaraya-yamanaka.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://saunaoyado.com/hotel/umitoma-echizen.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://saunaoyado.com/hotel/sauna-core-niyodogawa.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://saunaoyado.com/articles/fav-lux-sauna-rooms-guide.html</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://saunaoyado.com/articles/hokuriku-koshinetsu-loyly-coldbath-sauna-rooms.html</loc><lastmod>2026-12-12</lastmod></url>
+<url><loc>https://saunaoyado.com/articles/official-photo-sauna-rooms-guide.html</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>

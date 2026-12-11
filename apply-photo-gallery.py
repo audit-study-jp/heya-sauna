@@ -20,10 +20,15 @@
      - source_type が rakuten-api の場合はクレジットを画像左下に重ねる構造（.photo-gallery__item--overlay / .photo-gallery__caption--overlay）で出力。
      - source_type が illustration の場合はキャプションに「イメージ」を明記し、実写真と誤認させない。
      - photos が空（または未設定）の施設にはギャラリーを一切出力せず、既存ブロックがあれば除去する。
-  3. LodgingBusiness JSON-LD の `image` を連動させる:
-     - photos がある施設: ソート後の先頭写真の src（サイト内パスは https://saunaoyado.com/... 絶対URLへ正規化）に差し替える。
+  3. LodgingBusiness JSON-LD の `image` および OGP/Twitter カード画像を連動させる:
+     - photos がある施設:
+       - LodgingBusiness JSON-LD `image`: 実写写真の絶対URL配列（`["https://saunaoyado.com/photos/...", ...]`）。
+       - `og:image` / `twitter:image`: 最も訴求力の高い実写カット（`scene == "sauna"` の先頭、無ければソート後の第1カット）の絶対URL。
      - photos が無い施設: 現行の https://saunaoyado.com/assets/ogp.jpg に保つ（テスト後に空へ戻した場合も元に戻る）。
-  4. style.css 末尾の /* photo-gallery:start */ 〜 /* photo-gallery:end */ ブロックを冪等に同期する
+  4. Core Web Vitals / 画像SEO属性:
+     - `width="876" height="480"` を明示し、先頭画像へ `fetchpriority="high"`、2枚目以降へ `loading="lazy" decoding="async"` を付与。
+  5. 都道府県一覧 (`area/*/*.html`) の対象施設カードへ「公式写真N枚」バッジ（許諾条件の施設ページ限定を遵守し、画像本体の転載は行わない）を冪等に同期する。
+  6. style.css 末尾の /* photo-gallery:start */ 〜 /* photo-gallery:end */ ブロックを冪等に同期する
      （既存クラスの上書きは一切行わない）。
 
 制約:
@@ -107,6 +112,16 @@ PHOTO_GALLERY_CSS = """/* photo-gallery:start */
 .photo-gallery--count-4 .photo-gallery__grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+.photo-gallery--count-5 .photo-gallery__grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.photo-gallery--count-5 .photo-gallery__item:nth-child(1),
+.photo-gallery--count-5 .photo-gallery__item:nth-child(2) {
+  grid-column: span 3;
+}
+.photo-gallery--count-5 .photo-gallery__item:nth-child(n+3) {
+  grid-column: span 2;
+}
 .photo-gallery__item {
   margin: 0;
   position: relative;
@@ -118,12 +133,27 @@ PHOTO_GALLERY_CSS = """/* photo-gallery:start */
 .photo-gallery__media {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 876 / 480;
   overflow: hidden;
   background: var(--bg-soft, #efe5cf);
 }
 .photo-gallery--count-1 .photo-gallery__media {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 876 / 480;
+}
+.photo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 6px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #0f3524;
+  background: #e7f0ea;
+  border: 1px solid #b8d0c0;
+  border-radius: 3px;
+  vertical-align: middle;
 }
 .photo-gallery__img {
   width: 100%;
@@ -188,9 +218,16 @@ PHOTO_GALLERY_CSS = """/* photo-gallery:start */
 }
 
 @media (max-width: 860px) {
-  .photo-gallery__grid {
+  .photo-gallery__grid,
+  .photo-gallery--count-5 .photo-gallery__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
+  }
+  .photo-gallery--count-5 .photo-gallery__item:nth-child(n) {
+    grid-column: span 1;
+  }
+  .photo-gallery--count-5 .photo-gallery__item:nth-child(5) {
+    grid-column: span 2;
   }
   .photo-gallery--count-1 .photo-gallery__grid {
     grid-template-columns: 1fr;
@@ -200,12 +237,16 @@ PHOTO_GALLERY_CSS = """/* photo-gallery:start */
 @media (max-width: 640px) {
   .photo-gallery__grid,
   .photo-gallery--count-2 .photo-gallery__grid,
-  .photo-gallery--count-4 .photo-gallery__grid {
+  .photo-gallery--count-4 .photo-gallery__grid,
+  .photo-gallery--count-5 .photo-gallery__grid {
     grid-template-columns: 1fr;
     gap: 14px;
   }
+  .photo-gallery--count-5 .photo-gallery__item:nth-child(n) {
+    grid-column: span 1;
+  }
   .photo-gallery--count-1 .photo-gallery__media {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 876 / 480;
   }
 }
 /* photo-gallery:end */"""
@@ -321,6 +362,8 @@ def render_photo_gallery_html(photos: list[dict]) -> str:
         count_mod = "2"
     elif n == 4:
         count_mod = "4"
+    elif n == 5:
+        count_mod = "5"
     else:
         count_mod = "multi"
 
@@ -360,11 +403,11 @@ def render_photo_gallery_html(photos: list[dict]) -> str:
 
         cap_parts.append(f'<span class="photo-gallery__credit">写真提供: {esc_text(clean_credit)}</span>')
 
-        loading_attr = "" if idx == 0 else ' loading="lazy"'
+        img_perf_attr = ' fetchpriority="high"' if idx == 0 else ' loading="lazy" decoding="async"'
         fig = (
             f'<figure class="{" ".join(item_classes)}" data-scene="{esc_attr(scene)}" data-source-type="{esc_attr(source_type)}">'
             f'<div class="photo-gallery__media">'
-            f'<img class="photo-gallery__img" src="{esc_attr(src)}" alt="{esc_attr(alt)}" width="800" height="600"{loading_attr} decoding="async">'
+            f'<img class="photo-gallery__img" src="{esc_attr(src)}" alt="{esc_attr(alt)}" width="876" height="480"{img_perf_attr}>'
             f"</div>"
             f'<figcaption class="{" ".join(cap_classes)}">{"".join(cap_parts)}</figcaption>'
             f"</figure>"
@@ -382,8 +425,19 @@ def render_photo_gallery_html(photos: list[dict]) -> str:
     return section_html
 
 
-def update_lodging_business_image(html_text: str, target_image_url: str) -> str:
-    """LodgingBusiness JSON-LD の `image` を target_image_url に同期する。"""
+def pick_hero_og_image_url(sorted_photos: list[dict]) -> str:
+    """SNS共有(og:image / twitter:image)向けの代表実写カットURLを選ぶ（sauna優先→第1実写→既定OGP）。"""
+    real_photos = [p for p in sorted_photos if p.get("source_type") != "illustration"]
+    if not real_photos:
+        return DEFAULT_LD_IMAGE
+    for p in real_photos:
+        if p.get("scene") == "sauna":
+            return resolve_ld_image_url(p["src"])
+    return resolve_ld_image_url(real_photos[0]["src"])
+
+
+def update_lodging_business_image(html_text: str, target_image_val: str | list[str]) -> str:
+    """LodgingBusiness JSON-LD の `image` を target_image_val（実写URL配列または既定OGP文字列）に同期する。"""
     pattern = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 
     def _repl(m: re.Match[str]) -> str:
@@ -393,17 +447,46 @@ def update_lodging_business_image(html_text: str, target_image_url: str) -> str:
         except Exception:
             return m.group(0)
         if isinstance(ld, dict) and ld.get("@type") == "LodgingBusiness":
-            if ld.get("image") == target_image_url:
+            if ld.get("image") == target_image_val:
                 return m.group(0)
-            ld["image"] = target_image_url
+            ld["image"] = target_image_val
             return m.group(1) + json.dumps(ld, ensure_ascii=False) + m.group(3)
         return m.group(0)
 
     return pattern.sub(_repl, html_text)
 
 
+def update_og_and_twitter_image(html_text: str, target_og_url: str) -> str:
+    """<meta property="og:image"> と <meta name="twitter:image"> を代表実写カットへ同期する。"""
+    og_tag = f'<meta property="og:image" content="{esc_attr(target_og_url)}">'
+    tw_tag = f'<meta name="twitter:image" content="{esc_attr(target_og_url)}">'
+
+    if re.search(r'<meta\s+property="og:image"\s+content="[^"]*">', html_text):
+        html_text = re.sub(
+            r'<meta\s+property="og:image"\s+content="[^"]*">',
+            lambda _: og_tag,
+            html_text,
+            count=1,
+        )
+
+    if re.search(r'<meta\s+name="twitter:image"\s+content="[^"]*">', html_text):
+        html_text = re.sub(
+            r'<meta\s+name="twitter:image"\s+content="[^"]*">',
+            lambda _: tw_tag,
+            html_text,
+            count=1,
+        )
+    elif '<meta name="twitter:card" content="summary_large_image">' in html_text:
+        html_text = html_text.replace(
+            '<meta name="twitter:card" content="summary_large_image">',
+            '<meta name="twitter:card" content="summary_large_image">' + tw_tag,
+            1,
+        )
+    return html_text
+
+
 def apply_gallery_to_hotel_html(html_text: str, photos: list[dict]) -> str:
-    """施設HTML文字列に対し、ギャラリーセクションの挿入／更新／除去と JSON-LD image 連動を適用する。"""
+    """施設HTML文字列に対し、ギャラリーセクションの挿入／更新／除去と JSON-LD・OGP/Twitter 画像連動を適用する。"""
     sorted_photos = sort_photos_by_experience(photos)
     existing_re = re.compile(
         r"\n?" + re.escape(GALLERY_START) + r".*?" + re.escape(GALLERY_END),
@@ -439,14 +522,48 @@ def apply_gallery_to_hotel_html(html_text: str, photos: list[dict]) -> str:
                 gallery_block + '\n<p class="lead">',
                 1,
             )
-        target_ld_image = resolve_ld_image_url(sorted_photos[0]["src"])
+        real_urls = [
+            resolve_ld_image_url(p["src"])
+            for p in sorted_photos
+            if p.get("source_type") != "illustration"
+        ]
+        target_ld_image: str | list[str] = real_urls if real_urls else DEFAULT_LD_IMAGE
+        target_og_image = pick_hero_og_image_url(sorted_photos)
     else:
         if GALLERY_START in html_text:
             html_text = existing_re.sub("", html_text)
         target_ld_image = DEFAULT_LD_IMAGE
+        target_og_image = DEFAULT_LD_IMAGE
 
     html_text = update_lodging_business_image(html_text, target_ld_image)
+    html_text = update_og_and_twitter_image(html_text, target_og_image)
     return html_text
+
+
+def sync_pref_card_photo_badges(photo_counts: dict[str, int]) -> int:
+    """都道府県一覧 (area/*/*.html) のカードへ公式写真ありバッジを冪等に同期する（写真本体の転載は行わない）。"""
+    updated = 0
+    pref_files = sorted((ROOT / "area").glob("*/*.html"))
+    badge_strip_re = re.compile(r'<span class="photo-badge" data-photo-badge>.*?</span>')
+    card_re = re.compile(
+        r'(<article class="pref-card-b2"[^>]*data-slug="([^"]+)"[^>]*><div class="pref-card-b2__head"><span class="pref-card-b2__place">[^<]*</span>)',
+        re.S,
+    )
+    for pf in pref_files:
+        orig = pf.read_text(encoding="utf-8")
+        # まず既存の photo-badge を除去してクリーンに再付与
+        cleaned = badge_strip_re.sub("", orig)
+        def _add_badge(m: re.Match[str]) -> str:
+            slug = m.group(2)
+            cnt = photo_counts.get(slug, 0)
+            if cnt > 0:
+                return f'{m.group(1)}<span class="photo-badge" data-photo-badge>公式写真{cnt}枚</span>'
+            return m.group(1)
+        new_txt = card_re.sub(_add_badge, cleaned)
+        if new_txt != orig:
+            pf.write_text(new_txt, encoding="utf-8")
+            updated += 1
+    return updated
 
 
 def sync_style_css() -> bool:
@@ -526,6 +643,13 @@ def main() -> int:
             hp.write_text(new_html, encoding="utf-8")
             pages_updated += 1
 
+    # 4b. 都道府県一覧カードへ公式写真ありバッジを同期
+    photo_counts = {
+        f["slug"]: sum(1 for p in (f.get("photos") or []) if p.get("source_type") != "illustration")
+        for f in facilities
+    }
+    pref_pages_updated = sync_pref_card_photo_badges(photo_counts)
+
     # 5. 事後保全アサーション
     violations: list[str] = []
     for hp in hotel_files:
@@ -552,6 +676,7 @@ def main() -> int:
                 "style_css_updated": css_updated,
                 "pages_with_gallery": pages_with_gallery,
                 "hotel_pages_updated": pages_updated,
+                "pref_pages_updated": pref_pages_updated,
             },
             ensure_ascii=False,
         )

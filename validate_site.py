@@ -43,7 +43,7 @@ texts = {p: p.read_text(encoding="utf-8", errors="ignore") for p in html_files}
 # 1-2. 陳腐化・混線表現
 for p, t in texts.items():
     rel = p.relative_to(ROOT)
-    if "266軒" in t:
+    if PAGES != 266 and "266軒" in t:
         errors.append(f"{rel}: 「266軒」残存 (掲載数は {PAGES}軒 が正)")
     if "2人OK" in t:
         errors.append(f"{rel}: 「2人OK」残存 (2名宿泊可 / サウナ2名同時利用可 に分離済みのはず)")

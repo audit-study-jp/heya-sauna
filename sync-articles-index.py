@@ -16,7 +16,7 @@ import glob, io, json, os, re
 BASE = os.path.dirname(os.path.abspath(__file__)) + '/'
 
 GUIDE = {'hisoca-ikebukuro.html'}
-FEATURE = {'pool-after-sauna.html', 'under-30000-sauna-rooms.html', 'winter-sauna-rooms.html', 'loyly-yes-water-unconfirmed-sauna-rooms.html', 'outdoor-yes-water-unconfirmed-sauna-rooms.html', 'fav-lux-sauna-rooms-guide.html'}
+FEATURE = {'pool-after-sauna.html', 'under-30000-sauna-rooms.html', 'winter-sauna-rooms.html', 'loyly-yes-water-unconfirmed-sauna-rooms.html', 'outdoor-yes-water-unconfirmed-sauna-rooms.html', 'fav-lux-sauna-rooms-guide.html', 'hokuriku-koshinetsu-loyly-coldbath-sauna-rooms.html', 'official-photo-sauna-rooms-guide.html'}
 
 def title_desc(path):
     t = io.open(path, encoding='utf-8').read()

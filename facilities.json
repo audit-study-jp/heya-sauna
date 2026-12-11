@@ -1,8 +1,8 @@
 {
  "generated_from": "hotel/*.html + area/*.html (mechanical extraction)",
- "individual_pages": 263,
+ "individual_pages": 266,
  "supplementary": 1,
- "total": 264,
+ "total": 267,
  "areas": 9,
  "prefectures": 47,
  "prefecture_list": [
@@ -59,20 +59,20 @@
   "hokkaido": 20,
   "tohoku": 17,
   "kanto": 46,
-  "chubu": 50,
+  "chubu": 52,
   "kansai": 51,
   "chugoku": 20,
-  "shikoku": 15,
+  "shikoku": 16,
   "kyushu": 27,
   "okinawa": 17
  },
- "price_confirmed": 81,
+ "price_confirmed": 82,
  "by_price_band": {
   "under15000": 4,
-  "15000-30000": 10,
+  "15000-30000": 11,
   "30000-50000": 20,
   "over50000": 47,
-  "unknown": 182
+  "unknown": 184
  },
  "facilities": [
   {
@@ -880,7 +880,22 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fbase-layer-hotel-kobe-sannomiya%2Fhotel%2Fkobe-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/fav-hospitality/base-layer-kobe/01-sauna.webp",
+     "credit": "BASE LAYER HOTEL KOBE SANNOMIYA",
+     "alt": "BASE LAYER HOTEL KOBE SANNOMIYAの客室に備わる木製ベンチの専用プライベートサウナ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/base-layer-kobe/02-coldbath.webp",
+     "credit": "BASE LAYER HOTEL KOBE SANNOMIYA",
+     "alt": "BASE LAYER HOTEL KOBE SANNOMIYAの客室サウナ横に設えた専用水風呂と休憩ベンチ",
+     "scene": "coldbath",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://baselayerhotel.com/kobesannomiya/rooms/"
   },
   {
@@ -923,7 +938,22 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fbase-layer-hotel-nagoya%2Fhotel%2Fnagoya-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/fav-hospitality/base-layer-nagoya/01-sauna.webp",
+     "credit": "BASE LAYER HOTEL NAGOYA NISHIKI",
+     "alt": "BASE LAYER HOTEL NAGOYA NISHIKIの客室専用プライベートサウナと内気浴スペース",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/base-layer-nagoya/02-coldbath.webp",
+     "credit": "BASE LAYER HOTEL NAGOYA NISHIKI",
+     "alt": "BASE LAYER HOTEL NAGOYA NISHIKIの客室サウナに隣接する専用水風呂・バススペース",
+     "scene": "coldbath",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://baselayerhotel.com/nagoya/facility/"
   },
   {
@@ -1881,74 +1911,6 @@
    "official_url": "https://crystalvilla.jp/okinawa/rooms/"
   },
   {
-   "slug": "crystal-villa-shirahama-parkside",
-   "name": "クリスタルヴィラ白浜パークサイド（和歌山・白浜）",
-   "area": "kansai",
-   "area_name": "関西地方",
-   "prefecture": "和歌山県",
-   "location": "和歌山県西牟婁郡白浜町堅田",
-   "has_agoda_a8": true,
-   "couple_fit": true,
-   "couple_basis": [
-    "各棟定員12名・全棟サウナ完備の一棟貸し"
-   ],
-   "sauna_pair_ok": false,
-   "url": "hotel/crystal-villa-shirahama-parkside.html",
-   "price_band": "over50000",
-   "price_min": 200000,
-   "price_basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-   "price_note": "開業時（2025年2月）の公式発表の通常料金。公式サイトに料金改定の記載はなかった。約・幅表示のため目安として掲載し、予算ハブの対象には含めない",
-   "price_unit": "1棟あたり",
-   "price_budget_eligible": false,
-   "price_evidence": {
-    "rate": {
-     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "room": {
-     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    },
-    "conditions": {
-     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
-    }
-   },
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
-   "sauna_type": "villa",
-   "sauna_place_label": "一棟・敷地内専用",
-   "sauna_spec": "棟専用サウナ",
-   "sauna_axis_label": "一棟・敷地内専用｜棟専用サウナ",
-   "water_bath": "公式で明記を確認できなかったため確認中",
-   "water_status": "unknown",
-   "water_axis_label": "確認中",
-   "loyly": "可（ロウリュウ体験・運営発表）",
-   "loyly_status": "yes",
-   "loyly_axis_label": "セルフロウリュ可",
-   "outdoor_air": "公式で明記を確認できなかったため確認中",
-   "outdoor_status": "unknown",
-   "outdoor_axis_label": "確認中",
-   "target_room": "全5棟（A〜E棟・一棟貸し）",
-   "target_room_axis_label": "全5棟（A〜E棟・一棟貸し）",
-   "capacity_max": 12,
-   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員12名",
-   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
-   "swimwear_note": "",
-   "price_status": "ref",
-   "price_axis_label": "1泊 200,000円〜／棟",
-   "spec_confirmed_score": 2,
-   "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcrystal-villa-shirahama-parkside%2Fhotel%2Fnishimuro-jp.html",
-   "photos": [],
-   "official_url": "https://crystalvilla.jp/shirahama-parkside/"
-  },
-  {
    "slug": "crystal-villa-shirahama",
    "name": "クリスタルヴィラ白浜（和歌山・白浜）",
    "area": "kansai",
@@ -2015,6 +1977,74 @@
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcrystal-villa-shirahama-h77029459%2Fhotel%2Fnishimuro-jp.html",
    "photos": [],
    "official_url": "https://crystalvilla.jp/shirahama/rooms/?s=sauna"
+  },
+  {
+   "slug": "crystal-villa-shirahama-parkside",
+   "name": "クリスタルヴィラ白浜パークサイド（和歌山・白浜）",
+   "area": "kansai",
+   "area_name": "関西地方",
+   "prefecture": "和歌山県",
+   "location": "和歌山県西牟婁郡白浜町堅田",
+   "has_agoda_a8": true,
+   "couple_fit": true,
+   "couple_basis": [
+    "各棟定員12名・全棟サウナ完備の一棟貸し"
+   ],
+   "sauna_pair_ok": false,
+   "url": "hotel/crystal-villa-shirahama-parkside.html",
+   "price_band": "over50000",
+   "price_min": 200000,
+   "price_basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+   "price_note": "開業時（2025年2月）の公式発表の通常料金。公式サイトに料金改定の記載はなかった。約・幅表示のため目安として掲載し、予算ハブの対象には含めない",
+   "price_unit": "1棟あたり",
+   "price_budget_eligible": false,
+   "price_evidence": {
+    "rate": {
+     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+     "source_url": null,
+     "checked": "2026-12-07",
+     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+    },
+    "room": {
+     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+     "source_url": null,
+     "checked": "2026-12-07",
+     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+    },
+    "conditions": {
+     "basis": "1泊 200,000円〜／棟（約20～30万円・時期により異なる・消費税・サービス料込／運営会社公式発表）",
+     "source_url": null,
+     "checked": "2026-12-07",
+     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+    }
+   },
+   "price_checked": "2026-12-07",
+   "price_recheck_by": "2027-06-07",
+   "sauna_type": "villa",
+   "sauna_place_label": "一棟・敷地内専用",
+   "sauna_spec": "棟専用サウナ",
+   "sauna_axis_label": "一棟・敷地内専用｜棟専用サウナ",
+   "water_bath": "公式で明記を確認できなかったため確認中",
+   "water_status": "unknown",
+   "water_axis_label": "確認中",
+   "loyly": "可（ロウリュウ体験・運営発表）",
+   "loyly_status": "yes",
+   "loyly_axis_label": "セルフロウリュ可",
+   "outdoor_air": "公式で明記を確認できなかったため確認中",
+   "outdoor_status": "unknown",
+   "outdoor_axis_label": "確認中",
+   "target_room": "全5棟（A〜E棟・一棟貸し）",
+   "target_room_axis_label": "全5棟（A〜E棟・一棟貸し）",
+   "capacity_max": 12,
+   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員12名",
+   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
+   "swimwear_note": "",
+   "price_status": "ref",
+   "price_axis_label": "1泊 200,000円〜／棟",
+   "spec_confirmed_score": 2,
+   "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcrystal-villa-shirahama-parkside%2Fhotel%2Fnishimuro-jp.html",
+   "photos": [],
+   "official_url": "https://crystalvilla.jp/shirahama-parkside/"
   },
   {
    "slug": "crystal-villa-shirarahama",
@@ -3275,7 +3305,22 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-hotel-hidatakayama%2Fhotel%2Ftakayama-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/fav-hospitality/fav-lux-hida-takayama/01-room.webp",
+     "credit": "FAV LUX 飛騨高山",
+     "alt": "FAV LUX 飛騨高山の客室サウナエリアへ続く2ボウル洗面とパウダースペース",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-hida-takayama/02-coldbath.webp",
+     "credit": "FAV LUX 飛騨高山",
+     "alt": "FAV LUX 飛騨高山の客室サウナに隣接する専用水風呂・バスと休憩ベンチ",
+     "scene": "coldbath",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://fav-hotels.com/hotels/hida-takayama-east/"
   },
   {
@@ -3318,7 +3363,29 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-lux-kagoshima-tenmonkan%2Fhotel%2Fkagoshima-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/fav-hospitality/fav-lux-kagoshima/01-sauna.webp",
+     "credit": "FAV LUX 鹿児島天文館",
+     "alt": "FAV LUX 鹿児島天文館の客室専用プライベートサウナとロウリュ用ストーブ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-kagoshima/02-coldbath.webp",
+     "credit": "FAV LUX 鹿児島天文館",
+     "alt": "FAV LUX 鹿児島天文館の客室サウナ横に並ぶ円形バスと階段付き専用水風呂",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-kagoshima/03-openair.webp",
+     "credit": "FAV LUX 鹿児島天文館",
+     "alt": "鹿児島市街を望む窓辺にととのいチェアを備えたFAV LUX 鹿児島天文館の休憩スペース",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://www.fav-lux.com/hotel/kagoshimatenmonkan/"
   },
   {
@@ -3385,7 +3452,29 @@
    "price_axis_label": "¥29,000〜",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-lux-miyazaki-h81971344%2Fhotel%2Fmiyazaki-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/fav-hospitality/fav-lux-miyazaki/01-sauna.webp",
+     "credit": "FAV LUX 宮崎",
+     "alt": "FAV LUX 宮崎の客室内に備わる間接照明の専用プライベートサウナ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-miyazaki/02-coldbath.webp",
+     "credit": "FAV LUX 宮崎",
+     "alt": "FAV LUX 宮崎の客室サウナに隣接する専用バス・水風呂スペース",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-miyazaki/03-openair.webp",
+     "credit": "FAV LUX 宮崎",
+     "alt": "大淀川と宮崎市街を一望するFAV LUX 宮崎のバルコニー外気浴チェア",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://fav-hotels.com/hotels/lux/miyazaki/"
   },
   {
@@ -3428,7 +3517,22 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-hotel%2Fhotel%2Fnagasaki-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/fav-hospitality/fav-lux-nagasaki/01-sauna.webp",
+     "credit": "FAV LUX 長崎",
+     "alt": "FAV LUX 長崎の石壁と木製ベンチで設えた客室専用プライベートサウナ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-nagasaki/02-coldbath.webp",
+     "credit": "FAV LUX 長崎",
+     "alt": "FAV LUX 長崎の客室サウナからそのまま移動できる専用水風呂・バススペース",
+     "scene": "coldbath",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://fav-hotels.com/hotels/lux/nagasaki/"
   },
   {
@@ -3471,7 +3575,29 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 2,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Ffav-lux-sapporo-susukino%2Fhotel%2Fsapporo-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/fav-hospitality/fav-lux-sapporo-susukino/01-room.webp",
+     "credit": "FAV LUX 札幌すすきの",
+     "alt": "FAV LUX 札幌すすきのの客室専用プライベートサウナと隣接バスエリア",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-sapporo-susukino/02-coldbath.webp",
+     "credit": "FAV LUX 札幌すすきの",
+     "alt": "FAV LUX 札幌すすきのの頭上から冷水が注ぐ客室専用水風呂・クールダウン空間",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/fav-hospitality/fav-lux-sapporo-susukino/03-openair.webp",
+     "credit": "FAV LUX 札幌すすきの",
+     "alt": "すすきのの夜景を望むFAV LUX 札幌すすきののバルコニー外気浴スペース",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://fav-hotels.com/hotels/lux/sapporosusukino/"
   },
   {
@@ -4193,7 +4319,43 @@
    "price_status": "confirmed",
    "price_axis_label": "67,200円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 1,
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/grandome-shimonoseki/grandome-shimonoseki/01-deck.webp",
+     "credit": "グランドーム下関",
+     "alt": "関門橋を望むウッドデッキに設えたグランドーム下関の専用バレルサウナと外気浴チェア",
+     "scene": "arrival",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/grandome-shimonoseki/grandome-shimonoseki/02-sauna.webp",
+     "credit": "グランドーム下関",
+     "alt": "関門海峡と関門橋を一望するグランドーム下関の専用バレルサウナ室内とサウナストーブ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/grandome-shimonoseki/grandome-shimonoseki/03-loyly.webp",
+     "credit": "グランドーム下関",
+     "alt": "グランドーム下関の専用バレルサウナで関門海峡を眺めながら行うセルフロウリュ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/grandome-shimonoseki/grandome-shimonoseki/04-coldbath.webp",
+     "credit": "グランドーム下関",
+     "alt": "グランドーム下関の専用バレルサウナ横に並んだ海景色を望む専用水風呂",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/grandome-shimonoseki/grandome-shimonoseki/05-openair.webp",
+     "credit": "グランドーム下関",
+     "alt": "関門海峡を行き交う船を眺めながらプライベートプールサイドで過ごすグランドーム下関の外気浴スペース",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://www.glamping-yamaguchi.com/"
   },
   {
@@ -5549,7 +5711,36 @@
    "price_axis_label": "83,600円〜（5万円〜／2名・1室目安）",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fgrandia-housen_2%2Fhotel%2Fawara-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/grandia-housen/housen-ruri/01-entrance.webp",
+     "credit": "グランディア芳泉",
+     "alt": "グランディア芳泉 瑠璃の最上階1102・1103号室エントランス",
+     "scene": "arrival",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/grandia-housen/housen-ruri/02-room.webp",
+     "credit": "グランディア芳泉",
+     "alt": "グランディア芳泉 瑠璃のツインベッドと畳リビングが続く2間続き和洋室",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/grandia-housen/housen-ruri/03-sauna.webp",
+     "credit": "グランディア芳泉",
+     "alt": "グランディア芳泉 瑠璃の客室内に備わる木製2段ベンチの専用ロウリュサウナ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/grandia-housen/housen-ruri/04-coldbath.webp",
+     "credit": "グランディア芳泉",
+     "alt": "グランディア芳泉 瑠璃の専用水風呂・ととのいチェア・田園風景を望む半露天風呂",
+     "scene": "coldbath",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://www.g-housen.co.jp/"
   },
   {
@@ -10705,6 +10896,73 @@
    "official_url": "https://satoyama-jujo.com/thehouse/"
   },
   {
+   "slug": "sauna-core-niyodogawa",
+   "name": "SAUNA CORE GLAMPING（高知・仁淀川町）",
+   "area": "shikoku",
+   "area_name": "四国地方",
+   "prefecture": "高知県",
+   "location": "〒781-1522 高知県吾川郡仁淀川町田村281-1／高知市内から車で約1時間〜1時間15分（無料駐車場完備）、JR佐川駅から黒岩観光バス乗換「仁淀川町役場前」下車タクシー約2〜3分",
+   "has_agoda_a8": false,
+   "couple_fit": true,
+   "couple_basis": [
+    "1日2組限定の一棟貸切ヴィラ全2棟（YURAGI・SHIZUKU）定員最大6名・専用ロウリュサウナとチラー付き水風呂"
+   ],
+   "sauna_pair_ok": false,
+   "url": "hotel/sauna-core-niyodogawa.html",
+   "photos": [],
+   "official_url": "https://saunacore0501.com/shukuhakupuran/",
+   "price_band": "15000-30000",
+   "price_min": 20000,
+   "price_basis": "20,000円〜／名（税込・素泊まり／公式宿泊プランページ）",
+   "price_note": "1名あたり表示（1泊2食付きプランは26,000円〜29,000円〜／名・税込、土日祝10％加算）。1棟あたりの宿泊最小人数条件が公式未明記のため参考表示とし予算帯検索の対象外",
+   "price_unit": "1名あたり",
+   "price_budget_eligible": false,
+   "price_checked": "2026-12-09",
+   "price_recheck_by": "2027-06-09",
+   "price_evidence": {
+    "rate": {
+     "basis": "素泊まりプラン 20,000円〜（お一人様／素泊まり・税込）",
+     "source_url": "https://saunacore0501.com/shukuhakupuran/",
+     "checked": "2026-12-09",
+     "note": "公式宿泊プラン紹介ページおよびFAQページで同一金額を確認"
+    },
+    "room": {
+     "basis": "一棟貸切プライベートヴィラ YURAGI（揺）・SHIZUKU（雫）全2棟対象",
+     "source_url": "https://saunacore0501.com/situmon/",
+     "checked": "2026-12-09",
+     "note": "両棟とも専用プライベートサウナ・チラー付き水風呂・露天風呂完備"
+    },
+    "conditions": {
+     "basis": "1名あたり税込・素泊まり（食事付きは土日祝10％加算）。宿泊最小人数条件の明記なし",
+     "source_url": "https://saunacore0501.com/shukuhakupuran/",
+     "checked": "2026-12-09",
+     "note": "人数条件換算を行わず price_budget_eligible=false（参考表示）として収録"
+    }
+   },
+   "sauna_type": "villa",
+   "sauna_place_label": "一棟・敷地内専用",
+   "sauna_spec": "宿泊者専用の完全貸切プライベートサウナ",
+   "sauna_axis_label": "一棟・敷地内専用｜宿泊者専用の完全貸切プライベートサウナ",
+   "water_bath": "あり（3℃〜25℃の範囲で水温調整可能なチラー付きプライベート水風呂）",
+   "water_status": "chiller",
+   "water_axis_label": "チラー水風呂（3℃）",
+   "loyly": "可（両棟ともセルフロウリュ可能と公式明記）",
+   "loyly_status": "yes",
+   "loyly_axis_label": "セルフロウリュ可",
+   "outdoor_air": "仁淀ブルーを望む専用外気浴スペース・外気浴チェアあり",
+   "outdoor_status": "yes",
+   "outdoor_axis_label": "外気浴スペースあり",
+   "target_room": "一棟貸切プライベートヴィラ「YURAGI（揺）」・「SHIZUKU（雫）」（1日2組限定・全2棟とも専用サウナ付き）",
+   "target_room_axis_label": "一棟貸切プライベートヴィラ「YURAGI（揺）」…",
+   "capacity_max": 6,
+   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員最大6名",
+   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
+   "swimwear_note": "",
+   "price_status": "ref",
+   "price_axis_label": "20,000円〜／名",
+   "spec_confirmed_score": 4
+  },
+  {
    "slug": "sauna-cottage-akiu",
    "name": "サウナコテージ秋保",
    "area": "tohoku",
@@ -11874,6 +12132,48 @@
    "official_url": "https://www.awaji-pool-villa.com/"
   },
   {
+   "slug": "tawaraya-yamanaka",
+   "name": "北陸・山中温泉 白鷺湯たわらや（山中温泉）",
+   "area": "chubu",
+   "area_name": "中部地方",
+   "prefecture": "石川県",
+   "location": "〒922-0114 石川県加賀市山中温泉東町2丁目ヘ-1／JR加賀温泉駅から無料送迎バスで約20分（事前予約制）、北陸自動車道・加賀ICから車で約20分。無料駐車場80台",
+   "has_agoda_a8": false,
+   "couple_fit": true,
+   "couple_basis": [
+    "サウナ＆源泉露天風呂付特別室 定員6名／源泉露天風呂＆サウナ付き洋室ツイン 定員2名・客室専用フィンランド式サウナと水風呂"
+   ],
+   "sauna_pair_ok": false,
+   "url": "hotel/tawaraya-yamanaka.html",
+   "photos": [],
+   "official_url": "https://www.tawaraya.co.jp/room/",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": "",
+   "sauna_type": "room",
+   "sauna_place_label": "客室内",
+   "sauna_spec": "フィンランド式個室サウナ（特別室はMETOS社「iki」ストーブ、洋室ツインは温度調整可能なフィンランド式サウナ）",
+   "sauna_axis_label": "客室内｜フィンランド式個室サウナ",
+   "water_bath": "あり（両タイプとも客室内に専用水風呂を完備）",
+   "water_status": "yes",
+   "water_axis_label": "専用水風呂あり",
+   "loyly": "可（両タイプともフィンランド式のロウリュ浴が可能と公式明記）",
+   "loyly_status": "yes",
+   "loyly_axis_label": "セルフロウリュ可",
+   "outdoor_air": "鶴仙渓を望む専用テラス・森林外気浴チェアあり。対象客室宿泊者専用のラウンジ（リクライニングチェア・フリードリンク）も利用可",
+   "outdoor_status": "yes",
+   "outdoor_axis_label": "あり（テラス）",
+   "target_room": "サウナ＆源泉露天風呂付特別室［渓流眺望］／源泉露天風呂＆サウナ付き洋室ツイン［渓流眺望］",
+   "target_room_axis_label": "サウナ＆源泉露天風呂付特別室［渓流眺望］…",
+   "capacity_max": 6,
+   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員6名",
+   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
+   "swimwear_note": "",
+   "price_status": "unknown",
+   "price_axis_label": "確認中",
+   "spec_confirmed_score": 4
+  },
+  {
    "slug": "tennojaku-amakusa",
    "name": "天ノ寂",
    "area": "kyushu",
@@ -12385,6 +12685,48 @@
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fume-yamazoe-h85374912%2Fhotel%2Fuda-jp.html",
    "photos": [],
    "official_url": "https://www.ume-yamazoe.com/"
+  },
+  {
+   "slug": "umitoma-echizen",
+   "name": "UMITOMA OCEANVIEW RESORT ECHIZEN（福井・越前海岸）",
+   "area": "chubu",
+   "area_name": "中部地方",
+   "prefecture": "福井県",
+   "location": "〒910-3553 福井県福井市蒲生町19-6-1／北陸自動車道・福井ICから車で約1時間、JR福井駅から車で約1時間（路線バス約70分「蒲生第3」下車徒歩10分）",
+   "has_agoda_a8": false,
+   "couple_fit": true,
+   "couple_basis": [
+    "SUITE VILLA CYAN（思案・146.73㎡）定員8名・海を望むプライベートデッキに専用バレルサウナ"
+   ],
+   "sauna_pair_ok": false,
+   "url": "hotel/umitoma-echizen.html",
+   "photos": [],
+   "official_url": "https://umitoma.com/stay/",
+   "price_band": "unknown",
+   "price_min": null,
+   "price_basis": "",
+   "sauna_type": "villa",
+   "sauna_place_label": "一棟・敷地内専用",
+   "sauna_spec": "プライベートバレルサウナ（日本海パノラマビューのデッキに設置）",
+   "sauna_axis_label": "一棟・敷地内専用｜プライベートバレルサウナ",
+   "water_bath": "専用水風呂の公式明記がないため確認中（海を望むジャグジーバスあり）",
+   "water_status": "unknown",
+   "water_axis_label": "確認中",
+   "loyly": "公式サイトに明記がないため確認中",
+   "loyly_status": "unknown",
+   "loyly_axis_label": "確認中",
+   "outdoor_air": "越前海岸を望むプライベートデッキあり",
+   "outdoor_status": "yes",
+   "outdoor_axis_label": "あり（デッキ）",
+   "target_room": "PRIVATE VILLA「CYAN 思案（sauna suite）」（一棟貸切型・全施設のうちサウナ付帯はこの1棟のみ）",
+   "target_room_axis_label": "PRIVATE VILLA「CYAN 思案",
+   "capacity_max": 8,
+   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員8名",
+   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
+   "swimwear_note": "",
+   "price_status": "unknown",
+   "price_axis_label": "確認中",
+   "spec_confirmed_score": 2
   },
   {
    "slug": "unzen-kyushu-hanare",
