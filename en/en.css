@@ -1,0 +1,423 @@
+/* Sauna Oyado English Directory — Extended Stylesheet (loaded after ../style.css) */
+:root{
+  --en-sans:'Inter','Noto Sans JP',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --en-serif:'Playfair Display','Noto Serif JP',Georgia,serif;
+}
+html[lang="en"] body{
+  font-family:var(--en-sans);
+  line-height:1.7;
+}
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] header.site .wordmark,
+html[lang="en"] footer.site .foot-logo{
+  font-family:var(--en-serif);
+  letter-spacing:.01em;
+}
+html[lang="en"] header.site .tagline{
+  letter-spacing:.08em;
+}
+
+/* Tattoo-friendly trust strip */
+.en-trust-strip{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:12px;
+  margin:22px 0 28px;
+}
+.en-trust-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px 18px;
+  box-shadow:var(--shadow);
+}
+.en-trust-card strong{
+  display:block;
+  font-size:14.5px;
+  color:var(--accent-deep);
+  margin-bottom:4px;
+}
+.en-trust-card span{
+  display:block;
+  font-size:13px;
+  color:var(--muted);
+  line-height:1.55;
+}
+
+/* Tattoo-friendly callout on hotel pages */
+.en-tattoo-banner{
+  background:linear-gradient(135deg,var(--accent-soft),#f6f2e4);
+  border:1px solid #c4dac8;
+  border-left:4px solid var(--accent);
+  border-radius:var(--radius);
+  padding:14px 18px;
+  margin:14px 0 20px;
+}
+.en-tattoo-banner__title{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  font-weight:700;
+  color:var(--accent-deep);
+  font-size:15px;
+  margin:0 0 4px;
+}
+.en-tattoo-banner p{
+  margin:0;
+  font-size:13.5px;
+  color:#34463c;
+  line-height:1.6;
+}
+
+/* Official Photo Showcase Cards */
+.en-photo-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:18px;
+  margin:18px 0 26px;
+}
+.en-photo-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  transition:transform .15s,box-shadow .15s;
+}
+.en-photo-card:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-lg);
+}
+.en-photo-card__media{
+  position:relative;
+  aspect-ratio:16/10;
+  overflow:hidden;
+  background:#1f2a24;
+}
+.en-photo-card__media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.en-photo-card__badge{
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:rgba(15,53,36,.88);
+  color:#fff;
+  font-size:11.5px;
+  font-weight:700;
+  padding:3px 10px;
+  border-radius:999px;
+  letter-spacing:.03em;
+}
+.en-photo-card__body{
+  padding:15px 16px 16px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  flex:1;
+}
+.en-photo-card__loc{
+  font-size:12px;
+  font-weight:600;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+}
+.en-photo-card__body h3{
+  margin:0;
+  font-size:16.5px;
+  line-height:1.35;
+}
+.en-photo-card__body h3 a{
+  color:var(--ink);
+  text-decoration:none;
+}
+.en-photo-card__body h3 a:hover{
+  color:var(--accent);
+  text-decoration:underline;
+}
+.en-photo-card__credit{
+  font-size:11.5px;
+  color:var(--muted);
+  margin-top:auto;
+}
+
+/* Interactive Directory Filter */
+.en-finder{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:22px 22px 20px;
+  box-shadow:var(--shadow);
+  margin:18px 0 32px;
+}
+.en-finder__controls{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(175px,1fr));
+  gap:12px;
+  margin-bottom:14px;
+}
+.en-finder__field label{
+  display:block;
+  font-size:12px;
+  font-weight:700;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.05em;
+  margin-bottom:4px;
+}
+.en-finder__field select,
+.en-finder__field input[type="search"]{
+  width:100%;
+  padding:9px 11px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:#fff;
+  color:var(--ink);
+  font-size:14px;
+  font-family:inherit;
+}
+.en-finder__toggles{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 16px;
+  margin:8px 0 14px;
+  font-size:13.5px;
+}
+.en-finder__toggles label{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  cursor:pointer;
+  color:var(--ink);
+  font-weight:500;
+}
+.en-finder__meta{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding-top:10px;
+  border-top:1px dashed var(--line);
+  font-size:14px;
+  color:var(--muted);
+}
+.en-finder__results{
+  margin-top:16px;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:14px;
+}
+.en-finder__more{
+  margin-top:16px;
+  text-align:center;
+}
+
+/* Prefecture pills grid */
+.en-pref-group{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px 18px;
+  margin-bottom:14px;
+  box-shadow:var(--shadow);
+}
+.en-pref-group h3{
+  margin:0 0 10px;
+  font-size:16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.en-pref-group h3 a{
+  color:var(--accent-deep);
+  text-decoration:none;
+}
+.en-pref-group h3 a:hover{
+  text-decoration:underline;
+}
+.en-pref-pills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+}
+
+/* Stay Card (Area & Guide listings) */
+.en-stay-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:16px;
+  margin:16px 0 28px;
+}
+.en-stay-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:17px 18px 16px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+}
+.en-stay-card__thumb{
+  margin:-17px -18px 6px;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border-radius:var(--radius) var(--radius) 0 0;
+  background:#1f2a24;
+}
+.en-stay-card__thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.en-stay-card__top{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  align-items:center;
+}
+.en-stay-card h3{
+  margin:0;
+  font-size:16.5px;
+  line-height:1.35;
+}
+.en-stay-card h3 a{
+  color:var(--ink);
+  text-decoration:none;
+}
+.en-stay-card h3 a:hover{
+  color:var(--accent);
+  text-decoration:underline;
+}
+.en-stay-card__jp{
+  font-size:12.5px;
+  color:var(--muted);
+  margin:-4px 0 0;
+}
+.en-stay-card__desc{
+  font-size:13.5px;
+  color:#3f4e46;
+  margin:0;
+  line-height:1.6;
+}
+.en-stay-card__actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:auto;
+  padding-top:8px;
+  border-top:1px solid var(--line-soft);
+  align-items:center;
+}
+.en-stay-card__btn{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  font-size:13px;
+  font-weight:700;
+  text-decoration:none;
+  padding:7px 13px;
+  border-radius:999px;
+  background:var(--accent);
+  color:#fff;
+}
+.en-stay-card__btn:hover{
+  background:var(--accent-deep);
+  color:#fff;
+}
+.en-stay-card__btn.secondary{
+  background:var(--accent-soft);
+  color:var(--accent-deep);
+}
+.en-stay-card__btn.secondary:hover{
+  background:#d5e8d7;
+}
+
+/* Hotel Page English specifics */
+.en-jp-subname{
+  font-size:15px;
+  color:var(--muted);
+  margin:-10px 0 14px;
+  font-weight:500;
+}
+.en-browser-tip{
+  background:var(--pr);
+  border:1px solid #e6d79b;
+  border-radius:10px;
+  padding:10px 14px;
+  font-size:13px;
+  color:#4a411d;
+  margin:12px 0 4px;
+  line-height:1.55;
+}
+.en-disclosure-note{
+  font-size:12.5px;
+  color:var(--muted);
+  margin:8px 0 0;
+}
+
+/* Guide article layout */
+.en-guide-hero{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:28px 28px 24px;
+  box-shadow:var(--shadow);
+  margin:8px 0 24px;
+}
+.en-guide-hero .kicker{
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin:0 0 8px;
+}
+.en-guide-hero h1{
+  margin:0 0 12px;
+}
+.en-guide-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 16px;
+  font-size:13px;
+  color:var(--muted);
+  margin-top:12px;
+}
+.en-faq-list{
+  display:grid;
+  gap:12px;
+  margin:14px 0 28px;
+}
+.en-faq-item{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px 18px;
+}
+.en-faq-item h3{
+  margin:0 0 6px;
+  font-size:16px;
+  color:var(--accent-deep);
+}
+.en-faq-item p{
+  margin:0;
+  font-size:14px;
+  color:#3c4a42;
+}
+
+@media (max-width:640px){
+  .en-guide-hero{padding:20px 18px}
+  .en-finder{padding:16px 14px}
+}

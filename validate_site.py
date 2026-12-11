@@ -464,11 +464,12 @@ for _sec_m in re.finditer(r'<section\b[^>]*>\s*<h2 class="read-cat">([^<（]+)�
     if _cat_n != _real_n:
         errors.append(f"articles/index.html: カテゴリ「{_sec_m.group(1)}」見出し件数 ({_cat_n}本) != 実カード数 ({_real_n}本)")
 
-# (2) アフィリエイトリンク有無 ⇔「アフィリエイト広告を含みます」表記の双方向検査
+# (2) アフィリエイトリンク有無 ⇔ PR表記の双方向検査 (JP / EN 分岐対応)
 for _p, _t in texts.items():
     if _p.name in ("TEMPLATE-hotel.html", "disclosure.html"):
         continue
     _rel = _p.relative_to(ROOT)
+    _is_en = _rel.parts and _rel.parts[0] == "en"
     _tc = re.sub(r"<!--.*?-->", "", _t, flags=re.S)
     _tc = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", _tc, flags=re.S | re.I)
     _has_aff = False
@@ -477,12 +478,23 @@ for _p, _t in texts.items():
         if any(_mk in _attrs for _mk in _R6_AFF_MARKERS) or re.search(r'\brel\s*=\s*["\'][^"\']*\bsponsored\b', _attrs, re.I):
             _has_aff = True
             break
-    _has_pr_exact = "アフィリエイト広告を含みます" in _tc
-    _has_pr_any = bool(re.search(r"アフィリエイト広告(?:（PR）)?を含(?:みます|む場合があります)", _tc))
-    if _has_aff and not _has_pr_exact:
-        errors.append(f"{_rel}: アフィリエイトリンクがあるのに「アフィリエイト広告を含みます」の表記がありません")
-    elif (not _has_aff) and _has_pr_any:
-        errors.append(f"{_rel}: アフィリエイトリンクが無いのに「アフィリエイト広告を含みます」等の表記が残っています")
+    if _is_en:
+        # en/index.html renders Agoda affiliate buttons dynamically via directory.js
+        _has_en_pr = bool(re.search(r"Affiliate Disclosure \(PR\)|contains affiliate links|are affiliate links", _tc, re.I))
+        if _rel == Path("en/index.html"):
+            if not _has_en_pr:
+                errors.append(f"{_rel}: 英語トップに Affiliate Disclosure 表記がありません")
+        elif _has_aff and not _has_en_pr:
+            errors.append(f"{_rel}: アフィリエイトリンクがあるのに英語 Affiliate Disclosure 表記がありません")
+        elif (not _has_aff) and _has_en_pr:
+            errors.append(f"{_rel}: アフィリエイトリンクが無いのに英語 Affiliate Disclosure 表記が残っています")
+    else:
+        _has_pr_exact = "アフィリエイト広告を含みます" in _tc
+        _has_pr_any = bool(re.search(r"アフィリエイト広告(?:（PR）)?を含(?:みます|む場合があります)", _tc))
+        if _has_aff and not _has_pr_exact:
+            errors.append(f"{_rel}: アフィリエイトリンクがあるのに「アフィリエイト広告を含みます」の表記がありません")
+        elif (not _has_aff) and _has_pr_any:
+            errors.append(f"{_rel}: アフィリエイトリンクが無いのに「アフィリエイト広告を含みます」等の表記が残っています")
 
 # (3) 施設ページ .same-pref-hotels と「同じエリアのサウナ付き客室」の重複・空セクション検査
 for _p, _t in texts.items():
@@ -523,7 +535,80 @@ for _ap in sorted((ROOT / "articles").glob("*.html")):
     if f'href="{_ap.name}"' not in _ai:
         errors.append(f"articles/index.html: 自己canonical記事 {_ap.name} が未掲載")
 
-print(f"検査: 掲載{PAGES}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件")
+# 16. /en/ 英語ディレクトリ・国際SEO・ぷらど2施設非存在検査 (2026-12-12 追加)
+import xml.etree.ElementTree as _ET
+_FORBIDDEN_TERMS = ("boxy-awaji", "villa-mon-temps-awaji", "ぷらど")
+for _p, _t in texts.items():
+    _rel = _p.relative_to(ROOT)
+    for _ft in _FORBIDDEN_TERMS:
+        if _ft in _t:
+            errors.append(f"{_rel}: 削除済み禁止語「{_ft}」が残存しています")
+for _ft in _FORBIDDEN_TERMS:
+    if _ft in _sm:
+        errors.append(f"sitemap.xml: 削除済み禁止語「{_ft}」が残存しています")
+try:
+    _ET.fromstring(_sm)
+except Exception as _xe:
+    errors.append(f"sitemap.xml: XML構文エラー ({_xe})")
+
+_en_hotel_files = sorted((ROOT / "en" / "hotel").glob("*.html")) if (ROOT / "en" / "hotel").exists() else []
+_fac_slugs = {f["slug"] for f in facs}
+_en_hotel_slugs = {p.stem for p in _en_hotel_files}
+if len(_en_hotel_files) != PAGES or _en_hotel_slugs != _fac_slugs:
+    errors.append(
+        f"en/hotel/: 英語施設ページ数 ({len(_en_hotel_files)}) != 正規施設数 ({PAGES}) "
+        f"(不足 {sorted(_fac_slugs - _en_hotel_slugs)[:5]} / 余剰 {sorted(_en_hotel_slugs - _fac_slugs)[:5]})"
+    )
+
+_EN_LEAK_WORDS = ("確認中", "未確認", "運営発表", "準備中", "TODO", "TBD")
+_en_html_files = [p for p in html_files if p.relative_to(ROOT).parts[0] == "en"]
+for _ep in _en_html_files:
+    _erel = _ep.relative_to(ROOT)
+    _et = texts[_ep]
+    if '<html lang="en">' not in _et:
+        errors.append(f"{_erel}: <html lang=\"en\"> がありません")
+    if 'property="og:locale" content="en_US"' not in _et:
+        errors.append(f"{_erel}: og:locale=en_US がありません")
+    _ebody = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", _et, flags=re.S | re.I)
+    for _lw in _EN_LEAK_WORDS:
+        if _lw in _ebody:
+            errors.append(f"{_erel}: 英語ページに内部用語「{_lw}」がリークしています")
+    # sitemap check for every /en/ page
+    if _erel.name == "index.html":
+        _eloc = f"https://saunaoyado.com/{_erel.parent.as_posix()}/"
+    else:
+        _eloc = f"https://saunaoyado.com/{_erel.as_posix()}"
+    if f"<loc>{_eloc}</loc>" not in _sm:
+        errors.append(f"sitemap.xml: 英語ページ {_eloc} が未収録")
+
+for _f in facs:
+    _slug = _f["slug"]
+    _ehp = ROOT / "en" / "hotel" / f"{_slug}.html"
+    _jhp = ROOT / "hotel" / f"{_slug}.html"
+    _eht = texts.get(_ehp, "")
+    _jht = texts.get(_jhp, "")
+    if _f.get("has_agoda_a8") and A8 not in _eht:
+        errors.append(f"en/hotel/{_slug}.html: Agoda a8mat 欠落")
+    _expected_en_u = f"https://saunaoyado.com/en/hotel/{_slug}.html"
+    _expected_ja_u = f"https://saunaoyado.com/hotel/{_slug}.html"
+    if f'hreflang="en" href="{_expected_en_u}"' not in _jht:
+        errors.append(f"hotel/{_slug}.html: 日本語→英語 hreflang 欠落")
+    if f'hreflang="ja" href="{_expected_ja_u}"' not in _eht:
+        errors.append(f"en/hotel/{_slug}.html: 英語→日本語 hreflang 欠落")
+    _ph_list = _f.get("photos") or []
+    if _ph_list:
+        if "Photo courtesy of " not in _eht:
+            errors.append(f"en/hotel/{_slug}.html: 許諾写真の英語クレジット (Photo courtesy of) 欠落")
+        _ld_match = re.search(r'<script type="application/ld\+json">(\{"@context":\s*"https://schema\.org",\s*"@type":\s*"LodgingBusiness".*?)</script>', _eht, re.S)
+        if not _ld_match:
+            errors.append(f"en/hotel/{_slug}.html: LodgingBusiness JSON-LD 欠落")
+        else:
+            _ld_obj = json.loads(_ld_match.group(1))
+            _ld_imgs = _ld_obj.get("image") or []
+            if len(_ld_imgs) != len(_ph_list):
+                errors.append(f"en/hotel/{_slug}.html: JSON-LD image配列 ({len(_ld_imgs)}) != 許諾写真数 ({len(_ph_list)})")
+
+print(f"検査: 掲載{PAGES}軒 / 英語施設{len(_en_hotel_files)}軒 / 料金確認{CONFIRMED}軒 / 予算判定可能{len(ELIG)}軒 {BANDS} / カップル{COUPLE}軒 / HTML {len(html_files)}件 (うち /en/ {len(_en_html_files)}件)")
 if errors:
     print(f"不一致 {len(errors)} 件:")
     for e in errors[:60]:
