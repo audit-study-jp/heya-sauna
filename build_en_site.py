@@ -489,6 +489,8 @@ def main() -> None:
         loyly_badge, loyly_detail = loyly_en(f.get("loyly_status", "unknown"))
         outdoor_badge, outdoor_detail = outdoor_en(f.get("outdoor_status", "unknown"))
         price_badge, price_detail = price_en(f, p_entry)
+        if meta.get("price_detail_en"):
+            price_detail = meta["price_detail_en"]
 
         photos_en = []
         for ph in (f.get("photos") or []):
@@ -538,6 +540,7 @@ def main() -> None:
             "price_band": f.get("price_band", "unknown"),
             "price_badge": price_badge,
             "price_detail": price_detail,
+            "desc_note_en": meta.get("desc_note_en", ""),
             "agoda_en_url": agoda_en,
             "official_url": official_url,
             "verified_date": verified_date,
@@ -651,6 +654,7 @@ def main() -> None:
         desc = (
             f"{it['name_en']} in {it['subarea_en']}, Japan: verified {feat_str}. "
             f"100% tattoo-friendly private sauna stay. {it['price_badge']}."
+            + (f" {it['desc_note_en']}" if it.get("desc_note_en") else "")
         )
 
         # LodgingBusiness JSON-LD

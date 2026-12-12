@@ -566,7 +566,9 @@
     },
     "lien-tono": {
       "name_en": "Lien Tono",
-      "subarea_en": "Tono, Iwate"
+      "subarea_en": "Tono, Iwate",
+      "price_detail_en": "¥26,000 per night for 2 guests (1 private group per day; up to 10 guests; sauna hut experience billed separately; verified on official source as of 2026-12-12)",
+      "desc_note_en": "1 private group per day, up to 10 guests."
     },
     "maikovilla-kobe": {
       "name_en": "Seaside Hotel Maiko Villa Kobe",

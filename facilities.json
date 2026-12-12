@@ -7602,38 +7602,38 @@
    "has_agoda_a8": true,
    "couple_fit": true,
    "couple_basis": [
-    "1泊2名まで・1日1組の古民家"
+    "1日1組・最大10名まで宿泊可の古民家"
    ],
    "sauna_pair_ok": false,
    "url": "hotel/lien-tono.html",
    "price_band": "15000-30000",
    "price_min": 26000,
-   "price_basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-   "price_note": "宿泊料26,000円（1泊2名まで）にサウナ小屋体験料が含まれず、サウナ込みの合計が公式確認できないため、予算帯の判定対象外としています",
+   "price_basis": "1日1組1泊2名、26,000円（最大10名まで宿泊可／公式。サウナ小屋体験は別料金）",
+   "price_note": "宿泊料26,000円（1日1組1泊2名・最大10名まで宿泊可）にサウナ小屋体験料が含まれず、サウナ込みの合計が公式確認できないため、予算帯の判定対象外としています",
    "price_unit": "1泊あたり（公式表記の条件どおり）",
    "price_budget_eligible": false,
    "price_evidence": {
     "rate": {
-     "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+     "basis": "1日1組1泊2名、26,000円（最大10名まで宿泊可／公式。サウナ小屋体験は別料金）",
+     "source_url": "https://www.lien-tono.com/stay-in-tono/",
+     "checked": "2026-12-12",
+     "note": "公式サイトおよび施設ご担当者様確認（最大10名まで宿泊可）"
     },
     "room": {
-     "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+     "basis": "1日1組1泊2名、26,000円（最大10名まで宿泊可／公式。サウナ小屋体験は別料金）",
+     "source_url": "https://www.lien-tono.com/stay-in-tono/",
+     "checked": "2026-12-12",
+     "note": "公式サイトおよび施設ご担当者様確認（最大10名まで宿泊可）"
     },
     "conditions": {
-     "basis": "1泊2名まで 26,000円（公式。サウナ小屋体験は別料金）",
-     "source_url": null,
-     "checked": "2026-12-07",
-     "note": "URLは既存の公式確認記録に残っていないため未記録 (null)"
+     "basis": "1日1組1泊2名、26,000円（最大10名まで宿泊可／公式。サウナ小屋体験は別料金）",
+     "source_url": "https://www.lien-tono.com/stay-in-tono/",
+     "checked": "2026-12-12",
+     "note": "公式サイトおよび施設ご担当者様確認（最大10名まで宿泊可）"
     }
    },
-   "price_checked": "2026-12-07",
-   "price_recheck_by": "2027-06-07",
+   "price_checked": "2026-12-12",
+   "price_recheck_by": "2027-06-12",
    "sauna_type": "room",
    "sauna_place_label": "客室内",
    "sauna_spec": "サウナ小屋（体験型・客室内ではない）",
@@ -7647,14 +7647,14 @@
    "outdoor_air": "公式で明記を確認できなかったため確認中",
    "outdoor_status": "unknown",
    "outdoor_axis_label": "確認中",
-   "target_room": "古民家全体（1日1組）。サウナは敷地のサウナ小屋体験（別料金）",
-   "target_room_axis_label": "古民家全体（1日1組）",
-   "capacity_max": 2,
-   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員2名まで",
+   "target_room": "古民家全体（1日1組・最大10名まで宿泊可）。サウナは敷地のサウナ小屋体験（別料金）",
+   "target_room_axis_label": "古民家全体（1日1組・最大10名まで宿泊可）",
+   "capacity_max": 10,
+   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員最大10名",
    "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
    "swimwear_note": "",
    "price_status": "ref",
-   "price_axis_label": "1泊2名まで 26,000円",
+   "price_axis_label": "1日1組1泊2名、26,000円（最大10名まで宿泊可）",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flien-tono-h98943522%2Fhotel%2Fiwate-jp.html",
    "photos": [
