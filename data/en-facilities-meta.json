@@ -1320,6 +1320,21 @@
       "alt_en": "Outdoor wooden deck with reclining chairs for open-air rest after sauna at OLL GUESTHOUSE and SAUNA",
       "credit_en": "OLL GUESTHOUSE and SAUNA",
       "scene_en": "Open-Air Deck"
+    },
+    "photos/lien-tono/lien-tono/01-sauna.webp": {
+      "alt_en": "Wood-fired stove and two-tier timber benches inside the private sauna hut at Lien Tono",
+      "credit_en": "Lien Tono (Lien遠野)",
+      "scene_en": "Wood-Fired Sauna Hut"
+    },
+    "photos/lien-tono/lien-tono/02-openair.webp": {
+      "alt_en": "Outdoor hammock rest space surrounded by greenery after the sauna at Lien Tono",
+      "credit_en": "Lien Tono (Lien遠野)",
+      "scene_en": "Open-Air Hammock"
+    },
+    "photos/lien-tono/lien-tono/03-outdoor-bath.webp": {
+      "alt_en": "Wood-heated outdoor bath surrounded by nature at Lien Tono",
+      "credit_en": "Lien Tono (Lien遠野)",
+      "scene_en": "Outdoor Bath"
     }
   }
 }

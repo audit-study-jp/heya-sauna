@@ -7605,7 +7605,29 @@
    "price_axis_label": "1泊2名まで 26,000円",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Flien-tono-h98943522%2Fhotel%2Fiwate-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/lien-tono/lien-tono/01-sauna.webp",
+     "credit": "Lien遠野",
+     "alt": "薪ストーブと木製2段ベンチを備えたLien遠野の貸切サウナ小屋室内",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/lien-tono/lien-tono/02-openair.webp",
+     "credit": "Lien遠野",
+     "alt": "緑豊かな庭のハンモックで外気浴を楽しめるLien遠野の休憩スペース",
+     "scene": "openair",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/lien-tono/lien-tono/03-outdoor-bath.webp",
+     "credit": "Lien遠野",
+     "alt": "遠野の自然に囲まれたLien遠野の薪沸かし屋外風呂",
+     "scene": "other",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://www.lien-tono.com/stay-in-tono/"
   },
   {
