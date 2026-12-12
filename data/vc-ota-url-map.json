@@ -1,0 +1,327 @@
+{
+  "generated": "2026-12-12",
+  "vc_sid": "3791743",
+  "vc_pids": {
+    "jtb": "892773293",
+    "ikyu": "892769613",
+    "yahoo": "892773295",
+    "jalan": "892773294"
+  },
+  "display_order": [
+    "jtb",
+    "ikyu",
+    "yahoo",
+    "jalan",
+    "official"
+  ],
+  "notes": "Verified real OTA facility URLs for the 64 non-Agoda facilities on saunaoyado.com. JTB and Jalan pages verified via direct HTTP 200 title/content match; Ikyu and Yahoo! Travel (strictly 000xxxxx Yahoo-plan URLs only; /domestic_hotel and 009xxxxx excluded) verified via Google search index redirects on 2026-12-12.",
+  "facilities": {
+    "arkwood-terrace-zao": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00050284/",
+        "yahoo": "https://travel.yahoo.co.jp/00050284/",
+        "jalan": "https://www.jalan.net/yad327040/"
+      },
+      "verified_note": "たびの邸宅 蔵王みやぎ（アークウッドテラス明記確認）"
+    },
+    "biaclyn-hakodate": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00003368/",
+        "yahoo": "https://travel.yahoo.co.jp/00003368/"
+      },
+      "verified_note": "HOTEL 白林 HAKODATE（既存一休 + Yahoo!追加）"
+    },
+    "code-rooms-itoshima": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "jalan": "https://www.jalan.net/yad349066/"
+      },
+      "verified_note": "CODE ROOMS ITOSHIMA（じゃらんHTTP 200一致）"
+    },
+    "coral-resort-aoshima": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "jalan": "https://www.jalan.net/yad355906/"
+      },
+      "verified_note": "CORAL RESORT VILLA aoshima（じゃらんHTTP 200一致）"
+    },
+    "dandan-yokoze": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00052533/",
+        "yahoo": "https://travel.yahoo.co.jp/00052533/"
+      },
+      "verified_note": "DANDAN（一休・Yahoo! 00052533一致）"
+    },
+    "earthboat-kitakaruizawa": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00052831/",
+        "yahoo": "https://travel.yahoo.co.jp/00052831/",
+        "jalan": "https://www.jalan.net/yad360224/"
+      },
+      "verified_note": "Earthboat Kitakaruizawa（一休・Yahoo!・じゃらんHTTP 200一致）"
+    },
+    "hous-agal-awaji": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "jalan": "https://www.jalan.net/yad389637/"
+      },
+      "verified_note": "HOUS_AGAL Beach Club & Villa 淡路（じゃらんHTTP 200一致）"
+    },
+    "j-island-awaji": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00051893/",
+        "yahoo": "https://travel.yahoo.co.jp/00051893/"
+      },
+      "verified_note": "プライベートヴィラAWAJI ジェイアイランド（既存一休 + Yahoo!追加）"
+    },
+    "kanon-soma": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00031272/",
+        "yahoo": "https://travel.yahoo.co.jp/00031272/",
+        "jalan": "https://www.jalan.net/yad393167/"
+      },
+      "verified_note": "空と海の隠れ家 碧ノ音（一休・Yahoo!・じゃらんHTTP 200一致）"
+    },
+    "kusatsu-now": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "jtb": "https://www.jtb.co.jp/kokunai-hotel/htl/3237A86/",
+        "ikyu": "https://www.ikyu.com/00002206/",
+        "yahoo": "https://travel.yahoo.co.jp/00002206/",
+        "jalan": "https://www.jalan.net/yad335720/"
+      },
+      "verified_note": "草津ナウリゾートホテル（4大OTAフルコンプリート）"
+    },
+    "lentement-awaji": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00051756/",
+        "yahoo": "https://travel.yahoo.co.jp/00051756/"
+      },
+      "verified_note": "Lentement suite-villa AWAJI（既存一休 + Yahoo!追加）"
+    },
+    "marinetopia-suite": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00050589/",
+        "yahoo": "https://travel.yahoo.co.jp/00050589/",
+        "jalan": "https://www.jalan.net/yad300551/"
+      },
+      "verified_note": "マリントピア・ザ・スイート（一休・Yahoo!・じゃらんHTTP 200一致）"
+    },
+    "mitoyotsuru-toji": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00052006/",
+        "yahoo": "https://travel.yahoo.co.jp/00052006/",
+        "jalan": "https://www.jalan.net/yad306266/"
+      },
+      "verified_note": "酒蔵宿 三豊鶴TOJI（既存一休 + Yahoo!・じゃらんHTTP 200追加）"
+    },
+    "moon-and-sun-atami": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00051474/",
+        "yahoo": "https://travel.yahoo.co.jp/00051474/"
+      },
+      "verified_note": "The Moon and Sun 熱海（一休・Yahoo! 00051474一致）"
+    },
+    "okuyugawara-yui": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00001700/",
+        "yahoo": "https://travel.yahoo.co.jp/00001700/"
+      },
+      "verified_note": "奥湯河原 結唯 -YUI-（既存一休 + Yahoo!追加）"
+    },
+    "old-rookie-kisarazu": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00052288/",
+        "yahoo": "https://travel.yahoo.co.jp/00052288/",
+        "jalan": "https://www.jalan.net/yad349778/"
+      },
+      "verified_note": "オールドルーキーサウナホテル木更津金田（既存一休 + Yahoo!・じゃらんHTTP 200追加）"
+    },
+    "others-iseshima": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00051905/",
+        "yahoo": "https://travel.yahoo.co.jp/00051905/"
+      },
+      "verified_note": "Others アザーズ伊勢志摩（一休・Yahoo! 00051905一致）"
+    },
+    "panipani-miyako": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "jalan": "https://www.jalan.net/yad313052/"
+      },
+      "verified_note": "J&M RESORT PaniPani（じゃらんHTTP 200一致）"
+    },
+    "satoyama-jujo-sen": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00002026/"
+      },
+      "verified_note": "里山十帖 THE HOUSE SEN（既存一休維持・ボタン順統一）"
+    },
+    "sauna-core-niyodogawa": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "jalan": "https://www.jalan.net/yad329597/"
+      },
+      "verified_note": "SAUNA CORE GLAMPING（じゃらんHTTP 200一致）"
+    },
+    "sepia-hiruzen": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "jtb": "https://www.jtb.co.jp/kokunai-hotel/htl/7126A06/",
+        "jalan": "https://www.jalan.net/yad366236/"
+      },
+      "verified_note": "岡山ひるぜん貸別荘ピーターパン（SEPIA棟・JTB/じゃらんHTTP 200＆セピア・サウナ記載確認）"
+    },
+    "soratomori": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00030532/",
+        "yahoo": "https://travel.yahoo.co.jp/00030532/",
+        "jalan": "https://www.jalan.net/yad337368/"
+      },
+      "verified_note": "東道後のそらともり（既存一休 + Yahoo!・じゃらんHTTP 200追加）"
+    },
+    "sou-rifu": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00052409/",
+        "yahoo": "https://travel.yahoo.co.jp/00052409/",
+        "jalan": "https://www.jalan.net/yad318870/"
+      },
+      "verified_note": "SOU.-SAUNA&HOTEL-（既存一休 + Yahoo!・じゃらんHTTP 200追加）"
+    },
+    "tawaraya-yamanaka": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "jtb": "https://www.jtb.co.jp/kokunai-hotel/htl/5368006/",
+        "yahoo": "https://travel.yahoo.co.jp/00030277/",
+        "jalan": "https://www.jalan.net/yad317168/"
+      },
+      "verified_note": "北陸・山中温泉 白鷺湯たわらや（JTB・Yahoo!・じゃらんHTTP 200一致）"
+    },
+    "tennojaku-amakusa": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "jtb": "https://www.jtb.co.jp/kokunai-hotel/htl/8311006/",
+        "ikyu": "https://www.ikyu.com/00003088/",
+        "yahoo": "https://travel.yahoo.co.jp/00003088/",
+        "jalan": "https://www.jalan.net/yad353044/"
+      },
+      "verified_note": "天ノ寂（4大OTAフルコンプリート）"
+    },
+    "the-hive-tateyama": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00052236/",
+        "yahoo": "https://travel.yahoo.co.jp/00052236/"
+      },
+      "verified_note": "The Hive（一休・Yahoo! 00052236一致）"
+    },
+    "umitoma-echizen": {
+      "tier": "B",
+      "prev_vc": false,
+      "otas": {
+        "jtb": "https://www.jtb.co.jp/kokunai-hotel/htl/5384A27/",
+        "ikyu": "https://www.ikyu.com/00052050/",
+        "yahoo": "https://travel.yahoo.co.jp/00052050/",
+        "jalan": "https://www.jalan.net/yad317032/"
+      },
+      "verified_note": "UMITOMA OCEANVIEW RESORT ECHIZEN（4大OTAフルコンプリート）"
+    },
+    "waraku-bettei": {
+      "tier": "C",
+      "prev_vc": true,
+      "otas": {
+        "ikyu": "https://www.ikyu.com/00051616/",
+        "yahoo": "https://travel.yahoo.co.jp/00051616/",
+        "jalan": "https://www.jalan.net/yad368273/"
+      },
+      "verified_note": "工芸ノ宿 和楽 別邸（既存一休 + Yahoo!・じゃらんHTTP 200追加）"
+    },
+    "yuluumu-mito": {
+      "tier": "A",
+      "prev_vc": false,
+      "otas": {
+        "jalan": "https://www.jalan.net/yad380347/"
+      },
+      "verified_note": "SPA＆ごはん ゆるうむ（じゃらんHTTP 200一致）"
+    }
+  },
+  "official_only_verified_no_eligible_vc_ota": {
+    "awaji-mare": "会員制・直販ヴィラ（4大OTA未掲載）",
+    "awana-awaji": "2026年6月開業直販ヴィラ（489ban専用）",
+    "bayfront-villa-tamate": "リゾグラ/楽天中心（VC 4大OTA未掲載）",
+    "coco-villa-minakami": "自社直販・Airbnb中心（VC 4大OTA未掲載）",
+    "dd-sauna-okayama": "貸切サウナ施設・公式予約専用",
+    "dotonbori-crystal2-bekkan": "公式LP専用サウナプラン（OTA上サウナ別館未確認のため安全除外）",
+    "earthboat-nojiriko": "公式・CHILLNN中心（JTBは別拠点黒姫のため除外）",
+    "earthboat-shirakabako": "公式・池の平直販中心（VC 4大OTA未掲載）",
+    "glammare-awaji": "リゾグラ・489ban直販中心（VC 4大OTA未掲載）",
+    "grandome-shimonoseki": "リゾグラ・公式直販中心（VC 4大OTA未掲載）",
+    "grappa-namerikawa": "リゾグラ・489ban直販中心（VC 4大OTA未掲載）",
+    "higenos-gujo": "CHILLNN・Airbnb直販中心（VC 4大OTA未掲載）",
+    "hotel-hoqa": "公式・海外OTA中心（VC 4大OTA未掲載）",
+    "infinity-setouchi": "公式・楽天・Airbnb中心（VC 4大OTA未掲載）",
+    "jp-house-obusa": "公式LINE完全予約制（OTA未掲載）",
+    "kanoa-yamanakako": "リゾグラ・489ban直販中心（VC 4大OTA未掲載）",
+    "kumo-lodge-hanamaki": "公式・Airbnb中心（じゃらんは観光ガイド枠のみで宿泊未掲載）",
+    "nest-biwako": "リゾグラ・489ban直販中心（VC 4大OTA未掲載）",
+    "oll-toyama": "公式・Airbnb直販中心（VC 4大OTA未掲載）",
+    "osakaya-en": "公式・楽天中心（Yahooは009枠のため安全除外）",
+    "ransui-kamogawa": "リゾグラ・公式直販中心（VC 4大OTA未掲載）",
+    "rosh-nankoku": "CHILLNN・Airbnb直販中心（VC 4大OTA未掲載）",
+    "sasasauna-awaji": "CHILLNN・公式直販中心（VC 4大OTA未掲載）",
+    "sauna-cottage-akiu": "CHILLNN・Airbnb中心（Yahooは009枠のため安全除外）",
+    "sauna-in-myoko": "CHILLNN・自社直販中心（VC 4大OTA未掲載）",
+    "sauna-villa-tamayura": "CHILLNN完全直販制（OTA未掲載）",
+    "sauna9-kitasando": "CHILLNN・Airbnb直販中心（VC 4大OTA未掲載）",
+    "sauna9-okutama": "自社直販・tabichat中心（VC 4大OTA未掲載）",
+    "scene88-awaji": "リゾグラ・489ban・楽天中心（VC 4大OTA未掲載）",
+    "seaside-terrace-kamogawa": "リゾグラ・公式直販中心（VC 4大OTA未掲載）",
+    "sss-katsuura": "公式・楽天中心（VC 4大OTA未掲載）",
+    "star-seven-itoshima": "楽天・Airbnb・Vacation STAY中心（VC 4大OTA未掲載）",
+    "taniike-so": "リゾグラ・公式直販中心（VC 4大OTA未掲載）",
+    "villa-virgin-valley-awaji": "2026年7月開業リゾグラ・489ban直販中心（VC 4大OTA未掲載）",
+    "yudo-awaji": "2026年10月開業リゾグラ・公式直販中心（VC 4大OTA未掲載）"
+  }
+}

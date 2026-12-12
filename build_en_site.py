@@ -1000,6 +1000,84 @@ def main() -> None:
             for r in REGIONS if r[0] != at["region_slug"]
         )
 
+        # Area -> Related English Guides internal links (including Winter 2026-27 guides)
+        area_guide_map: dict[str, list[tuple[str, str]]] = {
+            "hokkaido": [
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+                ("japan-ski-trip-private-sauna-chalets-hokkaido-nagano", "Japan Ski Trip Stays with Private Sauna: Niseko, Rusutsu & Hakuba"),
+                ("tattoo-friendly-sauna-cold-plunge-japan", "100% Tattoo-Friendly Private Sauna & Cold Plunge Stays in Japan"),
+            ],
+            "nagano": [
+                ("japan-ski-trip-private-sauna-chalets-hokkaido-nagano", "Japan Ski Trip Stays with Private Sauna: Niseko, Rusutsu & Hakuba"),
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+                ("luxury-onsen-ryokans-private-sauna-japan", "Luxury Onsen Ryokans & Villas in Japan with Private Sauna & Open-Air Bath"),
+            ],
+            "gunma": [
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+                ("japan-ski-trip-private-sauna-chalets-hokkaido-nagano", "Japan Ski Trip Stays with Private Sauna: Niseko, Rusutsu & Hakuba"),
+            ],
+            "niigata": [
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+                ("japan-ski-trip-private-sauna-chalets-hokkaido-nagano", "Japan Ski Trip Stays with Private Sauna: Niseko, Rusutsu & Hakuba"),
+            ],
+            "yamagata": [
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+                ("tattoo-friendly-sauna-cold-plunge-japan", "100% Tattoo-Friendly Private Sauna & Cold Plunge Stays in Japan"),
+            ],
+            "kanagawa": [
+                ("tattoo-friendly-private-sauna-onsen-near-tokyo", "Tattoo-Friendly Private Sauna & Onsen Ryokans Near Tokyo (2026)"),
+                ("hakone-mt-fuji-private-sauna-ryokans", "Best Tattoo-Friendly Private Sauna Ryokans in Hakone & Near Mt. Fuji"),
+                ("luxury-onsen-ryokans-private-sauna-japan", "Luxury Onsen Ryokans & Villas in Japan with Private Sauna & Open-Air Bath"),
+            ],
+            "yamanashi": [
+                ("tattoo-friendly-private-sauna-onsen-near-tokyo", "Tattoo-Friendly Private Sauna & Onsen Ryokans Near Tokyo (2026)"),
+                ("hakone-mt-fuji-private-sauna-ryokans", "Best Tattoo-Friendly Private Sauna Ryokans in Hakone & Near Mt. Fuji"),
+            ],
+            "shizuoka": [
+                ("tattoo-friendly-private-sauna-onsen-near-tokyo", "Tattoo-Friendly Private Sauna & Onsen Ryokans Near Tokyo (2026)"),
+                ("hakone-mt-fuji-private-sauna-ryokans", "Best Tattoo-Friendly Private Sauna Ryokans in Hakone & Near Mt. Fuji"),
+            ],
+            "hyogo": [
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+                ("kyoto-osaka-kansai-private-sauna-stays", "Best Private Sauna Hotels & Ryokans in Kyoto, Osaka, Arima Onsen & Kansai"),
+            ],
+            "tokyo": [
+                ("tokyo-private-in-room-sauna-hotels", "Tokyo Hotels with Private In-Room Sauna & Cold Plunge"),
+                ("tattoo-friendly-private-sauna-onsen-near-tokyo", "Tattoo-Friendly Private Sauna & Onsen Ryokans Near Tokyo (2026)"),
+            ],
+            "kyoto": [
+                ("kyoto-osaka-kansai-private-sauna-stays", "Best Private Sauna Hotels & Ryokans in Kyoto, Osaka, Arima Onsen & Kansai"),
+            ],
+            "osaka": [
+                ("kyoto-osaka-kansai-private-sauna-stays", "Best Private Sauna Hotels & Ryokans in Kyoto, Osaka, Arima Onsen & Kansai"),
+            ],
+            "kanto": [
+                ("tattoo-friendly-private-sauna-onsen-near-tokyo", "Tattoo-Friendly Private Sauna & Onsen Ryokans Near Tokyo (2026)"),
+                ("tokyo-private-in-room-sauna-hotels", "Tokyo Hotels with Private In-Room Sauna & Cold Plunge"),
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+            ],
+            "chubu": [
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+                ("japan-ski-trip-private-sauna-chalets-hokkaido-nagano", "Japan Ski Trip Stays with Private Sauna: Niseko, Rusutsu & Hakuba"),
+                ("tattoo-friendly-private-sauna-onsen-near-tokyo", "Tattoo-Friendly Private Sauna & Onsen Ryokans Near Tokyo (2026)"),
+            ],
+            "tohoku": [
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+            ],
+            "kansai": [
+                ("kyoto-osaka-kansai-private-sauna-stays", "Best Private Sauna Hotels & Ryokans in Kyoto, Osaka, Arima Onsen & Kansai"),
+                ("winter-snow-private-sauna-ryokans-japan", "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)"),
+            ],
+        }
+        rel_guides = area_guide_map.get(a_slug, [])
+        rel_guides_html = ""
+        if rel_guides:
+            rg_li = "".join(
+                f'<li><a href="../guides/{gs}.html">{esc(gt)}</a></li>'
+                for gs, gt in rel_guides
+            )
+            rel_guides_html = f'<h2>Related Comparison Guides</h2><ul>{rg_li}<li><a href="../guides/index.html">Browse all Japan private sauna guides</a></li></ul>\n'
+
         page_html = (
             render_head(
                 title=title,
@@ -1024,6 +1102,7 @@ def main() -> None:
             + pr_line + "\n"
             + sub_pills + "\n"
             + f'<section class="en-stay-grid" aria-label="Property listings in {esc(at["name_en"])}">{cards_html}</section>\n'
+            + rel_guides_html
             + '<h2>Explore Other Regions of Japan</h2>'
             + f'<div class="filter-bar">{other_regions}</div>\n'
             + '</main>\n'
@@ -1042,15 +1121,216 @@ def main() -> None:
         update_jp_hreflang(at["ja_file"], ja_url=ja_url, en_url=en_url, en_rel_nav=en_rel_for_jp)
 
     # ------------------------------------------------------------
-    # 4. Generate 5 High-CV English Comparison Guides + guides/index.html
+    # 4. Generate 8 High-CV English Comparison Guides (3 Winter Seasonal + 5 Core) + guides/index.html
     # ------------------------------------------------------------
+    def pick_items(slugs: list[str]) -> list[dict[str, Any]]:
+        out = []
+        for s in slugs:
+            if s not in by_slug:
+                raise RuntimeError(f"Unknown slug in English guide: {s}")
+            out.append(by_slug[s])
+        return out
+
+    def render_cards_grid(slugs: list[str]) -> str:
+        return '<section class="en-stay-grid">' + "".join(
+            render_stay_card(by_slug[s], "../hotel/", "../../") for s in slugs
+        ) + '</section>\n'
+
+    # Guide 1 (Winter 2026): Tattoo-Friendly Private Sauna & Onsen Near Tokyo (12 stays)
+    g1_hakone = ["hakone-fuga", "kitanokaze-saryo", "sengokuhara-cocon", "rakuten-terrace-hakone-kowakudani", "rakuten-villa-hakone-gora"]
+    g1_fuji = ["awaumi-kawaguchiko", "tsumugi-kawaguchiko", "rakuten-stay-villa-kawaguchiko-mori", "grandome-oshino", "edit-seven-gotemba"]
+    g1_atami = ["hakuunsou-yugawara", "ishinoya-atami"]
+    g1_all = g1_hakone + g1_fuji + g1_atami
+
+    g1_compare_rows = [
+        ("hakone-fuga", "Hakone Sengokuhara", "~95 min from Shinjuku (Romancecar + bus)", "Private open-air onsen bath", "Check Official Site", "From ¥71,280/night"),
+        ("kitanokaze-saryo", "Hakone Sengokuhara", "~95 min from Shinjuku", "Private open-air onsen + sky terrace", "Private Cold Plunge", "From ¥125,000/night"),
+        ("sengokuhara-cocon", "Hakone Sengokuhara", "~95 min from Shinjuku", "Private open-air onsen (all 5 suites)", "Private Cold Plunge", "From ¥72,000/night"),
+        ("rakuten-terrace-hakone-kowakudani", "Hakone Kowakudani", "~100 min from Shinjuku", "Private onsen bath + terrace", "Private Cold Plunge", "From ¥46,000/night"),
+        ("rakuten-villa-hakone-gora", "Hakone Gora", "~105 min from Shinjuku", "Private natural onsen (B02–B06)", "Private Cold Plunge", "Live Rates Online"),
+        ("awaumi-kawaguchiko", "Lake Kawaguchiko", "~115 min from Shinjuku (Fuji Excursion)", "Private natural onsen bath (all 16 villas)", "Private Cold Plunge", "From ¥42,000/night"),
+        ("tsumugi-kawaguchiko", "Lake Kawaguchiko", "~120 min from Shinjuku", "Private natural onsen (all 5 villas)", "Check Official Site", "Live Rates Online"),
+        ("rakuten-stay-villa-kawaguchiko-mori", "Lake Kawaguchiko", "~115 min from Shinjuku", "Private bath + in-room sauna", "Check Official Site", "Live Rates Online"),
+        ("grandome-oshino", "Mt. Fuji Oshino", "~120 min from Shinjuku", "Private natural onsen + wood-fired sauna", "Private Cold Plunge", "From ¥107,250/night"),
+        ("edit-seven-gotemba", "Fuji Gotemba", "~95 min from Shinjuku (highway bus)", "Private suite bath + Mt. Fuji access", "Chilled Cold Plunge", "Live Rates Online"),
+        ("hakuunsou-yugawara", "Yugawara Onsen", "~75 min from Tokyo (JR + taxi)", "Private river-view open-air onsen", "Private Cold Plunge", "From ¥61,600/night"),
+        ("ishinoya-atami", "Atami Onsen", "~55 min from Tokyo (Kodama Shinkansen)", "Private ocean-view onsen suite", "Private Cold Plunge", "From ¥26,400/night"),
+    ]
+    g1_table_rows = "".join(
+        f'<tr><td><a href="../hotel/{s}.html">{esc(by_slug[s]["name_en"])}</a></td>'
+        f'<td>{esc(area)}</td><td>{esc(time_s)}</td><td>{esc(onsen)}</td><td>{esc(cold)}</td><td>{esc(tier)}</td></tr>'
+        for s, area, time_s, onsen, cold, tier in g1_compare_rows
+    )
+    g1_body_html = (
+        '<h2>Why In-Room Sauna + Private Onsen Solves Japan\'s Tattoo Rules</h2>\n'
+        '<div class="en-guide-prose">'
+        '<p>Many classic Japanese hot spring towns around Hakone, Kawaguchiko, and Atami still enforce strict no-tattoo policies in shared public baths (<em>daiyokujo</em>) and separate men and women. Booking a guest room or standalone villa that includes <strong>both a private in-room sauna and your own private bath or natural onsen</strong> eliminates every restriction at once.</p>'
+        '<p>Unlike our broader <a href="hakone-mt-fuji-private-sauna-ryokans.html">26-stay Hakone &amp; Mt. Fuji regional catalog</a>, this curated winter shortlist focuses exclusively on <strong>12 verified properties reachable within 45 to 120 minutes from central Tokyo or Shinjuku</strong>, pairing crisp winter open-air rest with private thermal soaking and 100% Agoda online booking availability.</p>'
+        '</div>\n'
+        '<h2>Quick Comparison Table: Travel Time from Tokyo, Onsen Type, Cold Plunge &amp; Nightly Tier</h2>\n'
+        '<div class="en-compare-wrap"><table class="en-compare-table">'
+        '<thead><tr><th>Property</th><th>Area</th><th>From Tokyo / Shinjuku</th><th>Private Bath / Onsen</th><th>Cold Plunge</th><th>Verified Tier</th></tr></thead>'
+        f'<tbody>{g1_table_rows}</tbody></table></div>\n'
+        '<h2>Hakone: Traditional Onsen Ryokans &amp; Forest Villas (90 min from Shinjuku)</h2>\n'
+        '<p class="section-lead">Take the Odakyu Romancecar from Shinjuku to Hakone-Yumoto or the Tokaido Shinkansen to Odawara. All five stays below sit in the highland onsen districts of Sengokuhara, Kowakudani, and Gora.</p>\n'
+        + render_cards_grid(g1_hakone)
+        + '<h2>Lake Kawaguchiko &amp; Mt. Fuji Views: Winter Crisp-Air Sauna Villas</h2>\n'
+        '<p class="section-lead">December through February delivers the clearest Mt. Fuji visibility of the year. Step out of a private Finnish or wood-fired sauna into sub-zero mountain air around Kawaguchiko, Oshino, and Gotemba.</p>\n'
+        + render_cards_grid(g1_fuji)
+        + '<h2>Atami &amp; Yugawara: 45-Min Shinkansen Coastal Onsen Retreats</h2>\n'
+        '<p class="section-lead">For the shortest rail hop from Tokyo Station, Atami and neighboring Yugawara pair mild coastal winters with private natural hot springs and verified cold plunges.</p>\n'
+        + render_cards_grid(g1_atami)
+        + '<h2>Booking Tips for Winter 2026–2027 (Browser Booking Note &amp; Peak Dates)</h2>\n'
+        '<div class="en-guide-prose"><ul>'
+        '<li><strong>Select the exact Japanese room name:</strong> Several ryokans (such as Hakone Fuga, Hakuunsou, and ISHINOYA Atami) only include private saunas in specific suites. Check the Japanese room name listed on each Sauna Oyado property page before finalizing checkout.</li>'
+        '<li><strong>Peak winter dates sell out 60–90 days ahead:</strong> New Year (Dec 29–Jan 4), Lunar New Year, and Saturday nights in January–February fill first for 1-to-5-room luxury ryokans.</li>'
+        '<li><strong>Web browser booking tip:</strong> Please book via your web browser (not the Agoda mobile app) to preserve full room-name visibility, total-price comparison, and partner tracking.</li>'
+        '<li><strong>Explore full regional pages:</strong> Browse all stays in <a href="../area/kanagawa.html">Kanagawa (Hakone &amp; Yugawara)</a>, <a href="../area/yamanashi.html">Yamanashi (Mt. Fuji &amp; Kawaguchiko)</a>, and <a href="../area/shizuoka.html">Shizuoka (Atami, Izu &amp; Gotemba)</a>.</li>'
+        '</ul></div>\n'
+    )
+
+    # Guide 2 (Winter 2026-27): Best Winter Snow Private Sauna & Onsen Ryokans in Japan (18 stays)
+    g2_hokkaido = ["club-jozankei", "suizan-tei-jozankei", "kuriya-suizan", "suigan-honkan", "classe-hotel-otaru", "yumoto-noboribetsu", "kitakobushi-shiretoko", "hokkaido-hotel"]
+    g2_nagano_gunma = ["glamday-yamanofumoto", "essence-karuizawa", "earthboat-ueda-onsen", "rakuten-villa-kusatsu", "kusatsu-now"]
+    g2_niigata_yamagata = ["kahou-tsukioka", "satoyama-jujo-sen", "koyo-kaminoyama", "echo-yonezawa"]
+    g2_kinosaki = ["mikiya-kinosaki"]
+    g2_all = g2_hokkaido + g2_nagano_gunma + g2_niigata_yamagata + g2_kinosaki
+
+    g2_body_html = (
+        '<h2>What Makes Japanese Winter "Yukimi" Sauna &amp; Onsen Unique</h2>\n'
+        '<div class="en-guide-prose">'
+        '<p>In Japan, soaking in a steaming outdoor hot spring while snow falls around you is called <strong>yukimi-buro</strong> (snow-viewing bath). Pairing yukimi-buro with a private in-room sauna creates an unforgettable winter contrast ritual: deep Finnish heat, crisp sub-zero snow-air cool-downs on your private balcony or terrace, and immediate warm-up in mineral-rich natural hot spring water—all 100% tattoo-friendly.</p>'
+        '</div>\n'
+        '<div class="en-compare-wrap"><table class="en-compare-table">'
+        '<thead><tr><th>Snow Region</th><th>Best Yukimi Snow Window</th><th>Gateway Access</th><th>Verified Stays in Guide</th></tr></thead>'
+        '<tbody>'
+        '<tr><td><a href="../area/hokkaido.html">Hokkaido (Jozankei, Otaru, Noboribetsu, Shiretoko, Obihiro)</a></td><td>Mid-Dec – Late Mar</td><td>New Chitose Airport (CTS) / Sapporo</td><td>8 stays</td></tr>'
+        '<tr><td><a href="../area/nagano.html">Nagano</a> &amp; <a href="../area/gunma.html">Gunma (Kusatsu / Karuizawa / Ueda)</a></td><td>Late Dec – Mid-Mar</td><td>Hokuriku Shinkansen / JR Kusatsu Express</td><td>5 stays</td></tr>'
+        '<tr><td><a href="../area/niigata.html">Niigata</a> &amp; <a href="../area/yamagata.html">Yamagata (Snow Country)</a></td><td>Late Dec – Late Mar</td><td>Joetsu / Yamagata Shinkansen (2–2.5h from Tokyo)</td><td>4 stays</td></tr>'
+        '<tr><td><a href="../area/hyogo.html">Hyogo (Kinosaki Onsen)</a></td><td>Jan – Feb</td><td>JR Limited Express from Kyoto / Osaka (~2.5h)</td><td>1 stay (steam sauna suite)</td></tr>'
+        '</tbody></table></div>\n'
+        '<h2>Hokkaido Snow Onsen Sanctuaries (Jozankei, Otaru, Noboribetsu, Shiretoko, Obihiro)</h2>\n'
+        '<p class="section-lead">Hokkaido leads Japan in winter snow reliability. Jozankei Onsen sits just 50–60 minutes from central Sapporo, while Noboribetsu, Otaru, Obihiro, and UNESCO-listed Shiretoko deliver dramatic winter landscapes.</p>\n'
+        + render_cards_grid(g2_hokkaido)
+        + '<h2>Nagano &amp; Gunma Alpine Retreats (Karuizawa, Ueda, Kusatsu, Minakami)</h2>\n'
+        '<p class="section-lead">High-elevation hot spring resorts at 1,000m–1,200m deliver dry alpine snow and easy rail connections from Tokyo. Kusatsu Onsen is renowned for some of Japan\'s most potent natural acidic spring water.</p>\n'
+        + render_cards_grid(g2_nagano_gunma)
+        + '<h2>Snow Country Classics: Niigata &amp; Yamagata (Tsukioka, Tokamachi, Kaminoyama, Yonezawa)</h2>\n'
+        '<p class="section-lead">Japan\'s famous <em>Yukiguni</em> (Snow Country) along the Sea of Japan side piles meters of powder snow onto traditional ryokan roofs and century-old wooden kominka houses.</p>\n'
+        + render_cards_grid(g2_niigata_yamagata)
+        + '<h2>Western Japan Snow Onsen Gem: Kinosaki Onsen (Mikiya)</h2>\n'
+        '<p class="section-lead">For travelers based in Kyoto or Osaka, historic Kinosaki Onsen offers rare snowy winters in Kansai. Note that Mikiya\'s Special Room 22 features an in-room <strong>steam sauna</strong> (not a dry Finnish sauna) alongside its storied ryokan architecture. See also our <a href="kyoto-osaka-kansai-private-sauna-stays.html">Kyoto, Osaka &amp; Kansai Private Sauna Guide</a>.</p>\n'
+        + render_cards_grid(g2_kinosaki)
+        + '<h2>Winter Packing &amp; Rail Pass Access Guide (JR East / Hokkaido / Shinkansen)</h2>\n'
+        '<div class="en-guide-prose"><ul>'
+        '<li><strong>Rail access without winter driving:</strong> Jozankei (direct bus from Sapporo), Kusatsu (JR Limited Express + bus), Tsukioka/Tokamachi (Joetsu Shinkansen), Kaminoyama/Yonezawa (Yamagata Shinkansen), and Kinosaki Onsen (JR Kinosaki Express from Kyoto) are all reachable without renting a snow-tire car.</li>'
+        '<li><strong>Planning a ski-focused multi-night stay?</strong> Pair this ryokan guide with our dedicated <a href="japan-ski-trip-private-sauna-chalets-hokkaido-nagano.html">Japan Ski Trip Private Sauna Chalets &amp; Cabins Guide (Niseko, Rusutsu, Furano, Hakuba &amp; Myoko)</a>.</li>'
+        '<li><strong>Booking note:</strong> Please book via web browser (not the Agoda app) to preserve full room-type comparison and partner tracking.</li>'
+        '</ul></div>\n'
+    )
+
+    # Guide 3 (Winter 2026-27): Japan Ski Trip Stays with Private Sauna (12 stays, 100% Agoda)
+    g3_hokkaido = ["niseko-northern-annupuri", "sanu-niseko-1st", "erusa-rusutsu", "rusutsu-resort-wellness", "rakuten-stay-villa-furano", "dansetsu-sapporo"]
+    g3_nagano = ["earthboat-hakuba", "sui-hakuba", "earthboat-kurohime", "hotel-soboku"]
+    g3_gunma = ["earthboat-minakami-hodaigi", "earthboat-minakami-fujiwara"]
+    g3_all = g3_hokkaido + g3_nagano + g3_gunma
+
+    g3_matrix_rows = [
+        ("niseko-northern-annupuri", "Niseko Annupuri (Ski-in area)", "In-room sauna (new Dec 2025)", "Up to 2", "Private Cold Plunge + Winter Air"),
+        ("sanu-niseko-1st", "Niseko Grand Hirafu / Annupuri area", "Private cabin sauna (all units)", "Up to 6", "Snow-deck open-air rest"),
+        ("erusa-rusutsu", "Rusutsu Resort", "Private villa sauna (HARVIA stove)", "Up to 6", "Private winter terrace"),
+        ("rusutsu-resort-wellness", "Rusutsu Resort (Hotel)", "In-room barrel sauna (HARVIA stove)", "Up to 2", "Private Cold Plunge"),
+        ("rakuten-stay-villa-furano", "Furano Ski Resort", "Private villa sauna (up to 100°C)", "Up to 10", "Cold Plunge (Type A) + snow deck"),
+        ("dansetsu-sapporo", "Sapporo (Teine / Kokusai day-trip base)", "In-room Finnish sauna", "Up to 4", "Chilled Cold Plunge"),
+        ("earthboat-hakuba", "Hakuba Valley", "Wood-fired Finnish sauna (self-löyly)", "Up to 3", "Private Cold Plunge + snow deck"),
+        ("sui-hakuba", "Hakuba Valley (Lake Aoki)", "Private lakeside villa sauna (löyly)", "Up to 4", "Lakeside winter open-air rest"),
+        ("earthboat-kurohime", "Kurohime Kogen / Myoko corridor", "Wood-fired Finnish sauna", "Up to 6", "Private Cold Plunge + snow deck"),
+        ("hotel-soboku", "Myoko Kogen (Akakura / Suginohara)", "Private villa sauna (all 9 villas)", "Up to 5", "Private Cold Plunge + self-löyly"),
+        ("earthboat-minakami-hodaigi", "Minakami Hodaigi Ski Resort (slopeside)", "Wood-fired Finnish sauna", "Up to 3", "Private Cold Plunge + slopeside snow"),
+        ("earthboat-minakami-fujiwara", "Minakami Fujiwara Ski Resort (mid-slope)", "Wood-fired Finnish sauna", "Up to 3", "Private Cold Plunge + slopeside snow"),
+    ]
+    g3_table_html = "".join(
+        f'<tr><td><a href="../hotel/{s}.html">{esc(by_slug[s]["name_en"])}</a></td>'
+        f'<td>{esc(resort)}</td><td>{esc(stove)}</td><td>{esc(cap)}</td><td>{esc(plunge)}</td></tr>'
+        for s, resort, stove, cap, plunge in g3_matrix_rows
+    )
+    g3_body_html = (
+        '<h2>Why Private Sauna Is the Ultimate Japan Powder-Ski Recovery</h2>\n'
+        '<div class="en-guide-prose">'
+        '<p>After six hours skiing deep Japow in Niseko, Rusutsu, Furano, Hakuba, or Myoko, nothing recovers tired legs faster than stepping straight into your own private Finnish or wood-fired sauna—without waiting in line at a crowded resort bathhouse or worrying about public-bath tattoo rules. Every property below is <strong>100% verified from official Japanese sources and currently bookable online via Agoda</strong>, making 3-to-7-night group ski stays easy to compare and reserve.</p>'
+        '</div>\n'
+        '<h2>Hokkaido Powder Belt: Niseko, Rusutsu, Furano &amp; Sapporo Base</h2>\n'
+        '<p class="section-lead">From ski-adjacent Niseko Annupuri suites and 6-to-10-guest Furano &amp; Rusutsu villas to a chiller-equipped Sapporo base for Teine and Sapporo Kokusai powder days. See all <a href="../area/hokkaido.html">Hokkaido private sauna stays</a>.</p>\n'
+        + render_cards_grid(g3_hokkaido)
+        + '<h2>Nagano &amp; Myoko Alps: Hakuba, Kurohime, Togakushi &amp; Myoko Kogen</h2>\n'
+        '<p class="section-lead">Combine Japan\'s legendary Northern Alps ski terrain with lakeside villas and wood-fired sauna cabins across <a href="../area/nagano.html">Nagano</a> and <a href="../area/niigata.html">Niigata (Myoko)</a>.</p>\n'
+        + render_cards_grid(g3_nagano)
+        + '<h2>Gunma Backcountry &amp; Tokyo Weekend Ski: Minakami</h2>\n'
+        '<p class="section-lead">Just ~75 minutes from Tokyo via the Joetsu Shinkansen to Jomo-Kogen Station, <a href="../area/gunma.html">Gunma\'s Minakami valley</a> puts wood-fired Earthboat sauna cabins directly on the Hodaigi and Fujiwara ski slopes.</p>\n'
+        + render_cards_grid(g3_gunma)
+        + '<h2>Comparison Matrix: Nearest Ski Resort, Sauna Stove Type, Group Capacity &amp; Snow Plunge</h2>\n'
+        '<div class="en-compare-wrap"><table class="en-compare-table">'
+        '<thead><tr><th>Property</th><th>Nearest Ski Area</th><th>Sauna Stove / Format</th><th>Max Guests</th><th>Cold Plunge &amp; Snow Recovery</th></tr></thead>'
+        f'<tbody>{g3_table_html}</tbody></table></div>\n'
+        '<div class="en-guide-callout"><strong>Combining Ski Days with a Traditional Snow Onsen Ryokan?</strong> Pair your chalet stay with 1–2 nights from our <a href="winter-snow-private-sauna-ryokans-japan.html">Best Winter Snow Private Sauna &amp; Onsen Ryokans in Japan (18 Stays)</a>. Please book via web browser (not the Agoda app) to preserve price comparison tracking.</div>\n'
+    )
+
     guides_def = [
+        {
+            "slug": "tattoo-friendly-private-sauna-onsen-near-tokyo",
+            "seasonal": True,
+            "kicker": "Winter 2026–27 Near Tokyo",
+            "title": "Tattoo-Friendly Private Sauna & Onsen Ryokans Near Tokyo (2026)",
+            "meta_desc": "Compare 12 verified ryokans & villas within 2 hours of Tokyo (Hakone, Mt. Fuji, Kawaguchiko, Atami, Yugawara) featuring BOTH private in-room sauna and private onsen bath—100% tattoo-friendly.",
+            "lead": "Escape Tokyo in 45 to 120 minutes for a 100% tattoo-friendly winter retreat combining a private in-room sauna with your own private bath or natural hot spring across Hakone, Lake Kawaguchiko, Mt. Fuji Oshino, Gotemba, Atami, and Yugawara.",
+            "items": pick_items(g1_all),
+            "custom_body_html": g1_body_html,
+            "faqs": [
+                ("Are all 12 stays within 2 hours of Tokyo by public transit?",
+                 "Yes. Atami and Yugawara are 45–75 minutes from Tokyo Station via Shinkansen or JR Tokaido Line; Hakone is ~90–105 minutes from Shinjuku via Odakyu Romancecar; and Lake Kawaguchiko / Gotemba are roughly 95–120 minutes via Fuji Excursion train or direct highway bus."),
+                ("Do all rooms at these ryokans include a private sauna?",
+                 "Some villa resorts (such as Sengokuhara Cocon, AWAUMI Kawaguchiko, and Tsumugi Kawaguchiko) equip every unit, whereas larger ryokans only include private saunas in designated suites. Always match the exact Japanese room name shown on our property pages when booking."),
+            ],
+        },
+        {
+            "slug": "winter-snow-private-sauna-ryokans-japan",
+            "seasonal": True,
+            "kicker": "Winter 2026–27 Yukimi Guide",
+            "title": "Best Winter Snow Private Sauna & Onsen Ryokans in Japan (2026–27)",
+            "meta_desc": "Experience snow-view outdoor baths (yukimi-buro) and private in-room saunas in Hokkaido, Nagano, Kusatsu, Niigata, Yamagata & Kinosaki. 18 verified tattoo-friendly winter stays.",
+            "lead": "Step from your own private Finnish or steam sauna straight into snowy mountain air and steaming mineral hot springs. We verified 18 tattoo-friendly winter ryokans and cabins across Hokkaido, Nagano, Kusatsu, Niigata, Yamagata, and Kinosaki Onsen.",
+            "items": pick_items(g2_all),
+            "custom_body_html": g2_body_html,
+            "faqs": [
+                ("When is the best month for snow-view (yukimi) private onsen and sauna in Japan?",
+                 "January and February offer the highest snow reliability across all four regions (Hokkaido, Nagano/Kusatsu, Niigata/Yamagata, and Kinosaki). Hokkaido and northern alpine valleys often maintain deep snow from mid-December through late March."),
+                ("Can tattooed travelers enjoy these snow ryokans without restrictions?",
+                 "Yes. Every stay listed includes a private sauna inside your room, villa, or exclusive suite so public-bath tattoo rules do not interfere with your sauna session. Check individual property rules only if you also plan to visit shared main baths."),
+            ],
+        },
+        {
+            "slug": "japan-ski-trip-private-sauna-chalets-hokkaido-nagano",
+            "seasonal": True,
+            "kicker": "Winter 2026–27 Ski Recovery",
+            "title": "Japan Ski Trip Stays with Private Sauna: Niseko, Rusutsu & Hakuba",
+            "meta_desc": "Après-ski recovery with your own wood-fired or Finnish sauna. Compare 12 verified private sauna chalets, cabins & ski hotels in Niseko, Rusutsu, Furano, Hakuba, Myoko & Minakami.",
+            "lead": "Designed for multi-night powder trips in Hokkaido, the Nagano Alps, Myoko Kogen, and Minakami. All 12 chalets, wood-fired sauna cabins, and ski-base hotels below are officially verified and bookable online via Agoda for seamless 3-to-7-night ski stays.",
+            "items": pick_items(g3_all),
+            "custom_body_html": g3_body_html,
+            "faqs": [
+                ("Which Japan ski stays have wood-fired private saunas with snow plunge?",
+                 "Earthboat Hakuba, Earthboat Village Kurohime, Earthboat Minakami Hodaigi, and Earthboat Minakami Fujiwara all feature private wood-fired Finnish saunas with self-löyly and dedicated cold plunge / snow-deck cooling."),
+                ("Which chalets fit larger ski groups of 4 to 10 guests?",
+                 "Rakuten STAY VILLA Furano sleeps up to 10 guests, SANU 2nd Home Niseko 1st, Erusa Rusutsu, and Earthboat Kurohime accommodate up to 6, and HOTEL SOBOKU (Myoko) sleeps up to 5 per villa."),
+            ],
+        },
         {
             "slug": "hakone-mt-fuji-private-sauna-ryokans",
             "kicker": "Regional Comparison Guide",
             "title": "Best Tattoo-Friendly Private Sauna Ryokans in Hakone & Near Mt. Fuji",
             "meta_desc": "Compare verified private sauna ryokans and villas in Hakone, Lake Kawaguchiko, Gotemba, Atami, and Izu. 100% tattoo-friendly in-room saunas, cold plunges, and Agoda booking links.",
             "lead": "Hakone, Lake Kawaguchiko, Gotemba, and Atami/Izu are Japan's premier hot spring escapes within 1 to 2 hours of Tokyo. Because every stay below features a private sauna inside your guest room or villa, travelers with tattoos and couples can enjoy authentic Japanese sauna-and-onsen rituals with zero public-bath restrictions.",
+            "top_callout_html": '<div class="en-guide-callout"><strong>Looking for a curated winter shortlist?</strong> Compare our top 12 stays within 2 hours of Tokyo featuring BOTH private sauna and private onsen in <a href="tattoo-friendly-private-sauna-onsen-near-tokyo.html">Tattoo-Friendly Private Sauna &amp; Onsen Ryokans Near Tokyo (2026)</a>.</div>',
             "items": [
                 it for it in items_sorted
                 if it["pref_slug"] in ("kanagawa", "yamanashi", "shizuoka")
@@ -1068,6 +1348,7 @@ def main() -> None:
             "title": "Tokyo Hotels with Private In-Room Sauna & Cold Plunge",
             "meta_desc": "All 12 verified Tokyo hotels and stays with private in-room saunas or private sauna suites across Toranomon, Shinjuku, Asakusa, Meguro, Azabu, Ikebukuro, and Okutama.",
             "lead": "Skip crowded city bathhouses and public-bath tattoo bans. These verified Tokyo hotels let you step directly from a private Finnish sauna into your own cold plunge and bed — in Toranomon, Shinjuku, Asakusa, Azabu, Meguro, Ikebukuro, and nature-rich Okutama.",
+            "top_callout_html": '<div class="en-guide-callout"><strong>Adding a 1-night hot spring trip from Tokyo?</strong> See our <a href="tattoo-friendly-private-sauna-onsen-near-tokyo.html">12 Tattoo-Friendly Private Sauna &amp; Onsen Ryokans Near Tokyo (45–120 min)</a> or head north for snow in our <a href="winter-snow-private-sauna-ryokans-japan.html">Winter Snow Ryokans Guide</a>.</div>',
             "items": by_pref["tokyo"],
             "faqs": [
                 ("Can couples use private in-room saunas together in Tokyo?",
@@ -1082,6 +1363,7 @@ def main() -> None:
             "title": "Luxury Onsen Ryokans & Villas in Japan with Private Sauna & Open-Air Bath",
             "meta_desc": "Handpicked luxury Japanese onsen ryokans and private sauna villas featuring verified official photos, dedicated cold plunges, self-löyly, and open-air baths across Japan.",
             "lead": "Combining historic Japanese hot spring hospitality with modern Nordic sauna engineering, these luxury ryokans and private villas offer verified official photo galleries, dedicated cold plunges, open-air rest decks, and transparent rate benchmarks.",
+            "top_callout_html": '<div class="en-guide-callout"><strong>Visiting in winter (Dec–Mar)?</strong> Explore our seasonal <a href="winter-snow-private-sauna-ryokans-japan.html">Best Winter Snow Private Sauna &amp; Onsen Ryokans in Japan (18 Stays)</a> and <a href="japan-ski-trip-private-sauna-chalets-hokkaido-nagano.html">Ski Trip Private Sauna Chalets</a>.</div>',
             "items": [
                 it for it in items_sorted
                 if it["photos_en"] or (it["price_min"] is not None and int(it["price_min"]) >= 50000 and it["water_status"] in ("yes", "chiller"))
@@ -1099,6 +1381,7 @@ def main() -> None:
             "title": "100% Tattoo-Friendly Private Sauna & Cold Plunge Stays in Japan",
             "meta_desc": "Complete guide to enjoying authentic Japanese sauna, chiller cold plunge, and self-löyly with tattoos. Compare verified private sauna + cold plunge stays across Japan.",
             "lead": "Public onsen and traditional Japanese bathhouses frequently prohibit visible tattoos and separate guests by gender. Booking a stay with a private in-room sauna and dedicated cold plunge eliminates both barriers completely — giving you 24-hour control over temperature, self-löyly, and open-air rest.",
+            "top_callout_html": '<div class="en-guide-callout"><strong>Planning a quick Tokyo escape or winter snow trip?</strong> Compare <a href="tattoo-friendly-private-sauna-onsen-near-tokyo.html">12 Tattoo-Friendly Sauna &amp; Onsen Ryokans Near Tokyo</a> or <a href="winter-snow-private-sauna-ryokans-japan.html">18 Winter Snow Onsen Ryokans Across Japan</a>.</div>',
             "items": [
                 it for it in items_sorted
                 if it["water_status"] == "chiller" or (it["water_status"] == "yes" and it["loyly_status"] == "yes" and it["outdoor_status"] == "yes")
@@ -1116,6 +1399,7 @@ def main() -> None:
             "title": "Best Private Sauna Hotels & Ryokans in Kyoto, Osaka, Arima Onsen & Kansai",
             "meta_desc": "Compare verified private sauna hotels, historic ryokans, and Setouchi villas across Kyoto, Osaka, Kobe Sannomiya, Arima Onsen, Kinosaki, Awaji Island, Nara, and Lake Biwa.",
             "lead": "Kansai blends Japan's cultural capitals (Kyoto and Nara) with vibrant Osaka urban suites, legendary Arima and Kinosaki hot springs, and island sauna villas on Awaji Island and Lake Biwa. Here are the top verified private sauna stays across the region.",
+            "top_callout_html": '<div class="en-guide-callout"><strong>Chasing snow from Kyoto or Osaka?</strong> Kinosaki Onsen\'s Mikiya is featured alongside Hokkaido, Nagano, and Niigata in our <a href="winter-snow-private-sauna-ryokans-japan.html">Best Winter Snow Private Sauna &amp; Onsen Ryokans in Japan (2026–27)</a>.</div>',
             "items": by_region["kansai"][:30],
             "faqs": [
                 ("Which Kansai destination is best for combining sightseeing with a private sauna?",
@@ -1169,13 +1453,22 @@ def main() -> None:
             ],
         }
 
-        cards_html = "".join(render_stay_card(x, "../hotel/", "../../") for x in g_items)
+        if g.get("custom_body_html"):
+            main_sections_html = g["custom_body_html"]
+        else:
+            cards_html = "".join(render_stay_card(x, "../hotel/", "../../") for x in g_items)
+            main_sections_html = (
+                (g.get("top_callout_html", "") + "\n" if g.get("top_callout_html") else "")
+                + f'<h2>Verified Stays ({len(g_items)} Properties)</h2>'
+                + f'<section class="en-stay-grid">{cards_html}</section>\n'
+            )
+
         faq_html = "".join(
             f'<div class="en-faq-item"><h3>{esc(q)}</h3><p>{esc(a)}</p></div>'
             for q, a in g["faqs"]
         )
         pr_html = (
-            '<p class="en-browser-tip"><strong>Affiliate Disclosure (PR) &amp; Booking Tip:</strong> Agoda links below are affiliate links. For reliable pricing and partner tracking, please complete your reservation in your web browser rather than switching to the mobile app.</p>'
+            '<p class="en-browser-tip"><strong>Affiliate Disclosure (PR) &amp; Booking Tip:</strong> Agoda links below are affiliate links. For reliable pricing and partner tracking, please complete your reservation in your web browser (not the Agoda mobile app).</p>'
             if g_agoda > 0 else ""
         )
         other_guides = "".join(
@@ -1206,8 +1499,7 @@ def main() -> None:
             + f'<div class="en-guide-meta"><span>{len(g_items)} verified stays compared</span><span>Updated {TODAY}</span><span>100% official-source verified</span></div>'
             + '</section>\n'
             + pr_html + "\n"
-            + f'<h2>Verified Stays ({len(g_items)} Properties)</h2>'
-            + f'<section class="en-stay-grid">{cards_html}</section>\n'
+            + main_sections_html
             + '<h2>Frequently Asked Questions</h2>'
             + f'<div class="en-faq-list">{faq_html}</div>\n'
             + '<h2>More Japan Private Sauna Guides</h2>'
@@ -1216,9 +1508,20 @@ def main() -> None:
             + render_footer(root_prefix="../../", en_prefix="../", ja_switch_href="../../articles/", cf_token=cf_token)
         )
         (en_guides_dir / f"{g_slug}.html").write_text(g_html, encoding="utf-8")
-        sitemap_entries.append({"loc": en_url, "lastmod": TODAY, "priority": "0.8"})
+        sitemap_entries.append({"loc": en_url, "lastmod": TODAY, "priority": "0.9" if g.get("seasonal") else "0.8"})
 
     # Guides index page: en/guides/index.html
+    winter_guides = [g for g in guides_def if g.get("seasonal")]
+    core_guides = [g for g in guides_def if not g.get("seasonal")]
+    winter_banner_cards_guides = "".join(
+        f'<article class="en-winter-card">'
+        f'<div class="card-top"><span class="badge">{esc(g["kicker"])}</span><span class="spec-chip">{len(g["items"])} stays</span></div>'
+        f'<h3><a href="{g["slug"]}.html">{esc(g["title"])}</a></h3>'
+        f'<p>{esc(g["meta_desc"])}</p>'
+        f'<a class="card-more" href="{g["slug"]}.html">Read winter guide</a>'
+        f'</article>'
+        for g in winter_guides
+    )
     guide_cards = "".join(
         f'<article class="card">'
         f'<div class="card-top"><span class="badge">{esc(g["kicker"])}</span><span class="spec-chip">{len(g["items"])} stays</span></div>'
@@ -1226,13 +1529,13 @@ def main() -> None:
         f'<p>{esc(g["meta_desc"])}</p>'
         f'<a class="card-more" href="{g["slug"]}.html">Read comparison guide</a>'
         f'</article>'
-        for g in guides_def
+        for g in core_guides
     )
     guides_index_url = f"{SITE_URL}/en/guides/"
     guides_index_html = (
         render_head(
             title="Japan Private Sauna & Onsen Ryokan Guides (Tattoo-Friendly) | Sauna Oyado",
-            description="Curated English comparison guides to Japan's best tattoo-friendly private sauna ryokans, Tokyo in-room sauna hotels, Mt. Fuji/Hakone retreats, and cold plunge villas.",
+            description="Curated English comparison guides to Japan's best winter snow ryokans, ski-trip sauna chalets, Tokyo & Mt. Fuji onsen retreats, and tattoo-friendly cold plunge villas.",
             canonical=guides_index_url,
             root_prefix="../../",
             en_prefix="../",
@@ -1248,7 +1551,14 @@ def main() -> None:
         + '<main>\n'
         + '<nav class="crumb"><a href="../index.html">Home</a><span class="sep">›</span><span class="current">Guides</span></nav>\n'
         + '<h1>Japan Private Sauna &amp; Onsen Ryokan Guides</h1>\n'
-        + '<p class="lead">Destination and feature comparison guides built strictly from our verified 266-property Japan private sauna dataset.</p>\n'
+        + '<p class="lead">Destination and seasonal comparison guides built strictly from our verified 266-property Japan private sauna dataset.</p>\n'
+        + '<section class="en-winter-banner" aria-label="Seasonal Winter 2026-27 Guides">'
+        + '<p class="kicker">SEASONAL WINTER 2026–27 SPECIALS</p>'
+        + '<h2>Winter Snow Onsen, Ski Chalets &amp; Tokyo Weekend Guides</h2>'
+        + '<p>Our newest winter comparison guides for international travelers: snow-viewing (yukimi) ryokans, Niseko &amp; Hakuba ski chalets, and 100% tattoo-friendly onsen + sauna escapes within 2 hours of Tokyo.</p>'
+        + f'<div class="en-winter-grid">{winter_banner_cards_guides}</div>'
+        + '</section>\n'
+        + '<h2>Year-Round Regional &amp; Feature Guides</h2>\n'
         + f'<div class="grid">{guide_cards}</div>\n'
         + '</main>\n'
         + render_footer(root_prefix="../../", en_prefix="../", ja_switch_href="../../articles/", cf_token=cf_token)
@@ -1321,6 +1631,15 @@ def main() -> None:
             f'</div>'
         )
 
+    home_winter_cards = "".join(
+        f'<article class="en-winter-card">'
+        f'<div class="card-top"><span class="badge">{esc(g["kicker"])}</span><span class="spec-chip">{len(g["items"])} stays</span></div>'
+        f'<h3><a href="guides/{g["slug"]}.html">{esc(g["title"])}</a></h3>'
+        f'<p>{esc(g["meta_desc"])}</p>'
+        f'<a class="card-more" href="guides/{g["slug"]}.html">Open winter guide</a>'
+        f'</article>'
+        for g in winter_guides
+    )
     home_guide_cards = "".join(
         f'<article class="card">'
         f'<div class="card-top"><span class="badge">{esc(g["kicker"])}</span><span class="spec-chip">{len(g["items"])} stays</span></div>'
@@ -1328,7 +1647,7 @@ def main() -> None:
         f'<p>{esc(g["meta_desc"])}</p>'
         f'<a class="card-more" href="guides/{g["slug"]}.html">Open guide</a>'
         f'</article>'
-        for g in guides_def
+        for g in core_guides
     )
 
     region_options = "".join(
@@ -1415,6 +1734,12 @@ def main() -> None:
         + '<h2 id="official-photos">Official Photo Gallery Picks <span class="h2-note">10 properties · 30 permitted official photographs</span></h2>\n'
         + '<p class="section-lead">Explore real interior photographs of private saunas, cold plunges, and open-air terraces published with direct permission from each Japanese property.</p>\n'
         + f'<section class="en-photo-grid">{"".join(showcase_cards)}</section>\n'
+        + '<section class="en-winter-banner" id="winter-guides" aria-label="Seasonal Winter 2026-27 Guides">'
+        + '<p class="kicker">SEASONAL WINTER 2026–27 SPECIALS</p>'
+        + '<h2>Winter Snow Onsen, Ski Chalets &amp; Tokyo Weekend Guides</h2>'
+        + '<p>Plan your 2026–27 Japan winter trip with 100% tattoo-friendly private saunas: snow-viewing (yukimi) onsen ryokans, Niseko &amp; Hakuba ski chalets, and private onsen retreats within 2 hours of Tokyo.</p>'
+        + f'<div class="en-winter-grid">{home_winter_cards}</div>'
+        + '</section>\n'
         + '<h2 id="guides">Curated English Comparison Guides</h2>\n'
         + '<p class="section-lead">Start with our destination and feature guides tailored for international travelers visiting Japan.</p>\n'
         + f'<section class="grid">{home_guide_cards}</section>\n'
