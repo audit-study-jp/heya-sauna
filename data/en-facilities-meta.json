@@ -1,271 +1,1069 @@
 {
   "facilities": {
-    "9hotel-tenjin": {"name_en": "9HOTEL TENJIN", "subarea_en": "Tenjin / Nakasu, Fukuoka"},
-    "a-frame-villa-yatsugatake": {"name_en": "A-Frame Villa Yatsugatake", "subarea_en": "Hokuto, Yatsugatake, Yamanashi"},
-    "acoa-takashima": {"name_en": "ACOA Takashima", "subarea_en": "Takashima, Lake Biwa, Shiga"},
-    "aiken-villa-itoshima": {"name_en": "Dog-Friendly Private Sauna Villa Itoshima", "subarea_en": "Itoshima, Fukuoka"},
-    "androoms-naha": {"name_en": "Hotel Androoms Naha Port", "subarea_en": "Naha, Okinawa"},
-    "androoms-sapporo": {"name_en": "Hotel Androoms Sapporo Susukino", "subarea_en": "Susukino, Sapporo, Hokkaido"},
-    "annex-umine": {"name_en": "Annex Umine", "subarea_en": "Kannawa Onsen, Beppu, Oita"},
-    "arima-nebi": {"name_en": "Arima Onsen nebi", "subarea_en": "Arima Onsen, Kobe, Hyogo"},
-    "arkwood-terrace-zao": {"name_en": "Arkwood Terrace Zao", "subarea_en": "Togatta Onsen, Zao, Miyagi"},
-    "armeria-rozeo": {"name_en": "Hotel Kusakabe Armeria ROZEO", "subarea_en": "Gero Onsen, Gifu"},
-    "asunowa-fukui": {"name_en": "Asuwagawa Reto-Art asunowa", "subarea_en": "Fukui City, Fukui"},
-    "atami-fuga": {"name_en": "Atami Fuga", "subarea_en": "Atami Onsen, Shizuoka"},
-    "awaji-mare": {"name_en": "Residence Villa Awaji Mare", "subarea_en": "Sumoto, Awaji Island, Hyogo"},
-    "awana-awaji": {"name_en": "Awana Awaji", "subarea_en": "Minamiawaji, Awaji Island, Hyogo"},
-    "awaumi-kawaguchiko": {"name_en": "AWAUMI Fuji Kawaguchiko Resort", "subarea_en": "Lake Kawaguchiko, Mt. Fuji, Yamanashi"},
-    "base-layer-kobe": {"name_en": "BASE LAYER HOTEL KOBE SANNOMIYA", "subarea_en": "Sannomiya, Kobe, Hyogo"},
-    "base-layer-nagoya": {"name_en": "BASE LAYER HOTEL NAGOYA NISHIKI", "subarea_en": "Nishiki, Nagoya, Aichi"},
-    "bayfront-villa-tamate": {"name_en": "BAYFRONT VILLA TAMATE", "subarea_en": "Anan, Tokushima"},
-    "biaclyn-hakodate": {"name_en": "HOTEL BIACLYN HAKODATE", "subarea_en": "Hakodate, Hokkaido"},
-    "canalis-baycourt": {"name_en": "CANALIS Baycourt Resort & Spa Residence", "subarea_en": "Nanko, Osaka"},
-    "celevi-nanjo": {"name_en": "CELEVI NANJO", "subarea_en": "Nanjo, Okinawa"},
-    "celevi-yomitan": {"name_en": "CELEVI YOMITAN", "subarea_en": "Yomitan, Okinawa"},
-    "ci-koriyama": {"name_en": "HOTEL C&I KORIYAMA", "subarea_en": "Koriyama, Fukushima"},
-    "cinqs-hotel": {"name_en": "CINQS HOTEL", "subarea_en": "Namba, Osaka"},
-    "class-the-first": {"name_en": "CLASS THE FIRST Miyako Island", "subarea_en": "Miyako Island, Okinawa"},
-    "classe-hotel-otaru": {"name_en": "Otaru Asari Classe Hotel", "subarea_en": "Asarigawa Onsen, Otaru, Hokkaido"},
-    "club-jozankei": {"name_en": "Suizantei Club Jozankei", "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"},
-    "coco-villa-itoshima": {"name_en": "COCO VILLA Itoshima", "subarea_en": "Itoshima, Fukuoka"},
-    "coco-villa-kitakaruizawa": {"name_en": "COCO VILLA Kitakaruizawa 01", "subarea_en": "Kitakaruizawa, Gunma"},
-    "coco-villa-kujukuri": {"name_en": "COCO VILLA Kujukuri Ichinomiya", "subarea_en": "Kujukuri, Chiba"},
-    "coco-villa-minakami": {"name_en": "COCO VILLA Minakami", "subarea_en": "Minakami, Gunma"},
-    "coco-villa-okinawa-nakijin": {"name_en": "COCO VILLA Okinawa Nakijin", "subarea_en": "Nakijin, Northern Okinawa"},
-    "code-rooms-itoshima": {"name_en": "CODE ROOMS ITOSHIMA", "subarea_en": "Itoshima, Fukuoka"},
-    "coral-resort-aoshima": {"name_en": "CORAL RESORT VILLA aoshima", "subarea_en": "Aoshima, Miyazaki"},
-    "coral-resort-atsuhama": {"name_en": "CORAL RESORT atsuhama", "subarea_en": "Sumoto, Awaji Island, Hyogo"},
-    "cova-kakuda": {"name_en": "COVA KAKUDA", "subarea_en": "Ise-Shima, Mie"},
-    "crystal-villa-nanjo": {"name_en": "Crystal Villa Nanjo", "subarea_en": "Nanjo, Okinawa"},
-    "crystal-villa-shirahama": {"name_en": "Crystal Villa Shirahama", "subarea_en": "Shirahama Onsen, Wakayama"},
-    "crystal-villa-shirahama-parkside": {"name_en": "Crystal Villa Shirahama Parkside", "subarea_en": "Shirahama Onsen, Wakayama"},
-    "crystal-villa-shirarahama": {"name_en": "Crystal Villa Shirarahama Beach", "subarea_en": "Shirahama Onsen, Wakayama"},
-    "cymbals-iwaizumi": {"name_en": "CYMBALS Iwaizumi", "subarea_en": "Iwaizumi, Iwate"},
-    "dandan-yokoze": {"name_en": "DANDAN Yokoze", "subarea_en": "Chichibu / Yokoze, Saitama"},
-    "dansetsu-sapporo": {"name_en": "Dansetsu Sapporo", "subarea_en": "Sapporo, Hokkaido"},
-    "dd-sauna-okayama": {"name_en": "THE DD SAUNA", "subarea_en": "Okayama City, Okayama"},
-    "dotonbori-crystal2-bekkan": {"name_en": "Dotonbori Crystal Hotel II Annex", "subarea_en": "Dotonbori, Osaka"},
-    "dotonbori-crystal3": {"name_en": "Dotonbori Crystal Hotel III", "subarea_en": "Dotonbori, Osaka"},
-    "earthboat-hakuba": {"name_en": "Earthboat Hakuba", "subarea_en": "Hakuba, Nagano"},
-    "earthboat-kitakaruizawa": {"name_en": "Earthboat Kitakaruizawa", "subarea_en": "Kitakaruizawa, Gunma"},
-    "earthboat-kurohime": {"name_en": "Earthboat Village Kurohime", "subarea_en": "Kurohime, Nagano"},
-    "earthboat-minakami-fujiwara": {"name_en": "Earthboat Minakami Fujiwara", "subarea_en": "Minakami, Gunma"},
-    "earthboat-minakami-hodaigi": {"name_en": "Earthboat Minakami Hodaigi", "subarea_en": "Minakami Hodaigi, Gunma"},
-    "earthboat-nasu": {"name_en": "Earthboat Nasu", "subarea_en": "Nasu Onsen, Tochigi"},
-    "earthboat-nojiriko": {"name_en": "Earthboat Nojiriko", "subarea_en": "Lake Nojiri, Nagano"},
-    "earthboat-saitama-kawajima": {"name_en": "Earthboat Saitama Kawajima", "subarea_en": "Kawajima, Saitama"},
-    "earthboat-shirakabako": {"name_en": "Earthboat Shirakabako", "subarea_en": "Lake Shirakaba, Nagano"},
-    "earthboat-togakushi": {"name_en": "Earthboat Togakushi", "subarea_en": "Togakushi Highlands, Nagano"},
-    "earthboat-ueda-onsen": {"name_en": "Earthboat Ueda Onsen", "subarea_en": "Ueda, Nagano"},
-    "echo-yonezawa": {"name_en": "ECHo Namegawa Onsen", "subarea_en": "Yonezawa, Yamagata"},
-    "edit-seven-gotemba": {"name_en": "edit x seven Fuji Gotemba", "subarea_en": "Gotemba, Mt. Fuji, Shizuoka"},
-    "eni-suite-tennoji": {"name_en": "eni.suite tennoji", "subarea_en": "Tennoji, Osaka"},
-    "enishi-nara-sanjo": {"name_en": "Enishi Nara Sanjo", "subarea_en": "Nara City, Nara"},
-    "erusa-rusutsu": {"name_en": "Erusa Rusutsu", "subarea_en": "Rusutsu, Hokkaido"},
-    "essence-karuizawa": {"name_en": "ESSENCE KARUIZAWA", "subarea_en": "Karuizawa, Nagano"},
-    "fav-lux-hida-takayama": {"name_en": "FAV LUX Hida Takayama", "subarea_en": "Takayama, Gifu"},
-    "fav-lux-kagoshima": {"name_en": "FAV LUX Kagoshima Tenmonkan", "subarea_en": "Tenmonkan, Kagoshima"},
-    "fav-lux-miyazaki": {"name_en": "FAV LUX Miyazaki", "subarea_en": "Miyazaki City, Miyazaki"},
-    "fav-lux-nagasaki": {"name_en": "FAV LUX Nagasaki", "subarea_en": "Nagasaki City, Nagasaki"},
-    "fav-lux-sapporo-susukino": {"name_en": "FAV LUX Sapporo Susukino", "subarea_en": "Susukino, Sapporo, Hokkaido"},
-    "fuji-seiran": {"name_en": "Fuji Seiran", "subarea_en": "Heda, Numazu, Izu, Shizuoka"},
-    "fuji-villa-go": {"name_en": "Fuji Private Villa GO", "subarea_en": "Oishi, Lake Kawaguchiko, Yamanashi"},
-    "fumai-sauna-inn": {"name_en": "FUMAI SAUNA&INN", "subarea_en": "Matsue, Shimane"},
-    "fushio-kaku-yuzen": {"name_en": "Fushio Onsen Fushioukaku Bettei Yuzen", "subarea_en": "Fushio Onsen, Ikeda, Osaka"},
-    "gajoen-tokyo-lxr": {"name_en": "Gajoen Tokyo, LXR Hotels & Resorts", "subarea_en": "Meguro, Tokyo"},
-    "gekkoju-yufuin": {"name_en": "Gekkoju Yufuin", "subarea_en": "Yufuin Onsen, Oita"},
-    "giraffe-nakasu-haku": {"name_en": "hotel Giraffe Nakasu Haku", "subarea_en": "Nakasu, Fukuoka"},
-    "glamday-kawanone": {"name_en": "GLAMDAY STYLE HOTEL SUITE Kawanone", "subarea_en": "Karuizawa, Nagano"},
-    "glamday-yamanofumoto": {"name_en": "GLAMDAY STYLE HOTEL SUITE Yamanofumoto", "subarea_en": "Karuizawa, Nagano"},
-    "glammare-awaji": {"name_en": "GLAMP MARE Awaji", "subarea_en": "Awaji Island, Hyogo"},
-    "gokan-kotohira": {"name_en": "GOKAN KOTOHIRA — WOOD Villa", "subarea_en": "Kotohira, Kagawa"},
-    "good-nature-kyoto": {"name_en": "GOOD NATURE HOTEL KYOTO", "subarea_en": "Shijo Kawaramachi, Kyoto"},
-    "grandome-oshino": {"name_en": "Glampdome Fuji Oshino Villa Foresta", "subarea_en": "Oshino, Mt. Fuji, Yamanashi"},
-    "grandome-shimonoseki": {"name_en": "Glampdome Shimonoseki", "subarea_en": "Kanmon Strait, Shimonoseki, Yamaguchi"},
-    "grappa-namerikawa": {"name_en": "Namerikawa Granvilla Grappa", "subarea_en": "Namerikawa, Toyama"},
-    "hagiumi": {"name_en": "Hagiumi Private Seaside Hotel", "subarea_en": "Hagi, Yamaguchi"},
-    "hakkei-yubara": {"name_en": "Yubara Onsen Hakkei", "subarea_en": "Yubara Onsen, Okayama"},
-    "hakone-fuga": {"name_en": "Hakone Fuga", "subarea_en": "Sengokuhara, Hakone, Kanagawa"},
-    "hakuunsou-yugawara": {"name_en": "Manyo no Sato Hakuunsou", "subarea_en": "Yugawara Onsen, Kanagawa"},
-    "hibiki-no-yado": {"name_en": "Hibiki no Yado", "subarea_en": "Sukagawa, Fukushima"},
-    "higenos-gujo": {"name_en": "sauna & villa Higenos", "subarea_en": "Gujo, Gifu"},
-    "hitaru-ishibashitei": {"name_en": "hitaru Ishibashi-tei", "subarea_en": "Kitahiroshima, Hiroshima"},
-    "hokkaido-hotel": {"name_en": "Forest Spa Resort Hokkaido Hotel", "subarea_en": "Obihiro, Tokachi, Hokkaido"},
-    "hotel-anaga-totonou": {"name_en": "HOTEL ANAGA TOTONOU Suite Sumi", "subarea_en": "Awaji Island, Hyogo"},
-    "hotel-ao-kanazawa": {"name_en": "HOTEL AO KANAZAWA", "subarea_en": "Kanazawa, Ishikawa"},
-    "hotel-great-morning": {"name_en": "HOTEL GREAT MORNING", "subarea_en": "Hakata, Fukuoka"},
-    "hotel-h365": {"name_en": "HOTEL h365", "subarea_en": "Yuki, Ibaraki"},
-    "hotel-hisoca-ikebukuro": {"name_en": "hotel hisoca ikebukuro", "subarea_en": "Ikebukuro, Tokyo"},
-    "hotel-hoqa": {"name_en": "HOTEL HOQA Hanairo no Yu", "subarea_en": "Nagoya, Aichi"},
-    "hotel-mai-sakura-miyabi": {"name_en": "HOTEL MAI SAKURA MIYABI.", "subarea_en": "Nara City, Nara"},
-    "hotel-mazarium": {"name_en": "HOTEL MAZARIUM", "subarea_en": "Morioka, Iwate"},
-    "hotel-mei-fukuoka": {"name_en": "Hotel Mei Fukuoka Tenjin", "subarea_en": "Chuo Ward, Fukuoka"},
-    "hotel-minato-azabujuban": {"name_en": "HOTEL MINATO Azabujuban", "subarea_en": "Azabujuban, Minato-ku, Tokyo"},
-    "hotel-minato-nishiazabu": {"name_en": "HOTEL MINATO Nishiazabu", "subarea_en": "Nishiazabu, Minato-ku, Tokyo"},
-    "hotel-nansui": {"name_en": "hotel nansui", "subarea_en": "Kochi City, Kochi"},
-    "hotel-nuqu": {"name_en": "HOTEL NUQU", "subarea_en": "Yatomi, Aichi"},
-    "hotel-sails-osaka": {"name_en": "HOTEL SAILS", "subarea_en": "Osakako, Osaka"},
-    "hotel-soboku": {"name_en": "HOTEL SOBOKU", "subarea_en": "Myoko, Niigata"},
-    "hous-agal-awaji": {"name_en": "HOUS_AGAL Beach Club & Villa Awaji", "subarea_en": "Sumoto, Awaji Island, Hyogo"},
-    "housen-ruri": {"name_en": "Grandia Housen \"Ruri\"", "subarea_en": "Awara Onsen, Fukui"},
-    "il-azzurri": {"name_en": "Il Azzurri", "subarea_en": "Nishi-Izu, Shizuoka"},
-    "iluvio-motobu": {"name_en": "ILUVIO Resort Motobu", "subarea_en": "Motobu, Okinawa"},
-    "indigo-geo-house": {"name_en": "INDIGO GEO HOUSE #DS1", "subarea_en": "Uradome Coast, Iwami, Tottori"},
-    "infinity-setouchi": {"name_en": "INFINITY SETOUCHI", "subarea_en": "Sagishima Island, Mihara, Hiroshima"},
-    "ishinoya-atami": {"name_en": "ISHINOYA Atami", "subarea_en": "Atami Onsen, Shizuoka"},
-    "iza-omimaiko": {"name_en": "IZA Omimaiko", "subarea_en": "Omimaiko, Lake Biwa, Shiga"},
-    "j-island-awaji": {"name_en": "Private Villa AWAJI J-Island", "subarea_en": "Iwaya, Awaji Island, Hyogo"},
-    "jp-house-obusa": {"name_en": "JP HOUSE obusa", "subarea_en": "Mimasaka, Okayama"},
-    "kahou-tsukioka": {"name_en": "Shiratama no Yu Kahou", "subarea_en": "Tsukioka Onsen, Niigata"},
-    "kamome-pool-house": {"name_en": "KAMOME SLOW HOTEL POOL HOUSE", "subarea_en": "Awaji Island, Hyogo"},
-    "kanatanosato-wakayama": {"name_en": "Kanatanosato", "subarea_en": "Wakayama City, Wakayama"},
-    "kanoa-yamanakako": {"name_en": "KANOA THE VILLAS Fuji Yamanakako", "subarea_en": "Lake Yamanakako, Mt. Fuji, Yamanashi"},
-    "kanohotel-soga": {"name_en": "Kano Hotel & CABIN Chiba Soga", "subarea_en": "Soga, Chiba"},
-    "kanon-soma": {"name_en": "Ao no Ne (Kanon Soma)", "subarea_en": "Matsukawaura, Soma, Fukushima"},
-    "kasan-kirishima": {"name_en": "Tadayou Yado Kasan", "subarea_en": "Kirishima Onsen, Kagoshima"},
-    "kasumi-hanazumi": {"name_en": "Glamping KASUMI Hanazumi", "subarea_en": "Toon, Ehime"},
-    "kirinosato": {"name_en": "Meisui no Yado Kirinosato", "subarea_en": "Kirishima Onsen, Kagoshima"},
-    "kitakobushi-shiretoko": {"name_en": "Kitakobushi Shiretoko Hotel & Resort", "subarea_en": "Shiretoko, Hokkaido"},
-    "kitanokaze-saryo": {"name_en": "Kitano Kaze Saryo \"Shion\"", "subarea_en": "Sengokuhara, Hakone, Kanagawa"},
-    "konjakuso-nara": {"name_en": "Konjaku-So Nara Naramachi Sauna Villa", "subarea_en": "Naramachi, Nara"},
-    "konjakuso-tsutenkaku": {"name_en": "Konjaku-So Osaka Tsutenkaku Sauna Villa", "subarea_en": "Tsutenkaku, Osaka"},
-    "koshikano-onsen-glamping": {"name_en": "Koshikano Onsen", "subarea_en": "Kirishima, Kagoshima"},
-    "koyo-kaminoyama": {"name_en": "Nihon no Yado Koyo", "subarea_en": "Kaminoyama Onsen, Yamagata"},
-    "kumo-lodge-hanamaki": {"name_en": "Kumo Lodge Hanamaki", "subarea_en": "Hanamaki, Iwate"},
-    "kurashi-ine-ohara": {"name_en": "Kurashi Ine Ohara", "subarea_en": "Ine, Kyoto by the Sea"},
-    "kuriya-suizan": {"name_en": "Kuriya Suizan", "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"},
-    "kusatsu-now": {"name_en": "Kusatsu Now Resort Hotel", "subarea_en": "Kusatsu Onsen, Gunma"},
-    "lake-villa-chitose": {"name_en": "LAKE villa CHITOSE", "subarea_en": "Hikone, Lake Biwa, Shiga"},
-    "lakehide-konan": {"name_en": "Lakehide Konan", "subarea_en": "Lake Inawashiro, Fukushima"},
-    "lemon-farm-glamping": {"name_en": "LEMON FARM GLAMPING Shimanami", "subarea_en": "Ikuchijima Island, Onomichi, Hiroshima"},
-    "lentement-awaji": {"name_en": "Lentement suite-villa AWAJI", "subarea_en": "Sumoto, Awaji Island, Hyogo"},
-    "lepo-chahal": {"name_en": "HOTEL LEPO CHAHAL", "subarea_en": "Matsuyama, Ehime"},
-    "lequ-okinawa-chatan": {"name_en": "Lequ Okinawa Chatan Spa & Resort", "subarea_en": "Chatan American Village, Okinawa"},
-    "lien-tono": {"name_en": "Lien Tono", "subarea_en": "Tono, Iwate"},
-    "maikovilla-kobe": {"name_en": "Seaside Hotel Maiko Villa Kobe", "subarea_en": "Maiko, Kobe, Hyogo"},
-    "manga-art-room-jimbocho": {"name_en": "MANGA ART ROOM, JIMBOCHO", "subarea_en": "Jimbocho, Chiyoda-ku, Tokyo"},
-    "marine-base-awaji": {"name_en": "MARINE BASE AWAJI", "subarea_en": "Awaji Island, Hyogo"},
-    "marinetopia-suite": {"name_en": "Marinetopia the Suite", "subarea_en": "Amanohashidate, Miyazu, Kyoto"},
-    "mark-grand-hotel": {"name_en": "THE MARK GRAND HOTEL", "subarea_en": "Saitama-Shintoshin, Saitama"},
-    "merivas-motobu": {"name_en": "MERIVAS MOTOBU", "subarea_en": "Motobu, Okinawa"},
-    "mifuneyama-rakuen": {"name_en": "Mifuneyama Rakuen Hotel", "subarea_en": "Takeo Onsen, Saga"},
-    "mikiya-kinosaki": {"name_en": "Kinosaki Onsen Mikiya", "subarea_en": "Kinosaki Onsen, Toyooka, Hyogo"},
-    "milione-jozankei": {"name_en": "Jozankei Manseikaku Hotel Milione", "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"},
-    "minamikan-matsue": {"name_en": "Minamikan", "subarea_en": "Matsue Shinjiko Onsen, Shimane"},
-    "minato-toranomon": {"name_en": "HOTEL MINATO Toranomon", "subarea_en": "Toranomon / Shimbashi, Tokyo"},
-    "miratio-onna": {"name_en": "MIRATIO Onna", "subarea_en": "Onna Village, Okinawa"},
-    "mitoyotsuru-toji": {"name_en": "Sake Brewery Sauna & Inn Mitoyotsuru TOJI", "subarea_en": "Mitoyo, Kagawa"},
-    "mizutokaze-kumejima": {"name_en": "Mizutokaze Kumejima", "subarea_en": "Kume Island, Okinawa"},
-    "moana-coast": {"name_en": "Resort Hotel Moana Coast", "subarea_en": "Naruto, Tokushima"},
-    "moon-and-sun-atami": {"name_en": "The Moon and Sun BASE ATAMI", "subarea_en": "Atami Onsen, Shizuoka"},
-    "musiro-yokote": {"name_en": "MUSIRO STAY&SAUNA", "subarea_en": "Yokote, Akita"},
-    "nagisato-villa-clover": {"name_en": "NAGISATO VILLA CLOVER", "subarea_en": "Aji, Takamatsu, Kagawa"},
-    "namiji-notta": {"name_en": "Koyado Namiji / Sauna Notta", "subarea_en": "Daikonjima, Matsue, Shimane"},
-    "nasu-bettei-kai": {"name_en": "Nasu Bettei Kai — Suite 10", "subarea_en": "Nasu Onsen, Tochigi"},
-    "nasu-utopia": {"name_en": "Nasu Utopia", "subarea_en": "Nasu, Tochigi"},
-    "nest-biwako": {"name_en": "NEST Biwako", "subarea_en": "Makino, Lake Biwa, Shiga"},
-    "new-akan-hotel": {"name_en": "New Akan Hotel", "subarea_en": "Lake Akan Onsen, Hokkaido"},
-    "niseko-northern-annupuri": {"name_en": "Niseko Northern Resort An'nupuri", "subarea_en": "Niseko, Hokkaido"},
-    "oarai-park-hotel": {"name_en": "Oarai Park Hotel", "subarea_en": "Oarai, Ibaraki"},
-    "ocean-bridge-awaji": {"name_en": "Ocean Bridge Awaji", "subarea_en": "Iwaya, Awaji Island, Hyogo"},
-    "ocean-retreat-naruto": {"name_en": "Ocean Retreat NARUTO", "subarea_en": "Naruto, Tokushima"},
-    "ohm-nirasaki": {"name_en": "ohm nirasaki", "subarea_en": "Nirasaki, Yamanashi"},
-    "ohtaya-toba": {"name_en": "Ryokan Ohtaya HEALING STAY", "subarea_en": "Osatsu, Toba, Mie"},
-    "okura-tokyo-heritage": {"name_en": "The Okura Tokyo", "subarea_en": "Toranomon, Minato-ku, Tokyo"},
-    "okuyugawara-yui": {"name_en": "Okuyugawara YUI", "subarea_en": "Okuyugawara Onsen, Kanagawa"},
-    "old-rookie-kisarazu": {"name_en": "Old Rookie Sauna Hotel Kisarazu Kaneda", "subarea_en": "Kisarazu, Chiba"},
-    "oll-toyama": {"name_en": "OLL GUESTHOUSE and SAUNA", "subarea_en": "Toyama City, Toyama"},
-    "ond-hotel": {"name_en": "OND HOTEL", "subarea_en": "Takeo Onsen, Saga"},
-    "onesuite-the-grand": {"name_en": "One Suite THE GRAND Pool Villa Suite", "subarea_en": "Kouri Island, Okinawa"},
-    "osakaya-en": {"name_en": "Hotel & Sauna Osakaya En", "subarea_en": "Kaizuka, Osaka"},
-    "otanisanso": {"name_en": "Otani Sanso", "subarea_en": "Nagato Yumoto Onsen, Yamaguchi"},
-    "others-iseshima": {"name_en": "Others Ise-Shima", "subarea_en": "Ise-Shima, Mie"},
-    "oyu-kaike": {"name_en": "Oyu Hotel Kaike Onsen", "subarea_en": "Kaike Onsen, Yonago, Tottori"},
-    "panipani-miyako": {"name_en": "J&M RESORT PaniPani", "subarea_en": "Miyako Island, Okinawa"},
-    "platanus-shinyokohama": {"name_en": "Hotel Platanus Shin-Yokohama", "subarea_en": "Shin-Yokohama, Kanagawa"},
-    "privatepool-villa-motobu": {"name_en": "Private Pool Villa Motobu", "subarea_en": "Motobu, Okinawa"},
-    "rakuten-stay-house-amakusa": {"name_en": "Rakuten STAY HOUSE Amakusa", "subarea_en": "Amakusa, Kumamoto"},
-    "rakuten-stay-izumo": {"name_en": "Rakuten STAY Izumo", "subarea_en": "Izumo Taisha, Shimane"},
-    "rakuten-stay-villa-aso-kurokawa": {"name_en": "Rakuten STAY VILLA Aso Kurokawa", "subarea_en": "Kurokawa Onsen, Aso, Kumamoto"},
-    "rakuten-stay-villa-furano": {"name_en": "Rakuten STAY VILLA Furano", "subarea_en": "Furano, Hokkaido"},
-    "rakuten-stay-villa-kawaguchiko-mori": {"name_en": "Rakuten STAY VILLA Fuji Kawaguchiko Forest", "subarea_en": "Lake Kawaguchiko, Mt. Fuji, Yamanashi"},
-    "rakuten-stay-villa-nikko": {"name_en": "Rakuten STAY VILLA Nikko", "subarea_en": "Nikko, Tochigi"},
-    "rakuten-terrace-hakone-kowakudani": {"name_en": "Rakuten STAY TERRACE Hakone Kowakudani", "subarea_en": "Kowakudani, Hakone, Kanagawa"},
-    "rakuten-villa-hakone-gora": {"name_en": "Rakuten STAY VILLA Hakone Gora", "subarea_en": "Gora, Hakone, Kanagawa"},
-    "rakuten-villa-hakone-togendai": {"name_en": "Rakuten STAY VILLA Hakone Togendai", "subarea_en": "Lake Ashi / Togendai, Hakone, Kanagawa"},
-    "rakuten-villa-kamogawa": {"name_en": "Rakuten STAY VILLA Kamogawa", "subarea_en": "Kamogawa, Chiba"},
-    "rakuten-villa-kinugawa": {"name_en": "Rakuten STAY VILLA Kinugawa Riverside", "subarea_en": "Kinugawa Onsen, Nikko, Tochigi"},
-    "rakuten-villa-kusatsu": {"name_en": "Rakuten STAY VILLA Kusatsu Onsen", "subarea_en": "Kusatsu Onsen, Gunma"},
-    "ransui-kamogawa": {"name_en": "Ransui Kamogawa", "subarea_en": "Kamogawa, Chiba"},
-    "richmond-premier-tokyo-schole": {"name_en": "Richmond Hotel Premier Tokyo Schole", "subarea_en": "Oshiage / Tokyo Skytree, Tokyo"},
-    "richmond-sendai": {"name_en": "Richmond Hotel Sendai", "subarea_en": "Sendai Station Area, Miyagi"},
-    "rmogami-tozawa": {"name_en": "R;MOGAMI", "subarea_en": "Tozawa, Yamagata"},
-    "root2-hotel-kyoto": {"name_en": "THE ROOT2 HOTEL", "subarea_en": "Near Toji Temple, Kyoto"},
-    "rosh-nankoku": {"name_en": "ROSH Nankoku", "subarea_en": "Nankoku, Kochi"},
-    "rusutsu-resort-wellness": {"name_en": "Rusutsu Resort Hotel — Wellness Room", "subarea_en": "Rusutsu, Hokkaido"},
-    "sakura-garden-hotel-osaka": {"name_en": "SAKURA GARDEN HOTEL", "subarea_en": "Sakuranomiya, Osaka"},
-    "sakura-moana": {"name_en": "Sakura Moana", "subarea_en": "Fukaura, Aomori"},
-    "sand-beige-sanuki": {"name_en": "SAND BEIGE", "subarea_en": "Sanuki, Kagawa"},
-    "sanrriott-south-villa": {"name_en": "Universal front villa Sanrriott (SOUTH Villa)", "subarea_en": "Sakurajima / USJ Area, Osaka"},
-    "sanu-awajishima-1st": {"name_en": "SANU 2nd Home Awajishima 1st", "subarea_en": "Awaji Island, Hyogo"},
-    "sanu-niseko-1st": {"name_en": "SANU 2nd Home Niseko 1st", "subarea_en": "Niseko, Hokkaido"},
-    "sasasauna-awaji": {"name_en": "Sasa Sauna Awaji", "subarea_en": "Awaji Island, Hyogo"},
-    "satoyama-jujo-sen": {"name_en": "Satoyama Jujo THE HOUSE SEN", "subarea_en": "Tokamachi, Niigata"},
-    "sauna-core-niyodogawa": {"name_en": "SAUNA CORE GLAMPING", "subarea_en": "Niyodogawa, Kochi"},
-    "sauna-cottage-akiu": {"name_en": "Sauna Cottage Akiu", "subarea_en": "Akiu Onsen, Sendai, Miyagi"},
-    "sauna-in-myoko": {"name_en": "Sauna In Niigata Myoko Kogen", "subarea_en": "Myoko Kogen, Niigata"},
-    "sauna-villa-tamayura": {"name_en": "Sauna Villa Tamayura", "subarea_en": "Yoro, Gifu"},
-    "sauna-villa-zen": {"name_en": "SAUNA VILLA Zen", "subarea_en": "Nagano City, Nagano"},
-    "sauna9-kitasando": {"name_en": "Sauna In Tokyo Kitasando", "subarea_en": "Kitasando, Shibuya-ku, Tokyo"},
-    "sauna9-okutama": {"name_en": "Sauna In Tokyo Okutama", "subarea_en": "Okutama, Western Tokyo"},
-    "saunaland-asakusa": {"name_en": "SAUNALAND ASAKUSA", "subarea_en": "Asakusa, Taito-ku, Tokyo"},
-    "scene88-awaji": {"name_en": "Awaji Private Villa SCENE88", "subarea_en": "Awaji Island, Hyogo"},
-    "seaside-terrace-kamogawa": {"name_en": "Seaside Terrace Chiba Kamogawa", "subarea_en": "Kamogawa, Chiba"},
-    "sengokuhara-cocon": {"name_en": "Sengokuhara Cocon", "subarea_en": "Sengokuhara, Hakone, Kanagawa"},
-    "sepia-hiruzen": {"name_en": "SEPIA Hiruzen", "subarea_en": "Hiruzen Highlands, Okayama"},
-    "setre-himeji": {"name_en": "Setre Highland Villa Himeji \"TOTONOI\"", "subarea_en": "Himeji, Hyogo"},
-    "shuntou-an-beppu": {"name_en": "Totonoi no Yado Shuntou-an", "subarea_en": "Beppu Onsen, Oita"},
-    "sky-hill-izukogen": {"name_en": "SKY-HILL HOTEL Izu Kogen", "subarea_en": "Izu Kogen, Ito, Shizuoka"},
-    "soratomori": {"name_en": "Higashi-Dogo Soratomori", "subarea_en": "Higashi-Dogo Onsen, Matsuyama, Ehime"},
-    "sou-rifu": {"name_en": "SOU. -SAUNA&HOTEL-", "subarea_en": "Rifu, Miyagi"},
-    "sss-katsuura": {"name_en": "SSS Katsuura", "subarea_en": "Katsuura, Chiba"},
-    "star-seven-itoshima": {"name_en": "Star-Seven Itoshima", "subarea_en": "Itoshima, Fukuoka"},
-    "sui-hakuba": {"name_en": "Lakeside villa SUI HAKUBA", "subarea_en": "Lake Aoki, Hakuba / Omachi, Nagano"},
-    "suigan-honkan": {"name_en": "Suigan Honkan", "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"},
-    "suizan-tei-jozankei": {"name_en": "Jozankei Daiichi Hotel Suizantei", "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"},
-    "sunset-spa-aji": {"name_en": "Sunset SPA Resort AJI by SETO CLAS", "subarea_en": "Aji, Takamatsu, Kagawa"},
-    "taniike-so": {"name_en": "Private Pool & Sauna Villa TANIIKE SO", "subarea_en": "Minamiawaji, Awaji Island, Hyogo"},
-    "tawaraya-yamanaka": {"name_en": "Shirasagiyu Tawaraya", "subarea_en": "Yamanaka Onsen, Kaga, Ishikawa"},
-    "tennojaku-amakusa": {"name_en": "Tennojaku Amakusa", "subarea_en": "Kamiamakusa, Kumamoto"},
-    "the-hive-tateyama": {"name_en": "The Hive Tateyama", "subarea_en": "Tateyama, Toyama"},
-    "the-panali-miyako": {"name_en": "THE PANALI Miyako Island", "subarea_en": "Miyako Island, Okinawa"},
-    "totonoi-base-hiroshima": {"name_en": "TOTONOI BASE HIROSHIMA", "subarea_en": "Near Hiroshima Station, Hiroshima"},
-    "tou-shodoshima": {"name_en": "Shodoshima Meditation Sauna Villa \"tou\"", "subarea_en": "Shodoshima Island, Kagawa"},
-    "tovilla-niigata-honcho": {"name_en": "TOVILLA STAY Niigata Honcho", "subarea_en": "Niigata City, Niigata"},
-    "toya-manseikaku": {"name_en": "Toyako Manseikaku Hotel Lakeside Terrace", "subarea_en": "Lake Toya Onsen, Hokkaido"},
-    "tsumugi-kawaguchiko": {"name_en": "Tenku no Onsen Villa Tsumugi Kawaguchiko", "subarea_en": "Lake Kawaguchiko, Mt. Fuji, Yamanashi"},
-    "tsumunagi-kitaken": {"name_en": "Tsumunagi KITAKEN House", "subarea_en": "Mitoyo, Kagawa"},
-    "tsuruko-kanazawa": {"name_en": "Ryokan Tsuruko", "subarea_en": "Kanazawa, Ishikawa"},
-    "ume-yamazoe": {"name_en": "ume, yamazoe", "subarea_en": "Yamazoe, Nara"},
-    "umitoma-echizen": {"name_en": "UMITOMA OCEANVIEW RESORT ECHIZEN", "subarea_en": "Echizen Coast, Fukui"},
-    "unzen-kyushu-hanare": {"name_en": "Unzen Kyushu Hotel — Unzentei Hanare", "subarea_en": "Unzen Onsen, Nagasaki"},
-    "ureshino88": {"name_en": "Ureshino Yadoya", "subarea_en": "Ureshino Onsen, Saga"},
-    "villa-fontaine-shinjuku": {"name_en": "Hotel Villa Fontaine Tokyo-Shinjuku (Sauna Room)", "subarea_en": "Shinjuku, Tokyo"},
-    "villa-luar-awaji": {"name_en": "Villa LUAR Awaji", "subarea_en": "Fukura, Minamiawaji, Awaji Island, Hyogo"},
-    "villa-makino": {"name_en": "VILLA MAKINO", "subarea_en": "Makino, Lake Biwa, Shiga"},
-    "villa-matilda": {"name_en": "Villa Matilda", "subarea_en": "Hatsukaichi, Hiroshima"},
-    "villa-motobu": {"name_en": "The Pool & Sauna Villa MOTOBU", "subarea_en": "Motobu, Okinawa"},
-    "villa-virgin-valley-awaji": {"name_en": "Villa Virgin Valley Awaji", "subarea_en": "Awaji Island, Hyogo"},
-    "wakatsuki-tsuwano": {"name_en": "Wakatsuki Tsuwano \"Ichinoan\"", "subarea_en": "Tsuwano, Shimane"},
-    "waraku-bettei": {"name_en": "Kogei no Yado Waraku Bettei", "subarea_en": "Shizuoka City, Shizuoka"},
-    "y-hotel-hiroshima": {"name_en": "Y-HOTEL Hiroshima", "subarea_en": "Hiroshima City, Hiroshima"},
-    "yorozuya-hita": {"name_en": "Ryokan & Sauna Yorozuya Hita", "subarea_en": "Hita Onsen, Oita"},
-    "yudo-awaji": {"name_en": "Miketsukuni Awajishima Yudo", "subarea_en": "Minamiawaji, Awaji Island, Hyogo"},
-    "yuluumu-mito": {"name_en": "SPA & Gohan Yuluumu", "subarea_en": "Mito, Ibaraki"},
-    "yumoto-noboribetsu": {"name_en": "Hotel Yumoto Noboribetsu", "subarea_en": "Noboribetsu Onsen, Hokkaido"},
-    "yumotoso-kurokawa": {"name_en": "Kurokawa Onsen Ryokan Yumotoso", "subarea_en": "Kurokawa Onsen, Kumamoto"},
-    "yutoriba-atami": {"name_en": "YUTORIBASTAY ATAMI", "subarea_en": "Atami Onsen, Shizuoka"},
-    "zumi-terrace-miyako": {"name_en": "ZUMI TERRACE Uchinaamiya Resort Miyako", "subarea_en": "Miyako Island, Okinawa"}
+    "9hotel-tenjin": {
+      "name_en": "9HOTEL TENJIN",
+      "subarea_en": "Tenjin / Nakasu, Fukuoka"
+    },
+    "a-frame-villa-yatsugatake": {
+      "name_en": "A-Frame Villa Yatsugatake",
+      "subarea_en": "Hokuto, Yatsugatake, Yamanashi"
+    },
+    "acoa-takashima": {
+      "name_en": "ACOA Takashima",
+      "subarea_en": "Takashima, Lake Biwa, Shiga"
+    },
+    "aiken-villa-itoshima": {
+      "name_en": "Dog-Friendly Private Sauna Villa Itoshima",
+      "subarea_en": "Itoshima, Fukuoka"
+    },
+    "androoms-naha": {
+      "name_en": "Hotel Androoms Naha Port",
+      "subarea_en": "Naha, Okinawa"
+    },
+    "androoms-sapporo": {
+      "name_en": "Hotel Androoms Sapporo Susukino",
+      "subarea_en": "Susukino, Sapporo, Hokkaido"
+    },
+    "annex-umine": {
+      "name_en": "Annex Umine",
+      "subarea_en": "Kannawa Onsen, Beppu, Oita"
+    },
+    "arima-nebi": {
+      "name_en": "Arima Onsen nebi",
+      "subarea_en": "Arima Onsen, Kobe, Hyogo"
+    },
+    "arkwood-terrace-zao": {
+      "name_en": "Arkwood Terrace Zao",
+      "subarea_en": "Togatta Onsen, Zao, Miyagi"
+    },
+    "armeria-rozeo": {
+      "name_en": "Hotel Kusakabe Armeria ROZEO",
+      "subarea_en": "Gero Onsen, Gifu"
+    },
+    "asunowa-fukui": {
+      "name_en": "Asuwagawa Reto-Art asunowa",
+      "subarea_en": "Fukui City, Fukui"
+    },
+    "atami-fuga": {
+      "name_en": "Atami Fuga",
+      "subarea_en": "Atami Onsen, Shizuoka"
+    },
+    "awaji-mare": {
+      "name_en": "Residence Villa Awaji Mare",
+      "subarea_en": "Sumoto, Awaji Island, Hyogo"
+    },
+    "awana-awaji": {
+      "name_en": "Awana Awaji",
+      "subarea_en": "Minamiawaji, Awaji Island, Hyogo"
+    },
+    "awaumi-kawaguchiko": {
+      "name_en": "AWAUMI Fuji Kawaguchiko Resort",
+      "subarea_en": "Lake Kawaguchiko, Mt. Fuji, Yamanashi"
+    },
+    "base-layer-kobe": {
+      "name_en": "BASE LAYER HOTEL KOBE SANNOMIYA",
+      "subarea_en": "Sannomiya, Kobe, Hyogo"
+    },
+    "base-layer-nagoya": {
+      "name_en": "BASE LAYER HOTEL NAGOYA NISHIKI",
+      "subarea_en": "Nishiki, Nagoya, Aichi"
+    },
+    "bayfront-villa-tamate": {
+      "name_en": "BAYFRONT VILLA TAMATE",
+      "subarea_en": "Anan, Tokushima"
+    },
+    "biaclyn-hakodate": {
+      "name_en": "HOTEL BIACLYN HAKODATE",
+      "subarea_en": "Hakodate, Hokkaido"
+    },
+    "canalis-baycourt": {
+      "name_en": "CANALIS Baycourt Resort & Spa Residence",
+      "subarea_en": "Nanko, Osaka"
+    },
+    "celevi-nanjo": {
+      "name_en": "CELEVI NANJO",
+      "subarea_en": "Nanjo, Okinawa"
+    },
+    "celevi-yomitan": {
+      "name_en": "CELEVI YOMITAN",
+      "subarea_en": "Yomitan, Okinawa"
+    },
+    "ci-koriyama": {
+      "name_en": "HOTEL C&I KORIYAMA",
+      "subarea_en": "Koriyama, Fukushima"
+    },
+    "cinqs-hotel": {
+      "name_en": "CINQS HOTEL",
+      "subarea_en": "Namba, Osaka"
+    },
+    "class-the-first": {
+      "name_en": "CLASS THE FIRST Miyako Island",
+      "subarea_en": "Miyako Island, Okinawa"
+    },
+    "classe-hotel-otaru": {
+      "name_en": "Otaru Asari Classe Hotel",
+      "subarea_en": "Asarigawa Onsen, Otaru, Hokkaido"
+    },
+    "club-jozankei": {
+      "name_en": "Suizantei Club Jozankei",
+      "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"
+    },
+    "coco-villa-itoshima": {
+      "name_en": "COCO VILLA Itoshima",
+      "subarea_en": "Itoshima, Fukuoka"
+    },
+    "coco-villa-kitakaruizawa": {
+      "name_en": "COCO VILLA Kitakaruizawa 01",
+      "subarea_en": "Kitakaruizawa, Gunma"
+    },
+    "coco-villa-kujukuri": {
+      "name_en": "COCO VILLA Kujukuri Ichinomiya",
+      "subarea_en": "Kujukuri, Chiba"
+    },
+    "coco-villa-minakami": {
+      "name_en": "COCO VILLA Minakami",
+      "subarea_en": "Minakami, Gunma"
+    },
+    "coco-villa-okinawa-nakijin": {
+      "name_en": "COCO VILLA Okinawa Nakijin",
+      "subarea_en": "Nakijin, Northern Okinawa"
+    },
+    "code-rooms-itoshima": {
+      "name_en": "CODE ROOMS ITOSHIMA",
+      "subarea_en": "Itoshima, Fukuoka"
+    },
+    "coral-resort-aoshima": {
+      "name_en": "CORAL RESORT VILLA aoshima",
+      "subarea_en": "Aoshima, Miyazaki"
+    },
+    "coral-resort-atsuhama": {
+      "name_en": "CORAL RESORT atsuhama",
+      "subarea_en": "Sumoto, Awaji Island, Hyogo"
+    },
+    "cova-kakuda": {
+      "name_en": "COVA KAKUDA",
+      "subarea_en": "Ise-Shima, Mie"
+    },
+    "crystal-villa-nanjo": {
+      "name_en": "Crystal Villa Nanjo",
+      "subarea_en": "Nanjo, Okinawa"
+    },
+    "crystal-villa-shirahama": {
+      "name_en": "Crystal Villa Shirahama",
+      "subarea_en": "Shirahama Onsen, Wakayama"
+    },
+    "crystal-villa-shirahama-parkside": {
+      "name_en": "Crystal Villa Shirahama Parkside",
+      "subarea_en": "Shirahama Onsen, Wakayama"
+    },
+    "crystal-villa-shirarahama": {
+      "name_en": "Crystal Villa Shirarahama Beach",
+      "subarea_en": "Shirahama Onsen, Wakayama"
+    },
+    "cymbals-iwaizumi": {
+      "name_en": "CYMBALS Iwaizumi",
+      "subarea_en": "Iwaizumi, Iwate"
+    },
+    "dandan-yokoze": {
+      "name_en": "DANDAN Yokoze",
+      "subarea_en": "Chichibu / Yokoze, Saitama"
+    },
+    "dansetsu-sapporo": {
+      "name_en": "Dansetsu Sapporo",
+      "subarea_en": "Sapporo, Hokkaido"
+    },
+    "dd-sauna-okayama": {
+      "name_en": "THE DD SAUNA",
+      "subarea_en": "Okayama City, Okayama"
+    },
+    "dotonbori-crystal2-bekkan": {
+      "name_en": "Dotonbori Crystal Hotel II Annex",
+      "subarea_en": "Dotonbori, Osaka"
+    },
+    "dotonbori-crystal3": {
+      "name_en": "Dotonbori Crystal Hotel III",
+      "subarea_en": "Dotonbori, Osaka"
+    },
+    "earthboat-hakuba": {
+      "name_en": "Earthboat Hakuba",
+      "subarea_en": "Hakuba, Nagano"
+    },
+    "earthboat-kitakaruizawa": {
+      "name_en": "Earthboat Kitakaruizawa",
+      "subarea_en": "Kitakaruizawa, Gunma"
+    },
+    "earthboat-kurohime": {
+      "name_en": "Earthboat Village Kurohime",
+      "subarea_en": "Kurohime, Nagano"
+    },
+    "earthboat-minakami-fujiwara": {
+      "name_en": "Earthboat Minakami Fujiwara",
+      "subarea_en": "Minakami, Gunma"
+    },
+    "earthboat-minakami-hodaigi": {
+      "name_en": "Earthboat Minakami Hodaigi",
+      "subarea_en": "Minakami Hodaigi, Gunma"
+    },
+    "earthboat-nasu": {
+      "name_en": "Earthboat Nasu",
+      "subarea_en": "Nasu Onsen, Tochigi"
+    },
+    "earthboat-nojiriko": {
+      "name_en": "Earthboat Nojiriko",
+      "subarea_en": "Lake Nojiri, Nagano"
+    },
+    "earthboat-saitama-kawajima": {
+      "name_en": "Earthboat Saitama Kawajima",
+      "subarea_en": "Kawajima, Saitama"
+    },
+    "earthboat-shirakabako": {
+      "name_en": "Earthboat Shirakabako",
+      "subarea_en": "Lake Shirakaba, Nagano"
+    },
+    "earthboat-togakushi": {
+      "name_en": "Earthboat Togakushi",
+      "subarea_en": "Togakushi Highlands, Nagano"
+    },
+    "earthboat-ueda-onsen": {
+      "name_en": "Earthboat Ueda Onsen",
+      "subarea_en": "Ueda, Nagano"
+    },
+    "echo-yonezawa": {
+      "name_en": "ECHo Namegawa Onsen",
+      "subarea_en": "Yonezawa, Yamagata"
+    },
+    "edit-seven-gotemba": {
+      "name_en": "edit x seven Fuji Gotemba",
+      "subarea_en": "Gotemba, Mt. Fuji, Shizuoka"
+    },
+    "eni-suite-tennoji": {
+      "name_en": "eni.suite tennoji",
+      "subarea_en": "Tennoji, Osaka"
+    },
+    "enishi-nara-sanjo": {
+      "name_en": "Enishi Nara Sanjo",
+      "subarea_en": "Nara City, Nara"
+    },
+    "erusa-rusutsu": {
+      "name_en": "Erusa Rusutsu",
+      "subarea_en": "Rusutsu, Hokkaido"
+    },
+    "essence-karuizawa": {
+      "name_en": "ESSENCE KARUIZAWA",
+      "subarea_en": "Karuizawa, Nagano"
+    },
+    "fav-lux-hida-takayama": {
+      "name_en": "FAV LUX Hida Takayama",
+      "subarea_en": "Takayama, Gifu"
+    },
+    "fav-lux-kagoshima": {
+      "name_en": "FAV LUX Kagoshima Tenmonkan",
+      "subarea_en": "Tenmonkan, Kagoshima"
+    },
+    "fav-lux-miyazaki": {
+      "name_en": "FAV LUX Miyazaki",
+      "subarea_en": "Miyazaki City, Miyazaki"
+    },
+    "fav-lux-nagasaki": {
+      "name_en": "FAV LUX Nagasaki",
+      "subarea_en": "Nagasaki City, Nagasaki"
+    },
+    "fav-lux-sapporo-susukino": {
+      "name_en": "FAV LUX Sapporo Susukino",
+      "subarea_en": "Susukino, Sapporo, Hokkaido"
+    },
+    "fuji-seiran": {
+      "name_en": "Fuji Seiran",
+      "subarea_en": "Heda, Numazu, Izu, Shizuoka"
+    },
+    "fuji-villa-go": {
+      "name_en": "Fuji Private Villa GO",
+      "subarea_en": "Oishi, Lake Kawaguchiko, Yamanashi"
+    },
+    "fumai-sauna-inn": {
+      "name_en": "FUMAI SAUNA&INN",
+      "subarea_en": "Matsue, Shimane"
+    },
+    "fushio-kaku-yuzen": {
+      "name_en": "Fushio Onsen Fushioukaku Bettei Yuzen",
+      "subarea_en": "Fushio Onsen, Ikeda, Osaka"
+    },
+    "gajoen-tokyo-lxr": {
+      "name_en": "Gajoen Tokyo, LXR Hotels & Resorts",
+      "subarea_en": "Meguro, Tokyo"
+    },
+    "gekkoju-yufuin": {
+      "name_en": "Gekkoju Yufuin",
+      "subarea_en": "Yufuin Onsen, Oita"
+    },
+    "giraffe-nakasu-haku": {
+      "name_en": "hotel Giraffe Nakasu Haku",
+      "subarea_en": "Nakasu, Fukuoka"
+    },
+    "glamday-kawanone": {
+      "name_en": "GLAMDAY STYLE HOTEL SUITE Kawanone",
+      "subarea_en": "Karuizawa, Nagano"
+    },
+    "glamday-yamanofumoto": {
+      "name_en": "GLAMDAY STYLE HOTEL SUITE Yamanofumoto",
+      "subarea_en": "Karuizawa, Nagano"
+    },
+    "glammare-awaji": {
+      "name_en": "GLAMP MARE Awaji",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "gokan-kotohira": {
+      "name_en": "GOKAN KOTOHIRA — WOOD Villa",
+      "subarea_en": "Kotohira, Kagawa"
+    },
+    "good-nature-kyoto": {
+      "name_en": "GOOD NATURE HOTEL KYOTO",
+      "subarea_en": "Shijo Kawaramachi, Kyoto"
+    },
+    "grandome-oshino": {
+      "name_en": "Glampdome Fuji Oshino Villa Foresta",
+      "subarea_en": "Oshino, Mt. Fuji, Yamanashi"
+    },
+    "grandome-shimonoseki": {
+      "name_en": "Glampdome Shimonoseki",
+      "subarea_en": "Kanmon Strait, Shimonoseki, Yamaguchi"
+    },
+    "grappa-namerikawa": {
+      "name_en": "Namerikawa Granvilla Grappa",
+      "subarea_en": "Namerikawa, Toyama"
+    },
+    "hagiumi": {
+      "name_en": "Hagiumi Private Seaside Hotel",
+      "subarea_en": "Hagi, Yamaguchi"
+    },
+    "hakkei-yubara": {
+      "name_en": "Yubara Onsen Hakkei",
+      "subarea_en": "Yubara Onsen, Okayama"
+    },
+    "hakone-fuga": {
+      "name_en": "Hakone Fuga",
+      "subarea_en": "Sengokuhara, Hakone, Kanagawa"
+    },
+    "hakuunsou-yugawara": {
+      "name_en": "Manyo no Sato Hakuunsou",
+      "subarea_en": "Yugawara Onsen, Kanagawa"
+    },
+    "hibiki-no-yado": {
+      "name_en": "Hibiki no Yado",
+      "subarea_en": "Sukagawa, Fukushima"
+    },
+    "higenos-gujo": {
+      "name_en": "sauna & villa Higenos",
+      "subarea_en": "Gujo, Gifu"
+    },
+    "hitaru-ishibashitei": {
+      "name_en": "hitaru Ishibashi-tei",
+      "subarea_en": "Kitahiroshima, Hiroshima"
+    },
+    "hokkaido-hotel": {
+      "name_en": "Forest Spa Resort Hokkaido Hotel",
+      "subarea_en": "Obihiro, Tokachi, Hokkaido"
+    },
+    "hotel-anaga-totonou": {
+      "name_en": "HOTEL ANAGA TOTONOU Suite Sumi",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "hotel-ao-kanazawa": {
+      "name_en": "HOTEL AO KANAZAWA",
+      "subarea_en": "Kanazawa, Ishikawa"
+    },
+    "hotel-great-morning": {
+      "name_en": "HOTEL GREAT MORNING",
+      "subarea_en": "Hakata, Fukuoka"
+    },
+    "hotel-h365": {
+      "name_en": "HOTEL h365",
+      "subarea_en": "Yuki, Ibaraki"
+    },
+    "hotel-hisoca-ikebukuro": {
+      "name_en": "hotel hisoca ikebukuro",
+      "subarea_en": "Ikebukuro, Tokyo"
+    },
+    "hotel-hoqa": {
+      "name_en": "HOTEL HOQA Hanairo no Yu",
+      "subarea_en": "Nagoya, Aichi"
+    },
+    "hotel-mai-sakura-miyabi": {
+      "name_en": "HOTEL MAI SAKURA MIYABI.",
+      "subarea_en": "Nara City, Nara"
+    },
+    "hotel-mazarium": {
+      "name_en": "HOTEL MAZARIUM",
+      "subarea_en": "Morioka, Iwate"
+    },
+    "hotel-mei-fukuoka": {
+      "name_en": "Hotel Mei Fukuoka Tenjin",
+      "subarea_en": "Chuo Ward, Fukuoka"
+    },
+    "hotel-minato-azabujuban": {
+      "name_en": "HOTEL MINATO Azabujuban",
+      "subarea_en": "Azabujuban, Minato-ku, Tokyo"
+    },
+    "hotel-minato-nishiazabu": {
+      "name_en": "HOTEL MINATO Nishiazabu",
+      "subarea_en": "Nishiazabu, Minato-ku, Tokyo"
+    },
+    "hotel-nansui": {
+      "name_en": "hotel nansui",
+      "subarea_en": "Kochi City, Kochi"
+    },
+    "hotel-nuqu": {
+      "name_en": "HOTEL NUQU",
+      "subarea_en": "Yatomi, Aichi"
+    },
+    "hotel-sails-osaka": {
+      "name_en": "HOTEL SAILS",
+      "subarea_en": "Osakako, Osaka"
+    },
+    "hotel-soboku": {
+      "name_en": "HOTEL SOBOKU",
+      "subarea_en": "Myoko, Niigata"
+    },
+    "hous-agal-awaji": {
+      "name_en": "HOUS_AGAL Beach Club & Villa Awaji",
+      "subarea_en": "Sumoto, Awaji Island, Hyogo"
+    },
+    "housen-ruri": {
+      "name_en": "Grandia Housen \"Ruri\"",
+      "subarea_en": "Awara Onsen, Fukui"
+    },
+    "il-azzurri": {
+      "name_en": "Il Azzurri",
+      "subarea_en": "Nishi-Izu, Shizuoka"
+    },
+    "iluvio-motobu": {
+      "name_en": "ILUVIO Resort Motobu",
+      "subarea_en": "Motobu, Okinawa"
+    },
+    "indigo-geo-house": {
+      "name_en": "INDIGO GEO HOUSE #DS1",
+      "subarea_en": "Uradome Coast, Iwami, Tottori"
+    },
+    "infinity-setouchi": {
+      "name_en": "INFINITY SETOUCHI",
+      "subarea_en": "Sagishima Island, Mihara, Hiroshima"
+    },
+    "ishinoya-atami": {
+      "name_en": "ISHINOYA Atami",
+      "subarea_en": "Atami Onsen, Shizuoka"
+    },
+    "iza-omimaiko": {
+      "name_en": "IZA Omimaiko",
+      "subarea_en": "Omimaiko, Lake Biwa, Shiga"
+    },
+    "j-island-awaji": {
+      "name_en": "Private Villa AWAJI J-Island",
+      "subarea_en": "Iwaya, Awaji Island, Hyogo"
+    },
+    "jp-house-obusa": {
+      "name_en": "JP HOUSE obusa",
+      "subarea_en": "Mimasaka, Okayama"
+    },
+    "kahou-tsukioka": {
+      "name_en": "Shiratama no Yu Kahou",
+      "subarea_en": "Tsukioka Onsen, Niigata"
+    },
+    "kamome-pool-house": {
+      "name_en": "KAMOME SLOW HOTEL POOL HOUSE",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "kanatanosato-wakayama": {
+      "name_en": "Kanatanosato",
+      "subarea_en": "Wakayama City, Wakayama"
+    },
+    "kanoa-yamanakako": {
+      "name_en": "KANOA THE VILLAS Fuji Yamanakako",
+      "subarea_en": "Lake Yamanakako, Mt. Fuji, Yamanashi"
+    },
+    "kanohotel-soga": {
+      "name_en": "Kano Hotel & CABIN Chiba Soga",
+      "subarea_en": "Soga, Chiba"
+    },
+    "kanon-soma": {
+      "name_en": "Ao no Ne (Kanon Soma)",
+      "subarea_en": "Matsukawaura, Soma, Fukushima"
+    },
+    "kasan-kirishima": {
+      "name_en": "Tadayou Yado Kasan",
+      "subarea_en": "Kirishima Onsen, Kagoshima"
+    },
+    "kasumi-hanazumi": {
+      "name_en": "Glamping KASUMI Hanazumi",
+      "subarea_en": "Toon, Ehime"
+    },
+    "kirinosato": {
+      "name_en": "Meisui no Yado Kirinosato",
+      "subarea_en": "Kirishima Onsen, Kagoshima"
+    },
+    "kitakobushi-shiretoko": {
+      "name_en": "Kitakobushi Shiretoko Hotel & Resort",
+      "subarea_en": "Shiretoko, Hokkaido"
+    },
+    "kitanokaze-saryo": {
+      "name_en": "Kitano Kaze Saryo \"Shion\"",
+      "subarea_en": "Sengokuhara, Hakone, Kanagawa"
+    },
+    "konjakuso-nara": {
+      "name_en": "Konjaku-So Nara Naramachi Sauna Villa",
+      "subarea_en": "Naramachi, Nara"
+    },
+    "konjakuso-tsutenkaku": {
+      "name_en": "Konjaku-So Osaka Tsutenkaku Sauna Villa",
+      "subarea_en": "Tsutenkaku, Osaka"
+    },
+    "koshikano-onsen-glamping": {
+      "name_en": "Koshikano Onsen",
+      "subarea_en": "Kirishima, Kagoshima"
+    },
+    "koyo-kaminoyama": {
+      "name_en": "Nihon no Yado Koyo",
+      "subarea_en": "Kaminoyama Onsen, Yamagata"
+    },
+    "kumo-lodge-hanamaki": {
+      "name_en": "Kumo Lodge Hanamaki",
+      "subarea_en": "Hanamaki, Iwate"
+    },
+    "kurashi-ine-ohara": {
+      "name_en": "Kurashi Ine Ohara",
+      "subarea_en": "Ine, Kyoto by the Sea"
+    },
+    "kuriya-suizan": {
+      "name_en": "Kuriya Suizan",
+      "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"
+    },
+    "kusatsu-now": {
+      "name_en": "Kusatsu Now Resort Hotel",
+      "subarea_en": "Kusatsu Onsen, Gunma"
+    },
+    "lake-villa-chitose": {
+      "name_en": "LAKE villa CHITOSE",
+      "subarea_en": "Hikone, Lake Biwa, Shiga"
+    },
+    "lakehide-konan": {
+      "name_en": "Lakehide Konan",
+      "subarea_en": "Lake Inawashiro, Fukushima"
+    },
+    "lemon-farm-glamping": {
+      "name_en": "LEMON FARM GLAMPING Shimanami",
+      "subarea_en": "Ikuchijima Island, Onomichi, Hiroshima"
+    },
+    "lentement-awaji": {
+      "name_en": "Lentement suite-villa AWAJI",
+      "subarea_en": "Sumoto, Awaji Island, Hyogo"
+    },
+    "lepo-chahal": {
+      "name_en": "HOTEL LEPO CHAHAL",
+      "subarea_en": "Matsuyama, Ehime"
+    },
+    "lequ-okinawa-chatan": {
+      "name_en": "Lequ Okinawa Chatan Spa & Resort",
+      "subarea_en": "Chatan American Village, Okinawa"
+    },
+    "lien-tono": {
+      "name_en": "Lien Tono",
+      "subarea_en": "Tono, Iwate"
+    },
+    "maikovilla-kobe": {
+      "name_en": "Seaside Hotel Maiko Villa Kobe",
+      "subarea_en": "Maiko, Kobe, Hyogo"
+    },
+    "manga-art-room-jimbocho": {
+      "name_en": "MANGA ART ROOM, JIMBOCHO",
+      "subarea_en": "Jimbocho, Chiyoda-ku, Tokyo"
+    },
+    "marine-base-awaji": {
+      "name_en": "MARINE BASE AWAJI",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "marinetopia-suite": {
+      "name_en": "Marinetopia the Suite",
+      "subarea_en": "Amanohashidate, Miyazu, Kyoto"
+    },
+    "mark-grand-hotel": {
+      "name_en": "THE MARK GRAND HOTEL",
+      "subarea_en": "Saitama-Shintoshin, Saitama"
+    },
+    "merivas-motobu": {
+      "name_en": "MERIVAS MOTOBU",
+      "subarea_en": "Motobu, Okinawa"
+    },
+    "mifuneyama-rakuen": {
+      "name_en": "Mifuneyama Rakuen Hotel",
+      "subarea_en": "Takeo Onsen, Saga"
+    },
+    "mikiya-kinosaki": {
+      "name_en": "Kinosaki Onsen Mikiya",
+      "subarea_en": "Kinosaki Onsen, Toyooka, Hyogo"
+    },
+    "milione-jozankei": {
+      "name_en": "Jozankei Manseikaku Hotel Milione",
+      "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"
+    },
+    "minamikan-matsue": {
+      "name_en": "Minamikan",
+      "subarea_en": "Matsue Shinjiko Onsen, Shimane"
+    },
+    "minato-toranomon": {
+      "name_en": "HOTEL MINATO Toranomon",
+      "subarea_en": "Toranomon / Shimbashi, Tokyo"
+    },
+    "miratio-onna": {
+      "name_en": "MIRATIO Onna",
+      "subarea_en": "Onna Village, Okinawa"
+    },
+    "mitoyotsuru-toji": {
+      "name_en": "Sake Brewery Sauna & Inn Mitoyotsuru TOJI",
+      "subarea_en": "Mitoyo, Kagawa"
+    },
+    "mizutokaze-kumejima": {
+      "name_en": "Mizutokaze Kumejima",
+      "subarea_en": "Kume Island, Okinawa"
+    },
+    "moana-coast": {
+      "name_en": "Resort Hotel Moana Coast",
+      "subarea_en": "Naruto, Tokushima"
+    },
+    "moon-and-sun-atami": {
+      "name_en": "The Moon and Sun BASE ATAMI",
+      "subarea_en": "Atami Onsen, Shizuoka"
+    },
+    "musiro-yokote": {
+      "name_en": "MUSIRO STAY&SAUNA",
+      "subarea_en": "Yokote, Akita"
+    },
+    "nagisato-villa-clover": {
+      "name_en": "NAGISATO VILLA CLOVER",
+      "subarea_en": "Aji, Takamatsu, Kagawa"
+    },
+    "namiji-notta": {
+      "name_en": "Koyado Namiji / Sauna Notta",
+      "subarea_en": "Daikonjima, Matsue, Shimane"
+    },
+    "nasu-bettei-kai": {
+      "name_en": "Nasu Bettei Kai — Suite 10",
+      "subarea_en": "Nasu Onsen, Tochigi"
+    },
+    "nasu-utopia": {
+      "name_en": "Nasu Utopia",
+      "subarea_en": "Nasu, Tochigi"
+    },
+    "nest-biwako": {
+      "name_en": "NEST Biwako",
+      "subarea_en": "Makino, Lake Biwa, Shiga"
+    },
+    "new-akan-hotel": {
+      "name_en": "New Akan Hotel",
+      "subarea_en": "Lake Akan Onsen, Hokkaido"
+    },
+    "niseko-northern-annupuri": {
+      "name_en": "Niseko Northern Resort An'nupuri",
+      "subarea_en": "Niseko, Hokkaido"
+    },
+    "oarai-park-hotel": {
+      "name_en": "Oarai Park Hotel",
+      "subarea_en": "Oarai, Ibaraki"
+    },
+    "ocean-bridge-awaji": {
+      "name_en": "Ocean Bridge Awaji",
+      "subarea_en": "Iwaya, Awaji Island, Hyogo"
+    },
+    "ocean-retreat-naruto": {
+      "name_en": "Ocean Retreat NARUTO",
+      "subarea_en": "Naruto, Tokushima"
+    },
+    "ohm-nirasaki": {
+      "name_en": "ohm nirasaki",
+      "subarea_en": "Nirasaki, Yamanashi"
+    },
+    "ohtaya-toba": {
+      "name_en": "Ryokan Ohtaya HEALING STAY",
+      "subarea_en": "Osatsu, Toba, Mie"
+    },
+    "okura-tokyo-heritage": {
+      "name_en": "The Okura Tokyo",
+      "subarea_en": "Toranomon, Minato-ku, Tokyo"
+    },
+    "okuyugawara-yui": {
+      "name_en": "Okuyugawara YUI",
+      "subarea_en": "Okuyugawara Onsen, Kanagawa"
+    },
+    "old-rookie-kisarazu": {
+      "name_en": "Old Rookie Sauna Hotel Kisarazu Kaneda",
+      "subarea_en": "Kisarazu, Chiba"
+    },
+    "oll-toyama": {
+      "name_en": "OLL GUESTHOUSE and SAUNA",
+      "subarea_en": "Toyama City, Toyama"
+    },
+    "ond-hotel": {
+      "name_en": "OND HOTEL",
+      "subarea_en": "Takeo Onsen, Saga"
+    },
+    "onesuite-the-grand": {
+      "name_en": "One Suite THE GRAND Pool Villa Suite",
+      "subarea_en": "Kouri Island, Okinawa"
+    },
+    "osakaya-en": {
+      "name_en": "Hotel & Sauna Osakaya En",
+      "subarea_en": "Kaizuka, Osaka"
+    },
+    "otanisanso": {
+      "name_en": "Otani Sanso",
+      "subarea_en": "Nagato Yumoto Onsen, Yamaguchi"
+    },
+    "others-iseshima": {
+      "name_en": "Others Ise-Shima",
+      "subarea_en": "Ise-Shima, Mie"
+    },
+    "oyu-kaike": {
+      "name_en": "Oyu Hotel Kaike Onsen",
+      "subarea_en": "Kaike Onsen, Yonago, Tottori"
+    },
+    "panipani-miyako": {
+      "name_en": "J&M RESORT PaniPani",
+      "subarea_en": "Miyako Island, Okinawa"
+    },
+    "platanus-shinyokohama": {
+      "name_en": "Hotel Platanus Shin-Yokohama",
+      "subarea_en": "Shin-Yokohama, Kanagawa"
+    },
+    "privatepool-villa-motobu": {
+      "name_en": "Private Pool Villa Motobu",
+      "subarea_en": "Motobu, Okinawa"
+    },
+    "rakuten-stay-house-amakusa": {
+      "name_en": "Rakuten STAY HOUSE Amakusa",
+      "subarea_en": "Amakusa, Kumamoto"
+    },
+    "rakuten-stay-izumo": {
+      "name_en": "Rakuten STAY Izumo",
+      "subarea_en": "Izumo Taisha, Shimane"
+    },
+    "rakuten-stay-villa-aso-kurokawa": {
+      "name_en": "Rakuten STAY VILLA Aso Kurokawa",
+      "subarea_en": "Kurokawa Onsen, Aso, Kumamoto"
+    },
+    "rakuten-stay-villa-furano": {
+      "name_en": "Rakuten STAY VILLA Furano",
+      "subarea_en": "Furano, Hokkaido"
+    },
+    "rakuten-stay-villa-kawaguchiko-mori": {
+      "name_en": "Rakuten STAY VILLA Fuji Kawaguchiko Forest",
+      "subarea_en": "Lake Kawaguchiko, Mt. Fuji, Yamanashi"
+    },
+    "rakuten-stay-villa-nikko": {
+      "name_en": "Rakuten STAY VILLA Nikko",
+      "subarea_en": "Nikko, Tochigi"
+    },
+    "rakuten-terrace-hakone-kowakudani": {
+      "name_en": "Rakuten STAY TERRACE Hakone Kowakudani",
+      "subarea_en": "Kowakudani, Hakone, Kanagawa"
+    },
+    "rakuten-villa-hakone-gora": {
+      "name_en": "Rakuten STAY VILLA Hakone Gora",
+      "subarea_en": "Gora, Hakone, Kanagawa"
+    },
+    "rakuten-villa-hakone-togendai": {
+      "name_en": "Rakuten STAY VILLA Hakone Togendai",
+      "subarea_en": "Lake Ashi / Togendai, Hakone, Kanagawa"
+    },
+    "rakuten-villa-kamogawa": {
+      "name_en": "Rakuten STAY VILLA Kamogawa",
+      "subarea_en": "Kamogawa, Chiba"
+    },
+    "rakuten-villa-kinugawa": {
+      "name_en": "Rakuten STAY VILLA Kinugawa Riverside",
+      "subarea_en": "Kinugawa Onsen, Nikko, Tochigi"
+    },
+    "rakuten-villa-kusatsu": {
+      "name_en": "Rakuten STAY VILLA Kusatsu Onsen",
+      "subarea_en": "Kusatsu Onsen, Gunma"
+    },
+    "ransui-kamogawa": {
+      "name_en": "Ransui Kamogawa",
+      "subarea_en": "Kamogawa, Chiba"
+    },
+    "richmond-premier-tokyo-schole": {
+      "name_en": "Richmond Hotel Premier Tokyo Schole",
+      "subarea_en": "Oshiage / Tokyo Skytree, Tokyo"
+    },
+    "richmond-sendai": {
+      "name_en": "Richmond Hotel Sendai",
+      "subarea_en": "Sendai Station Area, Miyagi"
+    },
+    "rmogami-tozawa": {
+      "name_en": "R;MOGAMI",
+      "subarea_en": "Tozawa, Yamagata"
+    },
+    "root2-hotel-kyoto": {
+      "name_en": "THE ROOT2 HOTEL",
+      "subarea_en": "Near Toji Temple, Kyoto"
+    },
+    "rosh-nankoku": {
+      "name_en": "ROSH Nankoku",
+      "subarea_en": "Nankoku, Kochi"
+    },
+    "rusutsu-resort-wellness": {
+      "name_en": "Rusutsu Resort Hotel — Wellness Room",
+      "subarea_en": "Rusutsu, Hokkaido"
+    },
+    "sakura-garden-hotel-osaka": {
+      "name_en": "SAKURA GARDEN HOTEL",
+      "subarea_en": "Sakuranomiya, Osaka"
+    },
+    "sakura-moana": {
+      "name_en": "Sakura Moana",
+      "subarea_en": "Fukaura, Aomori"
+    },
+    "sand-beige-sanuki": {
+      "name_en": "SAND BEIGE",
+      "subarea_en": "Sanuki, Kagawa"
+    },
+    "sanrriott-south-villa": {
+      "name_en": "Universal front villa Sanrriott (SOUTH Villa)",
+      "subarea_en": "Sakurajima / USJ Area, Osaka"
+    },
+    "sanu-awajishima-1st": {
+      "name_en": "SANU 2nd Home Awajishima 1st",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "sanu-niseko-1st": {
+      "name_en": "SANU 2nd Home Niseko 1st",
+      "subarea_en": "Niseko, Hokkaido"
+    },
+    "sasasauna-awaji": {
+      "name_en": "Sasa Sauna Awaji",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "satoyama-jujo-sen": {
+      "name_en": "Satoyama Jujo THE HOUSE SEN",
+      "subarea_en": "Tokamachi, Niigata"
+    },
+    "sauna-core-niyodogawa": {
+      "name_en": "SAUNA CORE GLAMPING",
+      "subarea_en": "Niyodogawa, Kochi"
+    },
+    "sauna-cottage-akiu": {
+      "name_en": "Sauna Cottage Akiu",
+      "subarea_en": "Akiu Onsen, Sendai, Miyagi"
+    },
+    "sauna-in-myoko": {
+      "name_en": "Sauna In Niigata Myoko Kogen",
+      "subarea_en": "Myoko Kogen, Niigata"
+    },
+    "sauna-villa-tamayura": {
+      "name_en": "Sauna Villa Tamayura",
+      "subarea_en": "Yoro, Gifu"
+    },
+    "sauna-villa-zen": {
+      "name_en": "SAUNA VILLA Zen",
+      "subarea_en": "Nagano City, Nagano"
+    },
+    "sauna9-kitasando": {
+      "name_en": "Sauna In Tokyo Kitasando",
+      "subarea_en": "Kitasando, Shibuya-ku, Tokyo"
+    },
+    "sauna9-okutama": {
+      "name_en": "Sauna In Tokyo Okutama",
+      "subarea_en": "Okutama, Western Tokyo"
+    },
+    "saunaland-asakusa": {
+      "name_en": "SAUNALAND ASAKUSA",
+      "subarea_en": "Asakusa, Taito-ku, Tokyo"
+    },
+    "scene88-awaji": {
+      "name_en": "Awaji Private Villa SCENE88",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "seaside-terrace-kamogawa": {
+      "name_en": "Seaside Terrace Chiba Kamogawa",
+      "subarea_en": "Kamogawa, Chiba"
+    },
+    "sengokuhara-cocon": {
+      "name_en": "Sengokuhara Cocon",
+      "subarea_en": "Sengokuhara, Hakone, Kanagawa"
+    },
+    "sepia-hiruzen": {
+      "name_en": "SEPIA Hiruzen",
+      "subarea_en": "Hiruzen Highlands, Okayama"
+    },
+    "setre-himeji": {
+      "name_en": "Setre Highland Villa Himeji \"TOTONOI\"",
+      "subarea_en": "Himeji, Hyogo"
+    },
+    "shuntou-an-beppu": {
+      "name_en": "Totonoi no Yado Shuntou-an",
+      "subarea_en": "Beppu Onsen, Oita"
+    },
+    "sky-hill-izukogen": {
+      "name_en": "SKY-HILL HOTEL Izu Kogen",
+      "subarea_en": "Izu Kogen, Ito, Shizuoka"
+    },
+    "soratomori": {
+      "name_en": "Higashi-Dogo Soratomori",
+      "subarea_en": "Higashi-Dogo Onsen, Matsuyama, Ehime"
+    },
+    "sou-rifu": {
+      "name_en": "SOU. -SAUNA&HOTEL-",
+      "subarea_en": "Rifu, Miyagi"
+    },
+    "sss-katsuura": {
+      "name_en": "SSS Katsuura",
+      "subarea_en": "Katsuura, Chiba"
+    },
+    "star-seven-itoshima": {
+      "name_en": "Star-Seven Itoshima",
+      "subarea_en": "Itoshima, Fukuoka"
+    },
+    "sui-hakuba": {
+      "name_en": "Lakeside villa SUI HAKUBA",
+      "subarea_en": "Lake Aoki, Hakuba / Omachi, Nagano"
+    },
+    "suigan-honkan": {
+      "name_en": "Suigan Honkan",
+      "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"
+    },
+    "suizan-tei-jozankei": {
+      "name_en": "Jozankei Daiichi Hotel Suizantei",
+      "subarea_en": "Jozankei Onsen, Sapporo, Hokkaido"
+    },
+    "sunset-spa-aji": {
+      "name_en": "Sunset SPA Resort AJI by SETO CLAS",
+      "subarea_en": "Aji, Takamatsu, Kagawa"
+    },
+    "taniike-so": {
+      "name_en": "Private Pool & Sauna Villa TANIIKE SO",
+      "subarea_en": "Minamiawaji, Awaji Island, Hyogo"
+    },
+    "tawaraya-yamanaka": {
+      "name_en": "Shirasagiyu Tawaraya",
+      "subarea_en": "Yamanaka Onsen, Kaga, Ishikawa"
+    },
+    "tennojaku-amakusa": {
+      "name_en": "Tennojaku Amakusa",
+      "subarea_en": "Kamiamakusa, Kumamoto"
+    },
+    "the-hive-tateyama": {
+      "name_en": "The Hive Tateyama",
+      "subarea_en": "Tateyama, Toyama"
+    },
+    "the-panali-miyako": {
+      "name_en": "THE PANALI Miyako Island",
+      "subarea_en": "Miyako Island, Okinawa"
+    },
+    "totonoi-base-hiroshima": {
+      "name_en": "TOTONOI BASE HIROSHIMA",
+      "subarea_en": "Near Hiroshima Station, Hiroshima"
+    },
+    "tou-shodoshima": {
+      "name_en": "Shodoshima Meditation Sauna Villa \"tou\"",
+      "subarea_en": "Shodoshima Island, Kagawa"
+    },
+    "tovilla-niigata-honcho": {
+      "name_en": "TOVILLA STAY Niigata Honcho",
+      "subarea_en": "Niigata City, Niigata"
+    },
+    "toya-manseikaku": {
+      "name_en": "Toyako Manseikaku Hotel Lakeside Terrace",
+      "subarea_en": "Lake Toya Onsen, Hokkaido"
+    },
+    "tsumugi-kawaguchiko": {
+      "name_en": "Tenku no Onsen Villa Tsumugi Kawaguchiko",
+      "subarea_en": "Lake Kawaguchiko, Mt. Fuji, Yamanashi"
+    },
+    "tsumunagi-kitaken": {
+      "name_en": "Tsumunagi KITAKEN House",
+      "subarea_en": "Mitoyo, Kagawa"
+    },
+    "tsuruko-kanazawa": {
+      "name_en": "Ryokan Tsuruko",
+      "subarea_en": "Kanazawa, Ishikawa"
+    },
+    "ume-yamazoe": {
+      "name_en": "ume, yamazoe",
+      "subarea_en": "Yamazoe, Nara"
+    },
+    "umitoma-echizen": {
+      "name_en": "UMITOMA OCEANVIEW RESORT ECHIZEN",
+      "subarea_en": "Echizen Coast, Fukui"
+    },
+    "unzen-kyushu-hanare": {
+      "name_en": "Unzen Kyushu Hotel — Unzentei Hanare",
+      "subarea_en": "Unzen Onsen, Nagasaki"
+    },
+    "ureshino88": {
+      "name_en": "Ureshino Yadoya",
+      "subarea_en": "Ureshino Onsen, Saga"
+    },
+    "villa-fontaine-shinjuku": {
+      "name_en": "Hotel Villa Fontaine Tokyo-Shinjuku (Sauna Room)",
+      "subarea_en": "Shinjuku, Tokyo"
+    },
+    "villa-luar-awaji": {
+      "name_en": "Villa LUAR Awaji",
+      "subarea_en": "Fukura, Minamiawaji, Awaji Island, Hyogo"
+    },
+    "villa-makino": {
+      "name_en": "VILLA MAKINO",
+      "subarea_en": "Makino, Lake Biwa, Shiga"
+    },
+    "villa-matilda": {
+      "name_en": "Villa Matilda",
+      "subarea_en": "Hatsukaichi, Hiroshima"
+    },
+    "villa-motobu": {
+      "name_en": "The Pool & Sauna Villa MOTOBU",
+      "subarea_en": "Motobu, Okinawa"
+    },
+    "villa-virgin-valley-awaji": {
+      "name_en": "Villa Virgin Valley Awaji",
+      "subarea_en": "Awaji Island, Hyogo"
+    },
+    "wakatsuki-tsuwano": {
+      "name_en": "Wakatsuki Tsuwano \"Ichinoan\"",
+      "subarea_en": "Tsuwano, Shimane"
+    },
+    "waraku-bettei": {
+      "name_en": "Kogei no Yado Waraku Bettei",
+      "subarea_en": "Shizuoka City, Shizuoka"
+    },
+    "y-hotel-hiroshima": {
+      "name_en": "Y-HOTEL Hiroshima",
+      "subarea_en": "Hiroshima City, Hiroshima"
+    },
+    "yorozuya-hita": {
+      "name_en": "Ryokan & Sauna Yorozuya Hita",
+      "subarea_en": "Hita Onsen, Oita"
+    },
+    "yudo-awaji": {
+      "name_en": "Miketsukuni Awajishima Yudo",
+      "subarea_en": "Minamiawaji, Awaji Island, Hyogo"
+    },
+    "yuluumu-mito": {
+      "name_en": "SPA & Gohan Yuluumu",
+      "subarea_en": "Mito, Ibaraki"
+    },
+    "yumoto-noboribetsu": {
+      "name_en": "Hotel Yumoto Noboribetsu",
+      "subarea_en": "Noboribetsu Onsen, Hokkaido"
+    },
+    "yumotoso-kurokawa": {
+      "name_en": "Kurokawa Onsen Ryokan Yumotoso",
+      "subarea_en": "Kurokawa Onsen, Kumamoto"
+    },
+    "yutoriba-atami": {
+      "name_en": "YUTORIBASTAY ATAMI",
+      "subarea_en": "Atami Onsen, Shizuoka"
+    },
+    "zumi-terrace-miyako": {
+      "name_en": "ZUMI TERRACE Uchinaamiya Resort Miyako",
+      "subarea_en": "Miyako Island, Okinawa"
+    }
   },
   "photos": {
     "photos/fav-hospitality/base-layer-kobe/01-sauna.webp": {
@@ -417,6 +1215,26 @@
       "alt_en": "Private outdoor terrace for open-air rest at The Moon and Sun BASE ATAMI",
       "credit_en": "The Moon and Sun BASE ATAMI",
       "scene_en": "Open-Air Terrace"
+    },
+    "photos/aiken-villa-itoshima/aiken-villa-itoshima/01-sauna.webp": {
+      "alt_en": "Private square-shaped sauna interior exceeding 100°C with self-loyly stove at Dog-Friendly Private Sauna Villa Itoshima",
+      "credit_en": "Dog-Friendly Private Sauna Villa Itoshima (愛犬と貸切サウナヴィラ糸島)",
+      "scene_en": "Private Sauna"
+    },
+    "photos/aiken-villa-itoshima/aiken-villa-itoshima/02-loyly.webp": {
+      "alt_en": "Wooden bucket and ladle for self-loyly inside the private sauna at Dog-Friendly Private Sauna Villa Itoshima",
+      "credit_en": "Dog-Friendly Private Sauna Villa Itoshima (愛犬と貸切サウナヴィラ糸島)",
+      "scene_en": "Self-Löyly"
+    },
+    "photos/aiken-villa-itoshima/aiken-villa-itoshima/03-coldbath.webp": {
+      "alt_en": "Custom cold plunge bath adjacent to the private sauna at Dog-Friendly Private Sauna Villa Itoshima",
+      "credit_en": "Dog-Friendly Private Sauna Villa Itoshima (愛犬と貸切サウナヴィラ糸島)",
+      "scene_en": "Cold Plunge"
+    },
+    "photos/aiken-villa-itoshima/aiken-villa-itoshima/04-openair.webp": {
+      "alt_en": "Private outdoor sauna cabin with four infinity rest chairs and firepit at Dog-Friendly Private Sauna Villa Itoshima",
+      "credit_en": "Dog-Friendly Private Sauna Villa Itoshima (愛犬と貸切サウナヴィラ糸島)",
+      "scene_en": "Open-Air Rest"
     }
   }
 }

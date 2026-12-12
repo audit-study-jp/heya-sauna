@@ -292,7 +292,36 @@
    "price_axis_label": "66,000円〜（5万円〜／1棟目安）",
    "spec_confirmed_score": 4,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fh79119212%2Fhotel%2Fall%2Ffukuoka-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/aiken-villa-itoshima/aiken-villa-itoshima/01-sauna.webp",
+     "credit": "愛犬と貸切サウナヴィラ糸島",
+     "alt": "愛犬と貸切サウナヴィラ糸島の100℃超スクエア型プライベートサウナ室内とロウリュストーブ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/aiken-villa-itoshima/aiken-villa-itoshima/02-loyly.webp",
+     "credit": "愛犬と貸切サウナヴィラ糸島",
+     "alt": "愛犬と貸切サウナヴィラ糸島の貸切サウナでセルフロウリュに使う木製桶とラドル",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/aiken-villa-itoshima/aiken-villa-itoshima/03-coldbath.webp",
+     "credit": "愛犬と貸切サウナヴィラ糸島",
+     "alt": "愛犬と貸切サウナヴィラ糸島の貸切サウナに隣接する特注アイスバス（水風呂）",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/aiken-villa-itoshima/aiken-villa-itoshima/04-openair.webp",
+     "credit": "愛犬と貸切サウナヴィラ糸島",
+     "alt": "愛犬と貸切サウナヴィラ糸島のスクエア型サウナ棟と外気浴インフィニティチェア・焚き火スペース",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://itoshima-villa.com/"
   },
   {
