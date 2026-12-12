@@ -1235,6 +1235,91 @@
       "alt_en": "Private outdoor sauna cabin with four infinity rest chairs and firepit at Dog-Friendly Private Sauna Villa Itoshima",
       "credit_en": "Dog-Friendly Private Sauna Villa Itoshima (愛犬と貸切サウナヴィラ糸島)",
       "scene_en": "Open-Air Rest"
+    },
+    "photos/hotel-anaga/hotel-anaga-totonou/01-room.webp": {
+      "alt_en": "Spacious living room and bedroom inside TOTONOU Suite -Sumi- at HOTEL ANAGA on Awaji Island",
+      "credit_en": "HOTEL ANAGA (TOTONOU Suite -Sumi-)",
+      "scene_en": "Guest Room"
+    },
+    "photos/hotel-anaga/hotel-anaga-totonou/02-sauna.webp": {
+      "alt_en": "Indirectly lit private electric-stove sauna with self-loyly inside TOTONOU Suite -Sumi- at HOTEL ANAGA",
+      "credit_en": "HOTEL ANAGA (TOTONOU Suite -Sumi-)",
+      "scene_en": "Private Sauna"
+    },
+    "photos/hotel-anaga/hotel-anaga-totonou/03-loyly.webp": {
+      "alt_en": "Private sauna opening directly onto the sunset balcony cold plunge at HOTEL ANAGA",
+      "credit_en": "HOTEL ANAGA (TOTONOU Suite -Sumi-)",
+      "scene_en": "Sauna & Balcony"
+    },
+    "photos/hotel-anaga/hotel-anaga-totonou/04-coldbath.webp": {
+      "alt_en": "Balcony cold plunge tub and infinity chair overlooking Naruto Strait at HOTEL ANAGA",
+      "credit_en": "HOTEL ANAGA (TOTONOU Suite -Sumi-)",
+      "scene_en": "Cold Plunge"
+    },
+    "photos/hotel-anaga/hotel-anaga-totonou/05-openair.webp": {
+      "alt_en": "Sunset view over Naruto Strait from the private open-air terrace at HOTEL ANAGA",
+      "credit_en": "HOTEL ANAGA (TOTONOU Suite -Sumi-)",
+      "scene_en": "Open-Air View"
+    },
+    "photos/jp-house/jp-house-obusa/01-room.webp": {
+      "alt_en": "Warm timber-accented traditional Japanese modern bedroom at JP HOUSE obusa",
+      "credit_en": "JP HOUSE obusa",
+      "scene_en": "Guest Room"
+    },
+    "photos/jp-house/jp-house-obusa/02-sauna.webp": {
+      "alt_en": "Wood-fired private egg-shaped timber sauna interior at JP HOUSE obusa",
+      "credit_en": "JP HOUSE obusa",
+      "scene_en": "Egg Sauna"
+    },
+    "photos/jp-house/jp-house-obusa/03-coldbath.webp": {
+      "alt_en": "Private bath and cold plunge area after the wood-fired sauna at JP HOUSE obusa",
+      "credit_en": "JP HOUSE obusa",
+      "scene_en": "Cold Plunge"
+    },
+    "photos/jp-house/jp-house-obusa/04-openair.webp": {
+      "alt_en": "Outdoor bamboo-framed egg sauna with bucket cold shower and open-air rest at JP HOUSE obusa",
+      "credit_en": "JP HOUSE obusa",
+      "scene_en": "Open-Air Rest"
+    },
+    "photos/kanon-soma/kanon-soma/01-room.webp": {
+      "alt_en": "Full-floor oceanview guest room at Kanon Soma overlooking Matsukawaura",
+      "credit_en": "Sora to Umi no Kakurega Kanon (碧ノ音)",
+      "scene_en": "Oceanview Room"
+    },
+    "photos/kanon-soma/kanon-soma/02-sauna.webp": {
+      "alt_en": "Bright timber-benched sauna room at Kanon Soma",
+      "credit_en": "Sora to Umi no Kakurega Kanon (碧ノ音)",
+      "scene_en": "Sauna"
+    },
+    "photos/kanon-soma/kanon-soma/03-coldbath.webp": {
+      "alt_en": "Dedicated spacious cold plunge bath at Kanon Soma",
+      "credit_en": "Sora to Umi no Kakurega Kanon (碧ノ音)",
+      "scene_en": "Cold Plunge"
+    },
+    "photos/kanon-soma/kanon-soma/04-openair.webp": {
+      "alt_en": "Oceanview private terrace with lounger for open-air sauna rest at Kanon Soma",
+      "credit_en": "Sora to Umi no Kakurega Kanon (碧ノ音)",
+      "scene_en": "Open-Air Terrace"
+    },
+    "photos/oll-toyama/oll-toyama/01-room.webp": {
+      "alt_en": "Spacious living and dining space inside the whole-house rental at OLL GUESTHOUSE and SAUNA in Toyama",
+      "credit_en": "OLL GUESTHOUSE and SAUNA",
+      "scene_en": "Living & Dining"
+    },
+    "photos/oll-toyama/oll-toyama/02-sauna.webp": {
+      "alt_en": "Private sauna room with curved wooden benches and indirect lighting at OLL GUESTHOUSE and SAUNA",
+      "credit_en": "OLL GUESTHOUSE and SAUNA",
+      "scene_en": "Private Sauna"
+    },
+    "photos/oll-toyama/oll-toyama/03-coldbath.webp": {
+      "alt_en": "Dedicated cold plunge bath and indoor rest bench next to the sauna at OLL GUESTHOUSE and SAUNA",
+      "credit_en": "OLL GUESTHOUSE and SAUNA",
+      "scene_en": "Cold Plunge"
+    },
+    "photos/oll-toyama/oll-toyama/04-openair.webp": {
+      "alt_en": "Outdoor wooden deck with reclining chairs for open-air rest after sauna at OLL GUESTHOUSE and SAUNA",
+      "credit_en": "OLL GUESTHOUSE and SAUNA",
+      "scene_en": "Open-Air Deck"
     }
   }
 }

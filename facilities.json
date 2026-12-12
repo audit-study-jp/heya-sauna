@@ -4933,7 +4933,43 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fhotel-anaga%2Fhotel%2Fkobe-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/hotel-anaga/hotel-anaga-totonou/01-room.webp",
+     "credit": "HOTEL ANAGA「TOTONOUスイート ～澄～」",
+     "alt": "HOTEL ANAGA「TOTONOUスイート ～澄～」の広々としたリビングダイニングと寝室",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/hotel-anaga/hotel-anaga-totonou/02-sauna.webp",
+     "credit": "HOTEL ANAGA「TOTONOUスイート ～澄～」",
+     "alt": "HOTEL ANAGA「TOTONOUスイート ～澄～」の間接照明が灯る電気ストーブ式プライベートサウナ室内",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/hotel-anaga/hotel-anaga-totonou/03-loyly.webp",
+     "credit": "HOTEL ANAGA「TOTONOUスイート ～澄～」",
+     "alt": "夕暮れの鳴門海峡を望むHOTEL ANAGA「TOTONOUスイート ～澄～」のプライベートサウナと専用水風呂",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/hotel-anaga/hotel-anaga-totonou/04-coldbath.webp",
+     "credit": "HOTEL ANAGA「TOTONOUスイート ～澄～」",
+     "alt": "鳴門海峡と大鳴門橋を一望するHOTEL ANAGA「TOTONOUスイート ～澄～」のバルコニー専用水風呂とインフィニティチェア",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/hotel-anaga/hotel-anaga-totonou/05-openair.webp",
+     "credit": "HOTEL ANAGA「TOTONOUスイート ～澄～」",
+     "alt": "鳴門の山間に沈む夕日を望むHOTEL ANAGA「TOTONOUスイート ～澄～」の外気浴の絶景",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://www.hotelanaga.com/en/rooms/"
   },
   {
@@ -6181,7 +6217,36 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 1,
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/jp-house/jp-house-obusa/01-room.webp",
+     "credit": "JP HOUSE obusa",
+     "alt": "古民家の木の温もりが広がるJP HOUSE obusaの和モダン寝室",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/jp-house/jp-house-obusa/02-sauna.webp",
+     "credit": "JP HOUSE obusa",
+     "alt": "薪ストーブが灯るJP HOUSE obusaの専用木製エッグサウナ室内",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/jp-house/jp-house-obusa/03-coldbath.webp",
+     "credit": "JP HOUSE obusa",
+     "alt": "JP HOUSE obusaのエッグサウナ後に利用できる専用浴室・水風呂スペース",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/jp-house/jp-house-obusa/04-openair.webp",
+     "credit": "JP HOUSE obusa",
+     "alt": "竹林に囲まれたJP HOUSE obusaの屋外エッグサウナと樽水シャワー・外気浴スペース",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://jp-house.site/"
   },
   {
@@ -6461,7 +6526,36 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/kanon-soma/kanon-soma/01-room.webp",
+     "credit": "空と海の隠れ家 碧ノ音",
+     "alt": "最上階ワンフロア1室・全室オーシャンビューの空と海の隠れ家 碧ノ音の客室",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/kanon-soma/kanon-soma/02-sauna.webp",
+     "credit": "空と海の隠れ家 碧ノ音",
+     "alt": "窓付きの明るい木製ベンチを備えた空と海の隠れ家 碧ノ音のサウナ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/kanon-soma/kanon-soma/03-coldbath.webp",
+     "credit": "空と海の隠れ家 碧ノ音",
+     "alt": "サウナの後にゆったり浸かれる空と海の隠れ家 碧ノ音の水風呂",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/kanon-soma/kanon-soma/04-openair.webp",
+     "credit": "空と海の隠れ家 碧ノ音",
+     "alt": "松川浦と太平洋を一望する空と海の隠れ家 碧ノ音のオーシャンビュー外気浴テラス",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://soratoumi-kanon.com/room.html"
   },
   {
@@ -9188,7 +9282,36 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/oll-toyama/oll-toyama/01-room.webp",
+     "credit": "OLL GUESTHOUSE and SAUNA",
+     "alt": "1棟貸しでくつろげるOLL GUESTHOUSE and SAUNAの広々としたリビング・ダイニング空間",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/oll-toyama/oll-toyama/02-sauna.webp",
+     "credit": "OLL GUESTHOUSE and SAUNA",
+     "alt": "間接照明と曲線ベンチを備えたOLL GUESTHOUSE and SAUNAのプライベートサウナ",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/oll-toyama/oll-toyama/03-coldbath.webp",
+     "credit": "OLL GUESTHOUSE and SAUNA",
+     "alt": "サウナの後に浸かれるOLL GUESTHOUSE and SAUNAの専用水風呂と休憩ベンチ",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/oll-toyama/oll-toyama/04-openair.webp",
+     "credit": "OLL GUESTHOUSE and SAUNA",
+     "alt": "サウナ後の外気浴を楽しめるOLL GUESTHOUSE and SAUNAのデッキとととのいチェア",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://olltoyama.com/"
   },
   {
