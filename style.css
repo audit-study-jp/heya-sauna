@@ -1798,3 +1798,31 @@ main li a {
   color: var(--accent-deep);
 }
 /* agy-round6b-fixes:end */
+
+/* cro-cta-hierarchy-20261212:start */
+.reserve-list li:first-child {
+  border-bottom: none;
+  margin-bottom: 6px;
+}
+.reserve-list li:first-child a {
+  background: #fffdf8;
+  border: 1.5px solid var(--accent);
+  border-radius: 6px;
+  padding: 12px 14px;
+  box-shadow: 0 2px 6px rgba(15, 53, 36, 0.08);
+}
+.reserve-list li:first-child a:hover {
+  background: #ffffff;
+  border-color: var(--accent-deep);
+}
+.reserve-list li:first-child .rs-act {
+  font-weight: 700;
+}
+.reserve-list li:not(:first-child) a {
+  padding: 10px 6px;
+  opacity: 0.9;
+}
+.reserve-list li:not(:first-child) .rs-name {
+  font-weight: 500;
+}
+/* cro-cta-hierarchy-20261212:end */
