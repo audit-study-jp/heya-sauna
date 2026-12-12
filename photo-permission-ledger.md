@@ -36,7 +36,7 @@
 | 11 | マリントピア・ザ・スイート | marinetopia-suite |  | メール press@…（株式会社にしがき） | 2026-12-09 09:00 送信済み（Gmail経由） | 返信待ち | ― |
 | 12 | Villa Mon Temps AWAJI（兵庫・淡路市楠本） | villa-mon-temps-awaji |  | メール a-press@plad.jp（株式会社ぷらど） | 2026-12-09 09:01 送信済み | 返信あり（2026-12-11 10:34） | **不許諾・掲載削除完了（再掲載・再連絡禁止）** |
 | 13 | One Suite THE GRAND プールヴィラスイート（古宇利島） | onesuite-the-grand |  | メール thegrand@… | 2026-12-09 09:00 送信済み（Gmail経由） | 返信待ち | ― |
-| 14 | ILUVIO Resort Motobu（沖縄・本部） | iluvio-motobu |  | 公式フォーム（https://iluvio.jp/contact/・CAPTCHAなし／電話番号必須） | 要返信再送（2026-12-12 11:17 施設側よりシステム不具合で内容未確認・メール返信再送依頼あり） | 返信あり（11:17 再送依頼・次回対応） | ― |
+| 14 | ILUVIO Resort Motobu（沖縄・本部） | iluvio-motobu |  | メール iluvio.041111@gmail.com（11:17フォーム不具合通知への返信再送） | 2026-12-12 15:49 送信済み（Gmail shanbenmoyu経由・返信再送実在確認・バウンス0） | 返信あり（11:17再送依頼→15:49返信再送完了） | ― |
 | 15 | きたの風茶寮「しおん」 | kitanokaze-saryo | 野口観光グループ | 公式フォーム（https://www.kitanokaze-saryou.com/contact/・g-recaptchaあり） | CAPTCHAゲートのため未送信（要手動またはメール窓口代替） | ― | ― |
 | 16 | クリスタルヴィラ白良浜ビーチ | crystal-villa-shirarahama | Crystal Villa系（株式会社リゾートライフ） | メール shirarahama@crystalvilla.jp（施設個別） | 2026-12-08 16:02 送信済み（Gmail経由） | ― | ― |
 | 17 | グランドーム富士忍野 ヴィラフォレスタ | grandome-oshino |  | 未調査 | 未送信 | ― | ― |
@@ -49,7 +49,7 @@
 | 24 | 翠巌 本館 | suigan-honkan |  | 未調査 | 未送信 | ― | ― |
 | 25 | THE BOXY AWAJI | boxy-awaji |  | メール a-press@plad.jp（株式会社ぷらど） | 2026-12-09 09:01 送信済み | 返信あり（2026-12-11 10:34） | **不許諾・掲載削除完了（再掲載・再連絡禁止）** |
 | 26 | 美食とオリーブの宿 ヴィラバージンバレー淡路（兵庫・淡路市楠本） | villa-virgin-valley-awaji |  | 未調査 | 未送信 | ― | ― |
-| 27 | サウナヴィラ玉響（岐阜・養老） | sauna-villa-tamayura |  | 未調査 | 未送信 | ― | ― |
+| 27 | サウナヴィラ玉響（岐阜・養老） | sauna-villa-tamayura |  | メール saunavilla.tamayura@gmail.com（公式CHILLNNページ公開） | 2026-12-12 16:04 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 28 | グランディア芳泉 瑠璃（あわら温泉） | housen-ruri |  | 公式talkappiフォーム（受付番号2247787） | 2026-12-10 09:01 送信済み | 返信あり（2026-12-10 15:16 予約部 小林様） | **許諾OK・本番掲載済み（4枚・2026-12-12）** |
 | 29 | 御船山楽園ホテル | mifuneyama-rakuen |  | メール info@mifuneyama.co.jp（公式サイト公開） | 2026-12-12 12:51 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 30 | プライベートヴィラAWAJI ジェイアイランド（兵庫・淡路市岩屋） | j-island-awaji |  | メール j.island222@… | 2026-12-09 09:00 送信済み（Gmail経由） | 返信待ち | ― |
@@ -67,7 +67,7 @@
 | 42 | 万葉の里 白雲荘（湯河原） | hakuunsou-yugawara |  | 公式フォーム（https://www.hakuunsou.com/contact） | 2026-12-12 08:19 送信済み（完了画面確認済） | 返信待ち | ― |
 | 43 | 森のスパリゾート 北海道ホテル（北海道・帯広） | hokkaido-hotel |  | 公式フォーム（北海道ホテル） | 2026-12-10 11:37 送信済み（受付確認済） | 返信待ち | ― |
 | 44 | 皆美館（松江しんじ湖温泉） | minamikan-matsue | 皆美グループ | 電話・FAX窓口のみ確認（TEL 0852-21-5131・公式Webフォーム/公開メールなし） | Web窓口なしのため未送信（要電話確認または公式メール窓口確認） | ― | ― |
-| 45 | 旅の邸宅 アークウッドテラス | arkwood-terrace-zao |  | 未調査 | 未送信 | ― | ― |
+| 45 | 旅の邸宅 アークウッドテラス | arkwood-terrace-zao |  | 公式フォーム（https://www.tabinoteitaku.jp/pages/5/・CAPTCHAなし） | 2026-12-12 15:54 送信済み（step=complete完了画面確認） | 返信待ち | ― |
 | 46 | KANOA THE VILLAS 富士山中湖 | kanoa-yamanakako |  | メール kanoa.fujiyamanakako@gmail.com（公式サイト公開） | 2026-12-12 12:51 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 47 | Rakuten STAY VILLA 草津温泉（群馬・草津） | rakuten-villa-kusatsu | Rakuten STAY系（楽天LIFULL STAY） | メール inquiry-rls@rakuten-lifullstay.com（グループ一括） | 2026-12-08 16:02 送信済み（Gmail経由） | ― | ― |
 | 48 | サウナイン新潟妙高高原 | sauna-in-myoko |  | メール info@…（サウナイン株式会社） | 2026-12-10 11:28 送信済み（Gmail経由） | 返信待ち | ― |
@@ -83,7 +83,7 @@
 | 58 | YUTORIBASTAY ATAMI（静岡・熱海） | yutoriba-atami |  | メール 0325@…（株式会社Vanwaves） | 2026-12-10 11:28 送信済み（Gmail経由） | 返信待ち | ― |
 | 59 | eni.suite tennoji（大阪・天王寺） | eni-suite-tennoji |  | 公式フォーム（CAPTCHA保護・通常公開ページに公開メールなし） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 60 | えにし 奈良三条 | enishi-nara-sanjo |  | 公式フォーム（CAPTCHA保護・通常公開ページに公開メールなし） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
-| 61 | 近藤家別邸 Glamping KASUMI 花澄（愛媛・東温） | kasumi-hanazumi |  | 未調査 | 未送信 | ― | ― |
+| 61 | 近藤家別邸 Glamping KASUMI 花澄（愛媛・東温） | kasumi-hanazumi |  | メール yoyaku@yours-llc.net（公式サイト公開） | 2026-12-12 16:05 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 62 | SEPIA | sepia-hiruzen |  | 未調査 | 未送信 | ― | ― |
 | 63 | 東道後のそらともり（東道後温泉郷） | soratomori |  | メール sm@…（そらともり広報） | 2026-12-10 11:28 送信済み（Gmail経由） | 返信待ち | ― |
 | 64 | CORAL RESORT VILLA aoshima（宮崎・宮崎） | coral-resort-aoshima | CORAL RESORT系 | メール coralresortvillaaoshima@gmail.com（公式サイト公開・施設個別） | 2026-12-12 13:02 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
@@ -100,7 +100,7 @@
 | 75 | Lien遠野 | lien-tono |  | メール booking@lien-tono.com（公式サイト公開） | 2026-12-12 12:52 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信あり（2026-12-12 14:21 菊池様より許諾OK・14:27 メール添付7枚受領） | **許諾OK・本番掲載済み**（2026-12-12 3枚WebP掲載・日英両版＋画像sitemap反映） |
 | 76 | 旅館大田家 HEALING STAY（鳥羽・相差） | ohtaya-toba |  | 未調査 | 未送信 | ― | ― |
 | 77 | ECHō（米沢・滑川温泉） | echo-yonezawa |  | メール hukusimaya@…（合同会社福島屋） | 2026-12-11 09:27 送信済み（Gmail経由・12/12バウンスなし到達確認済） | 返信待ち | ― |
-| 78 | HOTEL NUQU（愛知・弥富） | hotel-nuqu |  | 未調査 | 未送信 | ― | ― |
+| 78 | HOTEL NUQU（愛知・弥富） | hotel-nuqu |  | メール hirokazu.yano@h2group.jp（公式CHILLNNページ公開） | 2026-12-12 16:05 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 79 | HOTEL HOQA 花色の湯（名古屋） | hotel-hoqa |  | 未調査 | 未送信 | ― | ― |
 | 80 | CANALIS Baycourt Resort &amp; Spa Residence（大阪・南港） | canalis-baycourt |  | メール info@canalisosaka.com（公式サイト公開） | 2026-12-12 12:53 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 81 | ホテルプラタナス新横浜（新横浜） | platanus-shinyokohama |  | 公式フォーム（https://www.hotel-platanus.jp/inquiry/・Mailform Pro URL入力禁止／電話045-717-7717） | フォームURL入力禁止のためスキップ（要手動確認） | ― | ― |
@@ -137,12 +137,12 @@
 | 112 | FAV LUX 飛騨高山（高山） | fav-lux-hida-takayama | fav hospitality group（霞ヶ関キャピタル） | メール ir@kasumigaseki.co.jp（グループ広報・一括） | 2026-12-08 16:02 送信済み（Gmail経由） | 返信あり（2026-12-09 15:02 井戸田様） | **許諾OK・本番掲載済み（2枚・2026-12-12）** |
 | 113 | FAV LUX 鹿児島天文館（鹿児島） | fav-lux-kagoshima | fav hospitality group（霞ヶ関キャピタル） | メール ir@kasumigaseki.co.jp（グループ広報・一括） | 2026-12-08 16:02 送信済み（Gmail経由） | 返信あり（2026-12-09 15:02 井戸田様） | **許諾OK・本番掲載済み（3枚・2026-12-12）** |
 | 114 | FUMAI SAUNA&INN | fumai-sauna-inn |  | メール umaimanzoku@gmail.com（公式サイト公開） | 2026-12-12 09:36 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
-| 115 | Fuji Private Villa 郷-GO-（山梨・富士河口湖町大石） | fuji-villa-go |  | 未調査 | 未送信 | ― | ― |
+| 115 | Fuji Private Villa 郷-GO-（山梨・富士河口湖町大石） | fuji-villa-go |  | 公式フォーム（https://fuji-villa-go.com/reserve/・web3forms・CAPTCHAなし） | 2026-12-12 15:56 送信済み（/reserve/thanks/contact/完了画面確認） | 返信待ち | ― |
 | 116 | GLAMDAY STYLE HOTEL SUITE 川ノ音（長野・軽井沢） | glamday-kawanone | GLAMDAY系 | 公式フォーム（GLAMDAY） | 2026-12-10 11:29 送信済み（受付確認済） | 返信待ち | ― |
 | 117 | GOKAN KOTOHIRA — WOOD棟（香川・琴平） | gokan-kotohira |  | メール gokan@jp.pasona.com（公式CHILLNNページ公開） | 2026-12-12 09:36 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 118 | GOOD NATURE HOTEL KYOTO（京都・四条河原町） | good-nature-kyoto |  | 公式フォーム（https://goodnaturehotels.com/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 119 | HOTEL ANAGA「TOTONOUスイート ～澄～」（兵庫・淡路島） | hotel-anaga-totonou |  | 公式フォーム（https://www.hotelanaga.com/contact/）→ 広報部 高山様 takayama@hotelanaga.co.jp | 2026-12-12 09:33 送信済み（/contact/complete/＋自動受付メール到達） | 返信あり（2026-12-12 11:57 許諾OK・ギガファイル便11枚提供＋公式設備情報） | **許諾OK・本番掲載済み**（2026-12-12 5枚WebP掲載・公式設備情報追記） |
-| 120 | HOTEL BIACLYN HAKODATE（函館） | biaclyn-hakodate |  | Googleフォーム埋め込み（https://www.biaclyn.com/contact/）・電話窓口（0138-83-1348） | 未送信（Googleフォーム埋め込み・次便確認対象） | ― | ― |
+| 120 | HOTEL BIACLYN HAKODATE（函館） | biaclyn-hakodate |  | Googleフォーム埋め込み（https://www.biaclyn.com/contact/・reCAPTCHAあり）・電話（0138-83-1348） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 121 | HOTEL C&amp;I KORIYAMA（郡山） | ci-koriyama |  | 電話窓口のみ確認（TEL 024-927-1119・公開メール/一般Webフォームなし） | Web窓口なしのためスキップ（電話窓口のみ） | ― | ― |
 | 122 | HOTEL GREAT MORNING（福岡・博多） | hotel-great-morning |  | メール Support@hotelgreatmorning.com（公式サイト公開） | 2026-12-12 09:37 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 123 | HOTEL LEPO CHAHAL（松山） | lepo-chahal |  | 公式フォーム（https://hotel-lepo.jp/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
@@ -151,35 +151,35 @@
 | 126 | HOTEL SAILS | hotel-sails-osaka |  | メール info@sails-osaka.com（公式サイト公開・フォームはURL入力不可） | 2026-12-12 09:37 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 127 | HOTEL SOBOKU（妙高） | hotel-soboku |  | 公式フォーム（https://hotel-soboku.com/contact.html） | 2026-12-12 09:34 送信済み（/thanks.html＋自動受付メール到達確認済） | 返信待ち | ― |
 | 128 | HOTEL h365 | hotel-h365 |  | メール info@hotel-h365.com（公式サイト公開・フォームはreCAPTCHAあり） | 2026-12-12 09:38 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
-| 129 | HOTEL みなと 虎ノ門（東京・新橋／虎ノ門） | minato-toranomon |  | 未調査 | 未送信 | ― | ― |
+| 129 | HOTEL みなと 虎ノ門（東京・新橋／虎ノ門） | minato-toranomon |  | 公式フォーム（https://minato-toranomon.com/contact/・invisible reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 130 | HOTEL みなと 西麻布 | hotel-minato-nishiazabu | hotel-minato系 | 未調査 | 未送信 | ― | ― |
 | 131 | HOTEL みなと 麻布十番 | hotel-minato-azabujuban | hotel-minato系 | 未調査 | 未送信 | ― | ― |
 | 132 | HOUS_AGAL Beach Club &amp; Villa 淡路（兵庫・洲本） | hous-agal-awaji |  | メール info@ag-awaji.jp（公式サイト公開） | 2026-12-12 09:38 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 133 | Hotel Mei | hotel-mei-fukuoka |  | 公式フォーム（https://7garden.co.jp/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 134 | Hotel＆Sauna 大坂屋 －縁－（大阪・貝塚） | osakaya-en |  | 公式サイトにWebフォーム・公開メールなし | Web窓口なしのためスキップ | ― | ― |
 | 135 | INDIGO GEO HOUSE #DS1 | indigo-geo-house |  | 未調査 | 未送信 | ― | ― |
-| 136 | INFINITY SETOUCHI | infinity-setouchi |  | 未調査 | 未送信 | ― | ― |
-| 137 | IZA近江舞子 | iza-omimaiko |  | 未調査 | 未送信 | ― | ― |
+| 136 | INFINITY SETOUCHI | infinity-setouchi |  | メール infinitysetouchi@gmail.com（公式サイト公開） | 2026-12-12 16:06 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
+| 137 | IZA近江舞子 | iza-omimaiko |  | 公式フォーム（https://go2iza.com/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 138 | Il Azzurri（西伊豆） | il-azzurri |  | 公式フォーム（https://ilazzurri.by-onko-chishin.com/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 139 | J&amp;M RESORT PaniPani（沖縄・宮古島） | panipani-miyako |  | 公式フォーム（https://www.panipani-jmr.com/contact/） | 2026-12-12 09:36 送信済み（完了画面確認済） | 返信待ち | ― |
 | 140 | JP HOUSE obusa | jp-house-obusa |  | メール officejphouse@gmail.com（公式サイト公開） | 2026-12-12 09:39 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信あり（2026-12-12 10:39 許諾OK・公式サイト写真使用可） | **許諾OK・本番掲載済み**（2026-12-12 4枚WebP掲載） |
 | 141 | KAMOME SLOW HOTEL POOL HOUSE（兵庫・淡路市） | kamome-pool-house |  | メール ksh@garb.co.jp（公式サイト公開） | 2026-12-12 09:39 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 142 | Lakehide Konan（猪苗代湖畔） | lakehide-konan |  | メール info@lakehide-konan.com（公式サイト公開） | 2026-12-12 09:40 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 143 | Lakeside villa SUI HAKUBA | sui-hakuba |  | メール satoyamavilla@tobira-group.com（公式サイト公開） | 2026-12-12 09:40 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
-| 144 | Lentement suite-villa AWAJI（兵庫・洲本市由良） | lentement-awaji |  | 未調査 | 未送信 | ― | ― |
-| 145 | MANGA ART ROOM, JIMBOCHO（東京・神保町） | manga-art-room-jimbocho |  | 未調査 | 未送信 | ― | ― |
-| 146 | MARINE BASE AWAJI（兵庫・淡路市） | marine-base-awaji |  | 未調査 | 未送信 | ― | ― |
-| 147 | MERIVAS MOTOBU（沖縄・本部町） | merivas-motobu |  | 未調査 | 未送信 | ― | ― |
+| 144 | Lentement suite-villa AWAJI（兵庫・洲本市由良） | lentement-awaji |  | 公式フォーム（https://lentement-suite-villa.jp/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
+| 145 | MANGA ART ROOM, JIMBOCHO（東京・神保町） | manga-art-room-jimbocho |  | メール info@bookhoteljimbocho.com（公式サイト https://mangaarthotel.com/marj/ 公開） | 2026-12-12 16:06 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
+| 146 | MARINE BASE AWAJI（兵庫・淡路市） | marine-base-awaji |  | 予約サイトフォーム（シェアバケ淡路島・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
+| 147 | MERIVAS MOTOBU（沖縄・本部町） | merivas-motobu |  | メール merivasmotobu@gmail.com（公式CHILLNNページ公開） | 2026-12-12 16:07 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 148 | MIRATIO | miratio-onna |  | 公式フォーム（https://villa-miratio.jp/contact/・宿泊希望日/人数/BBQ必須の予約専用フォーム） | 宿泊予約専用フォームのためスキップ（架空日程入力回避・要メール窓口確認） | ― | ― |
 | 149 | NAGISATO VILLA CLOVER（香川・高松市） | nagisato-villa-clover |  | 未調査 | 未送信 | ― | ― |
 | 150 | OLL GUESTHOUSE and SAUNA（富山市） | oll-toyama |  | メール chillspotdevelopment@gmail.com（公式サイト公開） | 2026-12-12 12:53 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信あり（2026-12-12 12:56 オーナー本田様より許諾OK・3分即レス） | **許諾OK・本番掲載済み**（2026-12-12 4枚WebP掲載） |
 | 151 | OND HOTEL（武雄） | ond-hotel |  | 公式フォーム（reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
-| 152 | Ocean Bridge Awaji（兵庫・淡路市岩屋） | ocean-bridge-awaji |  | 未調査 | 未送信 | ― | ― |
+| 152 | Ocean Bridge Awaji（兵庫・淡路市岩屋） | ocean-bridge-awaji |  | メール ocean.bridge.awaji@gmail.com（公式サイト https://villa-awaji-ocean.com/ 公開） | 2026-12-12 16:07 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 153 | Ocean Retreat NARUTO（徳島・鳴門） | ocean-retreat-naruto |  | メール narutosauna@gmail.com（公式サイト公開） | 2026-12-12 09:42 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 154 | Others アザーズ伊勢志摩 | others-iseshima |  | メール otherso383@gmail.com（公式サイト公開） | 2026-12-12 09:42 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 155 | Private Pool &amp; Sauna Villa TANIIKE SO -谷池荘-（兵庫・南あわじ） | taniike-so |  | メール taniikesoo@gmail.com（公式サイト公開） | 2026-12-12 12:54 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
-| 156 | R;MOGAMI（戸沢村） | rmogami-tozawa |  | 未調査 | 未送信 | ― | ― |
-| 157 | ROSH | rosh-nankoku |  | 未調査 | 未送信 | ― | ― |
+| 156 | R;MOGAMI（戸沢村） | rmogami-tozawa |  | 公式サイト（https://www.rmogami.com/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
+| 157 | ROSH | rosh-nankoku |  | メール rosh.kochi.info@gmail.com（公式CHILLNNページ公開） | 2026-12-12 16:08 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 158 | Rakuten STAY HOUSE 天草 | rakuten-stay-house-amakusa | Rakuten STAY系（楽天LIFULL STAY） | メール inquiry-rls@rakuten-lifullstay.com（グループ一括） | 2026-12-08 16:02 送信済み（Gmail経由） | ― | ― |
 | 159 | Rakuten STAY VILLA 富士河口湖の森 | rakuten-stay-villa-kawaguchiko-mori | Rakuten STAY系（楽天LIFULL STAY） | メール inquiry-rls@rakuten-lifullstay.com（グループ一括） | 2026-12-08 16:02 送信済み（Gmail経由） | ― | ― |
 | 160 | Rakuten STAY VILLA 富良野（北海道・富良野） | rakuten-stay-villa-furano | Rakuten STAY系（楽天LIFULL STAY） | メール inquiry-rls@rakuten-lifullstay.com（グループ一括） | 2026-12-08 16:02 送信済み（Gmail経由） | ― | ― |
@@ -201,21 +201,21 @@
 | 176 | SPA＆ごはん ゆるうむ（水戸） | yuluumu-mito |  | 電話窓口のみ確認（TEL 029-291-8525・公式Webフォーム/公開メールなし） | Web窓口なしのためスキップ（電話窓口のみ） | ― | ― |
 | 177 | Star-Seven糸島 | star-seven-itoshima |  | メール star.seven.itoshima@gmail.com（公式サイト公開） | 2026-12-12 09:45 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 178 | Sunset SPA Resort AJI by SETO CLAS（香川・高松市） | sunset-spa-aji |  | 未調査 | 未送信 | ― | ― |
-| 179 | THE DD SAUNA | dd-sauna-okayama |  | 未調査 | 未送信 | ― | ― |
+| 179 | THE DD SAUNA | dd-sauna-okayama |  | メール theddsauna.okayama@gmail.com（公式PR TIMES公開 ※公式サイトはreCAPTCHAあり） | 2026-12-12 16:08 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 180 | THE MARK GRAND HOTEL（さいたま新都心） | mark-grand-hotel |  | 公式フォーム（https://themarkgrand.com/contact/・reCAPTCHAあり／メール表記はplaceholder例のみ） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 181 | THE ROOT2 HOTEL | root2-hotel-kyoto |  | 公式フォーム（https://root2-inc.com/contact） | 2026-12-12 09:40 送信済み（受付番号fddc55f6-de52-4108-b6fb-2524c0851243確認済） | 返信待ち | ― |
 | 182 | TOTONOI BASE HIROSHIMA | totonoi-base-hiroshima |  | 未調査 | 未送信 | ― | ― |
-| 183 | TOVILLA STAY 新潟本町 | tovilla-niigata-honcho |  | 未調査 | 未送信 | ― | ― |
+| 183 | TOVILLA STAY 新潟本町 | tovilla-niigata-honcho |  | 公式サイト（https://niigata-honcho.tovilla-stay.jp/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 184 | The Hive（立山） | the-hive-tateyama |  | メール info@the-hive.jp（公式サイト公開） | 2026-12-12 09:45 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 185 | The Okura Tokyo | okura-tokyo-heritage |  | 公式フォーム（https://theokuratokyo.jp/ja/contact-us/・recaptchaあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 186 | The Pool & Sauna Villa MOTOBU（沖縄・本部町） | villa-motobu |  | メール info@villa-motobu.com（公式サイト公開） | 2026-12-12 09:46 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 187 | Universal front villa Sanrriott（SOUTH Villa）（大阪・桜島） | sanrriott-south-villa |  | 公式フォーム（https://www.universal-front-villa-sanrriott.com/contact/・CAPTCHAなし） | 2026-12-12 12:56 送信済み（/contact/complete/完了画面確認） | 返信待ち | ― |
-| 188 | Villa LUAR -ルアール-（兵庫・南あわじ市福良） | villa-luar-awaji |  | 未調査 | 未送信 | ― | ― |
+| 188 | Villa LUAR -ルアール-（兵庫・南あわじ市福良） | villa-luar-awaji |  | 公式フォーム（https://tomaribi.jp/contact/・Cloudflare Turnstileあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 189 | Y-HOTEL（広島市） | y-hotel-hiroshima |  | 公式フォーム（https://y-hotel.jp/contact/index.html） | 2026-12-12 09:41 送信済み（/contact/thanks.html確認済） | 返信待ち | ― |
 | 190 | ZUMI TERRACE うちなーみやリゾート宮古島（宮古島） | zumi-terrace-miyako |  | メール customerinfo@uchimiyaresorts.com（公式サイト公開） | 2026-12-12 12:54 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
-| 191 | edit x seven Fuji Gotemba（御殿場） | edit-seven-gotemba |  | 未調査 | 未送信 | ― | ― |
+| 191 | edit x seven Fuji Gotemba（御殿場） | edit-seven-gotemba |  | メール fujigotemba@editxseven.com（公式CHILLNNページ公開） | 2026-12-12 16:09 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 192 | hitaru 石橋邸（広島・北広島町） | hitaru-ishibashitei |  | 公式フォーム（https://hitaru.jp/contact/） | 2026-12-12 09:57 送信済み（/contact/thanks.html到達確認済） | 返信待ち | ― |
-| 193 | hotel Giraffe Nakasu 白（福岡・中洲） | giraffe-nakasu-haku |  | 未調査 | 未送信 | ― | ― |
+| 193 | hotel Giraffe Nakasu 白（福岡・中洲） | giraffe-nakasu-haku |  | 公式サイト（https://giraffe-stay.jp/haku/・Webフォーム/公開メールなし） | Web窓口なしのためスキップ（無人ホテル・予約サイト経由のみ） | ― | ― |
 | 194 | hotel hisoca ikebukuro（東京・池袋） | hotel-hisoca-ikebukuro | and scene株式会社 | 公式フォーム（https://hotelhisoca.com/fsd98f793/・reCAPTCHA v3実装あり） | CAPTCHAゲートのため未送信（要手動またはメール窓口代替） | ― | ― |
 | 195 | ohm nirasaki（山梨・韮崎市穂坂町） | ohm-nirasaki |  | メール welcome@ohm.villas（公式サイト公開） | 2026-12-12 09:56 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 196 | ume, yamazoe | ume-yamazoe |  | メール shiho.u@umemori.co.jp（公式サイト公開） | 2026-12-12 09:57 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
@@ -224,7 +224,7 @@
 | 199 | かのほてる＆CABIN 千葉蘇我（千葉・蘇我） | kanohotel-soga |  | 公式フォーム（https://kanohotel.jp/contact/・Mailform Pro URL入力不可） | フォームURL入力禁止制限のためスキップ（電話043-488-6420または要別窓口） | ― | ― |
 | 200 | くらし伊根大原 | kurashi-ine-ohara |  | 公式フォーム（hCaptcha/reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 201 | みけつくに淡路島 湯導-yudo-（兵庫・南あわじ） | yudo-awaji |  | 未調査 | 未送信 | ― | ― |
-| 202 | オールドルーキーサウナホテル木更津金田 | old-rookie-kisarazu |  | 未調査 | 未送信 | ― | ― |
+| 202 | オールドルーキーサウナホテル木更津金田 | old-rookie-kisarazu |  | 公式LINE・電話窓口のみ（https://saunahotel-kk.oldrookiesauna.com/inquiry/・TEL 050-1722-4083） | Web窓口なしのためスキップ（公式LINE・電話窓口のみ） | ― | ― |
 | 203 | クリスタルヴィラ南城 | crystal-villa-nanjo | Crystal Villa系（株式会社リゾートライフ） | メール nanjo@crystalvilla.jp（施設個別） | 2026-12-08 16:02 送信済み（Gmail経由） | ― | ― |
 | 204 | サウナイン東京北参道 | sauna9-kitasando | SAUNA9 | メール info@sauna9.com（SAUNA9 2施設一括） | 2026-12-12 13:03 送信済み（Gmail shanbenmoyu経由・送信済実在確認・2施設集約・バウンス0） | 返信待ち | ― |
 | 205 | サウナイン東京奥多摩 | sauna9-okutama | SAUNA9 | メール info@sauna9.com（SAUNA9 2施設一括） | 2026-12-12 13:03 送信済み（Gmail shanbenmoyu経由・送信済実在確認・2施設集約・バウンス0） | 返信待ち | ― |
@@ -237,14 +237,14 @@
 | 212 | ニュー阿寒ホテル（阿寒湖温泉） | new-akan-hotel |  | 公式フォーム（http://www.newakanhotel.co.jp/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 213 | プライベートプールヴィラもとぶ（沖縄・本部） | privatepool-villa-motobu |  | 公式フォーム（https://privatepoolvillamotobu.com/contact/・Mailform Pro URL入力不可） | フォームURL入力禁止制限のためスキップ（要別窓口） | ― | ― |
 | 214 | ホテルくさかべアルメリア ロゼオ（下呂温泉） | armeria-rozeo |  | 公式フォーム（https://armeria.co.jp/contact/・郵便番号・住所必須フォーム） | 住所・郵便番号必須フォームのためスキップ（虚偽住所回避・要手動確認） | ― | ― |
-| 215 | ホテルゆもと登別 | yumoto-noboribetsu |  | 未調査 | 未送信 | ― | ― |
+| 215 | ホテルゆもと登別 | yumoto-noboribetsu |  | 公式フォーム（https://f.msgs.jp/n/form/daeb/ktsH7a-PhLEba6Q7J8MXH・CAPTCHAなし） | 2026-12-12 15:58 送信済み（完了画面確認済） | 返信待ち | ― |
 | 216 | ホテル・アンドルームス札幌すすきの（札幌・すすきの） | androoms-sapporo | androoms系 | 公式フォーム（https://www.solarehotels.com/contact/・ソラーレホテルズ3施設一括） | 2026-12-12 10:04 送信済み（完了画面＋自動受付メール到達確認済） | 返信待ち | ― |
 | 217 | ホテル・アンドルームス那覇ポート（那覇） | androoms-naha | androoms系 | 公式フォーム（https://www.solarehotels.com/contact/・ソラーレホテルズ3施設一括） | 2026-12-12 10:04 送信済み（完了画面＋自動受付メール到達確認済） | 返信待ち | ― |
 | 218 | リゾートホテル モアナコースト（鳴門） | moana-coast |  | 公式フォーム（https://moana.co.jp/inquiry/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 219 | リッチモンドホテルプレミア東京スコーレ | richmond-premier-tokyo-schole |  | 公式フォーム（https://rnt-hotels.co.jp/contact/・reCAPTCHAあり／リッチモンド2施設） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 220 | リッチモンドホテル仙台 | richmond-sendai |  | 公式フォーム（https://rnt-hotels.co.jp/contact/・reCAPTCHAあり／リッチモンド2施設） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
-| 221 | ルスツリゾートホテル ウェルネスルーム | rusutsu-resort-wellness |  | 未調査 | 未送信 | ― | ― |
-| 222 | レクー沖縄北谷スパ＆リゾート（北谷） | lequ-okinawa-chatan |  | 未調査 | 未送信 | ― | ― |
+| 221 | ルスツリゾートホテル ウェルネスルーム | rusutsu-resort-wellness |  | メール info@rusutsu.co.jp（公式サイト https://rusutsu.com/ 公開） | 2026-12-12 16:09 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
+| 222 | レクー沖縄北谷スパ＆リゾート（北谷） | lequ-okinawa-chatan |  | 公式取材フォーム（https://www.vessel-hotel.jp/faq_press/・CAPTCHAなし） | 2026-12-12 15:59 送信済み（完了画面＋15:59自動受付控えメール到達確認済） | 返信待ち | ― |
 | 223 | ヴィラフォンテーヌ東京新宿 サウナルーム | villa-fontaine-shinjuku |  | メール info@hvf.jp（公式サイトポリシー指定窓口） | 2026-12-12 13:03 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 224 | 今昔荘 大阪 通天閣 －蒸風呂邸－ | konjakuso-tsutenkaku |  | メール konjakuso@funbound.co.jp（株式会社ファンバウンド・今昔荘2施設一括） | 2026-12-12 09:59 送信済み（Gmail shanbenmoyu経由・2施設一括・送信済実在確認） | 返信待ち | ― |
 | 225 | 今昔荘 奈良 ならまち -蒸風呂邸- | konjakuso-nara |  | メール konjakuso@funbound.co.jp（株式会社ファンバウンド・今昔荘2施設一括） | 2026-12-12 09:59 送信済み（Gmail shanbenmoyu経由・2施設一括・送信済実在確認） | 返信待ち | ― |
@@ -252,14 +252,14 @@
 | 227 | 別館うみね（別府鉄輪温泉） | annex-umine |  | メール annex.umine@gmail.com（公式サイト公開） | 2026-12-12 08:38 送信済み（Gmail shanbenmoyu経由） | 返信待ち | ― |
 | 228 | 北こぶし知床 ホテル＆リゾート（北海道・知床） | kitakobushi-shiretoko | 北こぶしリゾート | 公式フォーム（https://www.shiretoko.co.jp/contact/） | 2026-12-12 08:21 送信済み（完了メッセージ確認済） | 返信待ち | ― |
 | 229 | 厨翠山 | kuriya-suizan |  | 未調査 | 未送信 | ― | ― |
-| 230 | 古宿 なみ路／サウナ Notta | namiji-notta |  | 未調査 | 未送信 | ― | ― |
+| 230 | 古宿 なみ路／サウナ Notta | namiji-notta |  | 公式フォーム（https://daikonshima-sauna.com/Pages/8・g-recaptchaあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 231 | 城崎温泉 三木屋（兵庫・豊岡） | mikiya-kinosaki |  | 未調査 | 未送信 | ― | ― |
 | 232 | 天ノ寂 | tennojaku-amakusa |  | 公式フォーム（https://amanojyaku.jp/contact/・CAPTCHAなし ※旧メールinfo@amanojyaku.jpは554不達） | 2026-12-12 12:51 送信済み（?mode=submit完了＋自動受付メール到達確認済） | 返信待ち | ― |
 | 233 | 天空の温泉ヴィラ紬 河口湖 | tsumugi-kawaguchiko |  | 公式フォーム（https://global-stays.jp/contact/・Mailform Pro URL入力不可） | フォームURL入力禁止制限のためスキップ（電話0555-72-8233または要別窓口） | ― | ― |
 | 234 | 奥湯河原 結唯 -YUI- | okuyugawara-yui |  | メール hy@okuyugawara.jp（公式サイト公開） | 2026-12-12 10:01 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 235 | 定山渓万世閣ホテルミリオーネ | milione-jozankei | 万世閣グループ | 公式talkappiフォーム（https://inquiry.talkappi.com/?f=jozankei-manseikaku-hp&id=e5d46310286e2f59・reCAPTCHAあり） | CAPTCHAゲートのため未送信（要手動またはメール窓口代替） | ― | ― |
 | 236 | 定山渓第一寶亭留 翠山亭 | suizan-tei-jozankei |  | 未調査 | 未送信 | ― | ― |
-| 237 | 小樽朝里クラッセホテル | classe-hotel-otaru |  | 未調査 | 未送信 | ― | ― |
+| 237 | 小樽朝里クラッセホテル | classe-hotel-otaru |  | 運営会社フォーム（株式会社アンビックス https://ambix.co.jp/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
 | 238 | 小豆島メディテーションサウナヴィラ「tou」（千年オリーブテラス） | tou-shodoshima |  | メール 1000olive-terrace@healthyolive.com（公式サイト公開） | 2026-12-12 10:01 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 239 | 工芸ノ宿 和楽 別邸（静岡市） | waraku-bettei |  | メール info@sozosya.co.jp（運営：株式会社創造舎 公開窓口） | 2026-12-12 13:04 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 240 | 新潟月岡温泉 白玉の湯 華鳳（月岡温泉） | kahou-tsukioka |  | 未調査 | 未送信 | ― | ― |
@@ -277,16 +277,16 @@
 | 252 | 熱海風雅（静岡・熱海） | atami-fuga |  | 株式会社リロバケーションズ（2026-12-10 広報rv.pr@…へグループ送信済のため個別再送回避） | 2026-12-10 送信済み（リロバケーションズ広報経由・重複送信回避） | 返信待ち | ― |
 | 253 | 碧ノ音（相馬・松川浦） | kanon-soma |  | 公式フォーム（https://soratoumi-kanon.com/contact.php）→ arigato@soratoumi-kanon.com | 2026-12-12 10:02 送信済み（?re完了画面＋自動受付メール到達確認済） | 返信あり（2026-12-12 10:37 許諾OK・掲載要望＋設備情報あり） | **許諾OK・本番掲載済み**（2026-12-12 4枚WebP掲載・公式要望反映） |
 | 254 | 翠山亭倶楽部定山渓 | club-jozankei |  | 未調査 | 未送信 | ― | ― |
-| 255 | 草津ナウリゾートホテル（草津温泉） | kusatsu-now |  | 未調査 | 未送信 | ― | ― |
+| 255 | 草津ナウリゾートホテル（草津温泉） | kusatsu-now |  | 専用チャット・電話窓口のみ（https://www.kusatsu-now.jp/contact/index.html・TEL 0279-88-5111） | Web窓口なしのためスキップ（専用チャット・電話窓口のみ） | ― | ― |
 | 256 | 藍水-Ransui-（鴨川） | ransui-kamogawa |  | 未調査 | 未送信 | ― | ― |
 | 257 | 足羽川リトアート asunowa（福井） | asunowa-fukui |  | メール info@asunowa.jp（公式サイト公開） | 2026-12-12 10:04 送信済み（Gmail shanbenmoyu経由・送信済実在確認） | 返信待ち | ― |
 | 258 | 道頓堀クリスタルホテルⅡ 別館 | dotonbori-crystal2-bekkan | 道頓堀クリスタル系 | 公式フォーム（https://crystalhotel.jp/form/contact/?post_id=2443・株式会社リゾートライフ 道頓堀クリスタル2施設一括） | 2026-12-12 12:57 送信済み（/thanks/＋自動返信メール到達確認済・2施設集約） | 返信待ち | ― |
 | 259 | 道頓堀クリスタルホテルⅢ | dotonbori-crystal3 | 道頓堀クリスタル系 | 公式フォーム（https://crystalhotel.jp/form/contact/?post_id=2443・株式会社リゾートライフ 道頓堀クリスタル2施設一括） | 2026-12-12 12:57 送信済み（/thanks/＋自動返信メール到達確認済・2施設集約） | 返信待ち | ― |
-| 260 | 那須ユートピア | nasu-utopia |  | 未調査 | 未送信 | ― | ― |
+| 260 | 那須ユートピア | nasu-utopia |  | メール nasu.utopia2022@gmail.com（公式CHILLNNページ公開 ※GoogleフォームはCAPTCHAあり） | 2026-12-12 16:10 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 261 | 雅叙園東京 LXRホテルズ＆リゾーツ（東京・目黒） | gajoen-tokyo-lxr |  | 未調査 | 未送信 | ― | ― |
 | 262 | 雲仙九州ホテル「雲仙邸 離れ」 | unzen-kyushu-hanare |  | メール unzen_kyushu@gmail.com（550不達）／公式フォーム https://kyushuhtl.co.jp/contact（文字認証CAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | 不達・フォームCAPTCHA | ― |
 | 263 | 霧島雲海の森 銘水の宿 霧の里（霧島温泉郷） | kirinosato |  | 公式フォーム（https://kirinosato-kirishima.com/contact/・reCAPTCHAあり） | CAPTCHAゲートのため自動送信ブロック（手動UI対応またはスキップ） | ― | ― |
-| 264 | 響きの宿 | hibiki-no-yado |  | 未調査 | 未送信 | ― | ― |
+| 264 | 響きの宿 | hibiki-no-yado |  | メール info@hibikinoyado.com（公式サイト https://hibikinoyado.com/ 公開） | 2026-12-12 16:10 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |
 | 265 | 黒川温泉 旅館 湯本荘（黒川温泉） | yumotoso-kurokawa |  | 公式フォーム（https://yumotoso.jp/contact/） | 2026-12-12 08:23 送信済み（完了メッセージ確認済） | 返信待ち | ― |
 
 ## 訂正（2026-12-08 16:45 メイン記入）
@@ -422,3 +422,25 @@
   - フォーム仕様制限スキップ（3施設）: `#81` `platanus-shinyokohama`（Mailform Pro URL入力禁止）, `#214` `armeria-rozeo`（住所・郵便番号必須）, 復元枠 `umitoma-echizen`（住所・郵便番号必須・HTML内メールはコメントアウトのみ）
 - **残りの未処理施設数（2026-12-12 13:05時点）**: 台帳表内の未送信 **54施設** ＋ 復元枠未送信 **0施設** ＝ **計54施設**（別途CAPTCHAブロック 34施設・電話のみ/URL制限/住所必須/要再送等スキップ 16施設＋復元枠 `umitoma-echizen` 1施設）。
 - **タブ衛生確認（`OPS-RULE-TAB-HYGIENE-20261212`）**: 隔離ブラウザ残存作業タブ **0枚**（`about:blank` のみ、他プロセス既存タブ非接触）、WebCatalog `Gmail.app` 終了時 **1タブのみ** 実測確認。詳細実績レポート: `/Users/maoyamamoto/orca-workspaces/muse-ops/reports/sauna-photo-wave5-cont3-result-20261212.md`。
+## 2026-12-12 更新（SAUNA-PHOTO-WAVE5-CONT4-20261212 第4便：新着許諾OK #75 Lien遠野 3枚本番掲載[累計16施設54枚]＋#14 ILUVIO返信再送＋17施設新規送信）
+- **実施日時**: 2026-12-12 15:42〜16:14 JST（排他ロック `CLM-1212-091521-4bd30` 継続）
+- **13:05 JST 以降 Gmail 受信トレイ・バウンス確認結果**:
+  - 新規不達バウンス: **0件**（第3便13通および第4便14通すべてバウンス0・Gmail送信上限警告0）。
+  - **新着許諾OK 1施設（7枚受領 → 3枚厳選WebP掲載）を即日・即時本番掲載完了（累計16施設・54枚／コミット `db59d53a`）**:
+    - `#75` `lien-tono`（Lien遠野・14:21 菊池様より許諾承諾、14:27 メール添付7枚受領）→ 人物正面顔・ULIKEロゴ・縦長4枚を除外し、薪ストーブサウナ室内・ハンモック外気浴・薪沸かし屋外風呂の横長3枚を WebP 最適化（`photos/lien-tono/lien-tono/`）。`facilities.json`、`data/en-facilities-meta.json`、日英両版HTML・岩手県一覧・`sitemap.xml`（日英画像サイトマップ）へ反映し、`python3 validate_site.py` **ALL PASS**（HTML 896件・うち `/en/` 330件・単調さ警告 0件・不一致 0件・内部リンク切れ 0件）を確認のうえ本番へ push。
+- **#14 ILUVIO Resort Motobu へのメール返信再送（1通 ＝ 1施設）**:
+  - 11:17 受信の不具合通知メール（`iluvio.041111@gmail.com`）への返信として正本依頼文を `15:49` に再送完了（送信済みフォルダ実在・バウンス0件確認）。
+- **新規送信完了: 17施設（17窓口：CAPTCHAなし公式フォーム 4窓口4施設 ＋ 公開メール 13通13施設・全件実在確認・バウンス0件）**:
+  - **CAPTCHAなし公式フォーム（4窓口 ＝ 4施設・全件完了画面確認・うち1窓口で自動受付メール到達）**:
+    1. `#45` `arkwood-terrace-zao`（旅の邸宅 アークウッドテラス）→ `https://www.tabinoteitaku.jp/pages/5/`（15:54 `step=complete` 完了画面確認）
+    2. `#115` `fuji-villa-go`（Fuji Private Villa 郷-GO-）→ `https://fuji-villa-go.com/reserve/`（15:56 `/reserve/thanks/contact/` 完了画面確認）
+    3. `#215` `yumoto-noboribetsu`（ホテルゆもと登別）→ `https://f.msgs.jp/n/form/daeb/ktsH7a-PhLEba6Q7J8MXH`（15:58 完了画面確認）
+    4. `#222` `lequ-okinawa-chatan`（レクー沖縄北谷スパ＆リゾート）→ `https://www.vessel-hotel.jp/faq_press/`（15:59 取材フォーム完了画面＋15:59 自動受付控えメール到達確認）
+  - **公開メール（`shanbenmoyu@gmail.com`・13通 ＝ 13施設・安全間隔約28秒・送信済みフォルダ全13通実在確認・バウンス0件）**:
+    - `#27` `sauna-villa-tamayura`（16:04）, `#61` `kasumi-hanazumi`（16:05）, `#78` `hotel-nuqu`（16:05）, `#136` `infinity-setouchi`（16:06）, `#145` `manga-art-room-jimbocho`（16:06）, `#147` `merivas-motobu`（16:07）, `#152` `ocean-bridge-awaji`（16:07）, `#157` `rosh-nankoku`（16:08）, `#179` `dd-sauna-okayama`（16:08）, `#191` `edit-seven-gotemba`（16:09）, `#221` `rusutsu-resort-wellness`（16:09）, `#260` `nasu-utopia`（16:10）, `#264` `hibiki-no-yado`（16:10）
+  - ※本日 `shanbenmoyu@gmail.com` からの累計送信数が **66通**（BATCH15 5通＋第1便20通＋第2便14通＋第3便13通＋第4便14通[返信1＋新規13]）に達したため、Gmailレート制限保護の観点から追加メール送信はここで安全停止。
+- **ルール厳守スキップ記録（13施設・突破試行一切なし）**:
+  - **CAPTCHAゲートのため自動送信ブロック（10施設）**: `#120` `biaclyn-hakodate`（Googleフォーム reCAPTCHA・保留枠から確定）, `#129` `minato-toranomon`（invisible reCAPTCHA）, `#137` `iza-omimaiko`（reCAPTCHA）, `#144` `lentement-awaji`（reCAPTCHA）, `#146` `marine-base-awaji`（シェアバケ淡路島 reCAPTCHA）, `#156` `rmogami-tozawa`（reCAPTCHA）, `#183` `tovilla-niigata-honcho`（reCAPTCHA）, `#188` `villa-luar-awaji`（Cloudflare Turnstile）, `#230` `namiji-notta`（g-recaptcha）, `#237` `classe-hotel-otaru`（運営アンビックス reCAPTCHA）
+  - **Webフォーム・公開メールなしスキップ（3施設）**: `#193` `giraffe-nakasu-haku`（無人ホテル・Web窓口なし）, `#202` `old-rookie-kisarazu`（公式LINE・電話のみ）, `#255` `kusatsu-now`（専用チャット・電話のみ）
+- **残りの未処理施設数（2026-12-12 16:14時点）**: 台帳表内の未送信 **25施設** ＋ 復元枠未送信 **0施設** ＝ **計25施設**（第3便終了時 54施設から29施設削減。別途CAPTCHAブロック累計 44施設・電話/LINE/チャット/URL制限/住所必須/万世閣保留等スキップ 17施設＋復元枠 `umitoma-echizen` 1施設・不許諾削除済 2施設）。
+- **タブ衛生確認（`OPS-RULE-TAB-HYGIENE-20261212`）**: 隔離ブラウザ残存作業タブ **0枚**（`1: about:blank` のみ、他プロセス既存タブ非接触）、WebCatalog `Gmail.app` 終了時 **1タブのみ** 実測確認。詳細実績レポート: `/Users/maoyamamoto/orca-workspaces/muse-ops/reports/sauna-photo-wave5-cont4-result-20261212.md`。
