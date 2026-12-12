@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://saunaoyado.com"
 TODAY = "2026-12-12"
 A8_MAT = "4BGK7W+GFT3SY+4X1W+BW8O2"
-FORBIDDEN_SLUGS = {"boxy-awaji", "villa-mon-temps-awaji"}
+FORBIDDEN_SLUGS = {"boxy-awaji", "merivas-motobu", "villa-mon-temps-awaji"}
 
 REGIONS = [
     ("hokkaido", "Hokkaido", "北海道", "Sapporo, Jozankei Onsen, Niseko, Furano, Shiretoko & Lake Akan"),
@@ -457,8 +457,8 @@ def main() -> None:
     cf_token = json.loads((ROOT / "analytics-config.json").read_text(encoding="utf-8")).get("cloudflare_web_analytics_token", "")
 
     facs = facs_raw["facilities"]
-    if len(facs) != 266:
-        raise RuntimeError(f"Expected exactly 266 verified facilities, found {len(facs)}")
+    if len(facs) != 265:
+        raise RuntimeError(f"Expected exactly 265 verified facilities, found {len(facs)}")
 
     slugs_seen = set()
     items: list[dict[str, Any]] = []

@@ -588,10 +588,6 @@
       "name_en": "THE MARK GRAND HOTEL",
       "subarea_en": "Saitama-Shintoshin, Saitama"
     },
-    "merivas-motobu": {
-      "name_en": "MERIVAS MOTOBU",
-      "subarea_en": "Motobu, Okinawa"
-    },
     "mifuneyama-rakuen": {
       "name_en": "Mifuneyama Rakuen Hotel",
       "subarea_en": "Takeo Onsen, Saga"
@@ -1335,6 +1331,61 @@
       "alt_en": "Wood-heated outdoor bath surrounded by nature at Lien Tono",
       "credit_en": "Lien Tono (Lien遠野)",
       "scene_en": "Outdoor Bath"
+    },
+    "photos/nasu-utopia/nasu-utopia/01-sauna.webp": {
+      "alt_en": "Illuminated private barrel sauna and wooden cold-plunge tub at night at Nasu Utopia",
+      "credit_en": "Nasu Utopia (那須ユートピア)",
+      "scene_en": "Barrel Sauna & Cold Plunge"
+    },
+    "photos/nasu-utopia/nasu-utopia/02-coldbath.webp": {
+      "alt_en": "Glass-fronted private sauna cabin and stainless cold-plunge bath surrounded by greenery at Nasu Utopia",
+      "credit_en": "Nasu Utopia (那須ユートピア)",
+      "scene_en": "Sauna Cabin & Cold Bath"
+    },
+    "photos/nasu-utopia/nasu-utopia/03-openair.webp": {
+      "alt_en": "Covered open-air deck with reclining chairs and fire pit under fresh greenery at Nasu Utopia",
+      "credit_en": "Nasu Utopia (那須ユートピア)",
+      "scene_en": "Open-Air Deck"
+    },
+    "photos/nasu-utopia/nasu-utopia/04-room.webp": {
+      "alt_en": "Bright private guest cabin opening onto the wooden sauna deck at Nasu Utopia",
+      "credit_en": "Nasu Utopia (那須ユートピア)",
+      "scene_en": "Guest Room"
+    },
+    "photos/dd-sauna-okayama/dd-sauna-okayama/01-sauna.webp": {
+      "alt_en": "All-in-one private sauna suite with sauna room, cold bath, and reclining chairs at THE DD SAUNA",
+      "credit_en": "THE DD SAUNA",
+      "scene_en": "Private Sauna Suite"
+    },
+    "photos/dd-sauna-okayama/dd-sauna-okayama/02-room.webp": {
+      "alt_en": "Dark-toned private sauna and overnight rest room at THE DD SAUNA in Okayama",
+      "credit_en": "THE DD SAUNA",
+      "scene_en": "Private Room & Rest Lounge"
+    },
+    "photos/dd-sauna-okayama/dd-sauna-okayama/03-openair.webp": {
+      "alt_en": "Botanical-themed private lounge with reclining chairs next to the sauna at THE DD SAUNA",
+      "credit_en": "THE DD SAUNA",
+      "scene_en": "Rest Space"
+    },
+    "photos/hibiki-no-yado/hibiki-no-yado/01-sauna.webp": {
+      "alt_en": "Interior of the private 8-person barrel sauna looking out to greenery at Hibiki no Yado",
+      "credit_en": "Hibiki no Yado (響きの宿)",
+      "scene_en": "Barrel Sauna Interior"
+    },
+    "photos/hibiki-no-yado/hibiki-no-yado/02-coldbath.webp": {
+      "alt_en": "Wooden cold-plunge bath and twilight open-air wooden deck at Hibiki no Yado",
+      "credit_en": "Hibiki no Yado (響きの宿)",
+      "scene_en": "Cold Plunge & Deck"
+    },
+    "photos/hibiki-no-yado/hibiki-no-yado/03-openair.webp": {
+      "alt_en": "Twilight view of the private barrel sauna, timber cabin, and dome tent at Hibiki no Yado",
+      "credit_en": "Hibiki no Yado (響きの宿)",
+      "scene_en": "Sauna Glamping Grounds"
+    },
+    "photos/hibiki-no-yado/hibiki-no-yado/04-room.webp": {
+      "alt_en": "Spacious private dome tent interior reserved for one group per day at Hibiki no Yado",
+      "credit_en": "Hibiki no Yado (響きの宿)",
+      "scene_en": "Dome Tent Room"
     }
   }
 }

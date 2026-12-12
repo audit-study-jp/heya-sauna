@@ -142,7 +142,7 @@
 <url><loc>https://saunaoyado.com/hotel/nasu-bettei-kai.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/earthboat-nasu.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/rakuten-villa-kinugawa.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-<url><loc>https://saunaoyado.com/hotel/nasu-utopia.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+<url><loc>https://saunaoyado.com/hotel/nasu-utopia.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/01-sauna.webp</image:loc><image:title>夜のライトアップに映える那須ユートピアのバレルサウナと木製桶水風呂</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/02-coldbath.webp</image:loc><image:title>緑に囲まれたガラス張りの貸切サウナ棟と専用ステンレス水風呂</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/03-openair.webp</image:loc><image:title>新緑の木陰と焚き火台を備えた那須ユートピアの屋根付き外気浴デッキ</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/04-room.webp</image:loc><image:title>ウッドデッキにつながる明るい那須ユートピアの宿泊棟客室</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/rakuten-villa-kusatsu.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/coco-villa-kitakaruizawa.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/hotel/coco-villa-minakami.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
@@ -198,7 +198,7 @@
 <url><loc>https://saunaoyado.com/hotel/namiji-notta.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/sepia-hiruzen.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/jp-house-obusa.html</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://saunaoyado.com/photos/jp-house/jp-house-obusa/01-room.webp</image:loc><image:title>古民家の木の温もりが広がるJP HOUSE obusaの和モダン寝室</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/jp-house/jp-house-obusa/02-sauna.webp</image:loc><image:title>薪ストーブが灯るJP HOUSE obusaの専用木製エッグサウナ室内</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/jp-house/jp-house-obusa/03-coldbath.webp</image:loc><image:title>JP HOUSE obusaのエッグサウナ後に利用できる専用浴室・水風呂スペース</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/jp-house/jp-house-obusa/04-openair.webp</image:loc><image:title>竹林に囲まれたJP HOUSE obusaの屋外エッグサウナと樽水シャワー・外気浴スペース</image:title></image:image></url>
-<url><loc>https://saunaoyado.com/hotel/dd-sauna-okayama.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://saunaoyado.com/hotel/dd-sauna-okayama.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority><image:image><image:loc>https://saunaoyado.com/photos/dd-sauna-okayama/dd-sauna-okayama/01-sauna.webp</image:loc><image:title>個室サウナ室・専用水風呂・リクライニングチェアが一体になったTHE DD SAUNAの完全個室</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/dd-sauna-okayama/dd-sauna-okayama/02-room.webp</image:loc><image:title>落ち着いたダークトーンで整えられたTHE DD SAUNAの完全個室サウナ＆休憩空間</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/dd-sauna-okayama/dd-sauna-okayama/03-openair.webp</image:loc><image:title>ボタニカルデザインとリクライニングチェアを備えたTHE DD SAUNAのととのいルーム</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/totonoi-base-hiroshima.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/hitaru-ishibashitei.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/villa-matilda.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -339,8 +339,7 @@
 <url><loc>https://saunaoyado.com/hotel/sanu-niseko-1st.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/rusutsu-resort-wellness.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/hotel/cymbals-iwaizumi.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/hotel/hibiki-no-yado.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/hotel/merivas-motobu.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/hotel/hibiki-no-yado.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/01-sauna.webp</image:loc><image:title>窓から新緑を望む響きの宿の8名用貸切バレルサウナ室内</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/02-coldbath.webp</image:loc><image:title>木製水風呂と夕暮れのウッドデッキ外気浴スペースを備えた響きの宿のサウナ棟</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/03-openair.webp</image:loc><image:title>夕暮れに灯るバレルサウナ・木造棟・大型ドームテントの響きの宿全景</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/04-room.webp</image:loc><image:title>1日1組完全貸切で利用できる響きの宿の広々としたドームテント客室</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/hotel/coco-villa-okinawa-nakijin.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/articles/sauna-rooms-nationwide.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
 <url><loc>https://saunaoyado.com/articles/private-sauna-hotels.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
@@ -562,7 +561,7 @@
 <url><loc>https://saunaoyado.com/en/hotel/cymbals-iwaizumi.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/dandan-yokoze.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/dansetsu-sapporo.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/hotel/dd-sauna-okayama.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+<url><loc>https://saunaoyado.com/en/hotel/dd-sauna-okayama.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority><image:image><image:loc>https://saunaoyado.com/photos/dd-sauna-okayama/dd-sauna-okayama/01-sauna.webp</image:loc><image:title>All-in-one private sauna suite with sauna room, cold bath, and reclining chairs at THE DD SAUNA</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/dd-sauna-okayama/dd-sauna-okayama/02-room.webp</image:loc><image:title>Dark-toned private sauna and overnight rest room at THE DD SAUNA in Okayama</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/dd-sauna-okayama/dd-sauna-okayama/03-openair.webp</image:loc><image:title>Botanical-themed private lounge with reclining chairs next to the sauna at THE DD SAUNA</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/en/hotel/dotonbori-crystal2-bekkan.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/dotonbori-crystal3.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/earthboat-hakuba.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
@@ -606,7 +605,7 @@
 <url><loc>https://saunaoyado.com/en/hotel/hakkei-yubara.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/hakone-fuga.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/hakuunsou-yugawara.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/hotel/hibiki-no-yado.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/en/hotel/hibiki-no-yado.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/01-sauna.webp</image:loc><image:title>Interior of the private 8-person barrel sauna looking out to greenery at Hibiki no Yado</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/02-coldbath.webp</image:loc><image:title>Wooden cold-plunge bath and twilight open-air wooden deck at Hibiki no Yado</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/03-openair.webp</image:loc><image:title>Twilight view of the private barrel sauna, timber cabin, and dome tent at Hibiki no Yado</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/hibiki-no-yado/hibiki-no-yado/04-room.webp</image:loc><image:title>Spacious private dome tent interior reserved for one group per day at Hibiki no Yado</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/en/hotel/higenos-gujo.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/hitaru-ishibashitei.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/hokkaido-hotel.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
@@ -666,7 +665,6 @@
 <url><loc>https://saunaoyado.com/en/hotel/marine-base-awaji.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/marinetopia-suite.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/mark-grand-hotel.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/hotel/merivas-motobu.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/mifuneyama-rakuen.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/mikiya-kinosaki.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/milione-jozankei.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
@@ -681,7 +679,7 @@
 <url><loc>https://saunaoyado.com/en/hotel/nagisato-villa-clover.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/namiji-notta.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/nasu-bettei-kai.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/hotel/nasu-utopia.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/en/hotel/nasu-utopia.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/01-sauna.webp</image:loc><image:title>Illuminated private barrel sauna and wooden cold-plunge tub at night at Nasu Utopia</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/02-coldbath.webp</image:loc><image:title>Glass-fronted private sauna cabin and stainless cold-plunge bath surrounded by greenery at Nasu Utopia</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/03-openair.webp</image:loc><image:title>Covered open-air deck with reclining chairs and fire pit under fresh greenery at Nasu Utopia</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/nasu-utopia/nasu-utopia/04-room.webp</image:loc><image:title>Bright private guest cabin opening onto the wooden sauna deck at Nasu Utopia</image:title></image:image></url>
 <url><loc>https://saunaoyado.com/en/hotel/nest-biwako.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/new-akan-hotel.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/niseko-northern-annupuri.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>

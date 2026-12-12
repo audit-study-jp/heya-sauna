@@ -1,8 +1,8 @@
 {
  "generated_from": "hotel/*.html + area/*.html (mechanical extraction)",
- "individual_pages": 266,
+ "individual_pages": 265,
  "supplementary": 1,
- "total": 267,
+ "total": 266,
  "areas": 9,
  "prefectures": 47,
  "prefecture_list": [
@@ -54,25 +54,25 @@
   "鳥取県",
   "鹿児島県"
  ],
- "agoda_linked": 202,
+ "agoda_linked": 201,
  "by_area": {
-  "hokkaido": 20,
-  "tohoku": 17,
-  "kanto": 46,
+  "kyushu": 27,
   "chubu": 52,
   "kansai": 51,
-  "chugoku": 20,
+  "okinawa": 16,
+  "hokkaido": 20,
+  "tohoku": 17,
   "shikoku": 16,
-  "kyushu": 27,
-  "okinawa": 17
+  "kanto": 46,
+  "chugoku": 20
  },
  "price_confirmed": 82,
  "by_price_band": {
-  "under15000": 4,
+  "unknown": 183,
   "15000-30000": 11,
-  "30000-50000": 20,
   "over50000": 47,
-  "unknown": 184
+  "30000-50000": 20,
+  "under15000": 4
  },
  "facilities": [
   {
@@ -2359,7 +2359,30 @@
    "price_status": "unknown",
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
-   "photos": []
+   "photos": [
+    {
+     "src": "photos/dd-sauna-okayama/dd-sauna-okayama/01-sauna.webp",
+     "credit": "THE DD SAUNA",
+     "alt": "個室サウナ室・専用水風呂・リクライニングチェアが一体になったTHE DD SAUNAの完全個室",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/dd-sauna-okayama/dd-sauna-okayama/02-room.webp",
+     "credit": "THE DD SAUNA",
+     "alt": "落ち着いたダークトーンで整えられたTHE DD SAUNAの完全個室サウナ＆休憩空間",
+     "scene": "room",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/dd-sauna-okayama/dd-sauna-okayama/03-openair.webp",
+     "credit": "THE DD SAUNA",
+     "alt": "ボタニカルデザインとリクライニングチェアを備えたTHE DD SAUNAのととのいルーム",
+     "scene": "openair",
+     "source_type": "permission"
+    }
+   ],
+   "official_url": "https://the-dd-sauna.com/"
   },
   {
    "slug": "dotonbori-crystal2-bekkan",
@@ -4715,7 +4738,36 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 3,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fnihon-kaoku-hibikinoyado-h29538822%2Fhotel%2Fshirakawa-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/hibiki-no-yado/hibiki-no-yado/01-sauna.webp",
+     "credit": "響きの宿",
+     "alt": "窓から新緑を望む響きの宿の8名用貸切バレルサウナ室内",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/hibiki-no-yado/hibiki-no-yado/02-coldbath.webp",
+     "credit": "響きの宿",
+     "alt": "木製水風呂と夕暮れのウッドデッキ外気浴スペースを備えた響きの宿のサウナ棟",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/hibiki-no-yado/hibiki-no-yado/03-openair.webp",
+     "credit": "響きの宿",
+     "alt": "夕暮れに灯るバレルサウナ・木造棟・大型ドームテントの響きの宿全景",
+     "scene": "openair",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/hibiki-no-yado/hibiki-no-yado/04-room.webp",
+     "credit": "響きの宿",
+     "alt": "1日1組完全貸切で利用できる響きの宿の広々としたドームテント客室",
+     "scene": "room",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://hibikinoyado.com/"
   },
   {
@@ -7868,48 +7920,6 @@
    "official_url": "https://themarkgrand.com/rooms/grand/"
   },
   {
-   "slug": "merivas-motobu",
-   "name": "MERIVAS MOTOBU（沖縄・本部町）",
-   "area": "okinawa",
-   "area_name": "沖縄",
-   "prefecture": "沖縄県",
-   "location": "沖縄県国頭郡本部町（詳細住所は予約確定後に案内される形）。美ら海水族館まで車で約5分、ジャングリア沖縄まで約23分（プレスリリース）",
-   "has_agoda_a8": true,
-   "couple_fit": true,
-   "couple_basis": [
-    "一棟貸しサウナ付きヴィラ定員6名"
-   ],
-   "sauna_pair_ok": false,
-   "url": "hotel/merivas-motobu.html",
-   "price_band": "unknown",
-   "price_min": null,
-   "price_basis": "",
-   "sauna_type": "villa",
-   "sauna_place_label": "一棟・敷地内専用",
-   "sauna_spec": "フィンランド式サウナ。ストーブはHARVIA LEGEND125、ベンチはヒノキ造りのコの字型で6名が入れる広さ（運営のプレスリリース）",
-   "sauna_axis_label": "一棟・敷地内専用｜フィンランド式サウナ",
-   "water_bath": "チラー付き水風呂（2名同時に入れる広さ）。水深110cmのインフィニティ露天風呂は冬季に常温水を張って深い水風呂としても使える",
-   "water_status": "chiller",
-   "water_axis_label": "チラー付き水風呂",
-   "loyly": "可（プレスリリースに明記）",
-   "loyly_status": "yes",
-   "loyly_axis_label": "セルフロウリュ可",
-   "outdoor_air": "3階のととのいテラス（北北東向き、オーシャンビュー）",
-   "outdoor_status": "yes",
-   "outdoor_axis_label": "あり（テラス）",
-   "target_room": "1棟貸しヴィラ全体（1日1組限定）のプライベートサウナ",
-   "target_room_axis_label": "1棟貸しヴィラ全体（1日1組限定）のプライベートサウナ",
-   "capacity_max": 6,
-   "capacity_axis_label": "2名宿泊可（同時人数は確認中）｜定員6名",
-   "pair_swim_axis_label": "2名宿泊可（同時入室は確認中）",
-   "swimwear_note": "",
-   "price_status": "unknown",
-   "price_axis_label": "確認中",
-   "spec_confirmed_score": 4,
-   "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fmerivas-motobu-sauna-terrace%2Fhotel%2Fall%2Fusambaru-jp.html",
-   "photos": []
-  },
-  {
    "slug": "mifuneyama-rakuen",
    "name": "御船山楽園ホテル",
    "area": "kyushu",
@@ -8723,7 +8733,36 @@
    "price_axis_label": "確認中",
    "spec_confirmed_score": 0,
    "agoda_a8_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fnasu-utopia-minosawa-art-village-h98951762%2Fhotel%2Fnasu-jp.html",
-   "photos": [],
+   "photos": [
+    {
+     "src": "photos/nasu-utopia/nasu-utopia/01-sauna.webp",
+     "credit": "那須ユートピア",
+     "alt": "夜のライトアップに映える那須ユートピアのバレルサウナと木製桶水風呂",
+     "scene": "sauna",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/nasu-utopia/nasu-utopia/02-coldbath.webp",
+     "credit": "那須ユートピア",
+     "alt": "緑に囲まれたガラス張りの貸切サウナ棟と専用ステンレス水風呂",
+     "scene": "coldbath",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/nasu-utopia/nasu-utopia/03-openair.webp",
+     "credit": "那須ユートピア",
+     "alt": "新緑の木陰と焚き火台を備えた那須ユートピアの屋根付き外気浴デッキ",
+     "scene": "openair",
+     "source_type": "permission"
+    },
+    {
+     "src": "photos/nasu-utopia/nasu-utopia/04-room.webp",
+     "credit": "那須ユートピア",
+     "alt": "ウッドデッキにつながる明るい那須ユートピアの宿泊棟客室",
+     "scene": "room",
+     "source_type": "permission"
+    }
+   ],
    "official_url": "https://nasu-utopia.jp/"
   },
   {
