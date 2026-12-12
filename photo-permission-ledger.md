@@ -97,7 +97,7 @@
 | 72 | FAV LUX 宮崎（宮崎） | fav-lux-miyazaki | fav hospitality group（霞ヶ関キャピタル） | メール ir@kasumigaseki.co.jp（グループ広報・一括） | 2026-12-08 16:02 送信済み（Gmail経由） | 返信あり（2026-12-09 15:02 井戸田様） | **許諾OK・本番掲載済み（3枚・2026-12-12）** |
 | 73 | ACOA Takashima | acoa-takashima |  | 公式フォーム（https://achangeofair.com/takashima/contact/・CAPTCHAなし） | 2026-12-12 12:55 送信済み（/contact/complete完了画面確認） | 返信待ち | ― |
 | 74 | ISHINOYA 熱海（熱海） | ishinoya-atami |  | メール pr@…（株式会社ティーケーピー 広報） | 2026-12-11 09:27 送信済み（Gmail経由・12/12バウンスなし到達確認済） | 返信待ち | ― |
-| 75 | Lien遠野 | lien-tono |  | メール booking@lien-tono.com（公式サイト公開） | 2026-12-12 12:52 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信あり（2026-12-12 14:21 菊池様より許諾OK・14:27 メール添付7枚受領／19:49 料金・定員表記修正依頼受領） | **許諾OK・本番掲載済み＋表記修正反映済み**（2026-12-12 3枚WebP掲載・日英両版＋画像sitemap反映／19:49依頼「1日1組1泊2名、26,000円（最大10名まで宿泊可）」を日英全関連箇所へ反映） |
+| 75 | Lien遠野 | lien-tono |  | メール booking@lien-tono.com（公式サイト公開） | 2026-12-12 12:52 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信あり（2026-12-12 14:21 菊池様より許諾OK・14:27 メール添付7枚受領／19:49 料金・定員表記修正依頼受領／20:08 公式サイトURL修正依頼受領） | **許諾OK・本番掲載済み＋表記・公式URL修正反映済み**（2026-12-12 3枚WebP掲載・日英両版＋画像sitemap反映／19:49依頼「1日1組1泊2名、26,000円（最大10名まで宿泊可）」反映／20:08依頼の公式URLを日英・データとも `https://www.lien-tono.com` へ統一反映） |
 | 76 | 旅館大田家 HEALING STAY（鳥羽・相差） | ohtaya-toba |  | 未調査 | 未送信 | ― | ― |
 | 77 | ECHō（米沢・滑川温泉） | echo-yonezawa |  | メール hukusimaya@…（合同会社福島屋） | 2026-12-11 09:27 送信済み（Gmail経由・12/12バウンスなし到達確認済） | 返信待ち | ― |
 | 78 | HOTEL NUQU（愛知・弥富） | hotel-nuqu |  | メール hirokazu.yano@h2group.jp（公式CHILLNNページ公開） | 2026-12-12 16:05 送信済み（Gmail shanbenmoyu経由・送信済実在確認・バウンス0） | 返信待ち | ― |

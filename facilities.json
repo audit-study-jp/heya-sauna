@@ -7615,19 +7615,19 @@
    "price_evidence": {
     "rate": {
      "basis": "1日1組1泊2名、26,000円（最大10名まで宿泊可／公式。サウナ小屋体験は別料金）",
-     "source_url": "https://www.lien-tono.com/stay-in-tono/",
+     "source_url": "https://www.lien-tono.com",
      "checked": "2026-12-12",
      "note": "公式サイトおよび施設ご担当者様確認（最大10名まで宿泊可）"
     },
     "room": {
      "basis": "1日1組1泊2名、26,000円（最大10名まで宿泊可／公式。サウナ小屋体験は別料金）",
-     "source_url": "https://www.lien-tono.com/stay-in-tono/",
+     "source_url": "https://www.lien-tono.com",
      "checked": "2026-12-12",
      "note": "公式サイトおよび施設ご担当者様確認（最大10名まで宿泊可）"
     },
     "conditions": {
      "basis": "1日1組1泊2名、26,000円（最大10名まで宿泊可／公式。サウナ小屋体験は別料金）",
-     "source_url": "https://www.lien-tono.com/stay-in-tono/",
+     "source_url": "https://www.lien-tono.com",
      "checked": "2026-12-12",
      "note": "公式サイトおよび施設ご担当者様確認（最大10名まで宿泊可）"
     }
@@ -7680,7 +7680,7 @@
      "source_type": "permission"
     }
    ],
-   "official_url": "https://www.lien-tono.com/stay-in-tono/"
+   "official_url": "https://www.lien-tono.com"
   },
   {
    "slug": "maikovilla-kobe",
