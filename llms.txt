@@ -1,0 +1,52 @@
+# サウなお宿
+
+> 日本全国の「サウナ付き客室」「プライベートサウナ」のあるホテル・旅館・ヴィラ440軒を、公式サイトなどの公開情報で確認して掲載する比較図鑑。客室内サウナ、一棟・敷地内専用サウナ、貸切サウナの別と、水風呂・外気浴・セルフロウリュの有無を一覧・比較できる。
+
+掲載件数: 440軒（全国9エリア・47都道府県）。確認方法: 各施設の公式サイト等の公開情報で確認できた内容のみ掲載し、明記が確認できない項目は「確認中」と表示する。最終更新: 2026年12月15日。
+
+## 主要ページ
+
+- [サウナ付き客室・プライベートサウナ宿 図鑑（トップ）](https://saunaoyado.com/): 全国440軒を9エリア別の比較表、選び方、よくある質問で案内する入口ページ。
+- [サウナ付き客室のある宿 全国一覧](https://saunaoyado.com/articles/sauna-rooms-nationwide.html): 全国440軒を地域別にたどれる一覧ページ。
+- [プライベートサウナ・貸切サウナのある宿](https://saunaoyado.com/articles/private-sauna-hotels.html): 客室内・貸切・一棟専用の違いと確認ポイントを、エリア別に整理。
+- [全室・全棟にサウナが付く宿](https://saunaoyado.com/articles/all-rooms-sauna-hotels.html): どの部屋を選んでもサウナがある宿だけを集めた特集。対象客室の取り違えが起きにくい。
+- [目的別・予算別に選ぶサウナ付き客室](https://saunaoyado.com/articles/choose-by-purpose-and-budget.html): 贅沢・コスパ・カップル・一人旅など目的別と、予算の考え方から選ぶ特集。
+- [条件で探す（検索ページ）](https://saunaoyado.com/search/): 人数・予算・地域・サウナの種類で絞り込める検索ページ。
+- [特集・読みもの一覧](https://saunaoyado.com/articles/): テーマ別・エリア別・予算別の特集と選び方ガイドの全一覧。
+- [掲載基準と確認方法](https://saunaoyado.com/standards.html): 掲載する施設の条件と、公式情報での確認・表示ルール。
+- [English top page](https://saunaoyado.com/en/): English directory of 440 Japanese hotels, villas and ryokans with private or in-room saunas.
+
+## エリア別（9エリア）
+
+- [北海道](https://saunaoyado.com/area/hokkaido.html): 北海道のサウナ付き客室・プライベートサウナ宿30軒。
+- [東北地方](https://saunaoyado.com/area/tohoku.html): 東北地方のサウナ付き客室・プライベートサウナ宿21軒。
+- [関東地方](https://saunaoyado.com/area/kanto.html): 関東地方のサウナ付き客室・プライベートサウナ宿83軒。
+- [中部地方](https://saunaoyado.com/area/chubu.html): 中部地方のサウナ付き客室・プライベートサウナ宿106軒。
+- [関西地方](https://saunaoyado.com/area/kansai.html): 関西地方のサウナ付き客室・プライベートサウナ宿69軒。
+- [中国地方](https://saunaoyado.com/area/chugoku.html): 中国地方のサウナ付き客室・プライベートサウナ宿31軒。
+- [四国地方](https://saunaoyado.com/area/shikoku.html): 四国地方のサウナ付き客室・プライベートサウナ宿25軒。
+- [九州地方](https://saunaoyado.com/area/kyushu.html): 九州地方のサウナ付き客室・プライベートサウナ宿54軒。
+- [沖縄](https://saunaoyado.com/area/okinawa.html): 沖縄のサウナ付き客室・プライベートサウナ宿21軒。
+
+## 主要エリア・温泉地の特集
+
+- [東京で客室サウナ付きの宿を選ぶ｜全室型のみなと3軒、池袋の全32室、北参道の貸切、奥多摩の薪サウナ](https://saunaoyado.com/articles/tokyo-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [箱根町のサウナ付き客室・ヴィラ5軒｜小涌谷・強羅・桃源台・仙石原を比較](https://saunaoyado.com/articles/hakone-town-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [熱海・伊豆のサウナ付き客室の宿20軒｜海が近い温泉地で水風呂・外気浴つきを探す](https://saunaoyado.com/articles/atami-izu-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [軽井沢のサウナ付き客室7軒｜客室内3軒・水風呂3軒・セルフロウリュ1軒](https://saunaoyado.com/articles/karuizawa-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [富士山・河口湖・山中湖のサウナ付き客室の宿16軒｜水風呂・外気浴・予約先で比較](https://saunaoyado.com/articles/fujigoko-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [京都で客室サウナ付きの宿を選ぶ｜四条河原町の1室限定、東寺近くの一棟貸し、天橋立と伊根の海の京都](https://saunaoyado.com/articles/kyoto-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [大阪で客室サウナ付きの宿を選ぶ｜全16室の南港、道頓堀の水風呂15℃、天王寺の一軒家、貝塚のチラー水風呂](https://saunaoyado.com/articles/osaka-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [神戸のサウナ付き客室ホテル3軒｜三宮・舞子・有馬温泉を水風呂・ロウリュで比較](https://saunaoyado.com/articles/kobe-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [福岡で客室サウナ付きの宿を選ぶ｜天神・博多・中洲の都市型4軒と、糸島の貸切ヴィラ4軒](https://saunaoyado.com/articles/fukuoka-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [別府・湯布院・阿蘇・福岡のサウナ付き客室の宿26軒｜温泉地と街を比べて選ぶ](https://saunaoyado.com/articles/beppu-yufuin-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [沖縄で客室サウナ付きの宿を選ぶ｜本部のヴィラ群、恩納・読谷・北谷、那覇・南城、宮古島と久米島](https://saunaoyado.com/articles/okinawa-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [札幌のサウナ付き客室9軒｜客室内7軒・水風呂4軒・セルフロウリュ3軒](https://saunaoyado.com/articles/sapporo-city-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [ニセコ・ルスツのサウナ付き客室・ヴィラ4軒｜冬スキー後の水風呂・外気浴を比較](https://saunaoyado.com/articles/niseko-rusutsu-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+- [白馬・青木湖のサウナ付きの宿2軒｜薪ストーブのEarthboat白馬と、ロウリュができる青木湖畔の全3棟ヴィラ](https://saunaoyado.com/articles/hakuba-area-sauna-rooms.html): このエリアのサウナ付き宿を方式・水風呂・ロウリュ別に比較。
+
+## Optional
+
+- [llms-full.txt](https://saunaoyado.com/llms-full.txt): エリア別件数、エリアごとの代表施設、都道府県・特集ページのURL一覧。
+- [運営者情報](https://saunaoyado.com/about.html): サイトの運営者と目的。
+- [広告・アフィリエイト開示](https://saunaoyado.com/disclosure.html): 一部の予約リンクがアフィリエイトリンクであること、主な提携先、PR表記と掲載方針。

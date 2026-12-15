@@ -1,0 +1,25 @@
+# Build / local tooling artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Internal docs, scripts, ledgers, templates, and build-only data stay out of this public repo
+*.md
+*.py
+*.sh
+*.bak
+*.csv
+*.frag
+*.log
+*.json
+!en/facilities-en.json
+TEMPLATE-*.html
+*-prompt-*.txt
+scripts/
+data/
+build/
+reports/
+ledgers/
+docs/
+backups/

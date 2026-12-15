@@ -1,0 +1,218 @@
+# サウなお宿（詳細版）
+
+> 日本全国の「サウナ付き客室」「プライベートサウナ」のあるホテル・旅館・ヴィラ440軒を、公式サイトなどの公開情報で確認して掲載する比較図鑑。客室内サウナ、一棟・敷地内専用サウナ、貸切サウナの別と、水風呂・外気浴・セルフロウリュの有無を一覧・比較できる。
+
+掲載件数: 440軒（全国9エリア・47都道府県）。確認方法: 各施設の公式サイト等の公開情報で確認できた内容のみ掲載し、明記が確認できない項目は「確認中」と表示する。最終更新: 2026年12月15日。
+
+## 全体の件数
+
+- 掲載施設: 440軒（9エリア・47都道府県）
+- サウナの方式別: 一棟・敷地内専用 221軒、専用・貸切 108軒、客室内 101軒、客室内＋貸切 9軒、客室内・一棟・敷地内専用 1軒
+- 水風呂ありと公式情報で確認: 175軒 / セルフロウリュ可と確認: 165軒 / 外気浴ありと確認: 206軒（残りは明記を確認できず「確認中」。無いという意味ではない）
+- 宿泊料金の参考値を公式情報で確認済み: 75軒（未確認の施設の料金は掲載していない）
+
+## エリア別の件数とURL
+
+| エリア | 件数 | 水風呂あり確認 | セルフロウリュ可確認 | 外気浴あり確認 | ページ |
+|---|---|---|---|---|---|
+| 北海道 | 30軒 | 11 | 15 | 15 | https://saunaoyado.com/area/hokkaido.html |
+| 東北地方 | 21軒 | 8 | 7 | 10 | https://saunaoyado.com/area/tohoku.html |
+| 関東地方 | 83軒 | 41 | 37 | 50 | https://saunaoyado.com/area/kanto.html |
+| 中部地方 | 106軒 | 52 | 44 | 52 | https://saunaoyado.com/area/chubu.html |
+| 関西地方 | 69軒 | 23 | 21 | 26 | https://saunaoyado.com/area/kansai.html |
+| 中国地方 | 31軒 | 8 | 7 | 6 | https://saunaoyado.com/area/chugoku.html |
+| 四国地方 | 25軒 | 8 | 8 | 11 | https://saunaoyado.com/area/shikoku.html |
+| 九州地方 | 54軒 | 18 | 16 | 25 | https://saunaoyado.com/area/kyushu.html |
+| 沖縄 | 21軒 | 6 | 10 | 11 | https://saunaoyado.com/area/okinawa.html |
+
+## エリアごとの代表施設
+
+各エリアから公式情報の確認項目が多い施設を4軒ずつ抜粋（全440軒は各エリアページと sitemap を参照）。「確認中」は公式サイト等で明記を確認できていない項目。
+
+### 北海道（30軒）
+
+- [COCO VILLA ニセコ（北海道・ニセコ）](https://saunaoyado.com/hotel/coco-villa-niseko.html): 北海道。サウナ方式: 一棟・敷地内専用。水風呂: チラー付き水風呂。セルフロウリュ: セルフロウリュ可（アロマ）。
+- [ホテル・アンドルームス札幌すすきの（札幌・すすきの）](https://saunaoyado.com/hotel/androoms-sapporo.html): 北海道。サウナ方式: 客室内＋貸切。水風呂: 確認中。セルフロウリュ: セルフロウリュ可。
+- [北こぶし知床 ホテル＆リゾート（北海道・知床）](https://saunaoyado.com/hotel/kitakobushi-shiretoko.html): 北海道。サウナ方式: 客室内。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [森のスパリゾート 北海道ホテル（北海道・帯広）](https://saunaoyado.com/hotel/hokkaido-hotel.html): 北海道。サウナ方式: 専用・貸切。水風呂: 浴槽冷水利用。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 57,000円〜（5万円〜／1室目安）。
+
+### 東北地方（21軒）
+
+- [HOTEL MAZARIUM（盛岡）](https://saunaoyado.com/hotel/hotel-mazarium.html): 岩手県。サウナ方式: 客室内。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [ECHō（米沢・滑川温泉）](https://saunaoyado.com/hotel/echo-yonezawa.html): 山形県。サウナ方式: 一棟・敷地内専用。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 20,000円〜（〜3万円／2名・1室目安）。
+- [日本の宿 古窯（かみのやま温泉）](https://saunaoyado.com/hotel/koyo-kaminoyama.html): 山形県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [リッチモンドホテル仙台](https://saunaoyado.com/hotel/richmond-sendai.html): 宮城県。サウナ方式: 客室内＋貸切。水風呂: チラー水風呂（常時12℃）。セルフロウリュ: 対象客室・棟で可。
+
+### 関東地方（83軒）
+
+- [ビーチテラス房総（千葉・富津）](https://saunaoyado.com/hotel/beach-terrace-boso.html): 千葉県。サウナ方式: 一棟・敷地内専用。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [Earthboat Kitakaruizawa](https://saunaoyado.com/hotel/earthboat-kitakaruizawa.html): 群馬県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 39,500円〜（3〜5万円／2名1室目安）。
+- [万葉の里 白雲荘（湯河原）](https://saunaoyado.com/hotel/hakuunsou-yugawara.html): 神奈川県。サウナ方式: 客室内。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 61,600円〜（5万円〜／2名・1室目安）。
+- [仙石原古今（箱根仙石原）](https://saunaoyado.com/hotel/sengokuhara-cocon.html): 神奈川県。サウナ方式: 客室内＋貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+
+### 中部地方（106軒）
+
+- [COCO VILLA 白馬 01（長野・白馬）](https://saunaoyado.com/hotel/coco-villa-hakuba-01.html): 長野県。サウナ方式: 一棟・敷地内専用。水風呂: チラー付き水風呂。セルフロウリュ: セルフロウリュ可（アロマ）。
+- [FAV LUX 飛騨高山（高山）](https://saunaoyado.com/hotel/fav-lux-hida-takayama.html): 岐阜県。サウナ方式: 客室内。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [ソラトニワ熱海伊豆山（旧ゆとりろ熱海・伊豆山）](https://saunaoyado.com/hotel/soratoniwa-atami-izusan.html): 静岡県。サウナ方式: 客室内・一棟・敷地内専用。水風呂: チラー付き水風呂。セルフロウリュ: 確認中。
+- [COVA KAKUDA（三重・伊勢志摩）](https://saunaoyado.com/hotel/cova-kakuda.html): 三重県。サウナ方式: 専用・貸切。水風呂: チラー水風呂（16℃）。セルフロウリュ: セルフロウリュ可。
+
+### 関西地方（69軒）
+
+- [COCO VILLA 京都清水寺（京都・東山）](https://saunaoyado.com/hotel/coco-villa-kyoto-kiyomizudera.html): 京都府。サウナ方式: 一棟・敷地内専用。水風呂: チラー付き水風呂。セルフロウリュ: セルフロウリュ可。
+- [VILLA MAKINO](https://saunaoyado.com/hotel/villa-makino.html): 滋賀県。サウナ方式: 客室内。水風呂: あり（直径8mプールを水風呂利用可）。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 162,000円〜（5万円〜／1棟目安）。
+- [HOTEL ANAGA「TOTONOUスイート ～澄～」（兵庫・淡路島）](https://saunaoyado.com/hotel/hotel-anaga-totonou.html): 兵庫県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [Villaやまぼうし（京都・天橋立）](https://saunaoyado.com/hotel/villa-yamaboshi-amanohashidate.html): 京都府。サウナ方式: 一棟・敷地内専用。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+
+### 中国地方（31軒）
+
+- [hitaru 石橋邸（広島・北広島町）](https://saunaoyado.com/hotel/hitaru-ishibashitei.html): 広島県。サウナ方式: 一棟・敷地内専用。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 74,800円〜（5万円〜／1棟目安）。
+- [大谷山荘（長門湯本温泉）](https://saunaoyado.com/hotel/otanisanso.html): 山口県。サウナ方式: 客室内。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 180,400円〜（5万円〜／2名・1室目安）。
+- [おーゆホテル（皆生温泉）](https://saunaoyado.com/hotel/oyu-kaike.html): 鳥取県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [covo -ushimado-（岡山・牛窓）](https://saunaoyado.com/hotel/covo-ushimado.html): 岡山県。サウナ方式: 一棟・敷地内専用。水風呂: 確認中。セルフロウリュ: セルフロウリュ可。
+
+### 四国地方（25軒）
+
+- [近藤家別邸 Glamping KASUMI 花澄（愛媛・東温）](https://saunaoyado.com/hotel/kasumi-hanazumi.html): 愛媛県。サウナ方式: 一棟・敷地内専用。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 40,000円〜（3〜5万円／1室目安）。
+- [東道後のそらともり（東道後温泉郷）](https://saunaoyado.com/hotel/soratomori.html): 愛媛県。サウナ方式: 客室内。水風呂: 専用水風呂あり。セルフロウリュ: 対象客室・棟で可。参考料金（公式確認）: 39,400円〜（3〜5万円／2名・1室目安）。
+- [リゾートホテル モアナコースト（鳴門）](https://saunaoyado.com/hotel/moana-coast.html): 徳島県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [SAUNA CORE GLAMPING（高知・仁淀川町）](https://saunaoyado.com/hotel/sauna-core-niyodogawa.html): 高知県。サウナ方式: 一棟・敷地内専用。水風呂: チラー水風呂（3℃）。セルフロウリュ: セルフロウリュ可。
+
+### 九州地方（54軒）
+
+- [COCO VILLA 湯布院（大分・由布院）](https://saunaoyado.com/hotel/coco-villa-yufuin.html): 大分県。サウナ方式: 一棟・敷地内専用。水風呂: チラー付き水風呂。セルフロウリュ: セルフロウリュ可。
+- [別館うみね（別府鉄輪温泉）](https://saunaoyado.com/hotel/annex-umine.html): 大分県。サウナ方式: 客室内。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [嬉野八十八](https://saunaoyado.com/hotel/ureshino88.html): 佐賀県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可（アロマ）。参考料金（公式確認）: 163,800円〜（5万円〜／2名・1室目安）。
+- [OND HOTEL（武雄）](https://saunaoyado.com/hotel/ond-hotel.html): 佐賀県。サウナ方式: 客室内＋貸切。水風呂: チラー付き水風呂（客室／貸切深さ90cm）。セルフロウリュ: 確認中。
+
+### 沖縄（21軒）
+
+- [COCO VILLA 沖縄今帰仁](https://saunaoyado.com/hotel/coco-villa-okinawa-nakijin.html): 沖縄県。サウナ方式: 客室内。水風呂: チラー付き水風呂。セルフロウリュ: セルフロウリュ可。
+- [Sanctuary Villa & Sauna Ogimi（沖縄・大宜味）](https://saunaoyado.com/hotel/sanctuary-villa-sauna-ogimi.html): 沖縄県。サウナ方式: 一棟・敷地内専用。水風呂: 確認中。セルフロウリュ: セルフロウリュ可。
+- [ILUVIO Resort Motobu（沖縄・本部）](https://saunaoyado.com/hotel/iluvio-motobu.html): 沖縄県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 140,001円〜（5万円〜／2名・1室目安）。
+- [Villa Conte サウナヴィラ（沖縄・宮古島）](https://saunaoyado.com/hotel/villa-conte-miyako.html): 沖縄県。サウナ方式: 一棟・敷地内専用。水風呂: チラー水風呂（13〜20℃）。セルフロウリュ: セルフロウリュ可（アロマ）。
+
+## 都道府県別のページ
+
+- [北海道](https://saunaoyado.com/area/hokkaido/hokkaido.html): 北海道。30軒。
+- [宮城県](https://saunaoyado.com/area/tohoku/miyagi.html): 東北地方。6軒。
+- [山形県](https://saunaoyado.com/area/tohoku/yamagata.html): 東北地方。3軒。
+- [岩手県](https://saunaoyado.com/area/tohoku/iwate.html): 東北地方。5軒。
+- [福島県](https://saunaoyado.com/area/tohoku/fukushima.html): 東北地方。4軒。
+- [秋田県](https://saunaoyado.com/area/tohoku/akita.html): 東北地方。1軒。
+- [青森県](https://saunaoyado.com/area/tohoku/aomori.html): 東北地方。2軒。
+- [千葉県](https://saunaoyado.com/area/kanto/chiba.html): 関東地方。18軒。
+- [埼玉県](https://saunaoyado.com/area/kanto/saitama.html): 関東地方。5軒。
+- [東京都](https://saunaoyado.com/area/kanto/tokyo.html): 関東地方。15軒。
+- [栃木県](https://saunaoyado.com/area/kanto/tochigi.html): 関東地方。11軒。
+- [神奈川県](https://saunaoyado.com/area/kanto/kanagawa.html): 関東地方。18軒。
+- [群馬県](https://saunaoyado.com/area/kanto/gunma.html): 関東地方。10軒。
+- [茨城県](https://saunaoyado.com/area/kanto/ibaraki.html): 関東地方。6軒。
+- [三重県](https://saunaoyado.com/area/chubu/mie.html): 中部地方。8軒。
+- [富山県](https://saunaoyado.com/area/chubu/toyama.html): 中部地方。4軒。
+- [山梨県](https://saunaoyado.com/area/chubu/yamanashi.html): 中部地方。18軒。
+- [岐阜県](https://saunaoyado.com/area/chubu/gifu.html): 中部地方。7軒。
+- [愛知県](https://saunaoyado.com/area/chubu/aichi.html): 中部地方。5軒。
+- [新潟県](https://saunaoyado.com/area/chubu/niigata.html): 中部地方。8軒。
+- [石川県](https://saunaoyado.com/area/chubu/ishikawa.html): 中部地方。6軒。
+- [福井県](https://saunaoyado.com/area/chubu/fukui.html): 中部地方。7軒。
+- [長野県](https://saunaoyado.com/area/chubu/nagano.html): 中部地方。19軒。
+- [静岡県](https://saunaoyado.com/area/chubu/shizuoka.html): 中部地方。24軒。
+- [京都府](https://saunaoyado.com/area/kansai/kyoto.html): 関西地方。11軒。
+- [兵庫県](https://saunaoyado.com/area/kansai/hyogo.html): 関西地方。27軒。
+- [和歌山県](https://saunaoyado.com/area/kansai/wakayama.html): 関西地方。6軒。
+- [大阪府](https://saunaoyado.com/area/kansai/osaka.html): 関西地方。11軒。
+- [奈良県](https://saunaoyado.com/area/kansai/nara.html): 関西地方。5軒。
+- [滋賀県](https://saunaoyado.com/area/kansai/shiga.html): 関西地方。9軒。
+- [山口県](https://saunaoyado.com/area/chugoku/yamaguchi.html): 中国地方。5軒。
+- [岡山県](https://saunaoyado.com/area/chugoku/okayama.html): 中国地方。6軒。
+- [島根県](https://saunaoyado.com/area/chugoku/shimane.html): 中国地方。6軒。
+- [広島県](https://saunaoyado.com/area/chugoku/hiroshima.html): 中国地方。8軒。
+- [鳥取県](https://saunaoyado.com/area/chugoku/tottori.html): 中国地方。6軒。
+- [徳島県](https://saunaoyado.com/area/shikoku/tokushima.html): 四国地方。4軒。
+- [愛媛県](https://saunaoyado.com/area/shikoku/ehime.html): 四国地方。5軒。
+- [香川県](https://saunaoyado.com/area/shikoku/kagawa.html): 四国地方。11軒。
+- [高知県](https://saunaoyado.com/area/shikoku/kochi.html): 四国地方。5軒。
+- [佐賀県](https://saunaoyado.com/area/kyushu/saga.html): 九州地方。5軒。
+- [大分県](https://saunaoyado.com/area/kyushu/oita.html): 九州地方。9軒。
+- [宮崎県](https://saunaoyado.com/area/kyushu/miyazaki.html): 九州地方。7軒。
+- [熊本県](https://saunaoyado.com/area/kyushu/kumamoto.html): 九州地方。7軒。
+- [福岡県](https://saunaoyado.com/area/kyushu/fukuoka.html): 九州地方。13軒。
+- [長崎県](https://saunaoyado.com/area/kyushu/nagasaki.html): 九州地方。5軒。
+- [鹿児島県](https://saunaoyado.com/area/kyushu/kagoshima.html): 九州地方。8軒。
+- [沖縄県](https://saunaoyado.com/area/okinawa/okinawa.html): 沖縄。21軒。
+
+## 主な特集ページ
+
+- [サウナ付き宿の全国一覧｜エリア別・都道府県別に440軒をまとめて紹介](https://saunaoyado.com/articles/sauna-rooms-nationwide.html)
+- [プライベートサウナ・貸切サウナのある宿440軒｜客室内・貸切・一棟専用のサウナをエリア別に紹介](https://saunaoyado.com/articles/private-sauna-hotels.html)
+- [どの部屋を選んでもサウナがある宿18軒｜全室・全棟にサウナが付く宿だけ](https://saunaoyado.com/articles/all-rooms-sauna-hotels.html)
+- [目的別・予算別に選ぶサウナ付き客室｜贅沢・コスパ・カップル・一人旅](https://saunaoyado.com/articles/choose-by-purpose-and-budget.html)
+
+### サウナの種類・設備で選ぶ
+
+- [貸切サウナ付きの宿と客室サウナ付きの宿、どう選ぶか｜枠を取るか、部屋で入るか](https://saunaoyado.com/articles/private-sauna-types.html)
+- [一棟貸しヴィラのサウナの選び方｜人数・水風呂・ロウリュで見分ける](https://saunaoyado.com/articles/private-villa-sauna-guide.html)
+- [セルフロウリュができるサウナ付き客室・宿148軒｜客室で自分で蒸気を立てられる宿を比較](https://saunaoyado.com/articles/self-loyly-sauna-rooms.html)
+- [外気浴ができるサウナ付き客室・宿90軒｜専用テラス・バルコニー・庭で風を受ける宿まとめ](https://saunaoyado.com/articles/outdoor-air-bath-sauna-rooms.html)
+- [水風呂付きのサウナ付き客室・宿204軒｜専用水風呂・チラー・天然水を公式確認したホテルと旅館](https://saunaoyado.com/articles/cold-bath-sauna-rooms.html)
+- [水風呂の水が天然の宿11軒｜地下水・湧水・井戸水、その土地の水で冷ます](https://saunaoyado.com/articles/natural-water-cold-bath-rooms.html)
+- [水風呂が冷たい宿｜チラー付き水風呂のある宿16軒＋シャワーで冷やす1軒](https://saunaoyado.com/articles/chiller-cold-bath-rooms.html)
+- [薪サウナ付き客室・一棟貸し宿20軒｜火の香りと水風呂・ロウリュ・外気浴を比較](https://saunaoyado.com/articles/wood-fired-sauna-rooms.html)
+- [バレルサウナ付き客室・一棟貸しヴィラ32軒｜水風呂・ロウリュ・外気浴を比較](https://saunaoyado.com/articles/barrel-sauna-rooms.html)
+- [フィンランド式サウナ付き客室・一棟貸し宿32軒｜薪・電気・ロウリュ・水風呂を比較](https://saunaoyado.com/articles/finnish-sauna-rooms.html)
+- [露天風呂と客室サウナの両方があるサウナ付きの宿32軒｜温泉と熱を同じ部屋・棟で](https://saunaoyado.com/articles/onsen-roten-sauna-rooms.html)
+- [プライベートプールのあるサウナ付きの宿15軒｜熱のあとの水が、泳げる広さで待っている](https://saunaoyado.com/articles/private-pool-sauna-rooms.html)
+
+### 人数・シーンで選ぶ
+
+- [カップル・記念日のサウナ付き客室の宿｜2名で泊まれると公式で確認した355軒から二人向けの107軒を比較](https://saunaoyado.com/articles/couples-sauna-rooms.html)
+- [2人で一緒に入れるサウナ付きの宿4軒｜サウナ室の定員まで公式に確認できた宿だけ](https://saunaoyado.com/articles/pair-sauna-rooms.html)
+- [一人旅で泊まれるサウナ付き客室の宿37軒｜定員1名から予約できると確認した宿だけ](https://saunaoyado.com/articles/solo-sauna-rooms.html)
+- [家族・子連れ・4人以上で泊まれるサウナ付きの宿188軒｜一棟貸しと広い客室を比較](https://saunaoyado.com/articles/family-group-sauna-rooms.html)
+- [大人数で入るサウナは、貸し切りの棟で｜定員8名以上のサウナ付きの宿17軒](https://saunaoyado.com/articles/large-group-sauna-rooms.html)
+- [犬と泊まれる客室サウナ付きの宿｜ペットは「種類・大きさ・頭数」の制限なし、Earthboatの拠点で選ぶ](https://saunaoyado.com/articles/pet-friendly-sauna-rooms.html)
+- [記念日・誕生日に泊まりたい高級サウナ付き客室の宿47軒｜特別室・離れ・1日1組を比較](https://saunaoyado.com/articles/anniversary-luxury-sauna-rooms.html)
+- [サウナ旅行の計画ガイド｜週末に泊まりたいサウナ付き客室のある宿を9エリアから選ぶ](https://saunaoyado.com/articles/weekend-sauna-trip-guide.html)
+- [冬の客室サウナの楽しみ方｜雪の外気浴が冴える季節の、宿の選び方](https://saunaoyado.com/articles/winter-sauna-rooms.html)
+
+### 予算・予約で選ぶ
+
+- [サウナ付き客室を予算から探す｜1泊30,000円未満の宿 8軒](https://saunaoyado.com/articles/budget-under-30000.html)
+- [サウナ付き客室を予算から探す｜1泊30,000円以上50,000円未満の宿 21軒](https://saunaoyado.com/articles/budget-30000-50000.html)
+- [サウナ付き客室を予算から探す｜1泊50,000円以上の宿 46軒](https://saunaoyado.com/articles/budget-over-50000.html)
+- [サウナ付き客室の料金の見方｜「○円〜」は単位を見てから比べる](https://saunaoyado.com/articles/price-guide-sauna-rooms.html)
+- [料金が「参考表示」のサウナ付きの宿23軒｜発表・記念プラン・Price Rangeの読み方](https://saunaoyado.com/articles/price-reference-sauna-rooms.html)
+- [客室サウナ付きの宿、予約前に確認したい7つのこと｜対象客室・ロウリュ・水風呂・利用時間で失敗が決まる](https://saunaoyado.com/articles/booking-checklist-sauna-room.html)
+- [agodaでは予約できないサウナ付きの宿61軒｜公式サイトから予約する宿だけ](https://saunaoyado.com/articles/official-booking-only-sauna-rooms.html)
+
+### 選び方ガイド
+
+- [サウナ付き客室の選び方｜水風呂・貸切・ロウリュで失敗しない5つの軸](https://saunaoyado.com/articles/how-to-choose-sauna-room.html)
+- [客室サウナのロウリュガイド｜セルフロウリュ可の宿の選び方と、蒸気の立て方](https://saunaoyado.com/articles/loyly-guide.html)
+- [客室サウナの水風呂ガイド｜温度・深さ・方式で選ぶ冷水浴の見方](https://saunaoyado.com/articles/cold-water-bath-guide.html)
+- [外気浴の見方｜テラス・デッキ・バルコニー・庭、場所の言葉で変わる休み方](https://saunaoyado.com/articles/outdoor-air-bath-guide.html)
+- [客室サウナの入り方・ととのい方｜部屋の中で組み立てる、熱・水・休の3セット](https://saunaoyado.com/articles/how-to-totonou.html)
+
+### 主要エリア・温泉地
+
+- [東京で客室サウナ付きの宿を選ぶ｜全室型のみなと3軒、池袋の全32室、北参道の貸切、奥多摩の薪サウナ](https://saunaoyado.com/articles/tokyo-sauna-rooms.html)
+- [箱根町のサウナ付き客室・ヴィラ5軒｜小涌谷・強羅・桃源台・仙石原を比較](https://saunaoyado.com/articles/hakone-town-sauna-rooms.html)
+- [熱海・伊豆のサウナ付き客室の宿20軒｜海が近い温泉地で水風呂・外気浴つきを探す](https://saunaoyado.com/articles/atami-izu-sauna-rooms.html)
+- [軽井沢のサウナ付き客室7軒｜客室内3軒・水風呂3軒・セルフロウリュ1軒](https://saunaoyado.com/articles/karuizawa-sauna-rooms.html)
+- [富士山・河口湖・山中湖のサウナ付き客室の宿16軒｜水風呂・外気浴・予約先で比較](https://saunaoyado.com/articles/fujigoko-sauna-rooms.html)
+- [京都で客室サウナ付きの宿を選ぶ｜四条河原町の1室限定、東寺近くの一棟貸し、天橋立と伊根の海の京都](https://saunaoyado.com/articles/kyoto-sauna-rooms.html)
+- [大阪で客室サウナ付きの宿を選ぶ｜全16室の南港、道頓堀の水風呂15℃、天王寺の一軒家、貝塚のチラー水風呂](https://saunaoyado.com/articles/osaka-sauna-rooms.html)
+- [神戸のサウナ付き客室ホテル3軒｜三宮・舞子・有馬温泉を水風呂・ロウリュで比較](https://saunaoyado.com/articles/kobe-sauna-rooms.html)
+- [福岡で客室サウナ付きの宿を選ぶ｜天神・博多・中洲の都市型4軒と、糸島の貸切ヴィラ4軒](https://saunaoyado.com/articles/fukuoka-sauna-rooms.html)
+- [別府・湯布院・阿蘇・福岡のサウナ付き客室の宿26軒｜温泉地と街を比べて選ぶ](https://saunaoyado.com/articles/beppu-yufuin-sauna-rooms.html)
+- [沖縄で客室サウナ付きの宿を選ぶ｜本部のヴィラ群、恩納・読谷・北谷、那覇・南城、宮古島と久米島](https://saunaoyado.com/articles/okinawa-sauna-rooms.html)
+- [札幌のサウナ付き客室9軒｜客室内7軒・水風呂4軒・セルフロウリュ3軒](https://saunaoyado.com/articles/sapporo-city-sauna-rooms.html)
+- [ニセコ・ルスツのサウナ付き客室・ヴィラ4軒｜冬スキー後の水風呂・外気浴を比較](https://saunaoyado.com/articles/niseko-rusutsu-sauna-rooms.html)
+- [白馬・青木湖のサウナ付きの宿2軒｜薪ストーブのEarthboat白馬と、ロウリュができる青木湖畔の全3棟ヴィラ](https://saunaoyado.com/articles/hakuba-area-sauna-rooms.html)
+
+## 全件の入口
+
+- 全440軒の個別ページ（/hotel/ 配下）の一覧: https://saunaoyado.com/sitemap.xml
+- 特集の全一覧: https://saunaoyado.com/articles/
+- 英語版: https://saunaoyado.com/en/
