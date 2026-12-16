@@ -7,8 +7,8 @@
 ## 全体の件数
 
 - 掲載施設: 440軒（9エリア・47都道府県）
-- サウナの方式別: 一棟・敷地内専用 221軒、専用・貸切 108軒、客室内 101軒、客室内＋貸切 9軒、客室内・一棟・敷地内専用 1軒
-- 水風呂ありと公式情報で確認: 175軒 / セルフロウリュ可と確認: 165軒 / 外気浴ありと確認: 206軒（残りは明記を確認できず「確認中」。無いという意味ではない）
+- サウナの方式別: 一棟・敷地内専用 223軒、専用・貸切 106軒、客室内 101軒、客室内＋貸切 9軒、客室内・一棟・敷地内専用 1軒
+- 水風呂ありと公式情報で確認: 178軒 / セルフロウリュ可と確認: 169軒 / 外気浴ありと確認: 212軒（残りは明記を確認できず「確認中」。無いという意味ではない）
 - 宿泊料金の参考値を公式情報で確認済み: 75軒（未確認の施設の料金は掲載していない）
 
 ## エリア別の件数とURL
@@ -17,10 +17,10 @@
 |---|---|---|---|---|---|
 | 北海道 | 30軒 | 11 | 15 | 15 | https://saunaoyado.com/area/hokkaido.html |
 | 東北地方 | 21軒 | 8 | 7 | 10 | https://saunaoyado.com/area/tohoku.html |
-| 関東地方 | 83軒 | 41 | 37 | 50 | https://saunaoyado.com/area/kanto.html |
-| 中部地方 | 106軒 | 52 | 44 | 52 | https://saunaoyado.com/area/chubu.html |
-| 関西地方 | 69軒 | 23 | 21 | 26 | https://saunaoyado.com/area/kansai.html |
-| 中国地方 | 31軒 | 8 | 7 | 6 | https://saunaoyado.com/area/chugoku.html |
+| 関東地方 | 83軒 | 42 | 38 | 52 | https://saunaoyado.com/area/kanto.html |
+| 中部地方 | 106軒 | 53 | 46 | 53 | https://saunaoyado.com/area/chubu.html |
+| 関西地方 | 69軒 | 23 | 22 | 27 | https://saunaoyado.com/area/kansai.html |
+| 中国地方 | 31軒 | 9 | 7 | 8 | https://saunaoyado.com/area/chugoku.html |
 | 四国地方 | 25軒 | 8 | 8 | 11 | https://saunaoyado.com/area/shikoku.html |
 | 九州地方 | 54軒 | 18 | 16 | 25 | https://saunaoyado.com/area/kyushu.html |
 | 沖縄 | 21軒 | 6 | 10 | 11 | https://saunaoyado.com/area/okinawa.html |
@@ -59,10 +59,10 @@
 
 ### 関西地方（69軒）
 
-- [COCO VILLA 京都清水寺（京都・東山）](https://saunaoyado.com/hotel/coco-villa-kyoto-kiyomizudera.html): 京都府。サウナ方式: 一棟・敷地内専用。水風呂: チラー付き水風呂。セルフロウリュ: セルフロウリュ可。
+- [ASOBIYUKU VILLA／GRAX HANARE（京都・るり渓）](https://saunaoyado.com/hotel/asobiyuku-villa-rurikei.html): 京都府。サウナ方式: 一棟・敷地内専用。水風呂: チラー付き水風呂（VILLA SAUNA）。セルフロウリュ: 可（Premiumヴィラ）。参考料金（公式確認）: 51,700円〜（5万円〜／2名・1棟目安）。
 - [VILLA MAKINO](https://saunaoyado.com/hotel/villa-makino.html): 滋賀県。サウナ方式: 客室内。水風呂: あり（直径8mプールを水風呂利用可）。セルフロウリュ: セルフロウリュ可。参考料金（公式確認）: 162,000円〜（5万円〜／1棟目安）。
-- [HOTEL ANAGA「TOTONOUスイート ～澄～」（兵庫・淡路島）](https://saunaoyado.com/hotel/hotel-anaga-totonou.html): 兵庫県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
-- [Villaやまぼうし（京都・天橋立）](https://saunaoyado.com/hotel/villa-yamaboshi-amanohashidate.html): 京都府。サウナ方式: 一棟・敷地内専用。水風呂: 専用水風呂あり。セルフロウリュ: セルフロウリュ可。
+- [Residence Villa Awaji Mare（兵庫・洲本）](https://saunaoyado.com/hotel/awaji-mare.html): 兵庫県。サウナ方式: 専用・貸切。水風呂: 専用水風呂あり。セルフロウリュ: 確認中。参考料金（公式確認）: 176,000円〜（5万円〜／1室目安）。
+- [COCO VILLA 京都清水寺（京都・東山）](https://saunaoyado.com/hotel/coco-villa-kyoto-kiyomizudera.html): 京都府。サウナ方式: 一棟・敷地内専用。水風呂: チラー付き水風呂。セルフロウリュ: セルフロウリュ可。
 
 ### 中国地方（31軒）
 
