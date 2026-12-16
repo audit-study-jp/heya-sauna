@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://saunaoyado.com/about.html</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
 <url><loc>https://saunaoyado.com/standards.html</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
-<url><loc>https://saunaoyado.com/area/chubu.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/chubu.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/chugoku.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/area/hokkaido.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/hokkaido.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/kansai.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/kanto.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/area/kyushu.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/kyushu.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/okinawa.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/area/shikoku.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/area/shikoku.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/area/tohoku.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/contact.html</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
 <url><loc>https://saunaoyado.com/disclosure.html</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
@@ -351,7 +351,7 @@
 <url><loc>https://saunaoyado.com/articles/couples-sauna-rooms.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
 <url><loc>https://saunaoyado.com/articles/budget-under-30000.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url><url><loc>https://saunaoyado.com/articles/budget-30000-50000.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url><url><loc>https://saunaoyado.com/articles/budget-over-50000.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url><url><loc>https://saunaoyado.com/articles/izu-sauna-rooms.html</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://saunaoyado.com/search/</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://saunaoyado.com/articles/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://saunaoyado.com/articles/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/articles/aomori-akita-sauna-rooms.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/solo-sauna-rooms.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/barrel-sauna-rooms.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -516,8 +516,8 @@
 <url><loc>https://saunaoyado.com/hotel/sauna-core-niyodogawa.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/fav-lux-sauna-rooms-guide.html</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://saunaoyado.com/articles/hokuriku-koshinetsu-loyly-coldbath-sauna-rooms.html</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://saunaoyado.com/articles/official-photo-sauna-rooms-guide.html</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://saunaoyado.com/articles/official-photo-sauna-rooms-winter-holiday-guide.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://saunaoyado.com/articles/official-photo-sauna-rooms-guide.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://saunaoyado.com/articles/official-photo-sauna-rooms-winter-holiday-guide.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/soratoniwa-atami-izusan.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/tokinone-tateyama.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/the-therm-munakata.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority><image:image><image:loc>https://saunaoyado.com/photos/the-therm-munakata/the-therm-munakata/01-exterior-20261213b.webp</image:loc><image:title>赤茶色の屋根の平屋の外観。白い外壁と木板の壁に「THE THERM」の看板があり、手前にサボテンの植え込みと芝生が広がる</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/the-therm-munakata/the-therm-munakata/02-bedroom.webp</image:loc><image:title>和室の寝室にベッドが2台並ぶ。天井のライトが木の天井を温かく照らす</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/the-therm-munakata/the-therm-munakata/03-barrel-sauna-dusk.webp</image:loc><image:title>夕暮れのウッドデッキに置かれたバレル型サウナ。足元が橙色に灯る</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/the-therm-munakata/the-therm-munakata/04-sauna-interior.webp</image:loc><image:title>バレル型サウナの内部。木のベンチが向かい合い、奥にストーブが置かれている</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/the-therm-munakata/the-therm-munakata/05-deck-sauna-tub.webp</image:loc><image:title>デッキのバレル型サウナと、手前の丸い浴槽。デッキの先に海の方向が開ける</image:title></image:image><image:image><image:loc>https://saunaoyado.com/photos/the-therm-munakata/the-therm-munakata/06-deck-sea-view.webp</image:loc><image:title>海を望むウッドデッキ。グラスと食材を載せたトレーが炉のそばに置かれている</image:title></image:image></url>
@@ -666,7 +666,7 @@
 <url><loc>https://saunaoyado.com/hotel/furaha-iwami.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/ryukyu-villa-amami.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/tatemachi-hotori-kanazawa.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://saunaoyado.com/hotel/cometa-iseshima.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://saunaoyado.com/hotel/cometa-iseshima.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/tsumunagi-mokurasu-mitoyo.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/zero-base-villa-tadotsu.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://saunaoyado.com/hotel/suite-villa-sho-takashima.html</loc><lastmod>2026-12-13</lastmod></url>
@@ -773,7 +773,7 @@
 <url><loc>https://saunaoyado.com/en/hotel/coco-villa-yufuin.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/coco-villa-yugawara-onsen.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/code-rooms-itoshima.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
-<url><loc>https://saunaoyado.com/en/hotel/cometa-iseshima.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://saunaoyado.com/en/hotel/cometa-iseshima.html</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/comorebi-yufuin.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/coral-resort-aoshima.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/hotel/coral-resort-atsuhama.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
@@ -1203,14 +1203,14 @@
 <url><loc>https://saunaoyado.com/en/area/oita.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/area/miyazaki.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
 <url><loc>https://saunaoyado.com/en/area/kagoshima.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/private-sauna-onsen-ryokans-near-tokyo.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/winter-snow-private-sauna-ryokans-japan.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/japan-ski-trip-private-sauna-chalets-hokkaido-nagano.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/hakone-mt-fuji-private-sauna-ryokans.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/tokyo-private-in-room-sauna-hotels.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/luxury-onsen-ryokans-private-sauna-japan.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/private-sauna-and-cold-plunge-stays-japan.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://saunaoyado.com/en/guides/kyoto-osaka-kansai-private-sauna-stays.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/private-sauna-onsen-ryokans-near-tokyo.html</loc><lastmod>2026-12-16</lastmod><priority>0.9</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/winter-snow-private-sauna-ryokans-japan.html</loc><lastmod>2026-12-16</lastmod><priority>0.9</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/japan-ski-trip-private-sauna-chalets-hokkaido-nagano.html</loc><lastmod>2026-12-16</lastmod><priority>0.9</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/hakone-mt-fuji-private-sauna-ryokans.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/tokyo-private-in-room-sauna-hotels.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/luxury-onsen-ryokans-private-sauna-japan.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/private-sauna-and-cold-plunge-stays-japan.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
+<url><loc>https://saunaoyado.com/en/guides/kyoto-osaka-kansai-private-sauna-stays.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/guides/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
 <url><loc>https://saunaoyado.com/en/disclosure.html</loc><lastmod>2026-12-13</lastmod><priority>0.3</priority></url>
 <url><loc>https://saunaoyado.com/en/guides/hokkaido-private-sauna-stays-self-loyly.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
