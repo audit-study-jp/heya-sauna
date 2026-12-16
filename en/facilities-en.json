@@ -112,7 +112,7 @@
       "loyly": "unknown",
       "outdoor": "yes",
       "price_min": 66000,
-      "agoda_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fhibiki-no-yado%2Fhotel%2Fshirakawa-jp.html",
+      "agoda_url": "",
       "photo_count": 4,
       "thumb": "",
       "price_budget_eligible": true
@@ -5236,7 +5236,7 @@
       "loyly": "unknown",
       "outdoor": "unknown",
       "price_min": 67800,
-      "agoda_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fhotel-ao-kanazawa-h67288625%2Fhotel%2Fkanazawa-jp.html",
+      "agoda_url": "",
       "photo_count": 0,
       "thumb": ""
     },
