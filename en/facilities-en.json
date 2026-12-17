@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-17",
   "total": 440,
   "facilities": [
     {
@@ -6022,7 +6022,7 @@
       "outdoor": "yes",
       "price_min": null,
       "agoda_url": "",
-      "photo_count": 0,
+      "photo_count": 4,
       "thumb": ""
     },
     {
@@ -6079,7 +6079,7 @@
       "outdoor": "yes",
       "price_min": 44000,
       "agoda_url": "",
-      "photo_count": 0,
+      "photo_count": 4,
       "thumb": ""
     },
     {
@@ -7584,7 +7584,7 @@
       "outdoor": "unknown",
       "price_min": null,
       "agoda_url": "",
-      "photo_count": 0,
+      "photo_count": 2,
       "thumb": ""
     },
     {
