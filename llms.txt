@@ -9,7 +9,7 @@
 - [サウナ付き客室・プライベートサウナ宿 図鑑（トップ）](https://saunaoyado.com/): 全国440軒を9エリア別の比較表、選び方、よくある質問で案内する入口ページ。
 - [サウナ付き客室のある宿 全国一覧](https://saunaoyado.com/articles/sauna-rooms-nationwide.html): 全国440軒を地域別にたどれる一覧ページ。
 - [プライベートサウナ・貸切サウナのある宿](https://saunaoyado.com/articles/private-sauna-hotels.html): 客室内・貸切・一棟専用の違いと確認ポイントを、エリア別に整理。
-- [公式写真で見比べる客室サウナ宿特集](https://saunaoyado.com/articles/official-photo-sauna-rooms-guide.html): 施設許諾の公式写真ギャラリーを公開している43軒（計180枚）を横断比較。
+- [公式写真で見比べる客室サウナ宿特集](https://saunaoyado.com/articles/official-photo-sauna-rooms-guide.html): 施設許諾の公式写真ギャラリーを公開している44軒（計184枚）を横断比較。
 - [全室・全棟にサウナが付く宿](https://saunaoyado.com/articles/all-rooms-sauna-hotels.html): どの部屋を選んでもサウナがある宿だけを集めた特集。対象客室の取り違えが起きにくい。
 - [目的別・予算別に選ぶサウナ付き客室](https://saunaoyado.com/articles/choose-by-purpose-and-budget.html): 贅沢・コスパ・カップル・一人旅など目的別と、予算の考え方から選ぶ特集。
 - [条件で探す（検索ページ）](https://saunaoyado.com/search/): 人数・予算・地域・サウナの種類で絞り込める検索ページ。
