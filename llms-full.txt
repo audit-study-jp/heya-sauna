@@ -8,7 +8,7 @@
 
 - 掲載施設: 440軒（9エリア・47都道府県）
 - サウナの方式別: 一棟・敷地内専用 223軒、専用・貸切 106軒、客室内 101軒、客室内＋貸切 9軒、客室内・一棟・敷地内専用 1軒
-- 水風呂ありと公式情報で確認: 179軒 / セルフロウリュ可と確認: 169軒 / 外気浴ありと確認: 212軒（残りは明記を確認できず「確認中」。無いという意味ではない）
+- 水風呂ありと公式情報で確認: 179軒 / セルフロウリュ可と確認: 170軒 / 外気浴ありと確認: 212軒（残りは明記を確認できず「確認中」。無いという意味ではない）
 - 宿泊料金の参考値を公式情報で確認済み: 75軒（未確認の施設の料金は掲載していない）
 - 施設許諾の公式写真ギャラリーを個別ページ内限定で公開済み: 43軒（計180枚）
 
@@ -19,7 +19,7 @@
 | 北海道 | 30軒 | 11 | 15 | 15 | https://saunaoyado.com/area/hokkaido.html |
 | 東北地方 | 21軒 | 8 | 7 | 10 | https://saunaoyado.com/area/tohoku.html |
 | 関東地方 | 83軒 | 42 | 38 | 52 | https://saunaoyado.com/area/kanto.html |
-| 中部地方 | 106軒 | 54 | 46 | 53 | https://saunaoyado.com/area/chubu.html |
+| 中部地方 | 106軒 | 54 | 47 | 53 | https://saunaoyado.com/area/chubu.html |
 | 関西地方 | 69軒 | 23 | 22 | 27 | https://saunaoyado.com/area/kansai.html |
 | 中国地方 | 31軒 | 9 | 7 | 8 | https://saunaoyado.com/area/chugoku.html |
 | 四国地方 | 25軒 | 8 | 8 | 11 | https://saunaoyado.com/area/shikoku.html |
