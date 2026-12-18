@@ -2795,11 +2795,11 @@
       "sauna_badge": "Bookable Private Sauna",
       "type_group": "private",
       "water": "yes",
-      "loyly": "unknown",
+      "loyly": "yes",
       "outdoor": "unknown",
       "price_min": 40000,
       "agoda_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fh87755011%2Fhotel%2Fall%2Fnara-jp.html",
-      "photo_count": 0,
+      "photo_count": 4,
       "thumb": ""
     },
     {
@@ -4279,12 +4279,12 @@
       "pref_en": "Shiga (Lake Biwa)",
       "sauna_badge": "Private Villa Sauna",
       "type_group": "villa",
-      "water": "unknown",
-      "loyly": "unknown",
+      "water": "yes",
+      "loyly": "yes",
       "outdoor": "unknown",
       "price_min": null,
       "agoda_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fiza%2Fhotel%2Fall%2Fotsu-jp.html",
-      "photo_count": 0,
+      "photo_count": 4,
       "thumb": ""
     },
     {
