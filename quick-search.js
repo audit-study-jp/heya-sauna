@@ -56,7 +56,7 @@
       if (area !== 'all' && f.a !== area) return;
       if (pref !== 'all' && f.s !== pref) return;
       if (priceOn) {
-        if (f.p === null) { if (!unknownBox.checked) return; }
+        if (f.p === null || f.p <= 0) { if (!unknownBox.checked) return; }
         else if ((mn !== null && f.p < mn) || (mx !== null && f.p > mx)) return;
       }
       n++;

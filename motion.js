@@ -1,11 +1,11 @@
 /* ============================================================
-   部屋サウナ図鑑 motion.js（v3／v6でしきい値修正: 巨大な .rv は交差率12%に届かず永久に透明になるため threshold:0 に変更）
-   - バニラJSのみ・軽量。役割は「プログレッシブ・エンハンスメント」だけ:
-     1) スクロールで .rv 要素をふわりと出す（IntersectionObserver）
-     2) ヒーロー画像の緩やかなパララックス（トップのみ・PC幅のみ）
-     3) スクロール時のヘッダー影
-   - JS が無くても全コンテンツは表示される（初期非表示は html.js の下でのみ有効）。
-   - prefers-reduced-motion の場合はモーション系をすべて無効化する。
+   サウなお宿 motion.js（Phase 1 統合版）
+   - スクロールリビール (.rv)
+   - ヒーローパララックス (.hero-media img)
+   - ヘッダースクロール影・<details>排他/外クリック/Esc閉じ (#6)
+   - モバイルナビドロワー開閉 (#21)
+   - 宿詳細写真ギャラリー <dialog> ライトボックス (#41)
+   - P3-3 計測イベント・予約固定バー閉じる
    ============================================================ */
 (function () {
   var root = document.documentElement;
@@ -13,7 +13,7 @@
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* --- ヘッダーの影 --- */
+  /* --- ヘッダーの影・ナビ制御 (#6, #21) --- */
   var header = document.querySelector('header.site');
   if (header) {
     var onScrollHeader = function () {
@@ -21,12 +21,162 @@
     };
     window.addEventListener('scroll', onScrollHeader, { passive: true });
     onScrollHeader();
+
+    var openNavDetails = function () {
+      return header.querySelectorAll('nav details[open]');
+    };
+    var navDetails = header.querySelectorAll('nav details');
+    navDetails.forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (d.open) {
+          navDetails.forEach(function (other) {
+            if (other !== d && other.open) other.removeAttribute('open');
+          });
+        }
+      });
+    });
+
+    var toggleBtn = header.querySelector('[data-nav-toggle]');
+    var navEl = header.querySelector('nav');
+    var setDrawer = function (open) {
+      header.classList.toggle('is-nav-open', open);
+      document.documentElement.classList.toggle('nav-drawer-open', open);
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggleBtn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+      }
+    };
+    if (toggleBtn && navEl) {
+      toggleBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        setDrawer(!header.classList.contains('is-nav-open'));
+      });
+      navEl.addEventListener('click', function (e) {
+        if (e.target && e.target.closest && e.target.closest('a[href]')) {
+          setDrawer(false);
+        }
+      });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 768 && header.classList.contains('is-nav-open')) {
+          setDrawer(false);
+        }
+      });
+    }
+
+    document.addEventListener('click', function (e) {
+      openNavDetails().forEach(function (d) {
+        if (!d.contains(e.target)) d.removeAttribute('open');
+      });
+      if (header.classList.contains('is-nav-open') && !header.contains(e.target)) {
+        setDrawer(false);
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        openNavDetails().forEach(function (d) { d.removeAttribute('open'); });
+        if (header.classList.contains('is-nav-open')) {
+          setDrawer(false);
+          if (toggleBtn) toggleBtn.focus();
+        }
+      }
+    });
+  }
+
+  /* --- 宿詳細ギャラリー ライトボックス (#41) --- */
+  var galleries = document.querySelectorAll('[data-photo-gallery]');
+  if (galleries.length) {
+    galleries.forEach(function (gal) {
+      var figs = Array.prototype.slice.call(gal.querySelectorAll('.photo-gallery__item'));
+      if (!figs.length) return;
+      var dlg = document.createElement('dialog');
+      dlg.className = 'photo-lightbox';
+      dlg.setAttribute('aria-label', '施設写真の拡大表示');
+      dlg.innerHTML =
+        '<div class="photo-lightbox__frame">' +
+          '<button type="button" class="photo-lightbox__close" aria-label="閉じる">×</button>' +
+          '<button type="button" class="photo-lightbox__nav photo-lightbox__prev" aria-label="前の写真">‹</button>' +
+          '<figure class="photo-lightbox__figure">' +
+            '<img class="photo-lightbox__img" src="" alt="">' +
+            '<figcaption class="photo-lightbox__cap"><span class="photo-lightbox__counter"></span><span class="photo-lightbox__scene"></span><span class="photo-lightbox__alt"></span><span class="photo-lightbox__credit"></span></figcaption>' +
+          '</figure>' +
+          '<button type="button" class="photo-lightbox__nav photo-lightbox__next" aria-label="次の写真">›</button>' +
+        '</div>';
+      document.body.appendChild(dlg);
+
+      var lbImg = dlg.querySelector('.photo-lightbox__img');
+      var lbCounter = dlg.querySelector('.photo-lightbox__counter');
+      var lbScene = dlg.querySelector('.photo-lightbox__scene');
+      var lbAlt = dlg.querySelector('.photo-lightbox__alt');
+      var lbCredit = dlg.querySelector('.photo-lightbox__credit');
+      var lbPrev = dlg.querySelector('.photo-lightbox__prev');
+      var lbNext = dlg.querySelector('.photo-lightbox__next');
+      var lbClose = dlg.querySelector('.photo-lightbox__close');
+      var currentIdx = 0;
+
+      var render = function (idx) {
+        currentIdx = (idx + figs.length) % figs.length;
+        var fig = figs[currentIdx];
+        var img = fig.querySelector('img');
+        var scene = fig.querySelector('.photo-gallery__scene');
+        var credit = fig.querySelector('.photo-gallery__credit');
+        if (img) {
+          lbImg.src = img.getAttribute('src') || '';
+          lbImg.alt = img.getAttribute('alt') || '';
+          lbAlt.textContent = img.getAttribute('alt') || '';
+        }
+        lbCounter.textContent = (currentIdx + 1) + ' / ' + figs.length;
+        lbScene.textContent = scene ? scene.textContent.trim() : '';
+        lbScene.hidden = !lbScene.textContent;
+        lbCredit.textContent = credit ? credit.textContent.trim() : '';
+        lbPrev.hidden = figs.length <= 1;
+        lbNext.hidden = figs.length <= 1;
+      };
+
+      var openAt = function (idx) {
+        render(idx);
+        if (typeof dlg.showModal === 'function') {
+          if (!dlg.open) dlg.showModal();
+        } else {
+          dlg.setAttribute('open', '');
+        }
+      };
+
+      figs.forEach(function (fig, idx) {
+        var media = fig.querySelector('.photo-gallery__media') || fig;
+        media.setAttribute('tabindex', '0');
+        media.setAttribute('role', 'button');
+        media.setAttribute('aria-label', '写真 ' + (idx + 1) + ' を拡大表示');
+        media.addEventListener('click', function () { openAt(idx); });
+        media.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openAt(idx);
+          }
+        });
+      });
+
+      lbPrev.addEventListener('click', function () { render(currentIdx - 1); });
+      lbNext.addEventListener('click', function () { render(currentIdx + 1); });
+      lbClose.addEventListener('click', function () {
+        if (typeof dlg.close === 'function') dlg.close();
+        else dlg.removeAttribute('open');
+      });
+      dlg.addEventListener('click', function (e) {
+        if (e.target === dlg) {
+          if (typeof dlg.close === 'function') dlg.close();
+          else dlg.removeAttribute('open');
+        }
+      });
+      dlg.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); render(currentIdx - 1); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); render(currentIdx + 1); }
+      });
+    });
   }
 
   var rvEls = document.querySelectorAll('.rv');
 
   if (reduce) {
-    /* 動きを減らす設定では、リビール対象を即時表示して終わる */
     for (var i = 0; i < rvEls.length; i++) rvEls[i].classList.add('in');
     return;
   }
@@ -46,9 +196,7 @@
     rvEls.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* --- ヒーローのパララックス（トップの .hero-media のみ） ---
-     transform ではなく translate プロパティを使うので、
-     CSS 側の呼吸ズーム（transform: scale）と競合しない。 */
+  /* --- ヒーローのパララックス（トップの .hero-media のみ） --- */
   var heroImg = document.querySelector('.hero-media img');
   if (heroImg && window.innerWidth > 860) {
     var ticking = false;
@@ -67,14 +215,7 @@
 })();
 
 /* ============================================================
-   P3-3 計測イベント (Astra 2026-12-07 設計 / followup 2026-12-08 実装)
-   - 予算一覧→詳細: 帯・施設ID・掲載順位つきクリック
-   - 詳細→予約枠: 予約枠の表示 (位置つき・一度だけ)
-   - 予約枠→外部: 予約先クリックを、公式サイトクリックと分けて送る
-   送信は遷移を止めない: クリックは捕捉のみ (preventDefault しない)、
-   送信は navigator.sendBeacon (endpoint 設定時) + dataLayer push +
-   CustomEvent の3経路。endpoint 未設定でも dataLayer には積む。
-   個人情報は送らない (施設ID・順位・帯・予約先種別のみ)。
+   P3-3 計測イベント
    ============================================================ */
 (function () {
   var EP = window.__saunaEventsEndpoint || null;
@@ -132,14 +273,17 @@
   }
 })();
 
-/* 予約固定バーの閉じるボタン。閉じた状態は同じタブの間だけ覚える。 */
+/* 予約固定バーの閉じるボタン */
 (function () {
   var bar = document.querySelector('[data-sbar]');
   if (!bar) return;
   function hide() { bar.hidden = true; document.body.classList.remove('has-sbar'); }
-  try { if (window.sessionStorage.getItem('saunaSbarClosed')) hide(); } catch (e) { /* 保存できなくても表示は続ける */ }
-  bar.querySelector('.sbar-close').addEventListener('click', function () {
-    hide();
-    try { window.sessionStorage.setItem('saunaSbarClosed', '1'); } catch (e) { /* 同上 */ }
-  });
+  try { if (window.sessionStorage.getItem('saunaSbarClosed')) hide(); } catch (e) {}
+  var btn = bar.querySelector('.sbar-close');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      hide();
+      try { window.sessionStorage.setItem('saunaSbarClosed', '1'); } catch (e) {}
+    });
+  }
 })();
