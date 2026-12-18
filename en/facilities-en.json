@@ -3917,12 +3917,12 @@
       "pref_en": "Gunma",
       "sauna_badge": "Private Villa Sauna",
       "type_group": "villa",
-      "water": "unknown",
-      "loyly": "unknown",
+      "water": "yes",
+      "loyly": "yes",
       "outdoor": "yes",
       "price_min": null,
       "agoda_url": "https://px.a8.net/svt/ejp?a8mat=4BGK7W+GFT3SY+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fakagi-shuku-the-rura%2Fhotel%2Fmaebashi-jp.html",
-      "photo_count": 0,
+      "photo_count": 4,
       "thumb": ""
     },
     {
