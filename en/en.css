@@ -47,8 +47,8 @@ html[lang="en"] header.site .tagline{
 
 /* Private-use callout on hotel pages */
 .en-private-banner{
-  background:linear-gradient(135deg,var(--accent-soft),#f6f2e4);
-  border:1px solid #c4dac8;
+  background:var(--lux-surface-2);
+  border:1px solid var(--lux-gold-line);
   border-left:4px solid var(--accent);
   border-radius:var(--radius);
   padding:14px 18px;
@@ -67,7 +67,7 @@ html[lang="en"] header.site .tagline{
 .en-private-banner p{
   margin:0;
   font-size:13.5px;
-  color:#34463c;
+  color:var(--lux-ivory-muted);
   line-height:1.6;
 }
 
@@ -107,9 +107,9 @@ html[lang="en"] header.site .tagline{
 .en-photo-card__badge{
   position:static;
   align-self:flex-start;
-  background:rgba(15,53,36,.88);
-  color:#fff;
-  font-size:11.5px;
+  background:rgba(14,17,19,.86);border:1px solid var(--lux-gold-line);
+  color:var(--lux-gold-bright);
+  font-size:12px;
   font-weight:700;
   padding:3px 10px;
   border-radius:999px;
@@ -143,7 +143,7 @@ html[lang="en"] header.site .tagline{
   text-decoration:underline;
 }
 .en-photo-card__credit{
-  font-size:11.5px;
+  font-size:12px;
   color:var(--muted);
   margin-top:auto;
 }
@@ -178,7 +178,7 @@ html[lang="en"] header.site .tagline{
   padding:9px 11px;
   border:1px solid var(--line);
   border-radius:10px;
-  background:#fff;
+  background:var(--lux-surface-2);
   color:var(--ink);
   font-size:14px;
   font-family:inherit;
@@ -306,7 +306,7 @@ html[lang="en"] header.site .tagline{
 }
 .en-stay-card__desc{
   font-size:13.5px;
-  color:#3f4e46;
+  color:var(--lux-ivory-muted);
   margin:0;
   line-height:1.6;
 }
@@ -329,18 +329,18 @@ html[lang="en"] header.site .tagline{
   padding:7px 13px;
   border-radius:999px;
   background:var(--accent);
-  color:#fff;
+  color:var(--lux-gold-bright);
 }
 .en-stay-card__btn:hover{
   background:var(--accent-deep);
-  color:#fff;
+  color:var(--lux-gold-bright);
 }
 .en-stay-card__btn.secondary{
   background:var(--accent-soft);
   color:var(--accent-deep);
 }
 .en-stay-card__btn.secondary:hover{
-  background:#d5e8d7;
+  background:rgba(201,169,110,.24);
 }
 
 /* Hotel Page English specifics */
@@ -352,11 +352,11 @@ html[lang="en"] header.site .tagline{
 }
 .en-browser-tip{
   background:var(--pr);
-  border:1px solid #e6d79b;
+  border:1px solid var(--lux-gold-line);
   border-radius:10px;
   padding:10px 14px;
   font-size:13px;
-  color:#4a411d;
+  color:var(--lux-ivory);
   margin:12px 0 4px;
   line-height:1.55;
 }
@@ -413,12 +413,12 @@ html[lang="en"] header.site .tagline{
 .en-faq-item p{
   margin:0;
   font-size:14px;
-  color:#3c4a42;
+  color:var(--lux-ivory-muted);
 }
 
 /* Seasonal Winter Highlight & Comparison Tables */
 .en-winter-banner{
-  background:linear-gradient(135deg,#0f3524 0%,#1a4d36 60%,#255e45 100%);
+  background:linear-gradient(135deg,#171c22 0%,#12161b 100%);border:1px solid var(--lux-gold-line);
   color:#f7f1e5;
   border-radius:18px;
   padding:24px 26px;
@@ -434,7 +434,7 @@ html[lang="en"] header.site .tagline{
   margin:0 0 6px;
 }
 .en-winter-banner h2{
-  color:#fff;
+  color:var(--lux-gold-bright);
   margin:0 0 8px;
   border:none;
   padding:0;
@@ -451,7 +451,7 @@ html[lang="en"] header.site .tagline{
   gap:14px;
 }
 .en-winter-card{
-  background:rgba(255,255,255,.97);
+  background:var(--lux-surface-2);border:1px solid var(--lux-gold-line);
   color:var(--ink);
   border-radius:var(--radius);
   padding:16px 18px;
@@ -474,7 +474,7 @@ html[lang="en"] header.site .tagline{
 .en-winter-card p{
   margin:0;
   font-size:13.5px;
-  color:#415048;
+  color:var(--lux-ivory-muted);
   line-height:1.55;
 }
 .en-winter-card .card-more{
@@ -524,13 +524,13 @@ html[lang="en"] header.site .tagline{
 }
 .en-guide-callout{
   background:var(--accent-soft);
-  border:1px solid #c4dac8;
+  border:1px solid var(--lux-gold-line);
   border-left:4px solid var(--accent);
   border-radius:var(--radius);
   padding:14px 18px;
   margin:16px 0 22px;
   font-size:14px;
-  color:#26382f;
+  color:var(--lux-ivory);
   line-height:1.65;
 }
 .en-guide-callout strong{
@@ -547,7 +547,7 @@ html[lang="en"] header.site .tagline{
   padding:18px 20px;
   margin:14px 0 22px;
   font-size:14.5px;
-  color:#2f3e36;
+  color:var(--lux-ivory-muted);
   line-height:1.7;
 }
 .en-guide-prose p{
@@ -570,3 +570,33 @@ html[lang="en"] header.site .tagline{
   .en-winter-banner{padding:18px 16px}
 }
 table.spec td{overflow-wrap:anywhere}
+
+/* Phase 1 Obsidian-Gold contrast parity for EN pages */
+.en-stay-card__btn {
+  background: var(--lux-gold-grad);
+  color: #0e1113;
+}
+.en-stay-card__btn:hover {
+  background: linear-gradient(135deg, #f0daab 0%, #d4b57b 100%);
+  color: #0e1113;
+}
+.en-stay-card__btn.secondary {
+  background: rgba(201, 169, 110, 0.16);
+  color: var(--lux-gold-bright);
+  border: 1px solid rgba(201, 169, 110, 0.36);
+}
+.en-winter-banner h2 {
+  color: var(--lux-ivory);
+}
+.en-winter-banner > p {
+  color: var(--lux-ivory-muted);
+}
+.en-winter-card h3 a {
+  color: var(--lux-gold-bright);
+}
+.en-finder__meta strong {
+  color: var(--lux-ivory);
+}
+.en-faq-item h3 {
+  color: var(--lux-gold-bright);
+}
