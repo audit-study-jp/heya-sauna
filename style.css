@@ -2034,3 +2034,300 @@ main li a {
   .pref-spec6-dl dd{overflow-wrap:anywhere}
 }
 /* SAUNA-SEO-UX-WAVE1-20261215:end */
+
+
+/* immersive-ryokan-v3:start */
+/* ============================================================
+   サウなお宿 Immersive Ryokan Design Layer v3 (2026-12-19)
+   - 脱・事務的テンプレート感：和紙の陰影・檜の温もり・湯気の光暈・旅館パンフレット質感
+   - 既存HTML/アフィリエイト/レイアウト構造は100%非破壊で視覚的没入感のみを刷新
+   ============================================================ */
+:root {
+  --ryokan-paper: #f6f1e4;
+  --ryokan-surface: #fffdf7;
+  --ryokan-cedar: #9f6a3c;
+  --ryokan-cedar-soft: rgba(159, 106, 60, 0.14);
+  --ryokan-moss: #154530;
+  --ryokan-moss-deep: #0b291c;
+  --ryokan-shadow-soft: 0 2px 6px rgba(20, 34, 26, 0.04), 0 14px 32px -16px rgba(15, 42, 29, 0.18);
+  --ryokan-shadow-lift: 0 6px 16px rgba(15, 42, 29, 0.08), 0 26px 52px -22px rgba(11, 41, 28, 0.28);
+  --ryokan-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 1. 和紙×木漏れ日×湯気のアンビエント背景 */
+body {
+  background-color: var(--ryokan-paper);
+  background-image:
+    radial-gradient(ellipse 80% 42% at 15% 0%, rgba(255, 250, 236, 0.85) 0%, transparent 65%),
+    radial-gradient(ellipse 65% 38% at 88% 8%, rgba(214, 185, 142, 0.16) 0%, transparent 62%),
+    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(15, 53, 36, 0.05) 0%, transparent 70%);
+  background-attachment: scroll;
+  font-feature-settings: "palt" 1;
+  text-rendering: optimizeLegibility;
+}
+
+/* 2. ヘッダー：すりガラス和紙＋極細檜ライン */
+header.site {
+  background: rgba(254, 250, 241, 0.86);
+  backdrop-filter: blur(14px) saturate(135%);
+  -webkit-backdrop-filter: blur(14px) saturate(135%);
+  border-bottom: 1px solid rgba(159, 106, 60, 0.22);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7), 0 10px 24px -18px rgba(15, 53, 36, 0.22);
+}
+header.site .wordmark {
+  letter-spacing: 0.12em;
+}
+header.site nav a {
+  transition: background-color 0.25s var(--ryokan-ease), color 0.25s var(--ryokan-ease);
+}
+
+/* 3. タイポグラフィ：高級旅館パンフレットの格調 */
+h1 {
+  letter-spacing: 0.035em;
+  line-height: 1.42;
+  color: var(--ryokan-moss-deep);
+}
+h2 {
+  position: relative;
+  border-bottom: none;
+  padding-bottom: 12px;
+  letter-spacing: 0.045em;
+  color: var(--ryokan-moss-deep);
+}
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--ryokan-moss) 0%, var(--ryokan-cedar) 42%, rgba(159, 106, 60, 0.12) 100%);
+  border-radius: 2px;
+}
+
+/* 4. シネマティック・ヒーロー（トップ） */
+.hero {
+  position: relative;
+  border-radius: 22px;
+  border: 1px solid rgba(159, 106, 60, 0.26);
+  background: linear-gradient(135deg, #fffef9 0%, #faf3e3 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.8),
+    var(--ryokan-shadow-lift);
+}
+.hero-text {
+  position: relative;
+  z-index: 2;
+  padding: 48px 44px 44px;
+}
+.hero .kicker {
+  letter-spacing: 0.18em;
+  color: var(--ryokan-cedar);
+}
+.hero h1 {
+  font-size: clamp(28px, 3.2vw, 38px);
+  line-height: 1.38;
+  letter-spacing: 0.03em;
+}
+.hero-media {
+  overflow: hidden;
+  min-height: 360px;
+}
+.hero-media img {
+  transform: scale(1.02);
+  transition: transform 1.2s var(--ryokan-ease);
+}
+.hero:hover .hero-media img {
+  transform: scale(1.055);
+}
+.hero-media::after {
+  background:
+    linear-gradient(90deg, rgba(250, 243, 227, 0.42) 0%, transparent 32%),
+    linear-gradient(180deg, rgba(11, 41, 28, 0.06) 0%, transparent 35%, rgba(11, 41, 28, 0.22) 100%);
+}
+
+/* 5. 公式写真ギャラリー：許諾写真が最も美しく映える写真集フレーム */
+.photo-gallery {
+  margin: 22px 0 32px;
+}
+.photo-gallery__grid {
+  gap: 18px;
+}
+.photo-gallery__item {
+  border-radius: 14px;
+  border: 1px solid rgba(159, 106, 60, 0.22);
+  background: var(--ryokan-surface);
+  box-shadow: var(--ryokan-shadow-soft);
+  transition: transform 0.45s var(--ryokan-ease), box-shadow 0.45s var(--ryokan-ease), border-color 0.35s ease;
+}
+.photo-gallery__item:hover {
+  transform: translateY(-3px);
+  border-color: rgba(159, 106, 60, 0.42);
+  box-shadow: var(--ryokan-shadow-lift);
+}
+.photo-gallery__media {
+  aspect-ratio: 3 / 2;
+  background: linear-gradient(135deg, #e8dfc9 0%, #dcd0b4 100%);
+}
+.photo-gallery__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 62%, rgba(11, 41, 28, 0.14) 100%);
+  opacity: 0.75;
+  transition: opacity 0.4s ease;
+}
+.photo-gallery__item:hover .photo-gallery__media::after {
+  opacity: 0.35;
+}
+.photo-gallery__img {
+  transition: transform 0.7s var(--ryokan-ease);
+  will-change: transform;
+}
+.photo-gallery__item:hover .photo-gallery__img {
+  transform: scale(1.045);
+}
+.photo-gallery__caption {
+  padding: 11px 14px;
+  background: linear-gradient(180deg, #fffdf8 0%, #faf4e6 100%);
+  border-top: 1px solid rgba(159, 106, 60, 0.14);
+  font-size: 12.5px;
+}
+.photo-gallery__scene {
+  font-family: var(--serif);
+  letter-spacing: 0.04em;
+  color: var(--ryokan-moss-deep);
+}
+.photo-gallery__note {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* 6. カード・スペック銘板・予約CTAの上質化（CRO視線誘導） */
+.card {
+  border-radius: 16px;
+  border: 1px solid rgba(159, 106, 60, 0.2);
+  background: linear-gradient(180deg, #fffefa 0%, #fcf8ee 100%);
+  box-shadow: var(--ryokan-shadow-soft);
+  transition: transform 0.35s var(--ryokan-ease), box-shadow 0.35s var(--ryokan-ease), border-color 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(21, 69, 48, 0.34);
+  box-shadow: var(--ryokan-shadow-lift);
+}
+.card h3 {
+  font-family: var(--serif);
+  letter-spacing: 0.02em;
+}
+
+.hotel-spec6-panel {
+  border-radius: 14px;
+  padding: 18px;
+  background: linear-gradient(135deg, #fffefa 0%, #f9f2e2 100%);
+  border: 1px solid rgba(159, 106, 60, 0.25);
+  border-left: 4px solid var(--ryokan-moss);
+  box-shadow: var(--ryokan-shadow-soft);
+}
+.hs6-badge {
+  border-radius: 10px;
+  padding: 11px 13px;
+  background: rgba(255, 253, 247, 0.9);
+  border: 1px solid rgba(159, 106, 60, 0.18);
+  box-shadow: 0 1px 2px rgba(15, 53, 36, 0.04);
+}
+
+.btn {
+  background: linear-gradient(135deg, #1d5c40 0%, #103b28 100%);
+  box-shadow: 0 10px 24px -10px rgba(16, 59, 40, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition: transform 0.28s var(--ryokan-ease), box-shadow 0.28s var(--ryokan-ease), filter 0.25s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px -12px rgba(16, 59, 40, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  filter: brightness(1.05);
+}
+.btn.ghost {
+  background: rgba(255, 253, 246, 0.75);
+  border: 1.5px solid var(--ryokan-moss);
+  box-shadow: none;
+}
+.btn.ghost:hover {
+  background: var(--accent-soft);
+  filter: none;
+}
+
+/* 7. フッター：深い森と檜の締まり */
+footer.site {
+  background: linear-gradient(180deg, #113a27 0%, #092116 100%);
+  border-top: 2px solid rgba(159, 106, 60, 0.45);
+}
+
+/* 8. モバイル375pxでの上質な余白・崩れゼロ保証 */
+@media (max-width: 768px) {
+  .hero {
+    border-radius: 16px;
+  }
+  .hero-text {
+    padding: 28px 22px 24px;
+  }
+  .hero-media {
+    min-height: 220px;
+  }
+  .photo-gallery__grid {
+    gap: 14px;
+  }
+  .photo-gallery__item {
+    border-radius: 12px;
+  }
+  .hotel-spec6-panel {
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-media img,
+  .photo-gallery__item,
+  .photo-gallery__img,
+  .card,
+  .btn {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* 9. トップ写真ヒーロー (.hero-v8 / .hero-eeat-bar) のシネマティック視認性＆高級感強化 */
+.hero-eeat-bar {
+  display: inline-block;
+  margin: 14px 0 18px !important;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: rgba(10, 30, 20, 0.66);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(243, 228, 196, 0.34);
+  color: #f7f1e3 !important;
+  font-size: 13px !important;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+  box-shadow: 0 6px 20px -8px rgba(0, 0, 0, 0.45);
+}
+.hero-eeat-bar strong {
+  color: #f5c074;
+  font-weight: 700;
+}
+.hero-cta .btn.ghost {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+@media (max-width: 768px) {
+  .hero-eeat-bar {
+    border-radius: 12px;
+    padding: 8px 12px;
+    font-size: 12px !important;
+  }
+}
+
+/* immersive-ryokan-v3:end */
