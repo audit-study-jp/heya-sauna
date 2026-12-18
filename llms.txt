@@ -51,3 +51,4 @@
 - [llms-full.txt](https://saunaoyado.com/llms-full.txt): エリア別件数、エリアごとの代表施設、都道府県・特集ページのURL一覧。
 - [運営者情報](https://saunaoyado.com/about.html): サイトの運営者と目的。
 - [広告・アフィリエイト開示](https://saunaoyado.com/disclosure.html): 一部の予約リンクがアフィリエイトリンクであること、主な提携先、PR表記と掲載方針。
+- [春休み・卒業旅行・GW早割で泊まりたい客室サウナ付きの宿20選](https://saunaoyado.com/articles/spring-graduation-sauna-trip.html): 公式写真公開済55軒から厳選20軒をカップル・グループ・海リゾート・都市型で一次確認データ比較。
