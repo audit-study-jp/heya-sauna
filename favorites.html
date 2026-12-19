@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>お気に入り宿の一覧・横並び比較｜サウなお宿</title>
+<meta name="description" content="気になったサウナ付き客室の宿をお気に入り保存し、2〜3軒を横並びで設備・料金比較できます（ブラウザのlocalStorageに保存されます）。">
+<link rel="stylesheet" href="style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0e1113">
+<meta property="og:type" content="website"><meta property="og:site_name" content="サウなお宿"><meta property="og:title" content="お気に入り宿の一覧・横並び比較｜サウなお宿"><meta property="og:description" content="お気に入り登録した宿を2〜3軒横並びで比較できます。"><meta property="og:image" content="https://saunaoyado.com/assets/ogp.jpg?v=20261218"><meta property="og:url" content="https://saunaoyado.com/favorites.html">
+<link rel="canonical" href="https://saunaoyado.com/favorites.html">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://saunaoyado.com/"}, {"@type": "ListItem", "position": 2, "name": "お気に入り・比較", "item": "https://saunaoyado.com/favorites.html"}]}</script>
+</head><body><a class="skip" href="#main">本文へ移動</a>
+<header class="site"><div class="bar"><a class="logo" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="13" fill="#0e1113" stroke="#c9a96e" stroke-width="2"/><g fill="none" stroke-width="3.4" stroke-linecap="round"><path d="M32 39c-3.5-5.5 3.5-8.5 1-14-1.8-4-5-5.5-4.5-10" stroke="#e5ca93"/><path d="M20.5 39.5c-2.8-4.5 2.8-7 1-11.5" stroke="#c9a96e"/><path d="M43.5 39.5c-2.8-4.5 2.8-7 1-11.5" stroke="#c9a96e"/></g><g fill="#c9a96e"><rect x="15" y="45" width="34" height="3.6" rx="1.8"/><rect x="15" y="50.5" width="34" height="3.6" rx="1.8"/></g></svg><span class="wordmark">サウな<em>お宿</em></span><span class="tagline">サウナ付き客室の図鑑</span></a><div class="nav-mobile-actions"><a class="nav-icon-btn" href="search/" aria-label="宿を検索する"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><button type="button" class="nav-menu-btn" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く"><span class="nav-menu-icon" aria-hidden="true"></span><span class="nav-menu-text">メニュー</span></button></div><nav id="site-nav" aria-label="メインメニュー"><form class="nav-search-form" action="search/" method="get" role="search"><label class="sr-only" for="nav-q">宿名・地名で検索</label><input id="nav-q" type="search" name="q" placeholder="宿名・地名で検索" autocomplete="off"><button type="submit" aria-label="検索">検索</button></form><a href="search/">探す</a><details class="nav-areas" name="gnav"><summary>エリア</summary><div class="nav-areas-panel"><a href="area/hokkaido.html">北海道</a><a href="area/tohoku.html">東北地方</a><a href="area/kanto.html">関東地方</a><a href="area/chubu.html">中部地方</a><a href="area/kansai.html">関西地方</a><a href="area/chugoku.html">中国地方</a><a href="area/shikoku.html">四国地方</a><a href="area/kyushu.html">九州地方</a><a href="area/okinawa.html">沖縄</a><a class="all" href="index.html#areas">すべてのエリア</a></div></details><a href="articles/">特集</a><a href="favorites.html" aria-current="page">お気に入り<span class="nav-fav-count" data-fav-count hidden>0</span></a><a href="about.html">このサイトについて</a><a class="lang" href="en/" lang="en" hreflang="en">English</a></nav></div></header>
+<main id="main">
+<nav class="crumb" aria-label="パンくず"><a href="index.html">トップ</a><span class="sep">›</span><span class="current">お気に入り・比較</span></nav>
+<h1>お気に入り宿の一覧・比較</h1>
+<p class="p2-lead">各カードや宿詳細ページの「♡ お気に入り」ボタンを押した宿がこのブラウザに保存されます。2〜3軒を選ぶと、設備・料金を横並びで比較できます。</p>
+<div class="fav-toolbar">
+  <div><strong>保存済み：</strong><span id="fav-total-count">0軒</span><p class="p2-lead" id="fav-compare-hint" style="margin:4px 0 0;font-size:13.5px;">比較したい宿を2〜3軒チェックすると、下に横並び比較表が表示されます。</p></div>
+  <button type="button" class="btn ghost" id="fav-clear-all" hidden>すべてクリア</button>
+</div>
+<div id="fav-empty" class="verify-box">
+  <h2>まだお気に入りが登録されていません</h2>
+  <p class="p2-lead">検索ページや公式写真ギャラリー、各宿ページの「♡」ボタンから気になる宿を保存してみてください。</p>
+  <p style="margin-top:16px;"><a class="btn" href="search/">440軒から探す</a> <a class="btn ghost" href="photos/">写真で選ぶ</a></p>
+</div>
+<div class="hotel-card-grid" id="fav-list"></div>
+<section class="fav-compare-panel" id="fav-compare-panel" hidden aria-labelledby="h2-fav-cmp">
+  <h2 id="h2-fav-cmp">選んだ宿の横並び比較</h2>
+  <div id="fav-compare-wrap"></div>
+</section>
+</main>
+<footer class="site"><div class="foot-inner"><div class="foot-grid"><div><a class="foot-logo" href="index.html"><img src="assets/mark.svg" alt="" width="34" height="34" loading="lazy">サウな<em>お宿</em></a><p class="foot-desc">サウナ付き客室の図鑑として、泊まる客室そのものにサウナが付いている宿と、館内で貸切利用できるプライベートサウナのある宿だけを、公式情報の確認ベースで紹介します。</p></div><div><h2>エリアから探す</h2><ul><li><a href="area/hokkaido.html">北海道（30軒）</a></li><li><a href="area/tohoku.html">東北地方（21軒）</a></li><li><a href="area/kanto.html">関東地方（83軒）</a></li><li><a href="area/chubu.html">中部地方（106軒）</a></li><li><a href="area/kansai.html">関西地方（69軒）</a></li><li><a href="area/chugoku.html">中国地方（31軒）</a></li><li><a href="area/shikoku.html">四国地方（25軒）</a></li><li><a href="area/kyushu.html">九州地方（54軒）</a></li><li><a href="area/okinawa.html">沖縄（21軒）</a></li></ul></div><div><h2>目的・テーマから探す</h2><ul><li><a href="photos/">公式写真から選ぶ（58軒）</a></li><li><a href="articles/couples-sauna-rooms.html">カップル・記念日の宿</a></li><li><a href="articles/cold-bath-and-outdoor-sauna-rooms.html">水風呂・外気浴が完結する宿</a></li><li><a href="articles/self-loyly-sauna-rooms.html">セルフロウリュ可の宿（169軒）</a></li><li><a href="articles/villa-cottage-sauna-rooms.html">一棟貸し・ヴィラの宿（224軒）</a></li><li><a href="articles/onsen-roten-sauna-rooms.html">露天風呂と客室サウナの宿</a></li><li><a href="articles/solo-sauna-rooms.html">一人旅で泊まれる宿</a></li><li><a href="articles/choose-by-purpose-and-budget.html">目的と予算で選ぶ</a></li><li><a href="articles/how-to-choose-sauna-room.html">サウナ付き客室の選び方</a></li><li><a href="articles/hakone-yugawara-sauna-rooms.html">箱根・湯河原</a> ／ <a href="articles/atami-izu-sauna-rooms.html">熱海・伊豆</a></li><li><a href="articles/karuizawa-nasu-nikko-kinugawa-sauna-rooms.html">軽井沢・那須</a> ／ <a href="articles/fujigoko-sauna-rooms.html">河口湖・富士</a></li><li><a href="articles/kyoto-arima-shirahama-sauna-rooms.html">京都・有馬・白浜</a> ／ <a href="articles/beppu-yufuin-sauna-rooms.html">別府・湯布院</a></li></ul></div><div><h2>このサイトについて</h2><ul><li><a href="favorites.html">お気に入り・比較</a></li><li><a href="faq.html">よくある質問（FAQ）</a></li><li><a href="updates.html">新着・更新履歴</a></li><li><a href="feed.xml">RSSフィード</a></li><li><a href="about.html">運営者情報・確認率</a></li><li><a href="standards.html">掲載基準と確認方法</a></li><li><a href="disclosure.html">広告・PR表記について</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="contact.html">お問い合わせ・写真提供</a></li></ul></div></div><div class="foot-bottom"><span>サウなお宿 編集部</span><span>掲載情報は各ページ記載の公式確認日時点のものです</span></div></div></footer>
+<script src="assets/hotels-meta.js" defer></script>
+<script src="motion.js" defer></script>
+<script>
+(function(){
+  var listEl = document.getElementById('fav-list');
+  var emptyEl = document.getElementById('fav-empty');
+  var countEl = document.getElementById('fav-total-count');
+  var cmpWrap = document.getElementById('fav-compare-panel');
+  var cmpBody = document.getElementById('fav-compare-wrap');
+  var cmpHint = document.getElementById('fav-compare-hint');
+  var clearBtn = document.getElementById('fav-clear-all');
+  var selected = [];
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; });
+  }
+  function bySlugMap() {
+    var m = {};
+    (window.SAUNA_HOTELS_META || []).forEach(function(h){ m[h.s] = h; });
+    return m;
+  }
+  function valHtml(v) {
+    if (!v || v === '未確認') return '<span class="val-unconfirmed">未確認</span>';
+    return esc(v);
+  }
+  function renderCompare(map) {
+    var items = selected.map(function(s){ return map[s]; }).filter(Boolean);
+    if (items.length < 2) {
+      cmpWrap.hidden = true;
+      if (cmpHint) cmpHint.textContent = '比較したい宿を2〜3軒チェックすると、下に横並び比較表が表示されます（現在 ' + items.length + '軒選択中）。';
+      return;
+    }
+    cmpWrap.hidden = false;
+    if (cmpHint) cmpHint.textContent = items.length + '軒を横並びで比較中（最大3軒まで選択可能）。';
+    var rows = [
+      ['エリア・都道府県', function(h){ return esc(h.al + '｜' + h.pr); }],
+      ['サウナの場所', function(h){ return esc(h.st); }],
+      ['水風呂', function(h){ return h.w === 'chiller' ? 'あり（チラー・水温明記）' : (h.w === 'yes' ? 'あり' : '<span class="val-unconfirmed">未確認</span>'); }],
+      ['セルフロウリュ', function(h){ return h.l === 'yes' ? '可' : '<span class="val-unconfirmed">未確認</span>'; }],
+      ['外気浴', function(h){ return h.o === 'yes' ? 'あり' : '<span class="val-unconfirmed">未確認</span>'; }],
+      ['1泊の目安', function(h){ return h.pm ? Number(h.pm).toLocaleString('ja-JP') + '円〜' : '<span class="val-unconfirmed">未確認</span>'; }],
+      ['宿泊定員（最大）', function(h){ return h.cap ? h.cap + '名' : '<span class="val-unconfirmed">未確認</span>'; }],
+      ['サウナ室温度', function(h){ return valHtml(h.ext && h.ext[0]); }],
+      ['サウナ室定員', function(h){ return valHtml(h.ext && h.ext[1]); }],
+      ['ストーブ', function(h){ return valHtml(h.ext && h.ext[2]); }],
+      ['水風呂水温・チラー', function(h){ return valHtml(h.ext && h.ext[3]); }],
+      ['外気浴の椅子', function(h){ return valHtml(h.ext && h.ext[4]); }],
+      ['利用時間帯', function(h){ return valHtml(h.ext && h.ext[5]); }],
+      ['詳細・予約先', function(h){ return '<a href="hotel/' + esc(h.s) + '.html#reserve">予約先を比べる →</a>'; }]
+    ];
+    var head = '<thead><tr><th scope="col">比較項目</th>' + items.map(function(h){
+      return '<th scope="col"><a href="hotel/' + esc(h.s) + '.html">' + esc(h.n) + '</a></th>';
+    }).join('') + '</tr></thead>';
+    var body = '<tbody>' + rows.map(function(r){
+      return '<tr><th scope="row">' + r[0] + '</th>' + items.map(function(h){ return '<td>' + r[1](h) + '</td>'; }).join('') + '</tr>';
+    }).join('') + '</tbody>';
+    cmpBody.innerHTML = '<div class="table-wrap"><table class="fav-compare-table">' + head + body + '</table></div>';
+  }
+
+  function render() {
+    var map = bySlugMap();
+    var favs = (window.__saunaFavs ? window.__saunaFavs.get() : []).filter(function(s){ return !!map[s]; });
+    selected = selected.filter(function(s){ return favs.indexOf(s) >= 0; });
+    if (selected.length === 0 && favs.length >= 2) {
+      selected = favs.slice(0, Math.min(3, favs.length));
+    }
+    if (countEl) countEl.textContent = favs.length + '軒';
+    emptyEl.hidden = favs.length > 0;
+    if (clearBtn) clearBtn.hidden = favs.length === 0;
+    listEl.innerHTML = favs.map(function(slug) {
+      var h = map[slug];
+      var media = h.img
+        ? '<img src="' + esc(h.img) + '" alt="' + esc(h.n) + 'の公式写真" width="640" height="400" loading="lazy">'
+        : '<div class="fac-card__placeholder"><span class="fac-card__placeholder-pref">' + esc(h.pr) + '</span><span class="fac-card__placeholder-type">' + esc(h.st) + '</span></div>';
+      var wOk = h.w === 'yes' || h.w === 'chiller';
+      var lOk = h.l === 'yes';
+      var oOk = h.o === 'yes';
+      var checked = selected.indexOf(slug) >= 0 ? ' checked' : '';
+      return '<article class="hotel-card">' +
+        '<div class="fac-card__media">' + media +
+        '<button type="button" class="fav-btn fav-btn--card is-fav" data-fav-slug="' + esc(slug) + '" aria-pressed="true" aria-label="お気に入りから外す"><span class="fav-btn__icon" aria-hidden="true">♥</span></button>' +
+        '</div>' +
+        '<div class="hotel-card__body">' +
+        '<h2 class="hotel-card__title"><a class="hotel-card__link" href="hotel/' + esc(slug) + '.html">' + esc(h.n) + '</a></h2>' +
+        '<p class="hotel-card__loc">' + esc(h.al + '｜' + h.pr) + '</p>' +
+        '<p class="hotel-card__type"><span class="hotel-pill">' + esc(h.st) + '</span></p>' +
+        '<ul class="hotel-card__specs">' +
+          '<li class="spec-chip' + (wOk ? '' : ' is-unconfirmed') + '">' + (wOk ? '水風呂あり' : '水風呂 未確認') + '</li>' +
+          '<li class="spec-chip' + (lOk ? '' : ' is-unconfirmed') + '">' + (lOk ? 'ロウリュ可' : 'ロウリュ 未確認') + '</li>' +
+          '<li class="spec-chip' + (oOk ? '' : ' is-unconfirmed') + '">' + (oOk ? '外気浴あり' : '外気浴 未確認') + '</li>' +
+        '</ul>' +
+        '<p class="hotel-card__price"><span>1泊の目安</span><span>' + (h.pm ? Number(h.pm).toLocaleString('ja-JP') + '円〜' : '<span class="val-unconfirmed">未確認</span>') + '</span></p>' +
+        '<label class="fav-compare-check"><input type="checkbox" data-cmp-slug="' + esc(slug) + '"' + checked + '> 横並び比較に含める（2〜3軒）</label>' +
+        '</div></article>';
+    }).join('');
+    renderCompare(map);
+  }
+
+  listEl.addEventListener('change', function(e) {
+    var cb = e.target;
+    if (!cb || !cb.getAttribute('data-cmp-slug')) return;
+    var slug = cb.getAttribute('data-cmp-slug');
+    if (cb.checked) {
+      if (selected.length >= 3) {
+        cb.checked = false;
+        if (cmpHint) cmpHint.textContent = '横並び比較は最大3軒まで選択できます。どれか1軒を外してから選んでください。';
+        return;
+      }
+      if (selected.indexOf(slug) < 0) selected.push(slug);
+    } else {
+      selected = selected.filter(function(x){ return x !== slug; });
+    }
+    renderCompare(bySlugMap());
+  });
+  if (clearBtn) {
+    clearBtn.addEventListener('click', function(){
+      if (window.__saunaFavs) { window.__saunaFavs.save([]); window.__saunaFavs.sync(); }
+      selected = [];
+      render();
+    });
+  }
+  document.addEventListener('sauna:favchange', render);
+  window.addEventListener('DOMContentLoaded', render);
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f9394a9e18bf4fb493e555b1a6186a3e"}'></script>
+</body></html>

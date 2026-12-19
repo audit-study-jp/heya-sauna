@@ -145,7 +145,7 @@
     }
 
     items.forEach(function (it) {
-      if (it.classList.contains('pref-card-b2')) return;
+      if (it.classList.contains('pref-card-b2') || it.closest('.fac-list--cards')) return;
       if (!it.getAttribute('data-price-min') && !it.querySelector('.badge-price-unknown')) {
         var b = document.createElement('span');
         b.className = 'badge-price-unknown';
