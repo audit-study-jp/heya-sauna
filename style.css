@@ -72,7 +72,6 @@ a:hover{color:var(--accent-deep)}
 img{max-width:100%;height:auto}
 ::selection{background:var(--accent);color:#0e1113}
 
-
 /* Module 01: Base Layout, Header, Footer & Core Elements */
 /* ---------- ヘッダー（sticky・全ページ共通） ---------- */
 header.site{position:sticky;top:0;z-index:50;background:rgba(14,17,19,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -248,7 +247,6 @@ footer.site .foot-bottom{border-top:1px solid rgba(245,240,225,.18);margin-top:2
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
 header.site{transition:box-shadow .3s ease}
 header.site.scrolled{box-shadow:0 10px 28px -14px rgba(15,53,36,.35)}
-
 
 /* Module 02: Editorial Sections, Forms & Filter Controls */
 /* ---------- ヒーロー: 没入感 ---------- */
@@ -1031,7 +1029,6 @@ footer.site .foot-bottom a{
    - 新規クラス名のみを使用し、既存クラスの上書きを回避
    ============================================================ */
 
-
 /* Module 03: Hotel Detail, Area & Prefecture Components */
 /* --- 検索ページ追加設備フィルタ行 --- */
 .filter-row-specs-b2{
@@ -1100,7 +1097,7 @@ footer.site .foot-bottom a{
 .view-btn-b2.is-active{
   background:var(--lux-gold-bright);
   border-color:var(--lux-gold-bright);
-  color:#fff;
+  color:#0e1113;
 }
 .pref-sort-b2{
   display:flex;
@@ -1251,15 +1248,17 @@ footer.site .foot-bottom a{
   align-items:center;
   min-height:44px;
   padding:8px 14px;
-  background:var(--lux-gold-bright);
-  color:#0e1113;
-  font-size:14px;
+  background:var(--lux-surface-2);
+  color:var(--lux-gold-bright);
+  border:1px solid var(--lux-gold-line);
+  font-size:13.5px;
   font-weight:700;
-  border-radius:4px;
+  border-radius:var(--radius-pill);
   text-decoration:none;
 }
 .pref-card-b2__more:hover{
-  background:var(--lux-gold-bright);
+  border-color:var(--lux-gold-bright);
+  background:rgba(201,169,110,0.14);
 }
 .pref-card-b2__ota{
   display:inline-flex;
@@ -1949,17 +1948,14 @@ main li a {
 .fv-mini-cta-note{font-size:13px;font-weight:700;color:var(--lux-gold-bright);line-height:1.45}
 .fv-mini-cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:999px;background:var(--lux-gold-bright);color:#0e1113;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:0 8px 18px -10px rgba(15,53,36,.55)}
 .fv-mini-cta-btn:hover{background:#184f37;color:#fff}
-.cro-top5 td:last-child{font-size:0}
-.cro-top5 td:last-child a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin:3px 6px 3px 0;padding:5px 13px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;border:1.5px solid var(--lux-gold-bright);color:var(--lux-gold-bright);background:var(--lux-surface);white-space:nowrap}
-.cro-top5 td:last-child a[href*="px.a8.net"]{background:var(--lux-gold-bright);border-color:var(--lux-gold-bright);color:#fff}
-.cro-top5 td:last-child a[href*="px.a8.net"]:hover{background:#184f37;color:#fff}
-.cro-top5 td:last-child a[href*="valuecommerce.com"]{background:var(--lux-surface-2);border-color:#d8b779;color:#2c1d07}
-.cro-top5 td:last-child a[href*="valuecommerce.com"]:hover{background:#ebd4a5;color:#1f1304}
-.cro-top5 td:last-child a:hover{background:#eef5f1}
+.cro-top5 td:last-child{font-size:13px}
+.cro-top5 td:last-child > a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin:3px 6px 3px 0;padding:5px 13px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;border:1.5px solid var(--lux-gold-bright);color:var(--lux-gold-bright);background:var(--lux-surface);white-space:nowrap}
+.cro-top5 td:last-child > a[rel*="sponsored"]{background-color:#c9a96e;background-image:var(--lux-gold-grad);border-color:#e5ca93;color:#0e1113}
+.cro-top5 td:last-child > a:hover{filter:brightness(1.08)}
 @media (max-width: 960px){
   .fv-mini-cta{flex-direction:column;align-items:stretch;padding:12px 13px;gap:8px}
   .fv-mini-cta-btn{width:100%;min-height:48px;white-space:normal;text-align:center}
-  .cro-top5 td:last-child a{min-height:48px;padding:6px 16px;font-size:13.5px;margin:0}
+  .cro-top5 td:last-child > a{min-height:48px;padding:6px 16px;font-size:13.5px;margin:0}
 }
 
 /* SAUNA-CRO-LEAK-FIX-20261214: 予約先名は折らず、長い操作文言のほうを次の行へ送る。入口ページの5軒はスマホで縦並び */
@@ -1975,8 +1971,8 @@ main li a {
   .cro-top5 table th,.cro-top5 table td{border:0;background:transparent;padding:2px 0;position:static}
   .cro-top5 td:nth-child(4)::before{content:"水風呂："}
   .cro-top5 td:nth-child(5)::before{content:"外気浴："}
-  .cro-top5 td:last-child{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font-size:0}
-  .cro-top5 td:last-child a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none}
+  .cro-top5 td:last-child{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font-size:13px}
+  .cro-top5 td:last-child > a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--lux-gold-bright);border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none}
 }
 
 
@@ -2050,7 +2046,7 @@ main li a {
   .qc-block .qc-table td:nth-child(5)::before{content:"③外気浴：";font-weight:700;color:var(--lux-gold-bright)}
   .qc-block .qc-table td:nth-child(6)::before{content:"公式写真：";font-weight:700;color:var(--lux-gold-bright)}
   .qc-block .qc-table td:nth-child(7){display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line,#e5dbc7)}
-  .qc-block .qc-table td:nth-child(7) a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--lux-gold-bright);border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
+  .qc-block .qc-table td:nth-child(7) > a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--lux-gold-bright);border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
   /* 6軸カード内のタップターゲット・折り返し最適化 */
   .pref-card-b2__foot a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
   .pref-spec6-dl dd{overflow-wrap:anywhere}
@@ -2343,7 +2339,6 @@ footer.site {
 }
 
 /* immersive-ryokan-v3:end */
-
 
 /* Module 04: Photo-First Gallery & Luxury Dark Layer */
 /* immersive-photo-first-v4:start */
@@ -3558,7 +3553,6 @@ main > section + section {
   margin-top: 0;
 }
 
-
 /* Module 05: High-Contrast Defaults, Drawer, Lightbox & Responsive Tables */
 /* #5 Global high-contrast dark luxury defaults */
 a {
@@ -4757,20 +4751,21 @@ dialog.photo-lightbox::backdrop {
 }
 
 /* High-contrast gold CTA text on dark canvas */
-.qc-block .qc-table td a,
 .closing-inner a.btn,
 .fac-item a.fac-badge.agoda {
   color: #0e1113;
 }
-.qc-block .qc-table td a:not([rel*="sponsored"]) {
+.qc-block .qc-table td a {
   background: transparent;
   color: var(--lux-gold-bright);
 }
-.qc-block .qc-table td a[rel*="sponsored"] {
-  background: var(--lux-gold-grad);
+.qc-block .qc-table td > a[rel*="sponsored"],
+.qc-block .qc-table td a.btn-reserve-pill {
+  background-color: #c9a96e;
+  background-image: var(--lux-gold-grad);
   color: #0e1113;
-  border-color: rgba(255, 245, 224, 0.45);
-  padding: 5px 12px;
+  border-color: #e5ca93;
+  padding: 6px 14px;
   border-radius: 999px;
   font-weight: 700;
 }
@@ -4833,7 +4828,6 @@ aside.sbar .sbar-close {
   color: var(--lux-ivory);
   background: transparent;
 }
-
 
 /* ============================================================
    Module 06: Phase 2 Redesign & Feature Components
@@ -5813,6 +5807,131 @@ details.article-full-table > summary {
   margin: 0;
   font-size: 14px;
   color: var(--lux-ivory-muted);
+}
+
+/* --- Gold Pill Booking CTA & PR Notice --- */
+.pr-inline-note {
+  margin: 8px 0 18px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--lux-ivory-muted);
+}
+.hotel-card__actions,
+.fac-card__actions {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+}
+.hotel-card__detail-link {
+  position: relative;
+  z-index: 3;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--lux-gold-bright);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hotel-card__detail-link:hover {
+  text-decoration: underline;
+}
+a.btn-reserve-pill,
+.btn-reserve-pill {
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background-color: #c9a96e;
+  background-image: var(--lux-gold-grad);
+  border: 1px solid #e5ca93;
+  color: #0e1113;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+a.btn-reserve-pill:hover,
+.btn-reserve-pill:hover,
+a.btn-reserve-pill:focus-visible,
+.btn-reserve-pill:focus-visible {
+  color: #0e1113;
+  text-decoration: none;
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.38);
+}
+a.btn-reserve-pill--full {
+  width: 100%;
+  min-height: 44px;
+}
+a.btn-reserve-pill--sm,
+.btn-reserve-pill--sm {
+  min-height: 34px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+}
+.pf-area-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 8px;
+}
+.pf-area-card-actions .pf-area-card-cta {
+  width: 100%;
+}
+.pf-area-card-actions .btn-reserve-pill {
+  width: 100%;
+  min-height: 42px;
+}
+.area-fac-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.table-reserve-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.table-reserve-sub {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--lux-ivory-muted);
+}
+.table-reserve-sub a {
+  background: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  color: var(--lux-gold-bright);
+  font-weight: 600;
+  text-decoration: underline;
+}
+.pref-card-b2__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
 
 /* --- Responsive Breakpoints: Strictly 960px & 640px (#59) --- */

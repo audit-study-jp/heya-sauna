@@ -74,7 +74,7 @@
     });
 
     var sortSel = root.querySelector('[data-filter-sort]');
-    var defaultSort = root.getAttribute('data-default-sort') || (sortSel && sortSel.querySelector('option[value="spec-rich"]') ? 'spec-rich' : 'default');
+    var defaultSort = root.getAttribute('data-default-sort') || 'default';
 
     var state = {
       q: '',
@@ -256,24 +256,42 @@
       }
     }
 
+    function compareByRankingRule(a, b) {
+      if (window.SAUNA_HOTEL_RANKING && typeof window.SAUNA_HOTEL_RANKING.compareDefault === 'function') {
+        return window.SAUNA_HOTEL_RANKING.compareDefault(a, b, origOrder);
+      }
+      var pha = parseInt(a.getAttribute('data-official-photos') || '0', 10);
+      var phb = parseInt(b.getAttribute('data-official-photos') || '0', 10);
+      var haa = a.getAttribute('data-has-aff') === '1';
+      var hab = b.getAttribute('data-has-aff') === '1';
+      var ta = (pha > 0 && haa) ? 1 : (pha > 0 ? 2 : (haa ? 3 : 4));
+      var tb = (phb > 0 && hab) ? 1 : (phb > 0 ? 2 : (hab ? 3 : 4));
+      if (ta !== tb) return ta - tb;
+      var sa = parseInt(a.getAttribute('data-spec-score') || '0', 10);
+      var sb = parseInt(b.getAttribute('data-spec-score') || '0', 10);
+      if (sb !== sa) return sb - sa;
+      if (phb !== pha) return phb - pha;
+      return origOrder.indexOf(a) - origOrder.indexOf(b);
+    }
+
     function sortItems(list) {
       var mode = state.sort;
-      if (mode === 'default') return origOrder;
+      if (mode === 'default') return list.slice().sort(compareByRankingRule);
       if (mode === 'newest') return origOrder.slice().reverse();
       return list.slice().sort(function (a, b) {
         if (mode === 'price' || mode === 'price-asc') {
           var pa = a.getAttribute('data-price-min'), pb = b.getAttribute('data-price-min');
-          if (pa === null && pb === null) return origOrder.indexOf(a) - origOrder.indexOf(b);
+          if (pa === null && pb === null) return compareByRankingRule(a, b);
           if (pa === null) return 1;
           if (pb === null) return -1;
-          return (parseInt(pa, 10) - parseInt(pb, 10)) || (origOrder.indexOf(a) - origOrder.indexOf(b));
+          return (parseInt(pa, 10) - parseInt(pb, 10)) || compareByRankingRule(a, b);
         }
         if (mode === 'price-desc') {
           var pa2 = a.getAttribute('data-price-min'), pb2 = b.getAttribute('data-price-min');
-          if (pa2 === null && pb2 === null) return origOrder.indexOf(a) - origOrder.indexOf(b);
+          if (pa2 === null && pb2 === null) return compareByRankingRule(a, b);
           if (pa2 === null) return 1;
           if (pb2 === null) return -1;
-          return (parseInt(pb2, 10) - parseInt(pa2, 10)) || (origOrder.indexOf(a) - origOrder.indexOf(b));
+          return (parseInt(pb2, 10) - parseInt(pa2, 10)) || compareByRankingRule(a, b);
         }
         if (mode === 'spec-rich') {
           var sa = parseInt(a.getAttribute('data-spec-score') || '0', 10);
@@ -287,9 +305,9 @@
         if (mode === 'capacity-asc') {
           var ca = parseInt(a.getAttribute('data-capacity') || '999', 10);
           var cb = parseInt(b.getAttribute('data-capacity') || '999', 10);
-          return (ca - cb) || (origOrder.indexOf(a) - origOrder.indexOf(b));
+          return (ca - cb) || compareByRankingRule(a, b);
         }
-        return origOrder.indexOf(a) - origOrder.indexOf(b);
+        return compareByRankingRule(a, b);
       });
     }
 

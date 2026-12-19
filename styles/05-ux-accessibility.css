@@ -1196,20 +1196,21 @@ dialog.photo-lightbox::backdrop {
 }
 
 /* High-contrast gold CTA text on dark canvas */
-.qc-block .qc-table td a,
 .closing-inner a.btn,
 .fac-item a.fac-badge.agoda {
   color: #0e1113;
 }
-.qc-block .qc-table td a:not([rel*="sponsored"]) {
+.qc-block .qc-table td a {
   background: transparent;
   color: var(--lux-gold-bright);
 }
-.qc-block .qc-table td a[rel*="sponsored"] {
-  background: var(--lux-gold-grad);
+.qc-block .qc-table td > a[rel*="sponsored"],
+.qc-block .qc-table td a.btn-reserve-pill {
+  background-color: #c9a96e;
+  background-image: var(--lux-gold-grad);
   color: #0e1113;
-  border-color: rgba(255, 245, 224, 0.45);
-  padding: 5px 12px;
+  border-color: #e5ca93;
+  padding: 6px 14px;
   border-radius: 999px;
   font-weight: 700;
 }

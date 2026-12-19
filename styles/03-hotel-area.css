@@ -66,7 +66,7 @@
 .view-btn-b2.is-active{
   background:var(--lux-gold-bright);
   border-color:var(--lux-gold-bright);
-  color:#fff;
+  color:#0e1113;
 }
 .pref-sort-b2{
   display:flex;
@@ -217,15 +217,17 @@
   align-items:center;
   min-height:44px;
   padding:8px 14px;
-  background:var(--lux-gold-bright);
-  color:#0e1113;
-  font-size:14px;
+  background:var(--lux-surface-2);
+  color:var(--lux-gold-bright);
+  border:1px solid var(--lux-gold-line);
+  font-size:13.5px;
   font-weight:700;
-  border-radius:4px;
+  border-radius:var(--radius-pill);
   text-decoration:none;
 }
 .pref-card-b2__more:hover{
-  background:var(--lux-gold-bright);
+  border-color:var(--lux-gold-bright);
+  background:rgba(201,169,110,0.14);
 }
 .pref-card-b2__ota{
   display:inline-flex;
@@ -915,17 +917,14 @@ main li a {
 .fv-mini-cta-note{font-size:13px;font-weight:700;color:var(--lux-gold-bright);line-height:1.45}
 .fv-mini-cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:999px;background:var(--lux-gold-bright);color:#0e1113;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:0 8px 18px -10px rgba(15,53,36,.55)}
 .fv-mini-cta-btn:hover{background:#184f37;color:#fff}
-.cro-top5 td:last-child{font-size:0}
-.cro-top5 td:last-child a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin:3px 6px 3px 0;padding:5px 13px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;border:1.5px solid var(--lux-gold-bright);color:var(--lux-gold-bright);background:var(--lux-surface);white-space:nowrap}
-.cro-top5 td:last-child a[href*="px.a8.net"]{background:var(--lux-gold-bright);border-color:var(--lux-gold-bright);color:#fff}
-.cro-top5 td:last-child a[href*="px.a8.net"]:hover{background:#184f37;color:#fff}
-.cro-top5 td:last-child a[href*="valuecommerce.com"]{background:var(--lux-surface-2);border-color:#d8b779;color:#2c1d07}
-.cro-top5 td:last-child a[href*="valuecommerce.com"]:hover{background:#ebd4a5;color:#1f1304}
-.cro-top5 td:last-child a:hover{background:#eef5f1}
+.cro-top5 td:last-child{font-size:13px}
+.cro-top5 td:last-child > a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin:3px 6px 3px 0;padding:5px 13px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;border:1.5px solid var(--lux-gold-bright);color:var(--lux-gold-bright);background:var(--lux-surface);white-space:nowrap}
+.cro-top5 td:last-child > a[rel*="sponsored"]{background-color:#c9a96e;background-image:var(--lux-gold-grad);border-color:#e5ca93;color:#0e1113}
+.cro-top5 td:last-child > a:hover{filter:brightness(1.08)}
 @media (max-width: 960px){
   .fv-mini-cta{flex-direction:column;align-items:stretch;padding:12px 13px;gap:8px}
   .fv-mini-cta-btn{width:100%;min-height:48px;white-space:normal;text-align:center}
-  .cro-top5 td:last-child a{min-height:48px;padding:6px 16px;font-size:13.5px;margin:0}
+  .cro-top5 td:last-child > a{min-height:48px;padding:6px 16px;font-size:13.5px;margin:0}
 }
 
 /* SAUNA-CRO-LEAK-FIX-20261214: 予約先名は折らず、長い操作文言のほうを次の行へ送る。入口ページの5軒はスマホで縦並び */
@@ -941,8 +940,8 @@ main li a {
   .cro-top5 table th,.cro-top5 table td{border:0;background:transparent;padding:2px 0;position:static}
   .cro-top5 td:nth-child(4)::before{content:"水風呂："}
   .cro-top5 td:nth-child(5)::before{content:"外気浴："}
-  .cro-top5 td:last-child{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font-size:0}
-  .cro-top5 td:last-child a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none}
+  .cro-top5 td:last-child{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font-size:13px}
+  .cro-top5 td:last-child > a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--lux-gold-bright);border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none}
 }
 
 
@@ -1016,7 +1015,7 @@ main li a {
   .qc-block .qc-table td:nth-child(5)::before{content:"③外気浴：";font-weight:700;color:var(--lux-gold-bright)}
   .qc-block .qc-table td:nth-child(6)::before{content:"公式写真：";font-weight:700;color:var(--lux-gold-bright)}
   .qc-block .qc-table td:nth-child(7){display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line,#e5dbc7)}
-  .qc-block .qc-table td:nth-child(7) a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--lux-gold-bright);border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
+  .qc-block .qc-table td:nth-child(7) > a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--lux-gold-bright);border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
   /* 6軸カード内のタップターゲット・折り返し最適化 */
   .pref-card-b2__foot a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
   .pref-spec6-dl dd{overflow-wrap:anywhere}

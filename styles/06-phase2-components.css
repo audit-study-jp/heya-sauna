@@ -978,6 +978,131 @@ details.article-full-table > summary {
   color: var(--lux-ivory-muted);
 }
 
+/* --- Gold Pill Booking CTA & PR Notice --- */
+.pr-inline-note {
+  margin: 8px 0 18px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--lux-ivory-muted);
+}
+.hotel-card__actions,
+.fac-card__actions {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+}
+.hotel-card__detail-link {
+  position: relative;
+  z-index: 3;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--lux-gold-bright);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hotel-card__detail-link:hover {
+  text-decoration: underline;
+}
+a.btn-reserve-pill,
+.btn-reserve-pill {
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background-color: #c9a96e;
+  background-image: var(--lux-gold-grad);
+  border: 1px solid #e5ca93;
+  color: #0e1113;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+a.btn-reserve-pill:hover,
+.btn-reserve-pill:hover,
+a.btn-reserve-pill:focus-visible,
+.btn-reserve-pill:focus-visible {
+  color: #0e1113;
+  text-decoration: none;
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.38);
+}
+a.btn-reserve-pill--full {
+  width: 100%;
+  min-height: 44px;
+}
+a.btn-reserve-pill--sm,
+.btn-reserve-pill--sm {
+  min-height: 34px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+}
+.pf-area-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 8px;
+}
+.pf-area-card-actions .pf-area-card-cta {
+  width: 100%;
+}
+.pf-area-card-actions .btn-reserve-pill {
+  width: 100%;
+  min-height: 42px;
+}
+.area-fac-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.table-reserve-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.table-reserve-sub {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--lux-ivory-muted);
+}
+.table-reserve-sub a {
+  background: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  color: var(--lux-gold-bright);
+  font-weight: 600;
+  text-decoration: underline;
+}
+.pref-card-b2__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
 /* --- Responsive Breakpoints: Strictly 960px & 640px (#59) --- */
 @media (max-width: 960px) {
   .p2-section {
