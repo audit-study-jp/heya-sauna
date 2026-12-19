@@ -877,7 +877,7 @@ main li a {
 /* top-kw:start */
 .hero-v8-catch{font-family: var(--serif);font-size:clamp(34px,6.2vw,76px);line-height:1.25;font-weight:900;color:#f5efe6;margin:14px 0 14px}
 .hero-v8-catch .accent{color:var(--wood)}
-.hero-v8 h1.hero-v8-h1{font-size:clamp(20px,2.6vw,32px);line-height:1.5;margin:0 0 14px}
+.hero-v8 h1.hero-v8-h1{font-family:var(--sans);font-size:clamp(0.98rem,1.45vw,1.14rem);font-weight:600;line-height:1.5;letter-spacing:0.04em;color:rgba(243,237,226,0.94);margin:0 0 8px}
 .hero-v8 h1.hero-v8-h1 .h1-sub{display:inline-block;font-weight:700}
 .top-guide,.top-compare,.top-faq{max-width:1120px;margin:56px auto 0;padding:0 4px}
 .top-kw-lead{font-size:1.02rem;line-height:1.9}
