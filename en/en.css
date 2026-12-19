@@ -209,6 +209,65 @@ html[lang="en"] header.site .tagline{
   font-size:14px;
   color:var(--muted);
 }
+.en-finder__meta strong{
+  color:var(--lux-ivory);
+}
+.en-finder__quickbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px 10px;
+  margin:0 0 14px;
+  padding-bottom:12px;
+  border-bottom:1px solid var(--line-soft);
+}
+.en-finder__quickbtn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:8px 14px;
+  border-radius:999px;
+  border:1px solid var(--lux-gold-line);
+  background:rgba(201,169,110,.14);
+  color:var(--lux-gold-bright);
+  font-size:13.5px;
+  font-weight:700;
+  font-family:inherit;
+  cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.en-finder__quickbtn:hover{
+  background:rgba(201,169,110,.24);
+}
+.en-finder__quickbtn.is-active,
+.en-finder__quickbtn[aria-pressed="true"]{
+  background:var(--lux-gold-grad);
+  color:#0e1113;
+  border-color:transparent;
+}
+.en-finder__sort{
+  margin-left:auto;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:12.5px;
+  color:var(--muted);
+}
+.en-finder__sort select{
+  padding:6px 10px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:var(--lux-surface-2);
+  color:var(--ink);
+  font-size:13px;
+  font-family:inherit;
+}
+.en-currency-note{
+  margin:10px 0 0;
+  font-size:12.5px;
+  color:var(--muted);
+  line-height:1.55;
+}
 .en-finder__results{
   margin-top:16px;
   display:grid;
@@ -304,6 +363,20 @@ html[lang="en"] header.site .tagline{
   color:var(--muted);
   margin:-4px 0 0;
 }
+.en-stay-card__access{
+  font-size:12.5px;
+  color:var(--lux-ivory-muted);
+  margin:0;
+  line-height:1.5;
+  padding:5px 9px;
+  border-radius:8px;
+  background:rgba(201,169,110,.08);
+  border-left:2px solid var(--lux-gold-line);
+}
+.en-stay-card__access strong{
+  color:var(--lux-gold-bright);
+  font-weight:600;
+}
 .en-stay-card__desc{
   font-size:13.5px;
   color:var(--lux-ivory-muted);
@@ -328,19 +401,108 @@ html[lang="en"] header.site .tagline{
   text-decoration:none;
   padding:7px 13px;
   border-radius:999px;
-  background:var(--accent);
-  color:var(--lux-gold-bright);
+  background:var(--lux-gold-grad);
+  color:#0e1113;
 }
 .en-stay-card__btn:hover{
-  background:var(--accent-deep);
-  color:var(--lux-gold-bright);
+  background:linear-gradient(135deg,#f0daab 0%,#d4b57b 100%);
+  color:#0e1113;
 }
 .en-stay-card__btn.secondary{
-  background:var(--accent-soft);
-  color:var(--accent-deep);
+  background:rgba(201,169,110,.16);
+  color:var(--lux-gold-bright);
+  border:1px solid rgba(201,169,110,.36);
 }
 .en-stay-card__btn.secondary:hover{
-  background:rgba(201,169,110,.24);
+  background:rgba(201,169,110,.26);
+  color:var(--lux-gold-bright);
+}
+.en-agoda-badge{
+  background:rgba(201,169,110,.18);
+  border:1px solid var(--lux-gold-line);
+  color:var(--lux-gold-bright);
+}
+.en-list-toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin:14px 0 12px;
+  padding:12px 16px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+}
+.en-list-toolbar__btns{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.en-list-toolbar__status{
+  font-size:13px;
+  color:var(--muted);
+}
+.en-agoda-alts{
+  margin:16px 0 22px;
+  padding:16px 18px;
+  background:var(--lux-surface-2);
+  border:1px solid var(--lux-gold-line);
+  border-radius:var(--radius);
+}
+.en-agoda-alts h3{
+  margin:0 0 6px;
+  font-size:15.5px;
+  color:var(--lux-gold-bright);
+}
+.en-agoda-alts__lead{
+  margin:0 0 12px;
+  font-size:13.5px;
+  color:var(--lux-ivory-muted);
+  line-height:1.55;
+}
+.en-agoda-alts__list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  gap:10px;
+}
+.en-agoda-alts__item{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px 12px;
+  padding:10px 12px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+.en-agoda-alts__info{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  min-width:0;
+}
+.en-agoda-alts__info a{
+  color:var(--ink);
+  font-weight:700;
+  text-decoration:none;
+  font-size:14px;
+}
+.en-agoda-alts__info a:hover{
+  color:var(--lux-gold-bright);
+  text-decoration:underline;
+}
+.en-agoda-alts__meta{
+  font-size:12.5px;
+  color:var(--muted);
+}
+.en-agoda-alts__note{
+  margin:10px 0 0;
+  font-size:12px;
+  color:var(--muted);
 }
 
 /* Hotel Page English specifics */
@@ -408,7 +570,7 @@ html[lang="en"] header.site .tagline{
 .en-faq-item h3{
   margin:0 0 6px;
   font-size:16px;
-  color:var(--accent-deep);
+  color:var(--lux-gold-bright);
 }
 .en-faq-item p{
   margin:0;
@@ -434,7 +596,7 @@ html[lang="en"] header.site .tagline{
   margin:0 0 6px;
 }
 .en-winter-banner h2{
-  color:var(--lux-gold-bright);
+  color:var(--lux-ivory);
   margin:0 0 8px;
   border:none;
   padding:0;
@@ -442,7 +604,7 @@ html[lang="en"] header.site .tagline{
 .en-winter-banner > p{
   margin:0 0 16px;
   font-size:14.5px;
-  color:#e4ece6;
+  color:var(--lux-ivory-muted);
   line-height:1.65;
 }
 .en-winter-grid{
@@ -465,7 +627,7 @@ html[lang="en"] header.site .tagline{
   line-height:1.35;
 }
 .en-winter-card h3 a{
-  color:var(--accent-deep);
+  color:var(--lux-gold-bright);
   text-decoration:none;
 }
 .en-winter-card h3 a:hover{
@@ -567,36 +729,9 @@ html[lang="en"] header.site .tagline{
 @media (max-width:640px){
   .en-guide-hero{padding:20px 18px}
   .en-finder{padding:16px 14px}
+  .en-finder__sort{margin-left:0;width:100%}
+  .en-finder__sort select{flex:1}
   .en-winter-banner{padding:18px 16px}
+  .en-list-toolbar{padding:10px 12px}
 }
 table.spec td{overflow-wrap:anywhere}
-
-/* Phase 1 Obsidian-Gold contrast parity for EN pages */
-.en-stay-card__btn {
-  background: var(--lux-gold-grad);
-  color: #0e1113;
-}
-.en-stay-card__btn:hover {
-  background: linear-gradient(135deg, #f0daab 0%, #d4b57b 100%);
-  color: #0e1113;
-}
-.en-stay-card__btn.secondary {
-  background: rgba(201, 169, 110, 0.16);
-  color: var(--lux-gold-bright);
-  border: 1px solid rgba(201, 169, 110, 0.36);
-}
-.en-winter-banner h2 {
-  color: var(--lux-ivory);
-}
-.en-winter-banner > p {
-  color: var(--lux-ivory-muted);
-}
-.en-winter-card h3 a {
-  color: var(--lux-gold-bright);
-}
-.en-finder__meta strong {
-  color: var(--lux-ivory);
-}
-.en-faq-item h3 {
-  color: var(--lux-gold-bright);
-}
