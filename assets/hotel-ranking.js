@@ -63,6 +63,15 @@
     return 0;
   }
 
+  function canShowListPhoto(item) {
+    if (!item) return false;
+    if (typeof item.getAttribute === 'function') {
+      return (item.getAttribute('data-photo-scope') || '') !== 'page_only';
+    }
+    if (item.photoScope === 'page_only' || item.photo_scope === 'page_only') return false;
+    return !!item.img;
+  }
+
   global.SAUNA_HOTEL_RANKING = {
     version: '1.0.0',
     tiers: [
@@ -73,6 +82,7 @@
     ],
     getTier: getTier,
     readFeature: readFeature,
-    compareDefault: compareDefault
+    compareDefault: compareDefault,
+    canShowListPhoto: canShowListPhoto
   };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -103,7 +103,8 @@
     if (clearBtn) clearBtn.hidden = favs.length === 0;
     listEl.innerHTML = favs.map(function(slug) {
       var h = map[slug];
-      var media = h.img
+      var canPhoto = h.img && h.photoScope !== 'page_only';
+      var media = canPhoto
         ? '<img src="' + esc(h.img) + '" alt="' + esc(h.n) + 'の公式写真" width="640" height="400" loading="lazy">'
         : '<div class="fac-card__placeholder"><span class="fac-card__placeholder-pref">' + esc(h.pr) + '</span><span class="fac-card__placeholder-type">' + esc(h.st) + '</span></div>';
       var wOk = h.w === 'yes' || h.w === 'chiller';
