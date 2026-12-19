@@ -15,6 +15,7 @@
 <nav class="crumb" aria-label="パンくず"><a href="index.html">トップ</a><span class="sep">›</span><span class="current">お気に入り・比較</span></nav>
 <h1>お気に入り宿の一覧・比較</h1>
 <p class="p2-lead">各カードや宿詳細ページの「♡ お気に入り」ボタンを押した宿がこのブラウザに保存されます。2〜3軒を選ぶと、設備・料金を横並びで比較できます。</p>
+<p class="pr-inline-note">※予約リンクはアフィリエイト広告（PR）を含みます。</p>
 <div class="fav-toolbar">
   <div><strong>保存済み：</strong><span id="fav-total-count">0軒</span><p class="p2-lead" id="fav-compare-hint" style="margin:4px 0 0;font-size:13.5px;">比較したい宿を2〜3軒チェックすると、下に横並び比較表が表示されます。</p></div>
   <button type="button" class="btn ghost" id="fav-clear-all" hidden>すべてクリア</button>
@@ -79,7 +80,7 @@
       ['水風呂水温・チラー', function(h){ return valHtml(h.ext && h.ext[3]); }],
       ['外気浴の椅子', function(h){ return valHtml(h.ext && h.ext[4]); }],
       ['利用時間帯', function(h){ return valHtml(h.ext && h.ext[5]); }],
-      ['詳細・予約先', function(h){ return '<a href="hotel/' + esc(h.s) + '.html#reserve">予約先を比べる →</a>'; }]
+      ['詳細・予約先', function(h){ var d = '<a href="hotel/' + esc(h.s) + '.html">宿の詳細 →</a>'; if (h.bu) return '<div class="table-reserve-cell"><a class="btn-reserve-pill btn-reserve-pill--sm" href="' + esc(h.bu) + '" target="_blank" rel="sponsored noopener">空室・料金を見る</a><span class="table-reserve-sub">' + esc(h.bl || '') + ' ／ ' + d + '</span></div>'; return d; }]
     ];
     var head = '<thead><tr><th scope="col">比較項目</th>' + items.map(function(h){
       return '<th scope="col"><a href="hotel/' + esc(h.s) + '.html">' + esc(h.n) + '</a></th>';
@@ -124,6 +125,7 @@
         '</ul>' +
         '<p class="hotel-card__price"><span>1泊の目安</span><span>' + (h.pm ? Number(h.pm).toLocaleString('ja-JP') + '円〜' : '<span class="val-unconfirmed">未確認</span>') + '</span></p>' +
         '<label class="fav-compare-check"><input type="checkbox" data-cmp-slug="' + esc(slug) + '"' + checked + '> 横並び比較に含める（2〜3軒）</label>' +
+        (h.bu ? '<div class="hotel-card__actions"><a class="hotel-card__detail-link" href="hotel/' + esc(slug) + '.html">宿の詳細 →</a><a class="btn-reserve-pill" href="' + esc(h.bu) + '" target="_blank" rel="sponsored noopener">空室・料金を見る</a></div>' : '') +
         '</div></article>';
     }).join('');
     renderCompare(map);
