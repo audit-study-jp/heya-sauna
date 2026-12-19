@@ -1,0 +1,175 @@
+/* Module 01: Base Layout, Header, Footer & Core Elements */
+/* ---------- ヘッダー（sticky・全ページ共通） ---------- */
+header.site{position:sticky;top:0;z-index:50;background:rgba(14,17,19,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .bar{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header.site .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+header.site .logo img{width:38px;height:38px;border-radius:9px;display:block}
+header.site .wordmark{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:.08em;line-height:1}
+header.site .wordmark em{font-style:normal;color:var(--accent)}
+header.site .tagline{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--accent);white-space:nowrap}
+header.site nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:2px}
+header.site nav a{text-decoration:none;font-size:13.5px;font-weight:500;color:var(--ink);padding:6px 11px;border-radius:999px}
+header.site nav a:hover{background:var(--accent-soft);color:var(--accent-deep)}
+
+/* ---------- レイアウト ---------- */
+main{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
+main.narrow{max-width:860px}
+
+/* ---------- タイポグラフィ ---------- */
+h1{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.45;letter-spacing:.02em;margin:10px 0 18px}
+h2{font-family:var(--serif);font-size:22px;font-weight:700;letter-spacing:.03em;margin:44px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--accent);display:flex;align-items:baseline;gap:10px}
+h2 .h2-note{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0}
+h3{font-size:17.5px;font-weight:700;margin:22px 0 8px;line-height:1.55}
+p{margin:10px 0}
+.meta{color:var(--muted);font-size:13.5px}
+.lead{font-size:17px;line-height:1.9}
+
+/* ---------- パンくず ---------- */
+.crumb{font-size:13px;color:var(--muted);margin:2px 0 6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.crumb a{color:var(--muted);text-decoration:none}
+.crumb a:hover{color:var(--accent);text-decoration:underline}
+.crumb .sep{opacity:.5}
+.crumb .current{color:var(--ink);font-weight:500}
+
+/* ---------- ヒーロー（トップ） ---------- */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);margin:6px 0 26px}
+.hero-text{padding:44px 40px 40px;display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--accent);margin:0 0 14px}
+.hero .kicker::before{content:"";width:26px;height:2px;background:var(--wood);border-radius:2px}
+.hero h1{font-size:36px;line-height:1.4;margin:0 0 14px}
+.hero h1 .accent{color:var(--accent);background:linear-gradient(transparent 68%,var(--gold-soft) 68%)}
+.hero p{color:var(--lux-ivory);margin:0 0 20px;font-size:15.5px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.hero-points{list-style:none;margin:0;padding:14px 0 0;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--muted)}
+.hero-points li{display:flex;align-items:center;gap:7px}
+.hero-points li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--wood);flex:none}
+.hero-media{position:relative;min-height:340px}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,246,.35),transparent 30%)}
+
+/* ---------- ボタン ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#0e1113;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;box-shadow:0 10px 20px -10px rgba(29,92,64,.7);transition:transform .15s,background .15s}
+.btn:hover{background:var(--accent-deep);color:#0e1113;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--accent-deep);border:1.5px solid var(--accent);box-shadow:none}
+.btn.ghost:hover{background:var(--accent-soft)}
+
+/* ---------- 絞り込みバー（一覧が増えても破綻しない導線） ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:16px 0;box-shadow:var(--shadow)}
+.filter-bar .filter-label{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.06em;margin-right:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:13.5px;font-weight:600;color:var(--accent-deep);background:var(--accent-soft);border:1px solid transparent;padding:5px 13px;border-radius:999px}
+.chip:hover{background:rgba(201,169,110,.22);color:var(--accent-deep)}
+.chip.price-low{background:var(--blue-soft)} .chip.price-mid{background:var(--accent-soft)} .chip.price-high{background:var(--gold-soft)}
+.filter-note{font-size:12.5px;color:var(--muted);margin:6px 2px 0}
+
+/* ---------- カード ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.card .card-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card h3{margin:0;font-size:16.5px;line-height:1.5}
+.card h3 a{text-decoration:none;color:var(--ink)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.card p{margin:0;font-size:14px;color:var(--lux-ivory);line-height:1.75;flex:1}
+.card .card-more{font-size:13.5px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.card .card-more::after{content:"→";transition:transform .15s}
+.card:hover .card-more::after{transform:translateX(3px)}
+
+/* スペックチップ（カード内の要点バッジ） */
+.spec-chips{display:flex;flex-wrap:wrap;gap:6px}
+.spec-chip{font-size:12px;font-weight:600;color:var(--lux-ivory);background:var(--bg-soft);border:1px solid var(--line-soft);border-radius:6px;padding:2px 8px;line-height:1.6}
+
+/* ---------- バッジ類 ---------- */
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent-deep);border-radius:999px;padding:2px 11px;font-size:12px;font-weight:700;letter-spacing:.03em}
+.badge.warm{background:var(--wood-soft);color:var(--wood)}
+/* 価格帯バッジ: 公式確認が取れた施設にのみ付ける（未確認は付けない） */
+.price-badge{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 11px;font-size:12px;font-weight:800;letter-spacing:.04em;border:1px solid}
+.price-badge::before{content:"¥";font-weight:800;opacity:.75}
+.price-badge.pb-low{background:var(--blue-soft);color:var(--blue);border-color:#bfd9e5}
+.price-badge.pb-mid{background:var(--accent-soft);color:var(--accent-deep);border-color:#c4dcc6}
+.price-badge.pb-high{background:var(--gold-soft);color:var(--gold);border-color:#e7d492}
+.price-na{color:var(--muted);font-size:12.5px}
+.price-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 10px}
+
+/* ---------- テーブル ---------- */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);margin:14px 0}
+.table-wrap table{margin:0;border:none;box-shadow:none}
+table{width:100%;border-collapse:collapse;background:var(--surface);font-size:14.5px;margin:14px 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-soft);line-height:1.7}
+tr:last-child th,tr:last-child td{border-bottom:none}
+/* スペック表（施設ページの2列型・量産フォーマットの核） */
+table.spec th{background:var(--accent-soft);color:var(--accent-deep);width:30%;font-weight:700;white-space:nowrap}
+table.spec tr:nth-child(even) td{background:var(--lux-surface)}
+/* 比較表（エリア一覧・トップ比較の多列型） */
+table.compare th{background:var(--accent-deep);color:#f5f0e1;font-weight:700;white-space:nowrap;font-size:13.5px;letter-spacing:.03em}
+table.compare td{white-space:normal;min-width:110px}
+table.compare td:first-child{font-weight:600;min-width:170px}
+table.compare tr:nth-child(even) td{background:var(--lux-surface-2)}
+table.compare tr:hover td{background:var(--accent-soft)}
+
+/* ---------- PR / CTA / 注記 ---------- */
+.pr-slot{background:var(--pr);border:1px solid #ecd98a;border-left:4px solid var(--gold);border-radius:10px;padding:11px 15px;font-size:13px;color:var(--lux-ivory);margin:16px 0;line-height:1.7}
+.cta-slot{background:linear-gradient(160deg,var(--accent-deep),var(--accent));border-radius:16px;padding:26px 22px;margin:26px 0;text-align:center;color:#f5f0e1;box-shadow:var(--shadow-lg)}
+.cta-slot .cta-title{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.03em}
+.cta-slot p{margin:8px 0 0;font-size:13px;opacity:.85;line-height:1.7}
+.cta-slot .cta-pending{display:inline-block;margin-top:14px;background:rgba(245,240,225,.16);border:1px dashed rgba(245,240,225,.65);color:#f5f0e1;border-radius:999px;padding:8px 20px;font-size:13.5px;font-weight:700;letter-spacing:.05em}
+.note{background:var(--accent-soft);border-radius:10px;padding:13px 17px;font-size:14.5px}
+.check{padding-left:4px;list-style:none}
+.check li{margin:7px 0;padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:2px;top:.52em;width:13px;height:7px;border-left:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(-45deg)}
+.soon{opacity:.75}
+figure.article-hero{margin:18px 0}
+figure.article-hero img{border-radius:16px;box-shadow:var(--shadow-lg);display:block;width:100%}
+figure.article-hero figcaption{font-size:12.5px;color:var(--muted);margin-top:7px;text-align:right}
+
+/* ---------- フッター ---------- */
+footer.site{background:var(--accent-deep);color:#cfdccf;margin-top:0}
+footer.site .foot-inner{max-width:1120px;margin:0 auto;padding:38px 20px 26px}
+footer.site .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.4fr;gap:28px}
+footer.site .foot-logo{display:flex;align-items:center;gap:10px;color:#f5f0e1;text-decoration:none;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.08em}
+footer.site .foot-logo img{width:34px;height:34px;border-radius:8px}
+footer.site .foot-logo em{font-style:normal;color:#a8c8ae}
+footer.site .foot-desc{font-size:13px;line-height:1.8;margin:12px 0 0;max-width:340px}
+footer.site h4{font-size:13px;letter-spacing:.12em;color:#a8c8ae;margin:4px 0 10px;font-weight:700}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site ul li{margin:6px 0}
+footer.site ul a{color:#cfdccf;text-decoration:none;font-size:13.5px}
+footer.site ul a:hover{color:#fff;text-decoration:underline}
+footer.site .foot-bottom{border-top:1px solid rgba(245,240,225,.18);margin-top:26px;padding-top:16px;font-size:12.5px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+
+/* ---------- レスポンシブ ---------- */
+@media (max-width: 960px){
+  .hero{grid-template-columns:1fr}
+  .hero-media{min-height:220px;order:-1}
+  .hero-media img{position:relative;height:220px}
+  .hero-text{padding:26px 22px 28px}
+  .hero h1{font-size:27px}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 640px){
+  body{font-size:15.5px}
+  h1{font-size:24px} h2{font-size:19px;margin-top:36px}
+  header.site .bar{gap:10px;padding:9px 14px}
+  header.site nav{margin-left:0}
+  header.site .wordmark{font-size:19px}
+  header.site .tagline{display:none}
+  main{padding:20px 14px 48px}
+  table.spec th{width:34%;white-space:normal}
+  th,td{padding:9px 10px}
+  footer.site .foot-grid{grid-template-columns:1fr}
+  .cta-slot{padding:22px 16px}
+}
+
+/* ============================================================
+   v3 モーション＆感情設計（2026-12-05 第2弾格上げ）
+   コンセプト: 「自分だけの熱と静けさを、次の休みの行き先にする。」
+   - 動きはすべて軽量な CSS/JS のみ。prefers-reduced-motion では全停止。
+   - リビールは二層式:
+     A) .rv 要素 … motion.js（IntersectionObserver）が .in を付ける。
+        初期非表示は html.js の下でのみ有効 = JSなしでも全表示される。
+     B) 部品（.card 等）… CSS スクロールドリブン（@supports 内のみ）。
+        .rv とは併用しない（セレクタで除外）。非対応ブラウザでは無演出。
+   ============================================================ */
+
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+header.site{transition:box-shadow .3s ease}
+header.site.scrolled{box-shadow:0 10px 28px -14px rgba(15,53,36,.35)}

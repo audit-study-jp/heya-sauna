@@ -1,0 +1,1311 @@
+/* Module 03: Hotel Detail, Area & Prefecture Components */
+/* --- 検索ページ追加設備フィルタ行 --- */
+.filter-row-specs-b2{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+
+/* --- 都道府県ページ: フィルタ・並べ替えバー --- */
+.pref-compare-root-b2{
+  margin:20px 0 32px;
+}
+.pref-filter-b2{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  padding:16px;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+.pref-filter-b2__row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+.pref-filter-b2__row .filter-label{
+  min-width:5.8em;
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--lux-ivory);
+}
+.chip-b2[disabled]{
+  opacity:.46;
+  cursor:not-allowed;
+}
+.pref-filter-b2__toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding-top:10px;
+  margin-top:2px;
+  border-top:1px solid var(--line,#e0d2ba);
+}
+.pref-view-switch-b2{
+  display:inline-flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+.view-btn-b2{
+  font:inherit;
+  font-size:13.5px;
+  font-weight:700;
+  min-height:44px;
+  padding:8px 14px;
+  background:var(--bg,#f7f1e5);
+  color:var(--lux-ivory);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+  cursor:pointer;
+}
+.view-btn-b2.is-active{
+  background:var(--lux-gold-bright);
+  border-color:var(--lux-gold-bright);
+  color:#fff;
+}
+.pref-sort-b2{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+.pref-sort-b2 label{
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--lux-ivory);
+}
+.pref-sort-b2 select{
+  font:inherit;
+  font-size:14px;
+  min-height:44px;
+  padding:8px 12px;
+  background:var(--surface,#fffdf8);
+  color:var(--lux-ivory);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+.pref-reset-b2{
+  font:inherit;
+  font-size:13.5px;
+  font-weight:600;
+  min-height:44px;
+  padding:8px 14px;
+  background:transparent;
+  color:var(--lux-gold-bright);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+  cursor:pointer;
+}
+.pref-reset-b2:hover{
+  background:var(--accent-soft,#f3e5cc);
+}
+
+/* 表示モード切り替え（JS有効時） */
+.pref-compare-root-b2[data-view-mode="cards"] [data-view-pane="table"]{
+  display:none;
+}
+.pref-compare-root-b2[data-view-mode="table"] [data-view-pane="cards"]{
+  display:none;
+}
+
+/* --- 都道府県ページ: 6軸スペック比較カード --- */
+.pref-cards-grid-b2{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));
+  gap:16px;
+  margin-top:14px;
+}
+.pref-card-b2{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-top:3px solid var(--lux-gold-bright);
+  border-radius:4px;
+  padding:18px;
+}
+.pref-card-b2__head h3{
+  font-family:var(--serif);
+  font-size:18px;
+  line-height:1.4;
+  margin:8px 0 6px;
+}
+.pref-card-b2__head h3 a{
+  color:var(--lux-ivory);
+  text-decoration:none;
+}
+.pref-card-b2__head h3 a:hover{
+  color:var(--lux-gold-bright);
+  text-decoration:underline;
+}
+.pref-card-b2__place{
+  display:inline-block;
+  font-size:13px;
+  font-weight:700;
+  padding:3px 10px;
+  background:var(--accent-soft,#f3e5cc);
+  color:var(--lux-gold-bright);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:3px;
+}
+.pref-card-b2__loc{
+  font-size:13.5px;
+  color:var(--lux-ivory-muted);
+  margin:0 0 6px;
+  line-height:1.5;
+}
+.pref-card-b2__room{
+  font-size:13.5px;
+  color:var(--lux-ivory);
+  background:var(--bg,#f7f1e5);
+  padding:6px 10px;
+  border-radius:3px;
+  margin:0 0 12px;
+  line-height:1.5;
+}
+.pref-card-b2__room span{
+  font-weight:700;
+  color:var(--lux-gold-bright);
+}
+.pref-spec6-dl{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  margin:0 0 14px;
+}
+.ps6-item{
+  border:1px solid var(--line,#e0d2ba);
+  background:var(--lux-surface);
+  padding:8px 10px;
+  border-radius:3px;
+}
+.ps6-item dt{
+  font-size:13px;
+  font-weight:700;
+  color:var(--lux-ivory-muted);
+  margin:0 0 2px;
+}
+.ps6-item dd{
+  margin:0;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--lux-ivory);
+  line-height:1.45;
+}
+.ps6-item dd.is-unconfirmed,
+.pref-compare-table-b2 td.is-unconfirmed{
+  color:var(--lux-ivory-muted);
+  font-weight:400;
+}
+.pref-card-b2__foot{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding-top:10px;
+  border-top:1px solid var(--line,#e0d2ba);
+}
+.pref-card-b2__more{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 14px;
+  background:var(--lux-gold-bright);
+  color:#0e1113;
+  font-size:14px;
+  font-weight:700;
+  border-radius:4px;
+  text-decoration:none;
+}
+.pref-card-b2__more:hover{
+  background:var(--lux-gold-bright);
+}
+.pref-card-b2__ota{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:6px 10px;
+  font-size:13px;
+  font-weight:600;
+  color:var(--lux-gold-bright);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+  text-decoration:none;
+}
+.pref-card-b2__ota:hover{
+  background:var(--accent-soft,#f3e5cc);
+}
+
+/* --- 都道府県ページ: 6軸比較テーブル --- */
+.pref-table-wrap-b2{
+  margin-top:14px;
+  overflow-x:auto;
+}
+.pref-compare-table-b2{
+  width:100%;
+  min-width:760px;
+  border-collapse:collapse;
+  background:var(--surface,#fffdf8);
+}
+.pref-compare-table-b2 th,
+.pref-compare-table-b2 td{
+  padding:10px 12px;
+  font-size:13.5px;
+  line-height:1.5;
+  text-align:left;
+  vertical-align:top;
+  border-bottom:1px solid var(--line,#e0d2ba);
+}
+.pref-compare-table-b2 thead th{
+  background:var(--bg,#f7f1e5);
+  color:var(--lux-ivory);
+  font-weight:700;
+  white-space:nowrap;
+}
+.pref-compare-table-b2 .pt6-name{
+  min-width:210px;
+}
+.pref-compare-table-b2 .pt6-name a{
+  display:inline-flex;
+  align-items:center;
+  min-height:36px;
+  font-weight:700;
+  color:var(--lux-gold-bright);
+}
+.pref-compare-table-b2 .pt6-room{
+  display:block;
+  font-size:13px;
+  font-weight:400;
+  color:var(--lux-ivory-muted);
+  margin-top:2px;
+}
+.pref-empty-b2{
+  margin:14px 0;
+  padding:16px;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+
+/* --- 施設個別ページ: 6軸サウナスペック視覚パネル（ファーストビュー） --- */
+.hotel-spec6-panel{
+  margin:14px 0 22px;
+  padding:14px;
+  background:var(--surface,#fffdf8);
+  border:1px solid var(--line,#e0d2ba);
+  border-left:4px solid var(--lux-gold-bright);
+  border-radius:4px;
+}
+.hotel-spec6-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+}
+.hs6-badge{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  padding:10px 12px;
+  background:var(--bg,#f7f1e5);
+  border:1px solid var(--line,#e0d2ba);
+  border-radius:4px;
+}
+.hs6-badge.is-unconfirmed{
+  background:var(--lux-surface-2);
+  border-style:dashed;
+}
+.hs6-badge__head{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  color:var(--lux-gold-bright);
+}
+.hs6-badge.is-unconfirmed .hs6-badge__head{
+  color:var(--lux-ivory-muted);
+}
+.hs6-badge__k{
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.02em;
+}
+.hs6-badge__v{
+  font-size:14px;
+  font-weight:700;
+  line-height:1.45;
+  color:var(--lux-ivory);
+}
+.hs6-badge.is-unconfirmed .hs6-badge__v{
+  font-weight:500;
+  color:var(--lux-ivory-muted);
+}
+
+/* --- 施設個別ページ: 場面描写・予約導線セクション --- */
+.hotel-scene-b2{
+  margin:0 0 28px;
+}
+.scene-flow-b2{
+  padding-left:1.35em;
+  line-height:1.8;
+}
+.scene-flow-b2 li{
+  margin-bottom:10px;
+}
+.scene-stay-b2{
+  margin:16px 0 0;
+  padding:12px 16px;
+  background:var(--surface,#fffdf8);
+  border-left:3px solid var(--lux-gold-bright);
+  line-height:1.8;
+}
+.hotel-cta-b2{
+  margin:28px 0 32px;
+}
+
+@media (max-width: 960px){
+  .hotel-spec6-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .pref-filter-b2__toolbar{
+    flex-direction:column;
+    align-items:stretch;
+  }
+  .pref-sort-b2 select{
+    flex:1 1 auto;
+  }
+}
+@media (max-width: 640px){
+  .pref-spec6-dl{
+    grid-template-columns:1fr;
+  }
+  .hotel-spec6-grid{
+    grid-template-columns:1fr;
+  }
+}
+/* agy-pass-b2:end */
+
+/* agy-urgent-fixes:start */
+/* ============================================================
+   agy Urgent Fixes (2026-12-08: S-3 / A-1)
+   1. トップヒーロー (.hero-v8) 第2CTA (.btn.ghost) の暗背景上コントラスト確保 (18.5:1)
+   2. 一休.com (.reserve-list) の <a> 外へ移動した VC 計測ピクセルが行高を作らない配置
+   3. モバイル幅 (@media max-width: 960px) でのヘッダーナビ横溢れ・横スクロール (379px -> 375px) 解消
+   ============================================================ */
+.hero-v8 .btn.ghost {
+  background: rgba(255, 253, 248, 0.14);
+  color: #fffdf8;
+  border: 1.5px solid rgba(255, 253, 248, 0.85);
+}
+.hero-v8 .btn.ghost:hover,
+.hero-v8 .btn.ghost:focus-visible {
+  background: rgba(255, 253, 248, 0.26);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.reserve-list li {
+  position: relative;
+}
+.reserve-list li > img {
+  position: absolute;
+  width: 0;
+  height: 1px;
+  border: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 960px) {
+  header.site .bar {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 8px 12px;
+    max-width: 100%;
+  }
+  header.site .tagline {
+    display: none;
+  }
+  header.site nav {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-left: 0;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 2px 4px;
+  }
+  header.site nav a,
+  header.site nav summary {
+    min-height: 40px;
+    padding: 6px 8px;
+    font-size: 13.5px;
+  }
+  header.site nav .lang {
+    min-height: 36px;
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+  .nav-areas,
+  .nav-budget {
+    position: static;
+  }
+  .nav-areas-panel {
+    left: 0;
+    right: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px 6px;
+    padding: 10px 12px;
+    border-width: 1px 0;
+    border-radius: 0;
+  }
+  .nav-areas-panel a {
+    white-space: normal;
+    font-size: 13.5px;
+    padding: 6px 8px;
+  }
+  .nav-budget .nav-areas-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-v8 {
+    margin: -22px -16px 0;
+  }
+}
+/* agy-urgent-fixes:end */
+
+/* photo-gallery:start */
+/* ============================================================
+   施設ページ写真ギャラリー受け皿 (.photo-gallery*, 2026-12-08)
+   - photos が1件以上ある施設のみ apply-photo-gallery.py が挿入
+   - スマホ1列・PC複数列、アスペクト比保持、クレジット可読性を確保
+   - rakuten-api は画像左下にクレジットを重ねる構造 (.photo-gallery__item--overlay)
+   - illustration はキャプションに「イメージ」を明記 (.photo-gallery__tag--illust)
+   - 既存クラスの上書きなし（すべて .photo-gallery* の新規クラス）
+   ============================================================ */
+.photo-gallery {
+  margin: 18px 0 26px;
+}
+.photo-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.photo-gallery--count-1 .photo-gallery__grid {
+  grid-template-columns: minmax(0, 720px);
+}
+.photo-gallery--count-2 .photo-gallery__grid,
+.photo-gallery--count-4 .photo-gallery__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.photo-gallery--count-5 .photo-gallery__grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.photo-gallery--count-5 .photo-gallery__item:nth-child(1),
+.photo-gallery--count-5 .photo-gallery__item:nth-child(2) {
+  grid-column: span 3;
+}
+.photo-gallery--count-5 .photo-gallery__item:nth-child(n+3) {
+  grid-column: span 2;
+}
+.photo-gallery__item {
+  margin: 0;
+  position: relative;
+  background: var(--surface, #fffdf8);
+  border: 1px solid var(--line, #e0d2ba);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.photo-gallery__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 876 / 480;
+  overflow: hidden;
+  background: var(--bg-soft, #efe5cf);
+}
+.photo-gallery--count-1 .photo-gallery__media {
+  aspect-ratio: 876 / 480;
+}
+.photo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 6px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  color:var(--lux-gold-bright);
+  background: #e7f0ea;
+  border: 1px solid #b8d0c0;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+.photo-gallery__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.photo-gallery__caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 10px;
+  padding: 8px 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--lux-ivory-muted);
+  background: var(--surface, #fffdf8);
+  border-top: 1px solid var(--line-soft, #eadfc9);
+}
+.photo-gallery__scene {
+  font-weight: 700;
+  color: var(--lux-gold-bright);
+}
+.photo-gallery__tag--illust {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--lux-gold-bright);
+  background: var(--accent-soft, #f7e8d2);
+  border: 1px solid var(--line, #e0d2ba);
+  border-radius: 3px;
+}
+.photo-gallery__credit {
+  color: var(--lux-ivory-muted);
+  margin-left: auto;
+}
+.photo-gallery__caption--overlay {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  right: auto;
+  max-width: calc(100% - 16px);
+  z-index: 2;
+  padding: 4px 10px;
+  border-top: none;
+  border-radius: 3px;
+  background: rgba(23, 19, 16, 0.82);
+  color: #fffdf8;
+  justify-content: flex-start;
+  gap: 4px 8px;
+  overflow-wrap: anywhere;
+}
+.photo-gallery__caption--overlay .photo-gallery__scene {
+  color: #f7ecc9;
+}
+.photo-gallery__caption--overlay .photo-gallery__credit {
+  color: #fffdf8;
+  margin-left: 0;
+}
+
+@media (max-width: 960px) {
+  .photo-gallery__grid,
+  .photo-gallery--count-5 .photo-gallery__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .photo-gallery--count-5 .photo-gallery__item:nth-child(n) {
+    grid-column: span 1;
+  }
+  .photo-gallery--count-5 .photo-gallery__item:nth-child(5) {
+    grid-column: span 2;
+  }
+  .photo-gallery--count-1 .photo-gallery__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .photo-gallery__grid,
+  .photo-gallery--count-2 .photo-gallery__grid,
+  .photo-gallery--count-4 .photo-gallery__grid,
+  .photo-gallery--count-5 .photo-gallery__grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .photo-gallery--count-5 .photo-gallery__item:nth-child(n) {
+    grid-column: span 1;
+  }
+  .photo-gallery--count-1 .photo-gallery__media {
+    aspect-ratio: 876 / 480;
+  }
+}
+/* photo-gallery:end */
+
+/* agy-round4-fixes:start */
+/* ============================================================
+   agy Round 4 Fixes (2026-12-08)
+   1. /search/ フィルタバー (.search-bar): モバイル (max-width: 768px) で position: sticky を解除し
+      高さ1,228pxのバーによる画面遮蔽を解消（PC表示の sticky は現行維持）
+   2. /search/ 並び替えセレクト (#f-sort): タップ領域 min-height: 44px を確保
+   3. 施設ページ FVパネル (.hotel-spec6-panel): 確認済み2軸・4軸時のデスクトップ2列均等配置
+   ============================================================ */
+.search-bar select,
+#f-sort {
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--lux-ivory);
+  background: var(--surface, #fffdf8);
+  border: 1px solid var(--line, #e0d2ba);
+  border-radius: 4px;
+  padding: 8px 36px 8px 12px;
+  max-width: 100%;
+  cursor: pointer;
+}
+.search-bar select:focus-visible,
+#f-sort:focus-visible {
+  outline: 2px solid var(--lux-gold-bright);
+  outline-offset: 2px;
+}
+
+.hotel-spec6-panel--c2 .hotel-spec6-grid,
+.hotel-spec6-panel--c4 .hotel-spec6-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.filter-bar.search-bar,
+.search-bar {
+  position: static;
+  top: auto;
+  z-index: auto;
+}
+
+@media (max-width: 640px) {
+  .hotel-spec6-panel--c2 .hotel-spec6-grid,
+  .hotel-spec6-panel--c4 .hotel-spec6-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* agy-round4-fixes:end */
+
+/* agy-round5-fixes:start */
+/* ============================================================
+   agy Round 5 Fixes (2026-12-08)
+   1. /search/ フィルタバー (.search-bar): 全ビューポートで position: static とし
+      769px以上のタブレット・ノートPC・PCでの画面65〜95%遮蔽を解消
+   2. #f-sort / .filter-row / select / チップ類の max-width: 100% & box-sizing: border-box 徹底
+      （375px幅での横スクロール回帰 right: 387px を解消）
+   3. .check クラス衝突解消: チェックボックス用 inline-flex を label.check に限定し、
+      記事・施設ページの <ul class="check"> 縦型リスト表示を復旧
+   ============================================================ */
+.filter-bar.search-bar,
+.search-bar {
+  position: static;
+  top: auto;
+  z-index: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.search-bar .filter-row,
+.filter-bar .filter-row {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.search-bar select,
+#f-sort,
+.ux-row select,
+.qf select,
+.pref-sort-b2 select {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.chip,
+.filter-bar a,
+.filter-bar button,
+.filter-price input[type=range],
+.dual-range {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.nav-areas:not([open]) > .nav-areas-panel,
+.nav-budget:not([open]) > .nav-areas-panel {
+  display: none;
+}
+
+ul.check {
+  display: block;
+  cursor: auto;
+}
+
+main li a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .search-bar select,
+  #f-sort {
+    width: 100%;
+  }
+}
+/* agy-round5-fixes:end */
+
+/* agy-round6b-fixes:start */
+.read-cat-more {
+  margin: 10px 0 24px;
+  text-align: right;
+}
+.read-cat-more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--accent-deep);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+}
+.read-cat-more a:hover,
+.read-cat-more a:focus-visible {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-deep);
+}
+/* agy-round6b-fixes:end */
+
+/* cro-cta-hierarchy-20261212:start */
+.reserve-list li:first-child {
+  border-bottom: none;
+  margin-bottom: 6px;
+}
+.reserve-list li:first-child a {
+  background:var(--lux-surface);
+  border: 1.5px solid var(--accent);
+  border-radius: 6px;
+  padding: 12px 14px;
+  box-shadow: 0 2px 6px rgba(15, 53, 36, 0.08);
+}
+.reserve-list li:first-child a:hover {
+  background:var(--lux-surface);
+  border-color: var(--accent-deep);
+}
+.reserve-list li:first-child .rs-act {
+  font-weight: 700;
+}
+.reserve-list li:not(:first-child) a {
+  padding: 10px 6px;
+  opacity: 0.9;
+}
+.reserve-list li:not(:first-child) .rs-name {
+  font-weight: 500;
+}
+/* cro-cta-hierarchy-20261212:end */
+
+/* permitted19-cro:start */
+.op-section{max-width:1120px;margin:0 auto;padding:36px 20px 8px}
+.op-section h2{margin:0 0 8px;font-family:var(--serif);font-size:clamp(21px,3.2vw,28px);line-height:1.5}
+.op-count{display:inline-block;margin-left:8px;padding:2px 12px;font-size:14px;font-weight:700;color:var(--accent-deep);background:var(--accent-soft);border:1px solid #b8d0c0;border-radius:999px;vertical-align:middle}
+.op-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 14px}
+.op-card{display:flex;flex-direction:column;gap:6px;padding:16px 16px 14px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius,12px);box-shadow:var(--shadow)}
+.op-card h3{margin:0;font-size:16px;line-height:1.5}
+.op-card h3 a{color:var(--ink);text-decoration:none}
+.op-card h3 a:hover{color:var(--accent);text-decoration:underline}
+.op-region{margin:0;font-size:12px;color:var(--muted);letter-spacing:.04em}
+.op-photo-badge{margin:0;display:inline-flex;align-items:center;gap:6px;align-self:flex-start;padding:3px 10px;font-size:13px;font-weight:700;color:var(--accent-deep);background:var(--gold-soft);border:1px solid #e2d08a;border-radius:999px}
+.op-scenes{display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0;list-style:none}
+.op-scenes li{padding:1px 8px;font-size:12px;color:var(--accent-deep);background:var(--accent-soft);border-radius:999px}
+.op-spec{margin:0;font-size:13px;color:var(--lux-ivory);line-height:1.6}
+.op-more{margin-top:2px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none}
+.op-more:hover{text-decoration:underline}
+.op-ota-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 0}
+.op-ota-label{font-size:12px;color:var(--muted)}
+.op-ota{display:inline-block;padding:4px 10px;font-size:12.5px;font-weight:700;color:var(--accent-deep);text-decoration:none;background:var(--lux-surface);border:1px solid var(--accent);border-radius:999px}
+.op-ota:hover{background:var(--accent-soft)}
+.op-foot{margin:6px 0 8px;text-align:center}
+.op-note{margin:0 0 6px;font-size:12px;color:var(--muted);line-height:1.7}
+.pref-card-b2[data-official-photos]{border-color:#d9c36a;box-shadow:0 0 0 2px rgba(154,123,36,.16),var(--shadow)}
+.op-winter,.op-peers{margin:24px 0;padding:16px 18px;background:var(--gold-soft);border:1px solid #e2d08a;border-radius:12px}
+.op-winter h2,.op-peers h2{margin-top:0}
+@media (max-width: 640px){.op-section{padding:28px 16px 4px}.op-grid{grid-template-columns:1fr}}
+/* permitted19-cro:end */
+
+/* permitted-cro2:start */
+.op-area{margin:18px 0 22px;padding:14px 18px;background:var(--gold-soft);border:1px solid #e2d08a;border-radius:12px}
+.op-area h2{margin:0 0 8px;font-size:18px}
+.op-area ul{margin:0;padding-left:1.2em;line-height:1.9}
+.area-fac-photo,.fac-badge.op-photo{display:inline-block;margin-left:8px;padding:1px 9px;font-size:12px;font-weight:700;color:var(--accent-deep);background:var(--gold-soft);border:1px solid #e2d08a;border-radius:999px;vertical-align:middle}
+/* permitted-cro2:end */
+
+/* cmp-faq: 近隣比較表・個別FAQ (2026-12-13) */
+.cmp-neighbors-sec{margin:28px 0}
+.cmp-neighbors th[scope=row]{text-align:left;font-weight:600;white-space:normal;min-width:150px}
+.cmp-neighbors td{font-size:14px;line-height:1.6}
+.cmp-neighbors tr.cmp-me th,.cmp-neighbors tr.cmp-me td{background:var(--accent-soft)}
+.cmp-self{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--accent-deep);color:#f5f0e1;font-size:12px;font-weight:700;vertical-align:middle}
+.cmp-note{font-size:13.5px;color:var(--lux-ivory-muted);line-height:1.8}
+.cmp-faq{margin:28px 0}
+.cmp-faq .faq-item{border-top:1px solid var(--line);padding:12px 0}
+.cmp-faq .faq-item:last-child{border-bottom:1px solid var(--line)}
+.cmp-faq h3{font-size:16px;margin:0 0 6px}
+.cmp-faq p{margin:0;line-height:1.85}
+
+/* SAUNA-MULTI-QUERY-20261213: 特集LP（比較表・要点リスト・編集部メモ） */
+.mq-facts{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;padding:0;margin:14px 0 22px}
+.mq-facts li{background:var(--card,#fffaf0);border:1px solid rgba(15,53,36,.18);border-radius:999px;padding:4px 14px;font-size:.92rem;line-height:1.6}
+.mq-note{font-size:.92rem;opacity:.85}
+.mq-compare{min-width:880px;font-size:.9rem}
+.mq-compare th,.mq-compare td{vertical-align:top}
+.mq-notes{margin-top:2.2rem;padding-top:.4rem;border-top:1px solid rgba(15,53,36,.18)}
+.mq-themes ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 14px}
+.mq-themes a{display:block}
+/* top-kw:start */
+.hero-v8-catch{font-family: var(--serif);font-size:clamp(34px,6.2vw,76px);line-height:1.25;font-weight:900;color:#f5efe6;margin:14px 0 14px}
+.hero-v8-catch .accent{color:var(--wood)}
+.hero-v8 h1.hero-v8-h1{font-size:clamp(20px,2.6vw,32px);line-height:1.5;margin:0 0 14px}
+.hero-v8 h1.hero-v8-h1 .h1-sub{display:inline-block;font-weight:700}
+.top-guide,.top-compare,.top-faq{max-width:1120px;margin:56px auto 0;padding:0 4px}
+.top-kw-lead{font-size:1.02rem;line-height:1.9}
+.top-guide h3,.top-compare h3,.top-faq h3{margin:28px 0 8px;font-size:1.12rem}
+.top-guide-list{padding-left:1.2em;line-height:1.9}
+.top-table{min-width:860px}
+.top-type{min-width:720px}
+/* top-kw:end */
+/* qh:start */
+.qh-lead{font-size:1.02rem;line-height:1.9;margin:14px 0 18px}
+.qh-compare,.qh-faq,.qh-links{max-width:1120px;margin:40px auto 0}
+.qh-faq h3{margin:22px 0 6px;font-size:1.08rem}
+.qh-links ul,.qh-top-list{padding-left:1.2em;line-height:2}
+.qh-top-list{columns:2;column-gap:32px}
+.qh-top-list li{break-inside:avoid}
+.qh-sub{color:var(--lux-ivory-muted);font-size:.92em}
+.top-hubs{max-width:1120px;margin:56px auto 0;padding:0 4px}
+.top-hubs h3{margin:24px 0 8px;font-size:1.12rem}
+@media (max-width: 640px){.qh-top-list{columns:1}}
+/* qh:end */
+
+/* SAUNA-CRO-LEAK-FIX-20261214: スマホ(768px未満)の予約固定バー */
+.sbar{display:none}
+@media (max-width: 960px){
+  .sbar{display:flex;align-items:center;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;box-sizing:border-box;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--card,#fffdf6);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(20,30,20,.12)}
+  .sbar[hidden]{display:none}
+  .sbar-pr{flex:none;font-size:12px;line-height:1.3;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:1px 4px}
+  .sbar-main,.sbar-compare{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;border-radius:999px;font-weight:700;font-size:13.5px;line-height:1.3;text-decoration:none;padding:4px 12px}
+  .sbar-main{flex:1 1 0;min-width:0;background:var(--lux-gold-bright);color:#0e1113}
+  .sbar-compare{flex:none;border:1px solid var(--accent);color:var(--accent-deep);background:var(--lux-surface)}
+  .sbar-close{flex:none;width:40px;height:48px;border:0;background:transparent;color:var(--muted);font-size:22px;cursor:pointer;padding:0}
+  body.has-sbar{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+}
+
+/* SAUNA-CRO-HUB-FV-20261216: 個別FVミニCTAバー & 4大ハブ予約比較CTAボタンピル強化 */
+.fv-mini-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 14px;padding:11px 15px;background:#f3f8f5;border:1.5px solid #96baa8;border-radius:12px;box-shadow:0 6px 16px -12px rgba(15,53,36,.35)}
+.fv-mini-cta-note{font-size:13px;font-weight:700;color:var(--lux-gold-bright);line-height:1.45}
+.fv-mini-cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:999px;background:var(--lux-gold-bright);color:#0e1113;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:0 8px 18px -10px rgba(15,53,36,.55)}
+.fv-mini-cta-btn:hover{background:#184f37;color:#fff}
+.cro-top5 td:last-child{font-size:0}
+.cro-top5 td:last-child a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin:3px 6px 3px 0;padding:5px 13px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;border:1.5px solid var(--lux-gold-bright);color:var(--lux-gold-bright);background:var(--lux-surface);white-space:nowrap}
+.cro-top5 td:last-child a[href*="px.a8.net"]{background:var(--lux-gold-bright);border-color:var(--lux-gold-bright);color:#fff}
+.cro-top5 td:last-child a[href*="px.a8.net"]:hover{background:#184f37;color:#fff}
+.cro-top5 td:last-child a[href*="valuecommerce.com"]{background:var(--lux-surface-2);border-color:#d8b779;color:#2c1d07}
+.cro-top5 td:last-child a[href*="valuecommerce.com"]:hover{background:#ebd4a5;color:#1f1304}
+.cro-top5 td:last-child a:hover{background:#eef5f1}
+@media (max-width: 960px){
+  .fv-mini-cta{flex-direction:column;align-items:stretch;padding:12px 13px;gap:8px}
+  .fv-mini-cta-btn{width:100%;min-height:48px;white-space:normal;text-align:center}
+  .cro-top5 td:last-child a{min-height:48px;padding:6px 16px;font-size:13.5px;margin:0}
+}
+
+/* SAUNA-CRO-LEAK-FIX-20261214: 予約先名は折らず、長い操作文言のほうを次の行へ送る。入口ページの5軒はスマホで縦並び */
+@media (max-width: 960px){
+  .reserve-list li a{flex-wrap:wrap}
+  .reserve-list .rs-name{white-space:nowrap}
+  .reserve-list .rs-act{white-space:normal}
+  .cro-top5 .table-wrap{overflow:visible;border:0;background:transparent}
+  .cro-top5 table,.cro-top5 tbody,.cro-top5 tr,.cro-top5 table th,.cro-top5 table td{display:block;width:auto;min-width:0;white-space:normal;text-align:left}
+  .cro-top5 table{min-width:0}
+  .cro-top5 caption,.cro-top5 thead,.cro-top5 td:nth-child(6){display:none}
+  .cro-top5 tbody tr{border:1px solid var(--line);border-radius:8px;background:var(--lux-surface);margin:0 0 12px;padding:10px 12px}
+  .cro-top5 table th,.cro-top5 table td{border:0;background:transparent;padding:2px 0;position:static}
+  .cro-top5 td:nth-child(4)::before{content:"水風呂："}
+  .cro-top5 td:nth-child(5)::before{content:"外気浴："}
+  .cro-top5 td:last-child{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font-size:0}
+  .cro-top5 td:last-child a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none}
+}
+
+
+
+/* SAUNA-SEO-UX-WAVE1-20261215:start */
+/* 1. 対象客室限定区分バッジ（全室 / 一部客室限定 / 一棟貸切 / 館内貸切） */
+.ux-scope-badge{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;line-height:1.35;letter-spacing:.01em;white-space:nowrap}
+.ux-scope--all{background:#0f3524;color:#f7f1e5}
+.ux-scope--limited{background:#fff3d6;color:#7a4500;border:1px solid #d9a441}
+.ux-scope--villa{background:#e3f1ec;color:#0f4c3a;border:1px solid #86b9a6}
+.ux-scope--private{background:#eceae4;color:#3d3a34;border:1px solid #c5bfb2}
+
+/* 2. 3点ととのい動線（①サウナ・ロウリュ → ②水風呂 → ③外気浴） */
+.ux-hotel-fv{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line,#dfd4be)}
+.ux-hotel-fv__scope{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 10px;font-size:13.5px;line-height:1.5}
+.ux-hotel-fv__room{color:var(--lux-ivory);font-weight:600;overflow-wrap:anywhere}
+.ux-flow3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+.ux-flow3__step{background:var(--lux-surface);border:1px solid var(--line,#dfd4be);border-radius:8px;padding:8px 10px;min-width:0}
+.ux-flow3__k{display:block;font-size:12px;font-weight:700;color:var(--lux-gold-bright);letter-spacing:.02em;margin-bottom:2px}
+.ux-flow3__v{display:block;font-size:13px;font-weight:600;color:var(--lux-ivory);line-height:1.45;overflow-wrap:anywhere}
+.ux-flow3__v.is-unconfirmed{color:var(--lux-ivory-muted);font-weight:500}
+
+/* 3. 都道府県カード内の区分＋3点動線ミニバー */
+.ux-card-scope-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 6px}
+.ux-flow3-mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0 0;padding:8px;background:#faf5ea;border:1px solid var(--line,#e2d6be);border-radius:8px;list-style:none}
+.ux-flow3-mini li{min-width:0;font-size:12px;line-height:1.4}
+.ux-flow3-mini strong{display:block;font-size:12px;color:var(--lux-gold-bright);margin-bottom:1px}
+.ux-flow3-mini span{display:block;overflow-wrap:anywhere}
+
+/* 4. トップ FV直下：客室サウナ区分＆3点比較ストリップ */
+.ux-fv-guide{max-width:1120px;margin:18px auto 0;padding:14px 16px;background:var(--lux-surface);border:1px solid var(--line,#dfd4be);border-radius:12px}
+.ux-fv-guide__title{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--lux-gold-bright)}
+.ux-fv-guide__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ux-fv-guide__card{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border:1px solid var(--line,#e2d6be);border-radius:10px;background:#faf6ec;text-decoration:none;color:inherit;min-height:44px}
+.ux-fv-guide__card:hover{border-color:var(--lux-gold-bright)}
+.ux-fv-guide__card p{margin:2px 0 0;font-size:12.5px;line-height:1.5;color:var(--lux-ivory-muted)}
+.ux-fv-guide__flow{margin:10px 0 0;font-size:12.5px;line-height:1.6;color:var(--lux-ivory)}
+
+/* 5. TOP10 冒頭アンサーブロック＆比較表 */
+.w1-answer{margin:16px 0 20px;padding:14px 16px;background:var(--lux-surface);border:1px solid var(--line,#dfd4be);border-left:4px solid var(--lux-gold-bright);border-radius:8px}
+.w1-answer__lead{margin:0 0 8px;font-size:.98rem;line-height:1.85}
+.w1-compare-sec{margin:20px 0 26px}
+.w1-compare-table{width:100%;min-width:760px;font-size:.9rem}
+.w1-compare-table th,.w1-compare-table td{vertical-align:top}
+.w1-pref{display:block;font-size:12px;font-weight:500;color:var(--lux-ivory-muted);margin-top:2px}
+.w1-room-note{display:block;font-size:12px;color:var(--lux-ivory-muted);margin-top:4px;line-height:1.45}
+
+/* 6. スマホ（375px〜767px）比較UX最適化：横スクロール迷子・文字潰れゼロ */
+@media (max-width: 960px){
+  .ux-flow3,.ux-flow3-mini,.ux-fv-guide__grid{grid-template-columns:1fr}
+  .ux-fv-guide{margin:12px 12px 0;padding:12px}
+  .ux-hotel-fv__scope{font-size:13px}
+  /* TOP10 比較表のスマホ縦カード化 */
+  .w1-table-wrap{overflow:visible;border:0;background:transparent}
+  .w1-compare-table,.w1-compare-table tbody,.w1-compare-table tr,.w1-compare-table th,.w1-compare-table td{display:block;width:auto;min-width:0;white-space:normal;text-align:left}
+  .w1-compare-table caption,.w1-compare-table thead{display:none}
+  .w1-compare-table tbody tr{border:1px solid var(--line,#dfd4be);border-radius:10px;background:var(--lux-surface);margin:0 0 12px;padding:12px}
+  .w1-compare-table th[scope="row"]{white-space:normal;overflow-wrap:anywhere;border:0;background:transparent;padding:0 0 8px;margin-bottom:6px;border-bottom:1px solid var(--line,#e5dbc7);font-size:15px}
+  .w1-compare-table td{border:0;background:transparent;padding:4px 0;font-size:13.5px;line-height:1.55;overflow-wrap:anywhere}
+  .w1-compare-table td::before{content:attr(data-label) "：";font-weight:700;color:var(--lux-gold-bright);margin-right:4px}
+  /* 都道府県・特集クイック比較表 (.qc-block .qc-table) もスマホ縦カード化して横スクロール迷子解消 */
+  .qc-block .table-wrap{overflow:visible;border:0;background:transparent}
+  .qc-block .qc-table,.qc-block .qc-table tbody,.qc-block .qc-table tr,.qc-block .qc-table th,.qc-block .qc-table td{display:block;width:auto;min-width:0;white-space:normal;text-align:left}
+  .qc-block .qc-table caption,.qc-block .qc-table thead{display:none}
+  .qc-block .qc-table tbody tr{border:1px solid var(--line,#dfd4be);border-radius:10px;background:var(--lux-surface);margin:0 0 12px;padding:12px}
+  .qc-block .qc-table th[scope="row"]{border:0;background:transparent;padding:0 0 6px;margin-bottom:6px;border-bottom:1px solid var(--line,#e5dbc7);font-size:15px}
+  .qc-block .qc-table td{border:0;background:transparent;padding:3px 0;font-size:13.5px;line-height:1.55;overflow-wrap:anywhere}
+  .qc-block .qc-table td:nth-child(2)::before{content:"エリア：";font-weight:700;color:var(--lux-gold-bright)}
+  .qc-block .qc-table td:nth-child(3)::before{content:"①サウナ・ロウリュ：";font-weight:700;color:var(--lux-gold-bright)}
+  .qc-block .qc-table td:nth-child(4)::before{content:"②水風呂：";font-weight:700;color:var(--lux-gold-bright)}
+  .qc-block .qc-table td:nth-child(5)::before{content:"③外気浴：";font-weight:700;color:var(--lux-gold-bright)}
+  .qc-block .qc-table td:nth-child(6)::before{content:"公式写真：";font-weight:700;color:var(--lux-gold-bright)}
+  .qc-block .qc-table td:nth-child(7){display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line,#e5dbc7)}
+  .qc-block .qc-table td:nth-child(7) a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--lux-gold-bright);border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
+  /* 6軸カード内のタップターゲット・折り返し最適化 */
+  .pref-card-b2__foot a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  .pref-spec6-dl dd{overflow-wrap:anywhere}
+}
+/* SAUNA-SEO-UX-WAVE1-20261215:end */
+
+
+/* immersive-ryokan-v3:start */
+/* ============================================================
+   サウなお宿 Immersive Ryokan Design Layer v3 (2026-12-19)
+   - 脱・事務的テンプレート感：和紙の陰影・檜の温もり・湯気の光暈・旅館パンフレット質感
+   - 既存HTML/アフィリエイト/レイアウト構造は100%非破壊で視覚的没入感のみを刷新
+   ============================================================ */
+
+
+/* 1. 和紙×木漏れ日×湯気のアンビエント背景 */
+body {
+  background-color: var(--ryokan-paper);
+  background-image:
+    radial-gradient(ellipse 80% 42% at 15% 0%, rgba(255, 250, 236, 0.85) 0%, transparent 65%),
+    radial-gradient(ellipse 65% 38% at 88% 8%, rgba(214, 185, 142, 0.16) 0%, transparent 62%),
+    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(15, 53, 36, 0.05) 0%, transparent 70%);
+  background-attachment: scroll;
+  font-feature-settings: "palt" 1;
+  text-rendering: optimizeLegibility;
+}
+
+/* 2. ヘッダー：すりガラス和紙＋極細檜ライン */
+header.site {
+  background: rgba(254, 250, 241, 0.86);
+  backdrop-filter: blur(14px) saturate(135%);
+  -webkit-backdrop-filter: blur(14px) saturate(135%);
+  border-bottom: 1px solid rgba(159, 106, 60, 0.22);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7), 0 10px 24px -18px rgba(15, 53, 36, 0.22);
+}
+header.site .wordmark {
+  letter-spacing: 0.12em;
+}
+header.site nav a {
+  transition: background-color 0.25s var(--ryokan-ease), color 0.25s var(--ryokan-ease);
+}
+
+/* 3. タイポグラフィ：高級旅館パンフレットの格調 */
+h1 {
+  letter-spacing: 0.035em;
+  line-height: 1.42;
+  color: var(--ryokan-moss-deep);
+}
+h2 {
+  position: relative;
+  border-bottom: none;
+  padding-bottom: 12px;
+  letter-spacing: 0.045em;
+  color: var(--ryokan-moss-deep);
+}
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--ryokan-moss) 0%, var(--ryokan-cedar) 42%, rgba(159, 106, 60, 0.12) 100%);
+  border-radius: 2px;
+}
+
+/* 4. シネマティック・ヒーロー（トップ） */
+.hero {
+  position: relative;
+  border-radius: 22px;
+  border: 1px solid rgba(159, 106, 60, 0.26);
+  background: linear-gradient(135deg, #fffef9 0%, #faf3e3 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.8),
+    var(--ryokan-shadow-lift);
+}
+.hero-text {
+  position: relative;
+  z-index: 2;
+  padding: 48px 44px 44px;
+}
+.hero .kicker {
+  letter-spacing: 0.18em;
+  color: var(--ryokan-cedar);
+}
+.hero h1 {
+  font-size: clamp(28px, 3.2vw, 38px);
+  line-height: 1.38;
+  letter-spacing: 0.03em;
+}
+.hero-media {
+  overflow: hidden;
+  min-height: 360px;
+}
+.hero-media img {
+  transform: scale(1.02);
+  transition: transform 1.2s var(--ryokan-ease);
+}
+.hero:hover .hero-media img {
+  transform: scale(1.055);
+}
+.hero-media::after {
+  background:
+    linear-gradient(90deg, rgba(250, 243, 227, 0.42) 0%, transparent 32%),
+    linear-gradient(180deg, rgba(11, 41, 28, 0.06) 0%, transparent 35%, rgba(11, 41, 28, 0.22) 100%);
+}
+
+/* 5. 公式写真ギャラリー：許諾写真が最も美しく映える写真集フレーム */
+.photo-gallery {
+  margin: 22px 0 32px;
+}
+.photo-gallery__grid {
+  gap: 18px;
+}
+.photo-gallery__item {
+  border-radius: 14px;
+  border: 1px solid rgba(159, 106, 60, 0.22);
+  background: var(--ryokan-surface);
+  box-shadow: var(--ryokan-shadow-soft);
+  transition: transform 0.45s var(--ryokan-ease), box-shadow 0.45s var(--ryokan-ease), border-color 0.35s ease;
+}
+.photo-gallery__item:hover {
+  transform: translateY(-3px);
+  border-color: rgba(159, 106, 60, 0.42);
+  box-shadow: var(--ryokan-shadow-lift);
+}
+.photo-gallery__media {
+  aspect-ratio: 3 / 2;
+  background: linear-gradient(135deg, #e8dfc9 0%, #dcd0b4 100%);
+}
+.photo-gallery__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 62%, rgba(11, 41, 28, 0.14) 100%);
+  opacity: 0.75;
+  transition: opacity 0.4s ease;
+}
+.photo-gallery__item:hover .photo-gallery__media::after {
+  opacity: 0.35;
+}
+.photo-gallery__img {
+  transition: transform 0.7s var(--ryokan-ease);
+  will-change: transform;
+}
+.photo-gallery__item:hover .photo-gallery__img {
+  transform: scale(1.045);
+}
+.photo-gallery__caption {
+  padding: 11px 14px;
+  background: linear-gradient(180deg, #fffdf8 0%, #faf4e6 100%);
+  border-top: 1px solid rgba(159, 106, 60, 0.14);
+  font-size: 12.5px;
+}
+.photo-gallery__scene {
+  font-family: var(--serif);
+  letter-spacing: 0.04em;
+  color: var(--ryokan-moss-deep);
+}
+.photo-gallery__note {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* 6. カード・スペック銘板・予約CTAの上質化（CRO視線誘導） */
+.card {
+  border-radius: 16px;
+  border: 1px solid rgba(159, 106, 60, 0.2);
+  background: linear-gradient(180deg, #fffefa 0%, #fcf8ee 100%);
+  box-shadow: var(--ryokan-shadow-soft);
+  transition: transform 0.35s var(--ryokan-ease), box-shadow 0.35s var(--ryokan-ease), border-color 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(21, 69, 48, 0.34);
+  box-shadow: var(--ryokan-shadow-lift);
+}
+.card h3 {
+  font-family: var(--serif);
+  letter-spacing: 0.02em;
+}
+
+.hotel-spec6-panel {
+  border-radius: 14px;
+  padding: 18px;
+  background: linear-gradient(135deg, #fffefa 0%, #f9f2e2 100%);
+  border: 1px solid rgba(159, 106, 60, 0.25);
+  border-left: 4px solid var(--ryokan-moss);
+  box-shadow: var(--ryokan-shadow-soft);
+}
+.hs6-badge {
+  border-radius: 10px;
+  padding: 11px 13px;
+  background: rgba(255, 253, 247, 0.9);
+  border: 1px solid rgba(159, 106, 60, 0.18);
+  box-shadow: 0 1px 2px rgba(15, 53, 36, 0.04);
+}
+
+.btn {
+  background: linear-gradient(135deg, #1d5c40 0%, #103b28 100%);
+  box-shadow: 0 10px 24px -10px rgba(16, 59, 40, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition: transform 0.28s var(--ryokan-ease), box-shadow 0.28s var(--ryokan-ease), filter 0.25s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px -12px rgba(16, 59, 40, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  filter: brightness(1.05);
+}
+.btn.ghost {
+  background: rgba(255, 253, 246, 0.75);
+  border: 1.5px solid var(--ryokan-moss);
+  box-shadow: none;
+}
+.btn.ghost:hover {
+  background: var(--accent-soft);
+  filter: none;
+}
+
+/* 7. フッター：深い森と檜の締まり */
+footer.site {
+  background: linear-gradient(180deg, #113a27 0%, #092116 100%);
+  border-top: 2px solid rgba(159, 106, 60, 0.45);
+}
+
+/* 8. モバイル375pxでの上質な余白・崩れゼロ保証 */
+@media (max-width: 960px) {
+  .hero {
+    border-radius: 16px;
+  }
+  .hero-text {
+    padding: 28px 22px 24px;
+  }
+  .hero-media {
+    min-height: 220px;
+  }
+  .photo-gallery__grid {
+    gap: 14px;
+  }
+  .photo-gallery__item {
+    border-radius: 12px;
+  }
+  .hotel-spec6-panel {
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-media img,
+  .photo-gallery__item,
+  .photo-gallery__img,
+  .card,
+  .btn {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* 9. トップ写真ヒーロー (.hero-v8 / .hero-eeat-bar) のシネマティック視認性＆高級感強化 */
+.hero-eeat-bar {
+  display: inline-block;
+  margin: 14px 0 18px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: rgba(10, 30, 20, 0.66);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(243, 228, 196, 0.34);
+  color: #f7f1e3;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+  box-shadow: 0 6px 20px -8px rgba(0, 0, 0, 0.45);
+}
+.hero-eeat-bar strong {
+  color: #f5c074;
+  font-weight: 700;
+}
+.hero-cta .btn.ghost {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+@media (max-width: 960px) {
+  .hero-eeat-bar {
+    border-radius: 12px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+/* immersive-ryokan-v3:end */
