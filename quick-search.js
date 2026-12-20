@@ -1,5 +1,5 @@
 /* サウなお宿 quick-search.js — トップ「条件で探す」フォーム (Phase 2)
-   window.SAUNA_HOTELS_META または data-qf から全440宿データを読み込み、
+   window.SAUNA_HOTELS_META または data-qf から全439宿データを読み込み、
    人数・地域・都道府県・予算スライダーで該当件数を即時計算して /search/ へ引き継ぐ。 */
 (function () {
   var form = document.getElementById('quick-filter');
